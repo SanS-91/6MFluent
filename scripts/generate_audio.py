@@ -1,0 +1,76 @@
+"""Generate consistent Australian English neural audio for the curriculum.
+Optional Azure Speech credentials use the official paid service.
+Without credentials, edge-tts uses an unofficial online endpoint and may be unavailable.
+No credentials are stored in generated files.
+"""
+import asyncio, hashlib, json, os, re, pathlib, urllib.request, html
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+OUT=ROOT/"audio"
+OUT.mkdir(exist_ok=True)
+VOICE="en-AU-NatashaNeural"
+data=json.loads((ROOT/"curriculum.js").read_text(encoding="utf-8").split("=",1)[1].strip().removesuffix(";"))
+texts=set()
+for lesson in data["lessons"].values():
+    t=lesson["transcript"]
+    texts.add(t)
+    texts.update(x.strip() for x in re.findall(r"[^.!?]+[.!?]+",t))
+    texts.update(s[2] for s in lesson["structures"])
+    texts.update(v[0] for v in lesson["vocab"])
+    texts.update(v[2] for v in lesson["vocab"])
+    texts.update(e[2] for e in lesson["exercises"])
+    texts.update(e[3] for e in lesson["exercises"])
+texts=sorted(t for t in texts if t)
+manifest_path=OUT/"manifest.json"
+try:
+    old=json.loads(manifest_path.read_text(encoding="utf-8"))
+except (OSError,ValueError):
+    old={}
+key=os.environ.get("AZURE_SPEECH_KEY","")
+region=os.environ.get("AZURE_SPEECH_REGION","")
+backend="azure" if key and region else "edge"
+def azure(t, path):
+    ssml=f'<speak version="1.0" xml:lang="en-AU"><voice name="{VOICE}"><prosody rate="-5%">{html.escape(t)}</prosody></voice></speak>'
+    req=urllib.request.Request(f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1",data=ssml.encode(),headers={"Ocp-Apim-Subscription-Key":key,"Content-Type":"application/ssml+xml","X-Microsoft-OutputFormat":"audio-24khz-96kbitrate-mono-mp3","User-Agent":"6MFluent"})
+    with urllib.request.urlopen(req,timeout=90) as r:
+        path.write_bytes(r.read())
+async def generate(t):
+    name=hashlib.sha256((VOICE+"|"+backend+"|"+t).encode()).hexdigest()[:24]+".mp3"
+    target=OUT/name
+    if target.exists() and target.stat().st_size>500:
+        return t,name
+    tmp=OUT/(name+".tmp")
+    for attempt in range(3):
+        try:
+            if backend=="azure":
+                await asyncio.to_thread(azure,t,tmp)
+            else:
+                import edge_tts
+                await edge_tts.Communicate(t,VOICE,rate="-5%").save(str(tmp))
+            if tmp.stat().st_size<=500:
+                raise RuntimeError("Empty or too-short audio")
+            tmp.replace(target)
+            return t,name
+        except Exception as e:
+            tmp.unlink(missing_ok=True)
+            print(f"Retry {attempt+1} for {name}: {type(e).__name__}",flush=True)
+            await asyncio.sleep(2**attempt)
+    return t,None
+async def main():
+    manifest={}
+    # Prioritise full passages before smaller clips.
+    order=sorted(texts,key=len,reverse=True)
+    for i in range(0,len(order),3):
+        results=await asyncio.gather(*(generate(t) for t in order[i:i+3]))
+        for t,name in results:
+            if name:
+                manifest[t]=name
+            elif t in old and (OUT/old[t]).exists():
+                manifest[t]=old[t]
+        print(f"{len(manifest)}/{len(texts)} clips",flush=True)
+        manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    if not manifest:
+        raise RuntimeError("No audio generated; check speech service availability.")
+    if len(manifest)<len(texts):
+        print(f"WARNING: {len(texts)-len(manifest)} clips missing; webapp falls back to device speech.")
+if __name__=="__main__":
+    asyncio.run(main())
