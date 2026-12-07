@@ -12915,6 +12915,1611 @@ window.FLUENT_DATA = {
         "Lùi thì theo ngữ cảnh; không đảo trong reported questions."
       ]
     },
+    "43": {
+      "vi": "Điều kiện thực tế và khả năng xảy ra",
+      "objectives": [
+        "Phân biệt điều kiện quy luật và điều kiện tương lai.",
+        "Dùng unless, provided that và as long as.",
+        "Nêu các hành động dự phòng bằng in case."
+      ],
+      "warmup": "5 phút: tự viết ba câu từ bài trước, sau đó thử diễn đạt một tình huống hôm nay bằng tiếng Anh.",
+      "structures": [
+        [
+          "If + present, present",
+          "Quy luật hoặc hệ quả thường xuyên.",
+          "If costs rise, margins usually fall.",
+          "Nếu chi phí tăng, biên lợi nhuận thường giảm.",
+          "Hai vế hiện tại."
+        ],
+        [
+          "If + present, will/can/may + V",
+          "Khả năng thực tế trong tương lai.",
+          "If demand improves, we may raise prices.",
+          "Nếu nhu cầu cải thiện, chúng tôi có thể tăng giá.",
+          "Không dùng will trong if thông thường."
+        ],
+        [
+          "Unless + present, main clause",
+          "Trừ khi, tương đương if not.",
+          "We cannot proceed unless approval is granted.",
+          "Chúng tôi không thể tiến hành trừ khi được phê duyệt.",
+          "Không phủ định kép."
+        ],
+        [
+          "Provided that / as long as + clause",
+          "Đặt điều kiện rõ ràng.",
+          "We can proceed provided that funding is secured.",
+          "Chúng ta có thể tiến hành với điều kiện nguồn vốn được đảm bảo.",
+          "Trang trọng hơn if."
+        ],
+        [
+          "In case + present",
+          "Chuẩn bị dự phòng.",
+          "Save a backup in case the file is lost.",
+          "Lưu bản dự phòng phòng trường hợp mất file.",
+          "In case khác if: làm trước để phòng ngừa."
+        ]
+      ],
+      "transcript": "Our team is preparing a revised development schedule for a residential project. If the construction permit is issued this month, we will be able to start work in the next quarter. However, if approval takes longer than expected, we may have to adjust the launch date. The sales team believes that we can maintain the proposed prices as long as the project remains competitive. If nearby developments offer significant discounts, buyers may become more selective. We should therefore prepare an alternative sales strategy in case market conditions change. The finance team has also raised a concern about funding. We cannot proceed with the full construction package unless the financing arrangements are confirmed. We can start preliminary work provided that the necessary approvals are in place. Before presenting the schedule to management, we need to identify the assumptions that could affect the critical milestones. If a particular assumption is uncertain, we should explain what will happen under a less favorable scenario. This does not mean that we expect the worst outcome. It means that we have considered the risks and prepared a practical response. Once the key requirements are confirmed, we can finalize the schedule and communicate it to the relevant departments. A clear conditional plan helps the team respond quickly when circumstances change.",
+      "questions": [
+        [
+          "What could allow construction to start next quarter?",
+          "The construction permit being issued this month."
+        ],
+        [
+          "What might affect the launch date?",
+          "A longer approval process."
+        ],
+        [
+          "What is the condition for maintaining prices?",
+          "The project remains competitive."
+        ],
+        [
+          "Why prepare an alternative sales strategy?",
+          "In case market conditions change."
+        ],
+        [
+          "What must be confirmed before the full package proceeds?",
+          "Financing arrangements."
+        ],
+        [
+          "What is the benefit of a conditional plan?",
+          "It helps the team respond quickly."
+        ]
+      ],
+      "vocab": [
+        [
+          "permit",
+          "giấy phép",
+          "The permit has been issued.",
+          "ˈpɜːrmɪt",
+          "construction permit",
+          "authorization",
+          "—",
+          "permit for"
+        ],
+        [
+          "issue",
+          "cấp, ban hành",
+          "The authority issued a permit.",
+          "ˈɪʃuː",
+          "issue a permit",
+          "grant",
+          "revoke",
+          "issue + noun"
+        ],
+        [
+          "launch date",
+          "ngày mở bán",
+          "The launch date may change.",
+          "lɔːntʃ deɪt",
+          "adjust the launch date",
+          "release date",
+          "—",
+          "launch of"
+        ],
+        [
+          "competitive",
+          "có tính cạnh tranh",
+          "The project remains competitive.",
+          "kəmˈpetətɪv",
+          "competitive price",
+          "competitive with rivals",
+          "uncompetitive",
+          "competitive with"
+        ],
+        [
+          "discount",
+          "chiết khấu",
+          "They offer a discount.",
+          "ˈdɪskaʊnt",
+          "significant discount",
+          "price reduction",
+          "markup",
+          "discount on"
+        ],
+        [
+          "selective",
+          "chọn lọc",
+          "Buyers are selective.",
+          "səˈlektɪv",
+          "selective buyers",
+          "discerning",
+          "indiscriminate",
+          "selective about"
+        ],
+        [
+          "secure funding",
+          "đảm bảo nguồn vốn",
+          "We need to secure funding.",
+          "sɪˈkjʊr ˈfʌndɪŋ",
+          "secure sufficient funding",
+          "obtain financing",
+          "—",
+          "funding for"
+        ],
+        [
+          "arrangement",
+          "thỏa thuận",
+          "Confirm the arrangement.",
+          "əˈreɪndʒmənt",
+          "financing arrangement",
+          "agreement",
+          "—",
+          "arrangement with"
+        ],
+        [
+          "in place",
+          "đã có, sẵn sàng",
+          "Approvals are in place.",
+          "ɪn pleɪs",
+          "systems in place",
+          "established",
+          "not yet established",
+          "be in place"
+        ],
+        [
+          "milestone",
+          "mốc quan trọng",
+          "We reached a milestone.",
+          "ˈmaɪlstoʊn",
+          "critical milestone",
+          "key stage",
+          "—",
+          "milestone in"
+        ],
+        [
+          "contingency",
+          "phương án dự phòng",
+          "Prepare a contingency plan.",
+          "kənˈtɪndʒənsi",
+          "contingency plan",
+          "backup plan",
+          "—",
+          "contingency for"
+        ],
+        [
+          "circumstance",
+          "hoàn cảnh",
+          "Circumstances may change.",
+          "ˈsɜːrkəmstæns",
+          "changing circumstances",
+          "situation",
+          "—",
+          "under circumstances"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nếu nhu cầu tăng, giá có thể tăng.",
+          "if + present",
+          "If demand increases, prices may rise.",
+          "Prices could rise if demand increases.",
+          "If + present."
+        ],
+        [
+          "Nếu được phê duyệt tháng này, chúng tôi sẽ khởi công quý tới.",
+          "if passive",
+          "If approval is granted this month, we will start construction next quarter.",
+          "We will start construction next quarter if we receive approval this month.",
+          "Present passive."
+        ],
+        [
+          "Nếu chi phí tăng, biên lợi nhuận thường giảm.",
+          "zero conditional",
+          "If costs rise, margins usually fall.",
+          "Margins generally decline when costs increase.",
+          "Quy luật."
+        ],
+        [
+          "Chúng tôi không thể tiến hành nếu chưa đảm bảo nguồn vốn.",
+          "unless",
+          "We cannot proceed unless funding is secured.",
+          "We cannot proceed until funding is secured.",
+          "Unless đặt điều kiện."
+        ],
+        [
+          "Chúng tôi có thể duy trì giá miễn là dự án vẫn cạnh tranh.",
+          "as long as",
+          "We can maintain prices as long as the project remains competitive.",
+          "We can keep prices unchanged provided that the project remains competitive.",
+          "Điều kiện."
+        ],
+        [
+          "Lưu một bản dự phòng phòng trường hợp mất file.",
+          "in case",
+          "Save a backup in case the file is lost.",
+          "Keep a backup in case you lose the file.",
+          "Chuẩn bị trước."
+        ],
+        [
+          "Nếu tiến độ thay đổi, hãy thông báo cho tôi.",
+          "imperative",
+          "If the schedule changes, please let me know.",
+          "Please inform me if there is a schedule change.",
+          "Mệnh lệnh."
+        ],
+        [
+          "Chúng tôi sẽ xem xét lại giá nếu đối thủ giảm giá.",
+          "if",
+          "We will review our prices if competitors offer discounts.",
+          "If competitors reduce prices, we will reconsider ours.",
+          "Competitors."
+        ],
+        [
+          "Miễn là các giấy phép đã sẵn sàng, chúng tôi có thể bắt đầu công việc sơ bộ.",
+          "provided that",
+          "We can start preliminary work provided that the permits are in place.",
+          "We can begin preliminary work as long as the permits have been obtained.",
+          "Provided that."
+        ],
+        [
+          "Nếu không có đủ dữ liệu, kết quả có thể gây hiểu nhầm.",
+          "if not",
+          "If there is not enough data, the results may be misleading.",
+          "Insufficient data may lead to misleading results.",
+          "Data."
+        ],
+        [
+          "Chúng tôi cần chuẩn bị phương án khác phòng trường hợp nhu cầu suy giảm.",
+          "",
+          "We need to prepare an alternative in case demand declines.",
+          "We should have a backup plan in case demand weakens.",
+          "In case."
+        ],
+        [
+          "Nếu bạn nhận phản hồi hôm nay, bạn có thể hoàn thành báo cáo ngày mai không?",
+          "",
+          "If you receive feedback today, can you finish the report tomorrow?",
+          "Can you complete the report tomorrow if you get feedback today?",
+          "Can question."
+        ],
+        [
+          "Trừ khi chi phí được xác nhận, chúng tôi sẽ không trình ngân sách.",
+          "",
+          "We will not submit the budget unless costs are confirmed.",
+          "We will submit the budget only if costs are confirmed.",
+          "Only if."
+        ],
+        [
+          "Nếu một giả định thay đổi, mô hình cần được cập nhật.",
+          "",
+          "If an assumption changes, the model needs to be updated.",
+          "The model must be updated whenever an assumption changes.",
+          "Need passive."
+        ],
+        [
+          "Chúng tôi có thể triển khai phương án này với điều kiện mọi rủi ro chính được đánh giá.",
+          "",
+          "We can implement this option provided that all major risks are assessed.",
+          "We can proceed with this option as long as we assess all key risks.",
+          "Provided."
+        ],
+        [
+          "Nếu điều kiện thị trường trở nên bất lợi, chúng tôi sẽ điều chỉnh chiến lược bán hàng.",
+          "",
+          "If market conditions become unfavorable, we will adjust the sales strategy.",
+          "We will revise our sales strategy if market conditions deteriorate.",
+          "Future condition."
+        ],
+        [
+          "Chuẩn bị trước một kế hoạch dự phòng để nhóm có thể phản ứng nhanh nếu hoàn cảnh thay đổi.",
+          "",
+          "Prepare a contingency plan so that the team can respond quickly if circumstances change.",
+          "Have a backup plan ready to help the team respond quickly to changing circumstances.",
+          "So that + if."
+        ]
+      ],
+      "paragraph": [
+        "Nếu giấy phép xây dựng được cấp trong tháng này, chúng tôi có thể khởi công quý tới. Tuy nhiên, nếu quá trình phê duyệt kéo dài, ngày mở bán có thể thay đổi. Chúng tôi không thể triển khai toàn bộ gói xây dựng trừ khi nguồn vốn được đảm bảo. Nhóm bán hàng sẽ chuẩn bị phương án dự phòng phòng trường hợp thị trường thay đổi. Khi các điều kiện chính được xác nhận, chúng tôi sẽ hoàn thiện tiến độ.",
+        "If the construction permit is issued this month, we can start work next quarter. However, if approval takes longer, the launch date may change. We cannot proceed with the full construction package unless funding is secured. The sales team will prepare a contingency plan in case market conditions change. Once the key requirements are confirmed, we will finalize the schedule.",
+        "Phân biệt if, unless và in case; không dùng will sau if/once."
+      ]
+    },
+    "44": {
+      "vi": "Giả định trái với hiện tại hoặc ít khả năng xảy ra",
+      "objectives": [
+        "Dùng second conditional để giả định.",
+        "Dùng were trong If I were you.",
+        "Phân biệt would, could, might trong kết quả giả định."
+      ],
+      "warmup": "5 phút: tự viết ba câu từ bài trước, sau đó thử diễn đạt một tình huống hôm nay bằng tiếng Anh.",
+      "structures": [
+        [
+          "If + past simple, would + V",
+          "Giả định hiện tại/tương lai.",
+          "If I had more time, I would study more.",
+          "Nếu có nhiều thời gian hơn, tôi sẽ học nhiều hơn.",
+          "Past form không chỉ quá khứ."
+        ],
+        [
+          "If I were you, I would + V",
+          "Lời khuyên giả định.",
+          "If I were you, I would review the figures first.",
+          "Nếu là bạn, tôi sẽ kiểm tra số liệu trước.",
+          "Were là dạng giả định chuẩn."
+        ],
+        [
+          "If + past, could + V",
+          "Khả năng trong tình huống giả định.",
+          "If costs were lower, we could reduce prices.",
+          "Nếu chi phí thấp hơn, chúng ta có thể giảm giá.",
+          "Could nêu khả năng."
+        ],
+        [
+          "If + past, might + V",
+          "Kết quả không chắc.",
+          "If we changed the schedule, sales might improve.",
+          "Nếu đổi tiến độ, doanh số có thể cải thiện.",
+          "Might không đảm bảo kết quả."
+        ],
+        [
+          "What would happen if + past?",
+          "Câu hỏi giả định.",
+          "What would happen if demand fell?",
+          "Điều gì sẽ xảy ra nếu nhu cầu giảm?",
+          "If + fell."
+        ]
+      ],
+      "transcript": "Imagine that our company had more flexibility in its development schedule. We could launch the smaller units first and postpone the larger ones until demand became stronger. If we adopted this approach, we might reduce the initial funding requirement. However, if the construction team had to divide the work into several packages, the total cost could increase. Our manager asked us what would happen if selling prices were ten percent lower than expected. We explained that revenue would fall, but the impact on cash flow would also depend on sales absorption and payment terms. If customers paid more quickly, the project might still generate sufficient cash to cover part of the funding gap. On the other hand, if both prices and absorption declined, the financial results would be much less favorable. I suggested that we test a few hypothetical scenarios before choosing a preferred option. If I were responsible for the final decision, I would focus on the assumptions that have the greatest impact on returns. I would not rely on a single forecast. Instead, I would compare several plausible outcomes and identify the conditions under which the project could remain viable. Such an exercise would help us understand the potential consequences of our decisions without assuming that every hypothetical situation will actually occur.",
+      "questions": [
+        [
+          "What could more schedule flexibility allow?",
+          "Launch smaller units first and postpone larger ones."
+        ],
+        [
+          "What might increase construction costs?",
+          "Dividing work into several packages."
+        ],
+        [
+          "What price scenario did the manager ask about?",
+          "Prices ten percent lower than expected."
+        ],
+        [
+          "What else affects cash flow?",
+          "Sales absorption and payment terms."
+        ],
+        [
+          "What could reduce the funding gap?",
+          "Faster customer payments."
+        ],
+        [
+          "What would the speaker focus on?",
+          "Assumptions with greatest impact on returns."
+        ]
+      ],
+      "vocab": [
+        [
+          "hypothetical",
+          "giả định",
+          "Test a hypothetical scenario.",
+          "ˌhaɪpəˈθetɪkəl",
+          "hypothetical situation",
+          "imaginary",
+          "actual",
+          "hypothetical + noun"
+        ],
+        [
+          "postpone",
+          "hoãn",
+          "We may postpone the launch.",
+          "poʊstˈpoʊn",
+          "postpone a meeting",
+          "delay",
+          "bring forward",
+          "postpone until"
+        ],
+        [
+          "divide",
+          "chia",
+          "Divide the work into packages.",
+          "dɪˈvaɪd",
+          "divide into groups",
+          "split",
+          "combine",
+          "divide into"
+        ],
+        [
+          "absorption",
+          "hấp thụ",
+          "Sales absorption declined.",
+          "əbˈzɔːrpʃən",
+          "absorption rate",
+          "sales take-up",
+          "—",
+          "absorption of"
+        ],
+        [
+          "funding gap",
+          "thiếu hụt vốn",
+          "We need to cover the funding gap.",
+          "ˈfʌndɪŋ ɡæp",
+          "close a funding gap",
+          "financing shortfall",
+          "funding surplus",
+          "gap between"
+        ],
+        [
+          "favorable",
+          "thuận lợi",
+          "Conditions are favorable.",
+          "ˈfeɪvərəbəl",
+          "favorable outcome",
+          "beneficial",
+          "unfavorable",
+          "favorable to/for"
+        ],
+        [
+          "plausible",
+          "hợp lý, có thể xảy ra",
+          "This is a plausible outcome.",
+          "ˈplɔːzəbəl",
+          "plausible assumption",
+          "credible",
+          "implausible",
+          "plausible that"
+        ],
+        [
+          "viable",
+          "khả thi",
+          "The option remains viable.",
+          "ˈvaɪəbəl",
+          "commercially viable",
+          "feasible",
+          "unviable",
+          "viable for"
+        ],
+        [
+          "rely on",
+          "dựa vào",
+          "Do not rely on one forecast.",
+          "rɪˈlaɪ ɑːn",
+          "rely heavily on",
+          "depend on",
+          "—",
+          "on + noun"
+        ],
+        [
+          "consequence",
+          "hệ quả",
+          "Consider the consequences.",
+          "ˈkɑːnsəkwens",
+          "potential consequence",
+          "result",
+          "cause",
+          "consequence of"
+        ],
+        [
+          "generate",
+          "tạo ra",
+          "The project generates cash.",
+          "ˈdʒenəreɪt",
+          "generate revenue",
+          "produce",
+          "—",
+          "generate + noun"
+        ],
+        [
+          "preferred",
+          "được ưu tiên",
+          "Choose the preferred option.",
+          "prɪˈfɜːrd",
+          "preferred approach",
+          "favored",
+          "least preferred",
+          "preferred + noun"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nếu có nhiều thời gian hơn, tôi sẽ học nhiều hơn.",
+          "if + past",
+          "If I had more time, I would study more.",
+          "I would study more if I had more time.",
+          "Second conditional."
+        ],
+        [
+          "Nếu là bạn, tôi sẽ kiểm tra chi phí trước.",
+          "if I were you",
+          "If I were you, I would check the costs first.",
+          "I would check the costs first if I were in your position.",
+          "Were."
+        ],
+        [
+          "Nếu chi phí thấp hơn, chúng tôi có thể giảm giá.",
+          "could",
+          "If costs were lower, we could reduce prices.",
+          "Lower costs would allow us to reduce prices.",
+          "Could."
+        ],
+        [
+          "Nếu lịch thanh toán thay đổi, doanh số có thể cải thiện.",
+          "might",
+          "If the payment schedule changed, sales might improve.",
+          "A change in the payment schedule might improve sales.",
+          "Might."
+        ],
+        [
+          "Điều gì sẽ xảy ra nếu nhu cầu giảm?",
+          "what would",
+          "What would happen if demand fell?",
+          "How would the project be affected if demand decreased?",
+          "If + fell."
+        ],
+        [
+          "Nếu tôi nói tiếng Anh tự tin hơn, tôi sẽ tham gia nhiều cuộc họp hơn.",
+          "would",
+          "If I spoke English more confidently, I would participate in more meetings.",
+          "I would attend more meetings if I felt more confident speaking English.",
+          "Spoke."
+        ],
+        [
+          "Nếu có thêm vốn, chúng tôi có thể triển khai sớm hơn.",
+          "could",
+          "If we had more funding, we could proceed earlier.",
+          "Additional funding would allow us to proceed sooner.",
+          "Had."
+        ],
+        [
+          "Nếu dự án gần nhà ga hơn, nó có thể hấp dẫn hơn.",
+          "might",
+          "If the project were closer to the station, it might be more attractive.",
+          "The project might be more appealing if it were closer to the station.",
+          "Were."
+        ],
+        [
+          "Nếu chúng tôi chia công việc thành nhiều gói, tổng chi phí có thể tăng.",
+          "if",
+          "If we divided the work into several packages, total costs could increase.",
+          "Dividing the work into several packages could increase total costs.",
+          "Divide into."
+        ],
+        [
+          "Nếu khách hàng thanh toán nhanh hơn, dòng tiền sẽ cải thiện.",
+          "would",
+          "If customers paid more quickly, cash flow would improve.",
+          "Faster customer payments would improve cash flow.",
+          "Would."
+        ],
+        [
+          "Nếu tôi không có cuộc họp, tôi sẽ dành thời gian học.",
+          "",
+          "If I did not have a meeting, I would spend time studying.",
+          "I would study if I were free from meetings.",
+          "Did not."
+        ],
+        [
+          "Bạn sẽ chọn phương án nào nếu cả hai có cùng chi phí?",
+          "",
+          "Which option would you choose if both had the same cost?",
+          "If both options cost the same, which would you choose?",
+          "Would question."
+        ],
+        [
+          "Nếu nhu cầu mạnh hơn, chúng tôi có thể bán các căn lớn sớm hơn.",
+          "",
+          "If demand were stronger, we could sell the larger units earlier.",
+          "Stronger demand could allow us to sell larger units sooner.",
+          "Were."
+        ],
+        [
+          "Nếu dự báo không chính xác, kết luận có thể không đáng tin cậy.",
+          "",
+          "If the forecast were inaccurate, the conclusion might be unreliable.",
+          "An inaccurate forecast could lead to an unreliable conclusion.",
+          "Might."
+        ],
+        [
+          "Tôi sẽ không dựa vào một kịch bản duy nhất nếu phải đưa ra quyết định.",
+          "",
+          "I would not rely on a single scenario if I had to make the decision.",
+          "If the decision were mine, I would not depend on just one scenario.",
+          "Had to."
+        ],
+        [
+          "Nếu phương án này đắt hơn 10%, hiệu quả đầu tư sẽ thay đổi thế nào?",
+          "",
+          "How would investment returns change if this option were ten percent more expensive?",
+          "What would happen to investment returns if this option cost ten percent more?",
+          "How would."
+        ],
+        [
+          "Nếu chúng tôi hiểu rõ hơn nhu cầu khách hàng, chúng tôi có thể thiết kế sản phẩm phù hợp hơn.",
+          "",
+          "If we understood customer demand better, we could design more suitable products.",
+          "A better understanding of customer demand would help us design more suitable products.",
+          "Past form giả định."
+        ]
+      ],
+      "paragraph": [
+        "Nếu tiến độ phát triển linh hoạt hơn, chúng tôi có thể mở bán các căn nhỏ trước. Nếu áp dụng phương án này, nhu cầu vốn ban đầu có thể giảm. Tuy nhiên, nếu phải chia công việc thành nhiều gói, tổng chi phí có thể tăng. Nếu là người đưa ra quyết định, tôi sẽ kiểm tra các giả định trọng yếu nhất. Tôi sẽ không dựa vào một dự báo duy nhất.",
+        "If the development schedule were more flexible, we could launch the smaller units first. If we adopted this option, the initial funding requirement might decrease. However, if we had to divide the work into several packages, total costs could increase. If I were responsible for the decision, I would test the most material assumptions. I would not rely on a single forecast.",
+        "Dùng past form trong if và would/could/might ở vế kết quả."
+      ]
+    },
+    "45": {
+      "vi": "Giả định về quá khứ",
+      "objectives": [
+        "Dùng third conditional cho sự kiện không xảy ra trong quá khứ.",
+        "Phân biệt would have, could have, might have.",
+        "Phân tích bài học từ quyết định trước đây."
+      ],
+      "warmup": "5 phút: tự viết ba câu từ bài trước, sau đó thử diễn đạt một tình huống hôm nay bằng tiếng Anh.",
+      "structures": [
+        [
+          "If + had + V3, would have + V3",
+          "Giả định trái với quá khứ.",
+          "If we had received the data earlier, we would have finished on time.",
+          "Nếu nhận dữ liệu sớm hơn, chúng tôi đã hoàn thành đúng hạn.",
+          "Had + V3 ở if."
+        ],
+        [
+          "If + had + V3, could have + V3",
+          "Khả năng đã bỏ lỡ.",
+          "If I had known, I could have helped.",
+          "Nếu biết, tôi đã có thể giúp.",
+          "Could have + V3."
+        ],
+        [
+          "If + had + V3, might have + V3",
+          "Kết quả quá khứ không chắc.",
+          "If prices had been lower, sales might have improved.",
+          "Nếu giá thấp hơn, doanh số có thể đã cải thiện.",
+          "Might have."
+        ],
+        [
+          "If + had not + V3, would not have + V3",
+          "Giả định phủ định.",
+          "If we had not saved a backup, we would have lost the file.",
+          "Nếu không lưu dự phòng, chúng tôi đã mất file.",
+          "Chú ý phủ định."
+        ],
+        [
+          "What would have happened if + had + V3?",
+          "Hỏi kết quả giả định quá khứ.",
+          "What would have happened if we had delayed the launch?",
+          "Điều gì đã có thể xảy ra nếu chúng tôi hoãn mở bán?",
+          "Would have happened."
+        ]
+      ],
+      "transcript": "Last year, our team experienced a delay in preparing a project proposal. The original schedule assumed that all departments would provide their figures by the end of the week. Unfortunately, several assumptions were not confirmed until the following Tuesday. If we had received the information earlier, we would have completed the analysis before the management meeting. Instead, we had to present a preliminary version and explain which figures were still uncertain. Looking back, we could have reduced the risk of delay if we had agreed on a clearer deadline for each department. We might also have identified the missing assumptions sooner if we had held a short coordination meeting at the beginning of the process. However, not every problem could have been avoided. Some of the changes were caused by new market information that was not available when the original plan was prepared. If we had ignored those changes, the report might have been completed on time, but its conclusions would have been less reliable. The experience taught us that meeting a deadline is important, but using accurate assumptions is equally important. We have since introduced a process for identifying critical inputs early. If we had followed this process last year, the review might have been smoother. We cannot change what happened, but we can use the experience to improve the next decision.",
+      "questions": [
+        [
+          "What caused the proposal delay?",
+          "Several assumptions were confirmed late."
+        ],
+        [
+          "What did the team present instead?",
+          "A preliminary version."
+        ],
+        [
+          "How could the team have reduced delay risk?",
+          "Agree on clearer departmental deadlines."
+        ],
+        [
+          "What might have identified missing assumptions earlier?",
+          "A short coordination meeting."
+        ],
+        [
+          "Why were some changes unavoidable?",
+          "New market information was unavailable earlier."
+        ],
+        [
+          "What process was introduced afterward?",
+          "Identifying critical inputs early."
+        ]
+      ],
+      "vocab": [
+        [
+          "looking back",
+          "nhìn lại",
+          "Looking back, we could improve.",
+          "ˈlʊkɪŋ bæk",
+          "looking back on the experience",
+          "in retrospect",
+          "looking ahead",
+          "on + noun"
+        ],
+        [
+          "avoid",
+          "tránh",
+          "We could have avoided errors.",
+          "əˈvɔɪd",
+          "avoid a delay",
+          "prevent (tùy nghĩa)",
+          "—",
+          "avoid + V-ing"
+        ],
+        [
+          "ignore",
+          "bỏ qua",
+          "Do not ignore changes.",
+          "ɪɡˈnɔːr",
+          "ignore a warning",
+          "disregard",
+          "acknowledge",
+          "ignore + noun"
+        ],
+        [
+          "equally",
+          "tương đương",
+          "Accuracy is equally important.",
+          "ˈiːkwəli",
+          "equally important",
+          "to the same degree",
+          "unequally",
+          "trước tính từ"
+        ],
+        [
+          "critical",
+          "trọng yếu",
+          "Identify critical inputs.",
+          "ˈkrɪtɪkəl",
+          "critical assumption",
+          "essential",
+          "minor",
+          "critical to"
+        ],
+        [
+          "input",
+          "đầu vào",
+          "Check the model inputs.",
+          "ˈɪnpʊt",
+          "key input",
+          "data",
+          "output",
+          "input for"
+        ],
+        [
+          "smooth",
+          "suôn sẻ",
+          "The review was smooth.",
+          "smuːð",
+          "smooth process",
+          "seamless",
+          "disrupted",
+          "smooth + noun"
+        ],
+        [
+          "lesson",
+          "bài học",
+          "We learned a valuable lesson.",
+          "ˈlesən",
+          "learn a lesson",
+          "learning point",
+          "—",
+          "lesson from"
+        ],
+        [
+          "miss",
+          "bỏ lỡ",
+          "We missed the deadline.",
+          "mɪs",
+          "miss an opportunity",
+          "fail to meet",
+          "meet (deadline)",
+          "miss + noun"
+        ],
+        [
+          "earlier",
+          "sớm hơn",
+          "We should have started earlier.",
+          "ˈɜːrliər",
+          "earlier than expected",
+          "sooner",
+          "later",
+          "earlier than"
+        ],
+        [
+          "prevent",
+          "ngăn chặn",
+          "This may prevent mistakes.",
+          "prɪˈvent",
+          "prevent delays",
+          "avoid (tùy nghĩa)",
+          "cause",
+          "prevent O from V-ing"
+        ],
+        [
+          "outcome",
+          "kết quả",
+          "The outcome was unexpected.",
+          "ˈaʊtkʌm",
+          "possible outcome",
+          "result",
+          "—",
+          "outcome of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nếu nhận dữ liệu sớm hơn, chúng tôi đã hoàn thành đúng hạn.",
+          "third conditional",
+          "If we had received the data earlier, we would have finished on time.",
+          "We would have finished on time if the data had arrived earlier.",
+          "Had + V3."
+        ],
+        [
+          "Nếu biết vấn đề, tôi đã có thể giúp.",
+          "could have",
+          "If I had known about the issue, I could have helped.",
+          "I could have helped if I had known about the problem.",
+          "Could have."
+        ],
+        [
+          "Nếu giá thấp hơn, doanh số có thể đã cải thiện.",
+          "might have",
+          "If prices had been lower, sales might have improved.",
+          "Lower prices might have led to better sales.",
+          "Might have."
+        ],
+        [
+          "Nếu không lưu dự phòng, chúng tôi đã mất file.",
+          "negative",
+          "If we had not saved a backup, we would have lost the file.",
+          "Without a backup, we would have lost the file.",
+          "Had not."
+        ],
+        [
+          "Điều gì đã xảy ra nếu chúng tôi hoãn mở bán?",
+          "what would have",
+          "What would have happened if we had delayed the launch?",
+          "How would things have turned out if we had postponed the launch?",
+          "Would have."
+        ],
+        [
+          "Nếu chúng tôi đặt hạn rõ ràng, vấn đề có thể đã được tránh.",
+          "could have been",
+          "If we had set clear deadlines, the issue could have been avoided.",
+          "Clear deadlines could have helped us avoid the issue.",
+          "Passive result."
+        ],
+        [
+          "Nếu tôi chuẩn bị kỹ hơn, tôi đã tự tin hơn trong cuộc họp.",
+          "would have",
+          "If I had prepared more thoroughly, I would have felt more confident in the meeting.",
+          "Better preparation would have helped me feel more confident.",
+          "Had prepared."
+        ],
+        [
+          "Nếu nhóm họp sớm hơn, chúng tôi có thể đã phát hiện lỗi.",
+          "might have",
+          "If the team had met earlier, we might have identified the error.",
+          "An earlier meeting might have helped us detect the error.",
+          "Might have."
+        ],
+        [
+          "Nếu không cập nhật giả định, báo cáo đã kém chính xác hơn.",
+          "would have",
+          "If we had not updated the assumptions, the report would have been less accurate.",
+          "Without updated assumptions, the report would have been less accurate.",
+          "Would have been."
+        ],
+        [
+          "Nếu tôi đã nhận được email, tôi đã phản hồi ngay.",
+          "had received",
+          "If I had received the email, I would have replied immediately.",
+          "I would have responded right away if I had received the email.",
+          "Third conditional."
+        ],
+        [
+          "Nếu chi phí không tăng, biên lợi nhuận có thể đã cao hơn.",
+          "",
+          "If costs had not increased, margins might have been higher.",
+          "Margins could have been higher without the cost increase.",
+          "Past hypothetical."
+        ],
+        [
+          "Nếu chúng tôi chọn phương án khác, liệu kết quả có tốt hơn không?",
+          "",
+          "Would the results have been better if we had chosen another option?",
+          "If we had selected an alternative, would the results have improved?",
+          "Question."
+        ],
+        [
+          "Nếu có thêm thời gian, chúng tôi đã có thể kiểm tra nhiều kịch bản hơn.",
+          "",
+          "If we had had more time, we could have tested more scenarios.",
+          "With more time, we could have tested additional scenarios.",
+          "Had had."
+        ],
+        [
+          "Nếu cô ấy không nhắc tôi, tôi đã quên cuộc họp.",
+          "",
+          "If she had not reminded me, I would have forgotten the meeting.",
+          "Without her reminder, I would have forgotten about the meeting.",
+          "Forgotten."
+        ],
+        [
+          "Chúng tôi có thể đã bỏ lỡ rủi ro nếu không kiểm tra dữ liệu mới.",
+          "",
+          "We might have overlooked the risk if we had not checked the new data.",
+          "Without reviewing the new data, we might have missed the risk.",
+          "Might have."
+        ],
+        [
+          "Nếu nhóm thống nhất sớm hơn, quá trình phê duyệt có thể đã suôn sẻ hơn.",
+          "",
+          "If the team had reached agreement earlier, the approval process might have been smoother.",
+          "Earlier alignment might have made the approval process smoother.",
+          "Might."
+        ],
+        [
+          "Nếu chúng tôi chỉ tập trung vào thời hạn, kết luận có thể đã thiếu độ tin cậy.",
+          "",
+          "If we had focused only on the deadline, our conclusions might have been less reliable.",
+          "Focusing solely on the deadline might have reduced the reliability of our conclusions.",
+          "Giữ mức độ chắc chắn."
+        ]
+      ],
+      "paragraph": [
+        "Nếu chúng tôi nhận thông tin sớm hơn, chúng tôi đã hoàn thành phân tích trước cuộc họp. Nếu đã thống nhất thời hạn rõ ràng, chúng tôi có thể đã giảm rủi ro chậm trễ. Tuy nhiên, nếu bỏ qua dữ liệu thị trường mới, kết luận có thể đã kém tin cậy hơn. Nếu áp dụng quy trình hiện tại từ năm ngoái, việc rà soát có thể đã suôn sẻ hơn. Chúng tôi không thể thay đổi quá khứ nhưng có thể học từ kinh nghiệm đó.",
+        "If we had received the information earlier, we would have completed the analysis before the meeting. If we had agreed on clear deadlines, we could have reduced the risk of delay. However, if we had ignored the new market data, the conclusions might have been less reliable. If we had used the current process last year, the review might have been smoother. We cannot change the past, but we can learn from that experience.",
+        "Tất cả giả định quá khứ cần had + V3 và modal + have + V3."
+      ]
+    },
+    "46": {
+      "vi": "Mong ước và tiếc nuối",
+      "objectives": [
+        "Dùng wish/if only với giả định hiện tại.",
+        "Dùng wish + past perfect cho tiếc nuối quá khứ.",
+        "Phân biệt wish, hope và would."
+      ],
+      "warmup": "5 phút: tự viết ba câu từ bài trước, sau đó thử diễn đạt một tình huống hôm nay bằng tiếng Anh.",
+      "structures": [
+        [
+          "S + wish + past simple",
+          "Mong hiện tại khác thực tế.",
+          "I wish I had more time.",
+          "Tôi ước mình có nhiều thời gian hơn.",
+          "Had ở đây là giả định hiện tại."
+        ],
+        [
+          "S + wish + could + V",
+          "Mong có khả năng.",
+          "I wish I could speak more fluently.",
+          "Tôi ước mình có thể nói trôi chảy hơn.",
+          "Could + V."
+        ],
+        [
+          "S + wish + had + V3",
+          "Tiếc việc đã xảy ra.",
+          "I wish I had prepared earlier.",
+          "Tôi ước mình đã chuẩn bị sớm hơn.",
+          "Past perfect."
+        ],
+        [
+          "S + wish + O + would + V",
+          "Mong người/việc khác thay đổi.",
+          "I wish the team would share information earlier.",
+          "Tôi mong nhóm sẽ chia sẻ thông tin sớm hơn.",
+          "Thường khi khó chịu hoặc muốn thay đổi."
+        ],
+        [
+          "S + hope + present/will",
+          "Hy vọng khả thi.",
+          "I hope the report will be ready tomorrow.",
+          "Tôi hy vọng báo cáo sẽ sẵn sàng ngày mai.",
+          "Hope không hàm ý trái thực tế."
+        ]
+      ],
+      "transcript": "I sometimes wish I had more time to learn English. My work schedule is quite busy, and by the time I get home, I often feel tired. I wish I could express complicated ideas more naturally during meetings. Last week, I attended a discussion with an overseas partner and had difficulty explaining one of our assumptions. Looking back, I wish I had practiced the explanation before the meeting. I had understood the numbers, but I was not able to describe them clearly enough in English. If only I had prepared a few useful expressions in advance, the conversation might have been easier. However, I do not want to spend too much time regretting what happened. I hope I can improve by practicing a little every day. At work, I also wish our departments would share information earlier, because late changes often create unnecessary pressure. I wish we had a more consistent process for confirming assumptions. We have started discussing a few improvements, and I hope the new approach will make our work more efficient. For now, I am trying to focus on what I can control. I cannot change past mistakes, but I can prepare more carefully for the next meeting. That is a more useful response than simply wishing things were different.",
+      "questions": [
+        [
+          "What does the speaker wish for regarding time?",
+          "More time to learn English."
+        ],
+        [
+          "What was difficult in the meeting?",
+          "Explaining an assumption in English."
+        ],
+        [
+          "What does the speaker regret?",
+          "Not practicing the explanation beforehand."
+        ],
+        [
+          "What change does the speaker want from departments?",
+          "Share information earlier."
+        ],
+        [
+          "What does the speaker hope the new approach will do?",
+          "Make work more efficient."
+        ],
+        [
+          "What can the speaker control?",
+          "Preparation and daily practice."
+        ]
+      ],
+      "vocab": [
+        [
+          "fluently",
+          "trôi chảy",
+          "I want to speak fluently.",
+          "ˈfluːəntli",
+          "speak fluently",
+          "smoothly",
+          "hesitantly",
+          "trạng từ"
+        ],
+        [
+          "regret",
+          "tiếc nuối",
+          "I regret missing the meeting.",
+          "rɪˈɡret",
+          "deeply regret",
+          "feel sorry about",
+          "—",
+          "regret + V-ing/that"
+        ],
+        [
+          "in advance",
+          "trước",
+          "Prepare in advance.",
+          "ɪn ədˈvæns",
+          "book in advance",
+          "beforehand",
+          "afterward",
+          "trạng ngữ"
+        ],
+        [
+          "difficulty",
+          "khó khăn",
+          "I had difficulty explaining it.",
+          "ˈdɪfɪkəlti",
+          "have difficulty doing",
+          "trouble",
+          "ease",
+          "difficulty + V-ing"
+        ],
+        [
+          "unnecessary",
+          "không cần thiết",
+          "Avoid unnecessary pressure.",
+          "ʌnˈnesəseri",
+          "unnecessary work",
+          "needless",
+          "necessary",
+          "unnecessary + noun"
+        ],
+        [
+          "control",
+          "kiểm soát",
+          "Focus on what you can control.",
+          "kənˈtroʊl",
+          "have control over",
+          "manage",
+          "lose control",
+          "control over"
+        ],
+        [
+          "carefully",
+          "cẩn thận",
+          "Prepare carefully.",
+          "ˈkerfəli",
+          "check carefully",
+          "thoroughly",
+          "carelessly",
+          "trạng từ"
+        ],
+        [
+          "wish",
+          "ước",
+          "I wish I had more time.",
+          "wɪʃ",
+          "wish for; wish that",
+          "desire",
+          "—",
+          "wish + past clause"
+        ],
+        [
+          "hope",
+          "hy vọng",
+          "I hope it works.",
+          "hoʊp",
+          "hope for the best",
+          "expect with optimism",
+          "despair",
+          "hope to/that"
+        ],
+        [
+          "instead",
+          "thay vào đó",
+          "Try again instead.",
+          "ɪnˈsted",
+          "instead of doing",
+          "rather",
+          "—",
+          "instead of + V-ing"
+        ],
+        [
+          "pressure",
+          "áp lực",
+          "I feel under pressure.",
+          "ˈpreʃər",
+          "work under pressure",
+          "stress",
+          "relief",
+          "pressure on"
+        ],
+        [
+          "response",
+          "phản ứng, phản hồi",
+          "This is a useful response.",
+          "rɪˈspɑːns",
+          "quick response",
+          "reaction",
+          "—",
+          "response to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi ước mình có nhiều thời gian hơn.",
+          "wish + past",
+          "I wish I had more time.",
+          "If only I had more time.",
+          "Giả định hiện tại."
+        ],
+        [
+          "Tôi ước mình có thể nói tiếng Anh trôi chảy hơn.",
+          "wish could",
+          "I wish I could speak English more fluently.",
+          "If only I could speak English more naturally.",
+          "Could."
+        ],
+        [
+          "Tôi ước mình đã chuẩn bị sớm hơn.",
+          "wish had",
+          "I wish I had prepared earlier.",
+          "If only I had prepared sooner.",
+          "Tiếc quá khứ."
+        ],
+        [
+          "Tôi mong nhóm sẽ chia sẻ thông tin sớm hơn.",
+          "wish would",
+          "I wish the team would share information earlier.",
+          "I wish the team would provide information sooner.",
+          "Mong thay đổi."
+        ],
+        [
+          "Tôi hy vọng báo cáo sẽ sẵn sàng ngày mai.",
+          "hope",
+          "I hope the report will be ready tomorrow.",
+          "I hope the report is ready tomorrow.",
+          "Hy vọng khả thi."
+        ],
+        [
+          "Tôi ước mình không phải làm việc cuối tuần.",
+          "wish did not",
+          "I wish I did not have to work on weekends.",
+          "If only I didn't have to work on weekends.",
+          "Wish + past."
+        ],
+        [
+          "Tôi ước mình đã hỏi thêm câu hỏi trong cuộc họp.",
+          "wish had asked",
+          "I wish I had asked more questions in the meeting.",
+          "If only I had asked a few more questions.",
+          "Past regret."
+        ],
+        [
+          "Tôi hy vọng có thể giải thích ý tưởng rõ ràng hơn.",
+          "hope can",
+          "I hope I can explain my ideas more clearly.",
+          "I hope to express my ideas more clearly.",
+          "Hope."
+        ],
+        [
+          "Tôi ước quy trình hiện tại đơn giản hơn.",
+          "wish were",
+          "I wish the current process were simpler.",
+          "If only the current process were less complicated.",
+          "Were."
+        ],
+        [
+          "Tôi tiếc vì đã không luyện trước cuộc họp.",
+          "regret",
+          "I regret not practicing before the meeting.",
+          "I wish I had practiced before the meeting.",
+          "Regret + V-ing."
+        ],
+        [
+          "Tôi mong những thay đổi vào phút cuối sẽ ít hơn.",
+          "",
+          "I wish there were fewer last-minute changes.",
+          "I wish the team would make fewer changes at the last minute.",
+          "Fewer."
+        ],
+        [
+          "Tôi ước mình đã lưu một bản dự phòng.",
+          "",
+          "I wish I had saved a backup.",
+          "If only I had kept a backup copy.",
+          "Past perfect."
+        ],
+        [
+          "Tôi hy vọng phương án mới sẽ cải thiện hiệu quả.",
+          "",
+          "I hope the new approach will improve efficiency.",
+          "I hope the new approach improves efficiency.",
+          "Hope."
+        ],
+        [
+          "Tôi ước mình có thể nhớ những cụm từ này dễ dàng hơn.",
+          "",
+          "I wish I could remember these expressions more easily.",
+          "If only I could recall these expressions more easily.",
+          "Could."
+        ],
+        [
+          "Tôi tiếc vì đã dành quá nhiều thời gian lo lắng về lỗi sai.",
+          "",
+          "I regret spending too much time worrying about mistakes.",
+          "I wish I had not spent so much time worrying about mistakes.",
+          "Regret."
+        ],
+        [
+          "Tôi mong đối tác sẽ phản hồi sớm hơn.",
+          "",
+          "I wish the partner would respond sooner.",
+          "I hope the partner responds sooner next time.",
+          "Wish hàm ý không hài lòng, hope trung tính."
+        ],
+        [
+          "Tôi không thể thay đổi quá khứ, nhưng hy vọng sẽ làm tốt hơn lần tới.",
+          "",
+          "I cannot change the past, but I hope to do better next time.",
+          "I cannot undo the past, but I hope I can improve next time.",
+          "Hope to."
+        ]
+      ],
+      "paragraph": [
+        "Tôi ước mình có nhiều thời gian hơn để học tiếng Anh. Tuần trước tôi gặp khó khăn khi giải thích một giả định. Tôi ước mình đã luyện trước cuộc họp. Tôi cũng mong các bộ phận sẽ chia sẻ thông tin sớm hơn. Tuy nhiên, tôi hy vọng có thể cải thiện bằng cách tập trung vào những điều mình kiểm soát được.",
+        "I wish I had more time to study English. Last week, I had difficulty explaining an assumption. I wish I had practiced before the meeting. I also wish the departments would share information earlier. However, I hope I can improve by focusing on what I can control.",
+        "Wish cho trái thực tế hoặc mong thay đổi, hope cho khả năng tương lai."
+      ]
+    },
+    "47": {
+      "vi": "Mức độ chắc chắn và suy đoán",
+      "objectives": [
+        "Dùng must, may, might, could, can't để suy luận.",
+        "Dùng modal + have + V3 cho suy đoán quá khứ.",
+        "Phân biệt kết luận dựa trên bằng chứng với khả năng chưa chắc chắn."
+      ],
+      "warmup": "5 phút: tự viết ba câu từ bài trước, sau đó thử diễn đạt một tình huống hôm nay bằng tiếng Anh.",
+      "structures": [
+        [
+          "S + must + V",
+          "Suy luận mạnh dựa trên dấu hiệu.",
+          "She must be busy; she has three meetings.",
+          "Cô ấy chắc hẳn đang bận; cô ấy có ba cuộc họp.",
+          "Must ở đây không chỉ nghĩa vụ."
+        ],
+        [
+          "S + may/might/could + V",
+          "Khả năng chưa chắc chắn.",
+          "The estimate might be outdated.",
+          "Dự toán có thể đã lỗi thời.",
+          "Không gán tỷ lệ phần trăm cố định."
+        ],
+        [
+          "S + can't + V",
+          "Suy luận phủ định mạnh.",
+          "This can't be the latest version.",
+          "Đây không thể là phiên bản mới nhất.",
+          "Khác must not chỉ cấm."
+        ],
+        [
+          "S + must/may/might have + V3",
+          "Suy luận về quá khứ.",
+          "They may have used the wrong file.",
+          "Họ có thể đã sử dụng nhầm file.",
+          "Modal + have + V3."
+        ],
+        [
+          "S + can't/couldn't have + V3",
+          "Suy luận phủ định về quá khứ.",
+          "He can't have received it yesterday; we sent it today.",
+          "Anh ấy không thể đã nhận nó hôm qua; chúng tôi gửi hôm nay.",
+          "Dựa trên bằng chứng."
+        ]
+      ],
+      "transcript": "While reviewing a financial model this morning, I noticed that the total construction cost was lower than the amount shown in the latest estimate. At first, I thought the cost team might have revised its assumptions. However, the version number in the model was older than the one in our shared folder. The analyst who updated the model must have used an earlier estimate. I did not want to assume that this was the only explanation, so I checked the detailed calculations. Some cost items were missing, and others appeared to have been allocated to a different phase. The difference could therefore be related to both the estimate version and the allocation method. I contacted the construction team and asked them to confirm which figures should be used. A colleague suggested that the lower cost might reflect a recent change in the scope of work, but we had no evidence of such a change. The model could not have included the latest estimate because that file was created after the model was saved. By the afternoon, we had identified the main reason for the discrepancy. It was a combination of outdated input data and an incomplete allocation. This experience reminded me that a strong initial impression is not the same as proof. We should distinguish what must be true based on available evidence from what might simply be possible.",
+      "questions": [
+        [
+          "What discrepancy did the speaker notice?",
+          "Model construction cost was lower than the latest estimate."
+        ],
+        [
+          "What suggested an outdated input?",
+          "The older version number."
+        ],
+        [
+          "What other possible reason was found?",
+          "Cost allocation to another phase."
+        ],
+        [
+          "Was a scope change confirmed?",
+          "No."
+        ],
+        [
+          "Why couldn't the model include the latest estimate?",
+          "The file was created after the model was saved."
+        ],
+        [
+          "What lesson did the speaker learn?",
+          "Distinguish evidence-based conclusions from possibilities."
+        ]
+      ],
+      "vocab": [
+        [
+          "deduction",
+          "suy luận",
+          "This is a reasonable deduction.",
+          "dɪˈdʌkʃən",
+          "logical deduction",
+          "inference",
+          "—",
+          "deduction from"
+        ],
+        [
+          "evidence",
+          "bằng chứng",
+          "We have no evidence.",
+          "ˈevədəns",
+          "available evidence",
+          "supporting data",
+          "—",
+          "evidence of/for"
+        ],
+        [
+          "outdated",
+          "lỗi thời",
+          "The estimate is outdated.",
+          "ˌaʊtˈdeɪtɪd",
+          "outdated file",
+          "obsolete",
+          "current",
+          "outdated + noun"
+        ],
+        [
+          "allocate",
+          "phân bổ",
+          "Allocate costs to phases.",
+          "ˈæləkeɪt",
+          "allocate resources",
+          "assign",
+          "—",
+          "allocate X to Y"
+        ],
+        [
+          "allocation",
+          "phân bổ",
+          "Check the allocation method.",
+          "ˌæləˈkeɪʃən",
+          "cost allocation",
+          "distribution",
+          "—",
+          "allocation of/to"
+        ],
+        [
+          "scope",
+          "phạm vi",
+          "The scope has changed.",
+          "skoʊp",
+          "scope of work",
+          "extent",
+          "—",
+          "scope of"
+        ],
+        [
+          "proof",
+          "bằng chứng xác thực",
+          "We need proof.",
+          "pruːf",
+          "provide proof",
+          "verification",
+          "—",
+          "proof of"
+        ],
+        [
+          "impression",
+          "ấn tượng, nhận định ban đầu",
+          "My first impression was wrong.",
+          "ɪmˈpreʃən",
+          "initial impression",
+          "perception",
+          "—",
+          "impression of"
+        ],
+        [
+          "distinguish",
+          "phân biệt",
+          "Distinguish facts from opinions.",
+          "dɪˈstɪŋɡwɪʃ",
+          "distinguish A from B",
+          "differentiate",
+          "confuse",
+          "from"
+        ],
+        [
+          "assume",
+          "giả định",
+          "Do not assume the cause.",
+          "əˈsuːm",
+          "assume responsibility; assume that",
+          "suppose",
+          "verify (đối chiếu)",
+          "assume that"
+        ],
+        [
+          "apparent",
+          "có vẻ, rõ ràng tùy nghĩa",
+          "The apparent difference is small.",
+          "əˈpærənt",
+          "apparent discrepancy",
+          "seeming",
+          "hidden (tùy nghĩa)",
+          "apparent that"
+        ],
+        [
+          "possibility",
+          "khả năng",
+          "Consider every possibility.",
+          "ˌpɑːsəˈbɪləti",
+          "real possibility",
+          "potential outcome",
+          "impossibility",
+          "possibility of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Cô ấy chắc hẳn đang bận vì có ba cuộc họp.",
+          "must",
+          "She must be busy because she has three meetings.",
+          "She is probably very busy with three meetings.",
+          "Must suy luận."
+        ],
+        [
+          "Dự toán có thể đã lỗi thời.",
+          "might",
+          "The estimate might be outdated.",
+          "The estimate may no longer be current.",
+          "Possibility."
+        ],
+        [
+          "Đây không thể là phiên bản mới nhất.",
+          "can't",
+          "This can't be the latest version.",
+          "This cannot be the most recent version.",
+          "Deduction."
+        ],
+        [
+          "Họ có thể đã sử dụng nhầm file.",
+          "may have",
+          "They may have used the wrong file.",
+          "They might have worked with the wrong file.",
+          "Modal perfect."
+        ],
+        [
+          "Anh ấy không thể đã nhận file hôm qua vì chúng tôi gửi hôm nay.",
+          "can't have",
+          "He can't have received the file yesterday because we sent it today.",
+          "He could not have received it yesterday; it was sent today.",
+          "Evidence."
+        ],
+        [
+          "Nhóm chắc hẳn đã bỏ sót một hạng mục chi phí.",
+          "must have",
+          "The team must have overlooked a cost item.",
+          "The team must have missed one cost item.",
+          "Strong inference."
+        ],
+        [
+          "Chi phí thấp hơn có thể liên quan đến thay đổi phạm vi.",
+          "could",
+          "The lower cost could be related to a change in scope.",
+          "A scope change might explain the lower cost.",
+          "Could."
+        ],
+        [
+          "Cô ấy có thể đang làm việc ở nhà.",
+          "may be V-ing",
+          "She may be working from home.",
+          "She might be working remotely.",
+          "Continuous deduction."
+        ],
+        [
+          "Mô hình có thể chưa bao gồm dữ liệu mới.",
+          "might not have",
+          "The model might not have included the new data.",
+          "The new data may not have been included in the model.",
+          "Negative possibility."
+        ],
+        [
+          "Báo cáo này chắc hẳn được chuẩn bị từ tuần trước.",
+          "must have been",
+          "This report must have been prepared last week.",
+          "The report was most likely prepared last week.",
+          "Passive deduction."
+        ],
+        [
+          "Chúng tôi không có bằng chứng rằng phạm vi đã thay đổi.",
+          "",
+          "We have no evidence that the scope has changed.",
+          "There is no evidence of a scope change.",
+          "Evidence uncountable."
+        ],
+        [
+          "Sự chênh lệch có thể do nhiều nguyên nhân.",
+          "",
+          "The discrepancy could have several causes.",
+          "Several factors may explain the discrepancy.",
+          "Possibility."
+        ],
+        [
+          "Họ không thể đã hoàn thành báo cáo trước khi nhận số liệu.",
+          "",
+          "They cannot have completed the report before receiving the figures.",
+          "It is impossible that they completed the report before receiving the data.",
+          "Cannot have."
+        ],
+        [
+          "Cô ấy chắc hẳn đã hiểu nhầm yêu cầu.",
+          "",
+          "She must have misunderstood the request.",
+          "She appears to have misunderstood the request.",
+          "V3."
+        ],
+        [
+          "Có thể chi phí đã được phân bổ sang giai đoạn khác.",
+          "",
+          "The cost may have been allocated to another phase.",
+          "The cost might have been assigned to a different phase.",
+          "Modal perfect passive."
+        ],
+        [
+          "Tôi không chắc liệu đây có phải nguyên nhân duy nhất hay không.",
+          "",
+          "I am not sure whether this is the only cause.",
+          "It is unclear whether this is the sole reason.",
+          "Uncertainty."
+        ],
+        [
+          "Chúng ta cần phân biệt điều có bằng chứng với điều chỉ có thể xảy ra.",
+          "",
+          "We need to distinguish what is supported by evidence from what is merely possible.",
+          "We should distinguish evidence-based conclusions from mere possibilities.",
+          "Distinguish A from B."
+        ]
+      ],
+      "paragraph": [
+        "Tôi nhận thấy chi phí xây dựng trong mô hình thấp hơn dự toán mới nhất. Nhóm phân tích chắc hẳn đã sử dụng một phiên bản cũ. Tuy nhiên, sự chênh lệch cũng có thể liên quan đến cách phân bổ chi phí. Mô hình không thể đã bao gồm file mới nhất vì file đó được tạo sau khi mô hình được lưu. Chúng tôi cần kiểm tra bằng chứng trước khi kết luận.",
+        "I noticed that construction costs in the model were lower than the latest estimate. The analysis team must have used an earlier version. However, the discrepancy could also be related to the cost allocation method. The model cannot have included the latest file because it was created after the model was saved. We need to check the evidence before drawing a conclusion.",
+        "Must have là suy luận mạnh, không phải nghĩa vụ; could/might nêu khả năng."
+      ]
+    },
     "61": {
       "vi": "Tư duy theo cụm từ – dịch tự nhiên",
       "objectives": [
