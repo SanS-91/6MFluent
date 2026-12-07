@@ -96,7 +96,7 @@ window.FLUENT_DATA = {
       "Softening Statements",
       "Polite Disagreement",
       "Asking for Clarification",
-      "Emphasising Important Points",
+      "Emphasizing Important Points",
       "Paraphrasing",
       "Review 11",
       "Storytelling",
@@ -123,7 +123,7 @@ window.FLUENT_DATA = {
       "Presenting an Agenda",
       "Raising Concerns",
       "Clarifying Assumptions",
-      "Summarising Discussions",
+      "Summarizing Discussions",
       "Review 14",
       "Describing Data",
       "Trends & Movements",
@@ -180,7 +180,7 @@ window.FLUENT_DATA = {
       "Flexible Sentence Formation",
       "Rapid Translation",
       "Paraphrasing Complex Ideas",
-      "Summarising Spoken Information",
+      "Summarizing Spoken Information",
       "Reformulating Ideas",
       "Review 21",
       "Personal Development",
@@ -527,6 +527,11 @@ window.FLUENT_DATA = {
           "I don't make every decision, but I provide useful information.",
           "All the decisions: toàn bộ quyết định."
         ]
+      ],
+      "paragraph": [
+        "Tôi làm việc tại một công ty bất động sản. Nhóm của tôi có sáu người. Chúng tôi chuẩn bị báo cáo mỗi tháng và kiểm tra số liệu mỗi sáng. Quản lý của tôi chịu trách nhiệm về ngân sách. Tôi thích công việc của mình.",
+        "I work for a real estate company. There are six people in my team. We prepare reports every month and check the figures every morning. My manager is responsible for the budget. I enjoy my job.",
+        "Giữ hiện tại đơn; kiểm tra be, there are, động từ thường và mạo từ."
       ]
     },
     "2": {
@@ -574,11 +579,11 @@ window.FLUENT_DATA = {
           "Close to, không close with."
         ]
       ],
-      "transcript": "I work in a modern office near the city centre. The building is quite tall, and it has large glass windows. Our office is bright and spacious. There is a comfortable meeting room next to the reception area. My colleague Emma is friendly and reliable. She explains difficult problems clearly and listens carefully to other people. Our manager seems strict at first, but she is supportive and patient. The neighbourhood is convenient because it is close to a train station and several cafés. At lunchtime, we sometimes walk to a quiet restaurant nearby. The food is simple but delicious. Although the office is not perfect, it is a pleasant place to work, and I feel comfortable there.",
+      "transcript": "I work in a modern office near the city center. The building is quite tall, and it has large glass windows. Our office is bright and spacious. There is a comfortable meeting room next to the reception area. My colleague Emma is friendly and reliable. She explains difficult problems clearly and listens carefully to other people. Our manager seems strict at first, but she is supportive and patient. The neighborhood is convenient because it is close to a train station and several cafés. At lunchtime, we sometimes walk to a quiet restaurant nearby. The food is simple but delicious. Although the office is not perfect, it is a pleasant place to work, and I feel comfortable there.",
       "questions": [
         [
           "Where is the office?",
-          "Near the city centre."
+          "Near the city center."
         ],
         [
           "What kind of windows does the building have?",
@@ -593,7 +598,7 @@ window.FLUENT_DATA = {
           "Strict at first, but supportive and patient."
         ],
         [
-          "Why is the neighbourhood convenient?",
+          "Why is the neighborhood convenient?",
           "It is close to a train station and several cafés."
         ]
       ],
@@ -787,7 +792,7 @@ window.FLUENT_DATA = {
           "Khu vực này rất thuận tiện cho người đi làm.",
           "convenient for",
           "This area is very convenient for commuters.",
-          "This neighbourhood is very convenient for people who work nearby.",
+          "This neighborhood is very convenient for people who work nearby.",
           "Convenient for + người."
         ],
         [
@@ -843,9 +848,14 @@ window.FLUENT_DATA = {
           "Tôi thích khu vực này vì nó gần nhiều quán cà phê.",
           "",
           "I like this area because it is close to several cafés.",
-          "I like this neighbourhood because it is near several cafés.",
+          "I like this neighborhood because it is near several cafés.",
           "Because nối nguyên nhân."
         ]
+      ],
+      "paragraph": [
+        "Văn phòng của tôi nằm gần nhà ga. Đó là một tòa nhà hiện đại có cửa sổ kính lớn. Đồng nghiệp của tôi rất thân thiện và giải thích mọi thứ rõ ràng. Quản lý của tôi có vẻ nghiêm khắc nhưng rất hay hỗ trợ. Tôi cảm thấy thoải mái khi làm việc ở đây.",
+        "My office is close to the station. It is in a modern building with large glass windows. My colleagues are very friendly and explain things clearly. My manager seems strict but is very supportive. I feel comfortable working here.",
+        "Phân biệt tính từ sau be/seem/feel với trạng từ bổ nghĩa cho động từ."
       ]
     },
     "3": {
@@ -881,7 +891,7 @@ window.FLUENT_DATA = {
         [
           "S + spend(s) + time + V-ing",
           "Nói về thời gian dành cho hoạt động.",
-          "I spend ninety minutes practising English.",
+          "I spend ninety minutes practicing English.",
           "Tôi dành 90 phút luyện tiếng Anh.",
           "Spend time doing, không spend time to do."
         ],
@@ -893,7 +903,7 @@ window.FLUENT_DATA = {
           "Khác used to + V: từng làm trong quá khứ."
         ]
       ],
-      "transcript": "Every morning, I usually wake up at six and spend a few minutes planning my day. I tend to check my emails before starting work, but I am trying to change this habit. During the day, I make an effort to stay focused and complete my most important tasks first. My colleague and I sometimes have a short meeting to discuss our priorities. After work, I often go to the gym or prepare dinner at home. On busy days, I do not have much free time, so I try to avoid unnecessary distractions. Although I sometimes feel tired, I try to spend at least ninety minutes practising English. I am used to having a busy schedule, but I believe that maintaining good habits helps me become more productive and confident. At weekends, I make time for my family and give myself a chance to rest.",
+      "transcript": "Every morning, I usually wake up at six and spend a few minutes planning my day. I tend to check my emails before starting work, but I am trying to change this habit. During the day, I make an effort to stay focused and complete my most important tasks first. My colleague and I sometimes have a short meeting to discuss our priorities. After work, I often go to the gym or prepare dinner at home. On busy days, I do not have much free time, so I try to avoid unnecessary distractions. Although I sometimes feel tired, I try to spend at least ninety minutes practicing English. I am used to having a busy schedule, but I believe that maintaining good habits helps me become more productive and confident. On weekends, I make time for my family and give myself a chance to rest.",
       "questions": [
         [
           "What does the speaker do after waking up?",
@@ -908,11 +918,11 @@ window.FLUENT_DATA = {
           "The most important tasks."
         ],
         [
-          "How much time does the speaker try to spend practising English?",
+          "How much time does the speaker try to spend practicing English?",
           "At least ninety minutes."
         ],
         [
-          "What does the speaker make time for at weekends?",
+          "What does the speaker make time for on weekends?",
           "Family and rest."
         ]
       ],
@@ -1070,9 +1080,9 @@ window.FLUENT_DATA = {
         [
           "Tôi dành 90 phút luyện tiếng Anh mỗi ngày.",
           "spend + time + V-ing",
-          "I spend ninety minutes practising English every day.",
-          "I spend an hour and a half practising English every day.",
-          "Practising: cách viết Anh–Úc."
+          "I spend ninety minutes practicing English every day.",
+          "I spend an hour and a half practicing English every day.",
+          "Practicing: cách viết Anh–Úc."
         ],
         [
           "Tôi đã quen với việc thức dậy sớm.",
@@ -1147,16 +1157,16 @@ window.FLUENT_DATA = {
         [
           "Mặc dù đôi khi mệt mỏi, tôi vẫn cố gắng luyện tiếng Anh.",
           "",
-          "Although I sometimes feel tired, I still try to practise English.",
-          "Even when I feel tired, I try to practise English.",
+          "Although I sometimes feel tired, I still try to practice English.",
+          "Even when I feel tired, I try to practice English.",
           "Không thêm but sau although."
         ],
         [
           "Cuối tuần, tôi thu xếp thời gian cho gia đình.",
           "",
-          "At weekends, I make time for my family.",
           "On weekends, I make time for my family.",
-          "At weekends phổ biến Anh–Úc."
+          "On weekends, I make time for my family.",
+          "On weekends phổ biến Anh–Úc."
         ],
         [
           "Duy trì thói quen tốt giúp tôi tự tin và làm việc hiệu quả hơn.",
@@ -1165,6 +1175,11 @@ window.FLUENT_DATA = {
           "Good habits help me become more confident and productive.",
           "Cụm V-ing làm chủ ngữ số ít."
         ]
+      ],
+      "paragraph": [
+        "Tôi thường thức dậy lúc sáu giờ và dành vài phút lên kế hoạch trong ngày. Tôi có xu hướng kiểm tra email trước khi bắt đầu làm việc. Tuy nhiên, tôi đang cố gắng thay đổi thói quen này. Sau giờ làm, tôi thường đi tập và dành 90 phút luyện tiếng Anh. Tôi đã quen với lịch trình bận rộn.",
+        "I usually wake up at six and spend a few minutes planning my day. I tend to check my emails before starting work. However, I am trying to change this habit. After work, I often go to the gym and spend ninety minutes practicing English. I am used to having a busy schedule.",
+        "Tend to + V; spend time + V-ing; be used to + V-ing. Dùng however để chuyển ý."
       ]
     },
     "31": {
@@ -1179,7 +1194,7 @@ window.FLUENT_DATA = {
         [
           "N + who/that + V",
           "Mệnh đề xác định bổ nghĩa cho người.",
-          "I work with a colleague who specialises in market research.",
+          "I work with a colleague who specializes in market research.",
           "Tôi làm việc với một đồng nghiệp chuyên nghiên cứu thị trường.",
           "Không lược who khi làm chủ ngữ."
         ],
@@ -1219,11 +1234,11 @@ window.FLUENT_DATA = {
           "Có thể bỏ why."
         ]
       ],
-      "transcript": "Last month, our company moved to an office that is much closer to the city centre. The building, which was renovated recently, has several facilities that make working there more convenient. There is a café on the ground floor where employees can have informal discussions. I usually meet my colleague Daniel there. Daniel, who joined our team two years ago, is responsible for reviewing market data. He introduced me to a consultant whose firm provides independent research. The consultant sent us a report that covered several new residential developments. We were particularly interested in a project which is located near a future train station. However, some of the assumptions in the report were unclear. We arranged a meeting with the consultant, who explained how the figures had been calculated. The information we received helped us identify a few important risks. One of the concerns that we raised was the reliability of the sales forecast. The consultant agreed to send a revised version which would include more recent transactions. I appreciated the way he responded to our questions. The reason why we work with external specialists is that they bring perspectives that our internal team may overlook. Still, we need to check the evidence ourselves before drawing conclusions. Our manager, whose experience in the industry is extensive, reminded us that a report is only as useful as the assumptions behind it. By the end of the meeting, we had a clearer understanding of the market and a list of issues that needed further investigation.",
+      "transcript": "Last month, our company moved to an office that is much closer to the city center. The building, which was renovated recently, has several facilities that make working there more convenient. There is a café on the ground floor where employees can have informal discussions. I usually meet my colleague Daniel there. Daniel, who joined our team two years ago, is responsible for reviewing market data. He introduced me to a consultant whose firm provides independent research. The consultant sent us a report that covered several new residential developments. We were particularly interested in a project which is located near a future train station. However, some of the assumptions in the report were unclear. We arranged a meeting with the consultant, who explained how the figures had been calculated. The information we received helped us identify a few important risks. One of the concerns that we raised was the reliability of the sales forecast. The consultant agreed to send a revised version which would include more recent transactions. I appreciated the way he responded to our questions. The reason why we work with external specialists is that they bring perspectives that our internal team may overlook. Still, we need to check the evidence ourselves before drawing conclusions. Our manager, whose experience in the industry is extensive, reminded us that a report is only as useful as the assumptions behind it. By the end of the meeting, we had a clearer understanding of the market and a list of issues that needed further investigation.",
       "questions": [
         [
           "What makes the new office convenient?",
-          "It is closer to the city centre and has useful facilities."
+          "It is closer to the city center and has useful facilities."
         ],
         [
           "Who introduced the consultant?",
@@ -1278,9 +1293,9 @@ window.FLUENT_DATA = {
           "discussion about/on a topic; with someone"
         ],
         [
-          "specialise in",
+          "specialize in",
           "chuyên về",
-          "She specialises in market research.",
+          "She specializes in market research.",
           "ˈspeʃəlaɪz ɪn",
           "specialize in finance; specialize in research",
           "focus on",
@@ -1392,8 +1407,8 @@ window.FLUENT_DATA = {
         [
           "Tôi làm việc với một người chuyên về tài chính.",
           "who + V",
-          "I work with someone who specialises in finance.",
-          "I work with a person who specialises in finance.",
+          "I work with someone who specializes in finance.",
+          "I work with a person who specializes in finance.",
           "Who làm chủ ngữ."
         ],
         [
@@ -1515,6 +1530,11 @@ window.FLUENT_DATA = {
           "We should draw conclusions only from evidence we have verified.",
           "Evidence không đếm được."
         ]
+      ],
+      "paragraph": [
+        "Chúng tôi vừa nhận được báo cáo từ một chuyên gia chuyên nghiên cứu thị trường. Báo cáo, bao gồm dữ liệu mới nhất, tập trung vào các dự án nhà ở nằm gần nhà ga. Có một số giả định mà nhóm tôi cần kiểm tra thêm. Chúng tôi đã sắp xếp cuộc họp với chuyên gia, người sẽ giải thích cách tính số liệu. Thông tin chúng tôi nhận được sẽ giúp xác định rủi ro.",
+        "We have just received a report from a specialist who specializes in market research. The report, which includes the latest data, focuses on residential developments located near train stations. There are several assumptions that our team needs to check further. We have arranged a meeting with the specialist, who will explain how the figures were calculated. The information we receive will help us identify the risks.",
+        "Chọn dấu phẩy phù hợp; phân biệt thông tin xác định và bổ sung. Có thể rút gọn mệnh đề bị động."
       ]
     },
     "61": {
@@ -1569,7 +1589,7 @@ window.FLUENT_DATA = {
           "Come up with khác come up."
         ]
       ],
-      "transcript": "When I started my new job, I expected the transition to be fairly straightforward. I had worked in a similar field before, so I thought I knew what to expect. It turned out that the way the new team worked was quite different. People relied on short discussions rather than long emails, and decisions were often made during informal conversations. At first, I found it difficult to keep up with everything. I worried that I might miss important information, and I spent too much time trying to prepare for every possible situation. A colleague noticed that I was putting a lot of pressure on myself. She suggested that I take things one step at a time and make the most of the opportunities to learn from others. Instead of trying to have all the answers, I began to ask more questions. Whenever I came across a term I did not understand, I made a note of it and asked for clarification later. Gradually, I got used to the new environment. I also realised that being effective at work does not necessarily mean doing everything on your own. Sometimes it makes more sense to ask for help or work things out with someone else. Recently, our team had to come up with a solution to a difficult scheduling problem. We had several options on the table, but we could not make up our minds at first. Once we took everyone's priorities into account, we were able to reach an agreement. The experience taught me that good communication is often more about understanding people than finding the perfect words. It also changed the way I approach learning English. Rather than memorising individual words, I now pay attention to how words are used together. I try to pick up useful expressions from conversations, practise them in different contexts and use them whenever I have the chance. I still make mistakes, of course, but I no longer let them hold me back. Learning takes time, and small improvements can make a real difference in the long run.",
+      "transcript": "When I started my new job, I expected the transition to be fairly straightforward. I had worked in a similar field before, so I thought I knew what to expect. It turned out that the way the new team worked was quite different. People relied on short discussions rather than long emails, and decisions were often made during informal conversations. At first, I found it difficult to keep up with everything. I worried that I might miss important information, and I spent too much time trying to prepare for every possible situation. A colleague noticed that I was putting a lot of pressure on myself. She suggested that I take things one step at a time and make the most of the opportunities to learn from others. Instead of trying to have all the answers, I began to ask more questions. Whenever I came across a term I did not understand, I made a note of it and asked for clarification later. Gradually, I got used to the new environment. I also realized that being effective at work does not necessarily mean doing everything on your own. Sometimes it makes more sense to ask for help or work things out with someone else. Recently, our team had to come up with a solution to a difficult scheduling problem. We had several options on the table, but we could not make up our minds at first. Once we took everyone's priorities into account, we were able to reach an agreement. The experience taught me that good communication is often more about understanding people than finding the perfect words. It also changed the way I approach learning English. Rather than memorizing individual words, I now pay attention to how words are used together. I try to pick up useful expressions from conversations, practice them in different contexts and use them whenever I have the chance. I still make mistakes, of course, but I no longer let them hold me back. Learning takes time, and small improvements can make a real difference in the long run.",
       "questions": [
         [
           "What did the speaker expect about the new job?",
@@ -1878,7 +1898,7 @@ window.FLUENT_DATA = {
         [
           "Thay vì học thuộc từng từ, tôi chú ý cách các từ kết hợp với nhau.",
           "",
-          "Rather than memorising individual words, I pay attention to how words are used together.",
+          "Rather than memorizing individual words, I pay attention to how words are used together.",
           "Instead of learning words in isolation, I focus on how they are combined.",
           "In isolation là cụm tự nhiên."
         ],
@@ -1889,6 +1909,11 @@ window.FLUENT_DATA = {
           "It was easier to find a solution once we factored in everyone's priorities.",
           "Once nêu thời điểm/điều kiện."
         ]
+      ],
+      "paragraph": [
+        "Khi bắt đầu công việc mới, tôi cảm thấy khó theo kịp mọi thứ. Tôi thường tự gây quá nhiều áp lực. Một đồng nghiệp khuyên tôi nên giải quyết từng việc một và tận dụng cơ hội học hỏi. Dần dần tôi quen với môi trường mới. Về lâu dài, tôi nhận ra rằng những thay đổi nhỏ có thể tạo ra khác biệt lớn.",
+        "When I started my new job, I found it difficult to keep up with everything. I often put too much pressure on myself. A colleague advised me to take things one step at a time and make the most of opportunities to learn. Gradually, I got used to the new environment. In the long run, I realized that small changes can make a big difference.",
+        "Dùng chunks thay cho dịch từng chữ: keep up with, one step at a time, make the most of, get used to."
       ]
     },
     "91": {
@@ -2280,6 +2305,11 @@ window.FLUENT_DATA = {
           "Before discussing the details, I'd like to give a brief overview of how my team supports the project.",
           "Give an overview of."
         ]
+      ],
+      "paragraph": [
+        "Trước khi đi vào chi tiết, tôi muốn giới thiệu ngắn gọn vai trò của nhóm mình. Chúng tôi phụ trách cập nhật nghiên cứu khả thi và rà soát các giả định chính. Khi kế hoạch phát triển thay đổi, chúng tôi đánh giá tác động tài chính và xây dựng các kịch bản thay thế. Vai trò của chúng tôi không phải đưa ra mọi quyết định mà là cung cấp cơ sở có hệ thống cho việc thảo luận. Tôi mong các bộ phận chia sẻ thông tin kịp thời.",
+        "Before we get into the details, I'd like to briefly introduce my team's role. We are responsible for updating feasibility studies and reviewing key assumptions. When the development plan changes, we assess the financial impact and prepare alternative scenarios. Our role is not to make every decision but to provide a structured basis for discussion. I hope all departments will share information in a timely manner.",
+        "Đọc lại như phần mở đầu cuộc họp; giữ cách diễn đạt trực tiếp và chuyên nghiệp."
       ]
     },
     "121": {
@@ -2341,7 +2371,7 @@ window.FLUENT_DATA = {
           "Không đồng nghĩa chắc chắn sẽ giảm."
         ]
       ],
-      "transcript": "When presenting a financial assessment, the temptation is often to sound as confident as possible. A clear recommendation can be valuable, particularly when management needs to make a decision within a limited time frame. However, confidence should not be confused with certainty. In many situations, our conclusions are based on a combination of historical evidence, market observations and assumptions about future events. Each of these sources has limitations, and the way we communicate our findings should reflect those limitations.\n\nConsider a hypothetical residential development for which the sales team has proposed a more flexible payment schedule. The immediate argument in favour of the proposal is that lower initial payments may make the product more accessible to potential buyers. Recent enquiries appear to support this view, as some customers have expressed concerns about the amount of cash required at the beginning of the purchase process. Nevertheless, it would be premature to conclude that the new schedule will necessarily lead to stronger sales. Enquiries do not always translate into completed transactions, and customers may also be influenced by interest rates, competing projects and broader economic conditions.\n\nFrom a financial perspective, extending the payment schedule could improve sales performance, but it might also increase the amount of funding required during construction. The net effect would depend on the relationship between the speed of sales and the timing of cash collections. If the improvement in sales were substantial enough, the additional financing costs might be offset by higher revenue or faster inventory turnover. On the other hand, if the improvement were modest, the project could experience greater pressure on its cash flow without a corresponding increase in returns.\n\nThe preliminary model suggests that the proposal may remain viable under a reasonably optimistic set of assumptions. However, we should be cautious about treating the model's output as a prediction. It is better understood as an illustration of what could happen under specified conditions. In particular, the model assumes that construction costs remain broadly in line with the current budget and that the planned handover dates can be achieved. We cannot rule out the possibility of delays or further cost increases, both of which could materially affect the results.\n\nA more balanced recommendation would be to proceed with further evaluation rather than to endorse the proposal unconditionally. For instance, the team could test the sensitivity of the project's returns to different levels of sales absorption and collection delays. It may also be worth discussing the proposed payment terms with potential lenders to determine whether they would have any implications for financing arrangements. These additional steps would not eliminate uncertainty, but they could help us identify which assumptions matter most and establish a clearer basis for the decision.\n\nUltimately, cautious language is not an excuse for avoiding responsibility. A recommendation can still be decisive while acknowledging that the evidence is incomplete. The objective is to make the distinction between what we know, what we reasonably expect and what remains uncertain. By doing so, we can communicate both the potential benefits and the limitations of the proposal without overstating our confidence in either direction.",
+      "transcript": "When presenting a financial assessment, the temptation is often to sound as confident as possible. A clear recommendation can be valuable, particularly when management needs to make a decision within a limited time frame. However, confidence should not be confused with certainty. In many situations, our conclusions are based on a combination of historical evidence, market observations and assumptions about future events. Each of these sources has limitations, and the way we communicate our findings should reflect those limitations.\n\nConsider a hypothetical residential development for which the sales team has proposed a more flexible payment schedule. The immediate argument in favor of the proposal is that lower initial payments may make the product more accessible to potential buyers. Recent inquiries appear to support this view, as some customers have expressed concerns about the amount of cash required at the beginning of the purchase process. Nevertheless, it would be premature to conclude that the new schedule will necessarily lead to stronger sales. Inquiries do not always translate into completed transactions, and customers may also be influenced by interest rates, competing projects and broader economic conditions.\n\nFrom a financial perspective, extending the payment schedule could improve sales performance, but it might also increase the amount of funding required during construction. The net effect would depend on the relationship between the speed of sales and the timing of cash collections. If the improvement in sales were substantial enough, the additional financing costs might be offset by higher revenue or faster inventory turnover. On the other hand, if the improvement were modest, the project could experience greater pressure on its cash flow without a corresponding increase in returns.\n\nThe preliminary model suggests that the proposal may remain viable under a reasonably optimistic set of assumptions. However, we should be cautious about treating the model's output as a prediction. It is better understood as an illustration of what could happen under specified conditions. In particular, the model assumes that construction costs remain broadly in line with the current budget and that the planned handover dates can be achieved. We cannot rule out the possibility of delays or further cost increases, both of which could materially affect the results.\n\nA more balanced recommendation would be to proceed with further evaluation rather than to endorse the proposal unconditionally. For instance, the team could test the sensitivity of the project's returns to different levels of sales absorption and collection delays. It may also be worth discussing the proposed payment terms with potential lenders to determine whether they would have any implications for financing arrangements. These additional steps would not eliminate uncertainty, but they could help us identify which assumptions matter most and establish a clearer basis for the decision.\n\nUltimately, cautious language is not an excuse for avoiding responsibility. A recommendation can still be decisive while acknowledging that the evidence is incomplete. The objective is to make the distinction between what we know, what we reasonably expect and what remains uncertain. By doing so, we can communicate both the potential benefits and the limitations of the proposal without overstating our confidence in either direction.",
       "questions": [
         [
           "Why should confidence not be confused with certainty?",
@@ -2349,11 +2379,11 @@ window.FLUENT_DATA = {
         ],
         [
           "What evidence supports a flexible payment schedule?",
-          "Some recent customer enquiries about high initial cash requirements."
+          "Some recent customer inquiries about high initial cash requirements."
         ],
         [
           "Why is this evidence insufficient to guarantee sales?",
-          "Enquiries may not become transactions and other market factors matter."
+          "Inquiries may not become transactions and other market factors matter."
         ],
         [
           "What trade-off does the financial model need to assess?",
@@ -2402,9 +2432,9 @@ window.FLUENT_DATA = {
           "within a time frame; time frame for"
         ],
         [
-          "in favour of",
+          "in favor of",
           "ủng hộ",
-          "There is an argument in favour of the proposal.",
+          "There is an argument in favor of the proposal.",
           "ɪn ˈfeɪvər əv",
           "argument in favor of; vote in favor of",
           "in support of",
@@ -2424,9 +2454,9 @@ window.FLUENT_DATA = {
         [
           "translate into",
           "chuyển thành kết quả",
-          "Enquiries may not translate into sales.",
+          "Inquiries may not translate into sales.",
           "trænzˈleɪt ˈɪntu",
-          "translate enquiries into sales; translate ideas into action",
+          "translate inquiries into sales; translate ideas into action",
           "lead to; result in",
           "—",
           "translate X into Y"
@@ -2615,8 +2645,8 @@ window.FLUENT_DATA = {
         [
           "Số lượt hỏi mua chưa chắc chuyển thành giao dịch thực tế.",
           "translate into",
-          "Customer enquiries may not translate into actual transactions.",
-          "Customer enquiries do not necessarily result in completed sales.",
+          "Customer inquiries may not translate into actual transactions.",
+          "Customer inquiries do not necessarily result in completed sales.",
           "Not necessarily rất hữu ích."
         ],
         [
@@ -2668,6 +2698,11 @@ window.FLUENT_DATA = {
           "Acknowledging incomplete evidence does not prevent us from making a clear recommendation.",
           "While + V-ing."
         ]
+      ],
+      "paragraph": [
+        "Dữ liệu sơ bộ cho thấy lịch thanh toán linh hoạt hơn có thể cải thiện khả năng tiếp cận của khách hàng. Tuy nhiên, còn quá sớm để kết luận rằng số lượng giao dịch sẽ tăng đáng kể. Chúng ta cũng không thể loại trừ khả năng chi phí tài trợ vốn tăng lên. Tác động ròng sẽ phụ thuộc vào tốc độ bán hàng và thời điểm thu tiền. Vì vậy, có lẽ chúng ta nên kiểm tra độ nhạy trước khi đưa ra khuyến nghị cuối cùng.",
+        "The preliminary data suggest that a more flexible payment schedule may improve affordability for buyers. However, it would be premature to conclude that transaction volumes will increase significantly. We also cannot rule out the possibility of higher financing costs. The net effect would depend on sales velocity and the timing of cash collections. It may therefore be worth testing sensitivity before making a final recommendation.",
+        "Giữ đúng mức độ chắc chắn: suggest, may, would, cannot rule out. Không biến dự báo thành sự thật chắc chắn."
       ]
     },
     "151": {
@@ -2729,7 +2764,7 @@ window.FLUENT_DATA = {
           "It does not follow that nhấn mạnh logic."
         ]
       ],
-      "transcript": "A colleague once told me that fluency was not about knowing the most sophisticated words. It was about being able to communicate the same idea in different ways, depending on who was listening and what the situation required. At first, I thought this sounded rather simple. After all, if you know how to express an idea correctly, why would you need several alternatives? Over time, particularly through meetings with people from different backgrounds, I began to understand what she meant.\n\nImagine you are discussing a proposed change to a project. In a conversation with a close colleague, you might say, \"I'm not sure this is going to work.\" In a formal meeting, you might instead say, \"I have some reservations about the feasibility of this approach.\" Both expressions communicate doubt, but the second makes it easier to open a professional discussion without sounding dismissive. If you are writing a report, you might choose an even more specific formulation: \"The viability of the proposed approach remains uncertain, given the current limitations of the available data.\" The idea is similar, but the wording reflects a different purpose and level of formality.\n\nBeing flexible also means recognising when a simpler sentence is more effective than a complicated one. In a presentation, for instance, people may have only a few seconds to understand your message. Saying that cash flow is likely to come under pressure if collections are delayed may be clearer than describing the potential adverse implications of a deterioration in the timing of cash inflows. The latter expression might be appropriate in a technical document, but it could make spoken communication unnecessarily difficult.\n\nThere is another important distinction between changing the way we express an idea and changing the idea itself. Consider the statement that a price increase could improve revenue. It would not be accurate to paraphrase this as a claim that a price increase will improve profitability. Revenue and profitability are different measures, and the original statement expresses possibility rather than certainty. A good paraphrase must preserve these distinctions. Otherwise, what appears to be a more fluent expression may actually be misleading.\n\nThe same principle applies when we respond to a disagreement. Suppose someone argues that a project should proceed because market conditions have improved. Rather than rejecting the argument outright, we could acknowledge the improvement while drawing attention to other relevant factors. We might say, \"I agree that the market outlook is more favourable, but I think we also need to consider the financing requirements.\" Alternatively, in a written assessment, we could state that despite improvements in market conditions, the additional funding requirements remain a key consideration. In both cases, we are adding nuance without ignoring the other person's perspective.\n\nOne way to develop this flexibility is to practise reformulating sentences deliberately. Start with an idea that you can express comfortably, then try to produce a shorter version, a more formal version and a version that would sound natural in conversation. Pay attention to what changes: the grammatical structure, the choice of verbs, the degree of certainty or the emphasis. If the meaning changes in a way you did not intend, revise the sentence again.\n\nEventually, this practice should make it easier to adapt your language in real time. You will not always need to search for the perfect expression, because you will have several reliable options available. More importantly, you will be able to select the expression that best serves your purpose. The goal is not to impress people with complicated language, but to communicate accurately, clearly and appropriately, even when the subject itself is complex.",
+      "transcript": "A colleague once told me that fluency was not about knowing the most sophisticated words. It was about being able to communicate the same idea in different ways, depending on who was listening and what the situation required. At first, I thought this sounded rather simple. After all, if you know how to express an idea correctly, why would you need several alternatives? Over time, particularly through meetings with people from different backgrounds, I began to understand what she meant.\n\nImagine you are discussing a proposed change to a project. In a conversation with a close colleague, you might say, \"I'm not sure this is going to work.\" In a formal meeting, you might instead say, \"I have some reservations about the feasibility of this approach.\" Both expressions communicate doubt, but the second makes it easier to open a professional discussion without sounding dismissive. If you are writing a report, you might choose an even more specific formulation: \"The viability of the proposed approach remains uncertain, given the current limitations of the available data.\" The idea is similar, but the wording reflects a different purpose and level of formality.\n\nBeing flexible also means recognizing when a simpler sentence is more effective than a complicated one. In a presentation, for instance, people may have only a few seconds to understand your message. Saying that cash flow is likely to come under pressure if collections are delayed may be clearer than describing the potential adverse implications of a deterioration in the timing of cash inflows. The latter expression might be appropriate in a technical document, but it could make spoken communication unnecessarily difficult.\n\nThere is another important distinction between changing the way we express an idea and changing the idea itself. Consider the statement that a price increase could improve revenue. It would not be accurate to paraphrase this as a claim that a price increase will improve profitability. Revenue and profitability are different measures, and the original statement expresses possibility rather than certainty. A good paraphrase must preserve these distinctions. Otherwise, what appears to be a more fluent expression may actually be misleading.\n\nThe same principle applies when we respond to a disagreement. Suppose someone argues that a project should proceed because market conditions have improved. Rather than rejecting the argument outright, we could acknowledge the improvement while drawing attention to other relevant factors. We might say, \"I agree that the market outlook is more favorable, but I think we also need to consider the financing requirements.\" Alternatively, in a written assessment, we could state that despite improvements in market conditions, the additional funding requirements remain a key consideration. In both cases, we are adding nuance without ignoring the other person's perspective.\n\nOne way to develop this flexibility is to practice reformulating sentences deliberately. Start with an idea that you can express comfortably, then try to produce a shorter version, a more formal version and a version that would sound natural in conversation. Pay attention to what changes: the grammatical structure, the choice of verbs, the degree of certainty or the emphasis. If the meaning changes in a way you did not intend, revise the sentence again.\n\nEventually, this practice should make it easier to adapt your language in real time. You will not always need to search for the perfect expression, because you will have several reliable options available. More importantly, you will be able to select the expression that best serves your purpose. The goal is not to impress people with complicated language, but to communicate accurately, clearly and appropriately, even when the subject itself is complex.",
       "questions": [
         [
           "How does the speaker define fluency?",
@@ -2752,7 +2787,7 @@ window.FLUENT_DATA = {
           "Acknowledge the other point and introduce relevant additional factors."
         ],
         [
-          "What three versions should a learner practise producing?",
+          "What three versions should a learner practice producing?",
           "Shorter, more formal and natural conversational versions."
         ],
         [
@@ -3010,7 +3045,7 @@ window.FLUENT_DATA = {
         [
           "Tôi đồng ý rằng triển vọng thị trường khả quan hơn, nhưng chúng ta vẫn cần xem xét chi phí tài trợ vốn.",
           "",
-          "I agree that the market outlook is more favourable, but we still need to consider financing costs.",
+          "I agree that the market outlook is more favorable, but we still need to consider financing costs.",
           "While the market outlook has improved, financing costs remain a relevant consideration.",
           "Đáp án 2 phù hợp văn viết."
         ],
@@ -3024,7 +3059,7 @@ window.FLUENT_DATA = {
         [
           "Tôi muốn nhấn mạnh rằng số liệu này chỉ phản ánh kết quả trong một kịch bản cụ thể.",
           "",
-          "I'd like to emphasise that these figures only reflect the results under a specific scenario.",
+          "I'd like to emphasize that these figures only reflect the results under a specific scenario.",
           "It is important to note that these figures reflect outcomes under a specific scenario only.",
           "Only giới hạn phạm vi."
         ],
@@ -3056,6 +3091,11 @@ window.FLUENT_DATA = {
           "Try producing a concise version, a formal version and a natural spoken version of this idea.",
           "Đáp án 2 làm rõ ba phiên bản."
         ]
+      ],
+      "paragraph": [
+        "Mặc dù triển vọng thị trường đã cải thiện, yêu cầu tài trợ vốn vẫn là một yếu tố trọng yếu. Giá bán cao hơn không nhất thiết đồng nghĩa với lợi nhuận cao hơn. Xét đến giới hạn của dữ liệu, chúng ta cần cân nhắc cả rủi ro lẫn lợi ích. Điều quan trọng là liệu phương án có khả thi trong nhiều kịch bản khác nhau hay không. Chúng ta có thể đưa ra khuyến nghị rõ ràng mà vẫn thừa nhận những giới hạn của phân tích.",
+        "Although the market outlook has improved, funding requirements remain a key consideration. Higher selling prices do not necessarily mean higher profits. Given the limitations of the data, we need to weigh both the risks and benefits. What matters is whether the option remains viable under different scenarios. We can make a clear recommendation while acknowledging the limitations of our analysis.",
+        "Viết lại lần thứ hai theo văn phong nói trong cuộc họp; giữ nguyên ý, mức độ chắc chắn và các chỉ tiêu tài chính."
       ]
     }
   }
