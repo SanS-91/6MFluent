@@ -293,14 +293,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Thay vì chờ tự tin, tôi cố xây dựng nó qua thực hành.",
         "",
         "Rather than waiting for confidence, I try to build it through practice.",
-        "",
+        "I aim to develop confidence through practice instead of waiting for it to appear.",
         "rather than + V-ing"
       ],
       [
         "Càng luyện độc lập, tôi càng dễ truy xuất những cụm từ quen thuộc.",
         "",
         "The more I practice independently, the more readily I retrieve familiar expressions.",
-        "",
+        "As I practice more independently, familiar expressions become easier to retrieve.",
         "the + comparative in both clauses"
       ],
       [
@@ -642,14 +642,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Điều làm một vai trò đáng giá là cơ hội phát triển khả năng phán đoán tốt.",
         "",
         "What makes a role worthwhile is the opportunity to develop sound judgment.",
-        "",
+        "A role is worthwhile if it offers opportunities to develop sound judgment.",
         "what-clause + is"
       ],
       [
         "Tôi tìm kiếm không hẳn chức danh danh giá mà là trách nhiệm lớn hơn.",
         "",
         "I'm looking not so much for a prestigious title as for greater responsibility.",
-        "",
+        "A prestigious title matters less to me than increased responsibility.",
         "parallel elements"
       ],
       [
@@ -991,14 +991,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Điều khiến tôi lo không nhất thiết là vị trí mà là việc đi lại.",
         "",
         "It is not necessarily the location that concerns me, but the commute.",
-        "",
+        "My concern is less about the location itself than about the commute.",
         "cleft sentence"
       ],
       [
         "Nếu chúng ta xem xét những khu khác, có thể tìm được thỏa hiệp tốt hơn.",
         "",
         "Were we to consider other neighborhoods, we might find a better compromise.",
-        "",
+        "If we considered other neighborhoods, we might reach a better compromise.",
         "formal conditional inversion"
       ],
       [
@@ -1340,14 +1340,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Ngay cả khi bỏ lỡ một buổi, tôi vẫn có thể trở lại thói quen bình thường hôm sau.",
         "",
         "Even if I miss a session, I can return to my normal routine the next day.",
-        "",
+        "Missing one session does not prevent me from resuming my routine the next day.",
         "even if + clause"
       ],
       [
         "Mức độ bền vững của một thói quen phụ thuộc vào hoàn cảnh hàng ngày.",
         "",
         "The extent to which a routine is sustainable depends on daily circumstances.",
-        "",
+        "How sustainable a routine is depends on everyday circumstances.",
         "noun clause"
       ],
       [
@@ -1689,14 +1689,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Điều gây ấn tượng nhất với tôi là cư dân nhìn nhận các thay đổi khác nhau thế nào.",
         "",
         "What struck me most was how differently residents viewed the changes.",
-        "",
+        "I was particularly struck by the different ways residents perceived the changes.",
         "what-clause + was"
       ],
       [
         "Thay vì khái quát về một đất nước, tôi hỏi mọi người về trải nghiệm của chính họ.",
         "",
         "Rather than generalizing about a country, I ask people about their own experiences.",
-        "",
+        "Instead of making generalizations about a country, I ask individuals about their experiences.",
         "about + noun"
       ],
       [
@@ -1755,21 +1755,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Trả lời ngẫu nhiên một câu hỏi về career, habits, travel trong 45 giây.",
     "structures": [
       [
-        "Reformulate the message",
+        "What I want is + noun phrase",
         "Control over.",
         "What I want is more control over how I spend my time.",
         "Điều tôi muốn là có nhiều quyền chủ động hơn với thời gian của mình.",
         "I want greater flexibility in how I use my time."
       ],
       [
-        "Reformulate the message",
+        "S + have/has been + V-ing",
         "Present perfect continuous.",
         "I've been trying to build sustainable habits.",
         "Tôi đã cố gắng xây dựng thói quen bền vững.",
         "I've been working on establishing habits I can maintain."
       ],
       [
-        "Reformulate the message",
+        "S + want + to V + relative clause",
         "Align with.",
         "I want to choose work that aligns with my values.",
         "Tôi muốn lựa chọn công việc phù hợp với giá trị của mình.",
@@ -2038,14 +2038,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Tôi sẽ nhận trách nhiệm với điều kiện khối lượng công việc vẫn có thể xoay xở.",
         "",
         "I would accept the responsibility provided that the workload remained manageable.",
-        "",
+        "I would take on the responsibility as long as the workload remained manageable.",
         "+ clause"
       ],
       [
         "Điều quan trọng về lâu dài là liệu các cam kết có phản ánh ưu tiên của tôi.",
         "",
         "What matters in the long run is whether my commitments reflect my priorities.",
-        "",
+        "In the long term, the key question is whether my commitments align with my priorities.",
         "what-clause + is whether"
       ],
       [
