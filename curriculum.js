@@ -47152,6 +47152,1691 @@ window.FLUENT_DATA = {
         "Luyện life-cycle assessment, distribution of benefits và đo lường kết quả."
       ]
     },
+    "145": {
+      "vi": "Thuyết phục bằng lợi ích và bằng chứng",
+      "objectives": [
+        "Xây dựng đề xuất hướng đến nhu cầu người nghe.",
+        "Giải thích lợi ích, cơ chế và chi phí.",
+        "Thuyết phục có điều kiện, không hứa hẹn quá mức."
+      ],
+      "warmup": "5 phút: tự trình bày một quan điểm và một đề xuất theo chủ đề. Sau khi dịch, ghi âm 60–90 giây mà không đọc đáp án.",
+      "structures": [
+        [
+          "What makes X compelling is + N/clause.",
+          "Nêu lợi thế thuyết phục nhất.",
+          "What makes the proposal compelling is the ability to test demand before committing capital.",
+          "Điều khiến đề xuất đáng cân nhắc là khả năng kiểm tra nhu cầu trước khi cam kết vốn.",
+          "Compelling không có nghĩa chắc chắn thành công."
+        ],
+        [
+          "By + V-ing, we could + V.",
+          "Liên kết hành động và lợi ích.",
+          "By conducting a limited launch, we could assess customer responses.",
+          "Bằng cách mở bán thử, chúng tôi có thể kiểm tra phản ứng khách hàng.",
+          "Could để nói khả năng."
+        ],
+        [
+          "The case for X rests on + N.",
+          "Nêu cơ sở thuyết phục.",
+          "The case for this option rests on potential savings and manageable risks.",
+          "Cơ sở ủng hộ phương án này là tiết kiệm tiềm năng và rủi ro có thể kiểm soát.",
+          "Rest on."
+        ],
+        [
+          "This is not about X; it is about Y.",
+          "Định hướng mục tiêu.",
+          "This is not about cutting prices at any cost; it is about improving affordability.",
+          "Vấn đề không phải là giảm giá bằng mọi giá mà là cải thiện khả năng chi trả.",
+          "Hai vế song song."
+        ],
+        [
+          "A sensible first step would be to + V.",
+          "Kêu gọi hành động hợp lý.",
+          "A sensible first step would be to conduct a small-scale trial.",
+          "Bước đầu hợp lý là thử nghiệm trên phạm vi nhỏ.",
+          "Không đồng nghĩa phê duyệt toàn bộ."
+        ]
+      ],
+      "transcript": "A persuasive proposal should begin with the problem that the audience needs to solve. Imagine that a project team has been asked to improve the affordability of a residential development without significantly increasing the amount of capital required. Several people have suggested a broad reduction in selling prices, while others have proposed extending the customer payment schedule.\n\nInstead of immediately defending one solution, I would start by clarifying the objective. The aim is not simply to achieve a higher number of reservations. It is to improve the probability of converting genuine customer demand into financially sustainable sales. Any proposal should therefore be evaluated in terms of both customer affordability and the resulting cash flow.\n\nOne possible approach is to introduce a more flexible payment option on a limited group of units. What makes this proposal worth considering is the opportunity to observe buyer responses before applying the policy across the entire development. By limiting the initial scope, the team could collect information about conversion rates, customer preferences, and the timing of receipts while avoiding an immediate commitment to a much larger program.\n\nThe case for this approach does not rest on the assumption that it will certainly improve sales. It rests on the potential value of obtaining information at a manageable cost. If the response is weak, the team can reconsider the offer before extending it. If the response is encouraging, we can assess whether the benefits are sufficient to justify a wider rollout.\n\nThe audience may reasonably ask why a trial is necessary when competitors already offer similar payment terms. The answer is that competing products may differ in location, price, target customers, and delivery schedule. Competitor policies provide useful context, but they cannot establish how our own customers will respond.\n\nA convincing proposal should also acknowledge its costs. Even a limited trial may create additional administrative work, delay some receipts, or affect customer expectations. We would therefore need to define the eligible units, the duration of the trial, and the criteria used to judge the results. The proposal should include an explicit point at which the team decides whether to continue, modify, or discontinue the offer.\n\nI would conclude by requesting approval of the limited trial rather than approval of a permanent policy. This is a specific and proportionate decision that allows the team to investigate the potential benefit while retaining control over the financial exposure.\n\nEffective persuasion is not the art of making uncertainty disappear. It is the ability to explain why a particular next step is worthwhile despite uncertainty, demonstrate that reasonable objections have been considered, and make the requested action clear to the people who will decide.",
+      "questions": [
+        [
+          "What is the primary objective?",
+          "Convert genuine demand into financially sustainable sales."
+        ],
+        [
+          "What is the proposed approach?",
+          "A flexible payment option on a limited group of units."
+        ],
+        [
+          "What makes the proposal compelling?",
+          "Learning about buyer response before a wider commitment."
+        ],
+        [
+          "Why are competitor policies not conclusive?",
+          "Products and customer segments differ."
+        ],
+        [
+          "What costs should be acknowledged?",
+          "Administrative work, delayed receipts and customer expectations."
+        ],
+        [
+          "What approval is requested?",
+          "A limited trial, not a permanent policy."
+        ]
+      ],
+      "vocab": [
+        [
+          "compelling",
+          "có sức thuyết phục",
+          "We need a compelling reason to change the payment policy.",
+          "kəmˈpelɪŋ",
+          "compelling case",
+          "convincing",
+          "unconvincing",
+          "compelling reason for"
+        ],
+        [
+          "persuade",
+          "thuyết phục",
+          "We should persuade stakeholders with evidence rather than promises.",
+          "pərˈsweɪd",
+          "persuade stakeholders",
+          "convince",
+          "dissuade",
+          "persuade O to V"
+        ],
+        [
+          "conversion",
+          "chuyển đổi",
+          "The trial should measure conversion from reservations to signed contracts.",
+          "kənˈvɜːrʒən",
+          "reservation-to-contract conversion",
+          "transition",
+          "—",
+          "conversion from/to"
+        ],
+        [
+          "eligibility",
+          "điều kiện đủ",
+          "We need to define eligibility for the proposed offer.",
+          "ˌelɪdʒəˈbɪləti",
+          "define eligibility criteria",
+          "qualification",
+          "ineligibility",
+          "eligibility for"
+        ],
+        [
+          "manageable",
+          "có thể quản lý",
+          "The initial financial exposure should remain manageable.",
+          "ˈmænɪdʒəbəl",
+          "manageable exposure",
+          "controllable",
+          "unmanageable",
+          "adj + N"
+        ],
+        [
+          "rollout",
+          "triển khai rộng",
+          "A wider rollout should depend on the trial results.",
+          "ˈroʊlaʊt",
+          "wider rollout",
+          "deployment",
+          "withdrawal",
+          "rollout of"
+        ],
+        [
+          "discontinue",
+          "ngừng triển khai",
+          "We can discontinue the offer if it proves ineffective.",
+          "ˌdɪskənˈtɪnjuː",
+          "discontinue an offer",
+          "stop",
+          "continue",
+          "discontinue + N"
+        ],
+        [
+          "administrative",
+          "thuộc hành chính",
+          "The proposal may increase administrative workload.",
+          "ədˈmɪnəstreɪtɪv",
+          "administrative workload",
+          "procedural",
+          "—",
+          "adj + N"
+        ],
+        [
+          "proportionate",
+          "tương xứng",
+          "The requested commitment should be proportionate to the evidence.",
+          "prəˈpɔːrʃənət",
+          "proportionate response",
+          "commensurate",
+          "disproportionate",
+          "proportionate to"
+        ],
+        [
+          "worthwhile",
+          "đáng thực hiện",
+          "The trial may be worthwhile even if the initial response is uncertain.",
+          "ˌwɜːrθˈwaɪl",
+          "worthwhile investment",
+          "valuable",
+          "pointless",
+          "worthwhile to V/V-ing"
+        ],
+        [
+          "audience",
+          "đối tượng người nghe",
+          "Identify the audience's priorities.",
+          "ˈɔːdiəns",
+          "address the audience's needs",
+          "listeners",
+          "—",
+          "audience for"
+        ],
+        [
+          "commitment",
+          "cam kết",
+          "Limit the initial commitment.",
+          "kəˈmɪtmənt",
+          "limit initial commitments",
+          "pledge",
+          "—",
+          "commitment to"
+        ],
+        [
+          "rationale",
+          "cơ sở lý giải",
+          "Explain the rationale for the trial.",
+          "ˌræʃəˈnæl",
+          "explain the rationale",
+          "reasoning",
+          "—",
+          "rationale for"
+        ],
+        [
+          "genuine",
+          "thực sự",
+          "Assess genuine demand.",
+          "ˈdʒenjuɪn",
+          "genuine customer interest",
+          "real",
+          "insincere",
+          "adj + N"
+        ],
+        [
+          "explicit",
+          "rõ ràng",
+          "Make the criteria explicit.",
+          "ɪkˈsplɪsɪt",
+          "explicit decision criteria",
+          "clear",
+          "implicit",
+          "explicit about"
+        ]
+      ],
+      "exercises": [
+        [
+          "Điều khiến đề xuất đáng cân nhắc là khả năng kiểm tra nhu cầu trước khi cam kết vốn.",
+          "What makes X compelling is + N/clause.",
+          "What makes the proposal compelling is the ability to test demand before committing capital.",
+          "The proposal is attractive because it allows us to test demand before committing capital.",
+          "Compelling không có nghĩa chắc chắn thành công."
+        ],
+        [
+          "Bằng cách mở bán thử, chúng tôi có thể kiểm tra phản ứng khách hàng.",
+          "By + V-ing, we could + V.",
+          "By conducting a limited launch, we could assess customer responses.",
+          "A limited launch could help us evaluate how buyers respond.",
+          "Could để nói khả năng."
+        ],
+        [
+          "Cơ sở ủng hộ phương án này là tiết kiệm tiềm năng và rủi ro có thể kiểm soát.",
+          "The case for X rests on + N.",
+          "The case for this option rests on potential savings and manageable risks.",
+          "The main reasons for considering this option are potential savings and manageable risks.",
+          "Rest on."
+        ],
+        [
+          "Vấn đề không phải là giảm giá bằng mọi giá mà là cải thiện khả năng chi trả.",
+          "This is not about X; it is about Y.",
+          "This is not about cutting prices at any cost; it is about improving affordability.",
+          "The objective is to improve affordability, not to reduce prices regardless of the consequences.",
+          "Hai vế song song."
+        ],
+        [
+          "Bước đầu hợp lý là thử nghiệm trên phạm vi nhỏ.",
+          "A sensible first step would be to + V.",
+          "A sensible first step would be to conduct a small-scale trial.",
+          "It would make sense to start with a limited trial.",
+          "Không đồng nghĩa phê duyệt toàn bộ."
+        ],
+        [
+          "Chúng tôi cần lý do thuyết phục để thay đổi chính sách thanh toán.",
+          "",
+          "We need a compelling reason to change the payment policy.",
+          "Changing the payment policy requires a convincing rationale.",
+          "compelling reason for"
+        ],
+        [
+          "Nên thuyết phục các bên bằng bằng chứng thay vì lời hứa.",
+          "",
+          "We should persuade stakeholders with evidence rather than promises.",
+          "Evidence, rather than promises, should support our case.",
+          "persuade O to V"
+        ],
+        [
+          "Thử nghiệm cần đo lường chuyển đổi từ đặt chỗ sang hợp đồng đã ký.",
+          "",
+          "The trial should measure conversion from reservations to signed contracts.",
+          "We should track how many reservations turn into signed contracts.",
+          "conversion from/to"
+        ],
+        [
+          "Cần xác định điều kiện đủ để hưởng ưu đãi đề xuất.",
+          "",
+          "We need to define eligibility for the proposed offer.",
+          "We should specify who qualifies for the offer.",
+          "eligibility for"
+        ],
+        [
+          "Mức độ chịu rủi ro tài chính ban đầu cần ở mức có thể kiểm soát.",
+          "",
+          "The initial financial exposure should remain manageable.",
+          "We should keep the initial financial risk within manageable limits.",
+          "adj + N"
+        ],
+        [
+          "Việc triển khai rộng cần phụ thuộc kết quả thử nghiệm.",
+          "",
+          "A wider rollout should depend on the trial results.",
+          "We should expand the policy only in light of the trial findings.",
+          "rollout of"
+        ],
+        [
+          "Chúng tôi có thể dừng ưu đãi nếu nó không hiệu quả.",
+          "",
+          "We can discontinue the offer if it proves ineffective.",
+          "If the offer fails to deliver the intended results, we can stop it.",
+          "discontinue + N"
+        ],
+        [
+          "Đề xuất có thể làm tăng khối lượng công việc hành chính.",
+          "",
+          "The proposal may increase administrative workload.",
+          "Additional administrative work may be required.",
+          "adj + N"
+        ],
+        [
+          "Cam kết được yêu cầu cần tương xứng với bằng chứng.",
+          "",
+          "The requested commitment should be proportionate to the evidence.",
+          "The strength of the evidence should determine the scale of the commitment.",
+          "proportionate to"
+        ],
+        [
+          "Thử nghiệm có thể đáng thực hiện dù phản ứng ban đầu chưa chắc chắn.",
+          "",
+          "The trial may be worthwhile even if the initial response is uncertain.",
+          "Even if the initial response is uncertain, the trial may still be worth conducting.",
+          "worthwhile to V/V-ing"
+        ]
+      ],
+      "paragraph": [
+        "Mục tiêu của chúng tôi là cải thiện khả năng chi trả mà không làm tăng đáng kể nhu cầu vốn. Điều khiến phương án thử nghiệm đáng cân nhắc là cơ hội kiểm tra phản ứng của khách hàng trước khi triển khai rộng. Tuy nhiên, cần xác định phạm vi, thời hạn và chỉ tiêu đo lường. Nếu lợi ích không đủ bù chi phí, chúng tôi có thể dừng ưu đãi. Hôm nay, chúng tôi chỉ xin phê duyệt thử nghiệm giới hạn.",
+        "Our objective is to improve affordability without significantly increasing funding requirements. What makes the trial worth considering is the opportunity to test customer responses before a wider rollout. However, we need to define the scope, duration, and performance indicators. If the benefits do not outweigh the costs, we can discontinue the offer. Today, we are seeking approval only for a limited trial.",
+        "Thuyết phục: objective → mechanism → evidence → risk → specific request."
+      ]
+    },
+    "146": {
+      "vi": "Ngôn ngữ ngoại giao và bất đồng tinh tế",
+      "objectives": [
+        "Nêu bất đồng mà vẫn giữ sự tôn trọng.",
+        "Điều chỉnh mức độ trực tiếp theo quan hệ và thẩm quyền.",
+        "Đề xuất giải pháp chung thay vì quy trách nhiệm."
+      ],
+      "warmup": "5 phút: tự trình bày một quan điểm và một đề xuất theo chủ đề. Sau khi dịch, ghi âm 60–90 giây mà không đọc đáp án.",
+      "structures": [
+        [
+          "I appreciate the rationale behind X; however, ...",
+          "Ghi nhận lý do trước khi nêu khác biệt.",
+          "I appreciate the rationale behind the proposal; however, we still have concerns about funding.",
+          "Tôi hiểu cơ sở của đề xuất; tuy nhiên, chúng tôi còn quan ngại về nguồn vốn.",
+          "Ghi nhận cụ thể, không khen sáo rỗng."
+        ],
+        [
+          "We may be looking at this from different perspectives.",
+          "Giải thích khác biệt góc nhìn.",
+          "We may be looking at this from different perspectives.",
+          "Có thể chúng ta đang nhìn vấn đề từ các góc độ khác nhau.",
+          "May để tránh quy kết."
+        ],
+        [
+          "I would be reluctant to + V without + N/V-ing.",
+          "Nêu giới hạn thận trọng.",
+          "I would be reluctant to endorse the decision without confirming the costs.",
+          "Tôi không muốn ủng hộ quyết định nếu chưa xác nhận chi phí.",
+          "Reluctant to."
+        ],
+        [
+          "Could we find a way to + V while + V-ing?",
+          "Tìm giải pháp chung.",
+          "Could we find a way to maintain the schedule while managing the risk?",
+          "Chúng ta có thể tìm cách giữ tiến độ đồng thời kiểm soát rủi ro không?",
+          "While + V-ing."
+        ],
+        [
+          "Perhaps the most constructive approach would be to + V.",
+          "Định hướng bước tiếp theo.",
+          "Perhaps the most constructive approach would be to agree on the definitions first.",
+          "Có lẽ cách xây dựng nhất là thống nhất định nghĩa trước.",
+          "Perhaps không làm yếu yêu cầu bắt buộc."
+        ]
+      ],
+      "transcript": "In international business discussions, participants may share a broad objective while disagreeing about the best way to achieve it. Imagine a joint venture meeting in which one partner wants to accelerate a project launch and the other is concerned about the remaining approvals and financial assumptions.\n\nA direct response such as \"Your schedule is unrealistic\" may communicate disagreement, but it may also encourage the other party to defend its position rather than examine the underlying constraints. A more diplomatic response would identify the specific assumption that remains uncertain. For instance, we could say that we understand the commercial importance of an earlier launch, although the proposed date appears to depend on approvals that have not yet been confirmed.\n\nThis wording does not conceal the concern. It separates the objective of accelerating the launch from the question of whether the necessary conditions are in place. It also leaves room for the partner to provide additional evidence or propose a different sequence of activities.\n\nIt is equally important to avoid attributing motives without evidence. If a partner repeatedly requests an earlier decision, we should not automatically assume that it is ignoring the risks. The request may reflect internal deadlines, resource allocation, or a concern about competing projects. Asking which timing constraints are most important can reveal opportunities for compromise.\n\nWe may be looking at the proposal from different perspectives. The commercial team may prioritize capturing market demand, while the investment team is responsible for assessing the capital implications. Neither perspective needs to be dismissed. A constructive approach would be to identify the conditions under which an earlier launch could be considered, including the approvals, costs, and operational readiness required.\n\nSometimes diplomacy requires a firm boundary. If an action requires formal authorization, it would be misleading to suggest that the team can proceed simply because both partners support the idea in principle. We could explain that we are willing to continue the preparatory work but cannot authorize implementation until the relevant decision has been obtained.\n\nThe tone should remain respectful, but the content must be precise. Excessively indirect language can leave the other party uncertain about whether a proposal has been accepted or rejected. Therefore, it is helpful to state the position, explain the reason, and identify the next step.\n\nAt the end of the meeting, we could confirm that both parties agree on the objective of improving the launch schedule, while the proposed implementation date remains subject to further review. This is a genuine point of alignment without an unsupported commitment.\n\nDiplomatic communication is most effective when it combines respect for the other person's priorities with clarity about our own responsibilities. Its purpose is not to avoid disagreement, but to create the conditions in which disagreement can lead to a better decision.",
+      "questions": [
+        [
+          "What do the partners disagree about?",
+          "Launch timing and remaining approvals or assumptions."
+        ],
+        [
+          "Why avoid calling the schedule unrealistic outright?",
+          "It may encourage defensiveness instead of examination."
+        ],
+        [
+          "What motives could explain an earlier decision request?",
+          "Internal deadlines, resource allocation or competition."
+        ],
+        [
+          "What perspectives are contrasted?",
+          "Commercial demand capture and investment capital implications."
+        ],
+        [
+          "When is a firm boundary necessary?",
+          "When formal authorization is required."
+        ],
+        [
+          "What can both parties align on?",
+          "Improving the launch schedule while reviewing the date."
+        ]
+      ],
+      "vocab": [
+        [
+          "diplomatic",
+          "khéo léo, ngoại giao",
+          "A diplomatic response can be both respectful and firm.",
+          "ˌdɪpləˈmætɪk",
+          "diplomatic response",
+          "tactful",
+          "tactless",
+          "adj + N"
+        ],
+        [
+          "tactful",
+          "tế nhị",
+          "We need a tactful way to raise the concern.",
+          "ˈtæktfəl",
+          "tactful disagreement",
+          "considerate",
+          "tactless",
+          "adj + N"
+        ],
+        [
+          "reluctant",
+          "miễn cưỡng, không muốn",
+          "I would be reluctant to approve the estimate without further evidence.",
+          "rɪˈlʌktənt",
+          "reluctant to endorse",
+          "hesitant",
+          "eager",
+          "reluctant to V"
+        ],
+        [
+          "defensive",
+          "có thái độ phòng thủ",
+          "Personal criticism may make participants defensive.",
+          "dɪˈfensɪv",
+          "become defensive",
+          "self-protective",
+          "receptive",
+          "defensive about"
+        ],
+        [
+          "alignment",
+          "sự thống nhất",
+          "We have reached alignment on the objective, not the implementation date.",
+          "əˈlaɪnmənt",
+          "reach alignment",
+          "agreement",
+          "misalignment",
+          "alignment on/with"
+        ],
+        [
+          "compromise",
+          "thỏa hiệp",
+          "There may be room for compromise on the sequence of activities.",
+          "ˈkɑːmprəmaɪz",
+          "seek a compromise",
+          "middle ground",
+          "—",
+          "compromise on/between"
+        ],
+        [
+          "boundary",
+          "giới hạn",
+          "We must maintain a clear boundary between endorsement and approval.",
+          "ˈbaʊndəri",
+          "set a clear boundary",
+          "limit",
+          "—",
+          "boundary between"
+        ],
+        [
+          "attribute motives",
+          "quy động cơ",
+          "We should not attribute motives without evidence.",
+          "əˈtrɪbjuːt ˈmoʊtɪvz",
+          "attribute motives without evidence",
+          "assume intentions",
+          "—",
+          "attribute X to Y"
+        ],
+        [
+          "preparatory",
+          "mang tính chuẩn bị",
+          "Preparatory work can continue within the approved scope.",
+          "prɪˈpærətɔːri",
+          "preparatory work",
+          "preliminary",
+          "final (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "receptive",
+          "sẵn sàng tiếp nhận",
+          "I hope the team will remain receptive to alternative proposals.",
+          "rɪˈseptɪv",
+          "receptive to feedback",
+          "open",
+          "unreceptive",
+          "receptive to"
+        ],
+        [
+          "firm",
+          "kiên quyết",
+          "Be firm about approval requirements.",
+          "fɜːrm",
+          "firm position",
+          "resolute",
+          "tentative",
+          "firm about"
+        ],
+        [
+          "constructive",
+          "xây dựng",
+          "Maintain a constructive dialogue.",
+          "kənˈstrʌktɪv",
+          "constructive dialogue",
+          "productive",
+          "destructive",
+          "adj + N"
+        ],
+        [
+          "constraint",
+          "ràng buộc",
+          "Identify the timing constraints.",
+          "kənˈstreɪnt",
+          "timing constraint",
+          "limitation",
+          "—",
+          "constraint on"
+        ],
+        [
+          "mutual",
+          "chung, lẫn nhau",
+          "Seek mutual understanding.",
+          "ˈmjuːtʃuəl",
+          "mutual understanding",
+          "shared",
+          "unilateral",
+          "adj + N"
+        ],
+        [
+          "endorse",
+          "ủng hộ, chấp thuận định hướng",
+          "We can endorse further analysis.",
+          "ɪnˈdɔːrs",
+          "endorse a proposal",
+          "support",
+          "oppose",
+          "endorse + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi hiểu cơ sở của đề xuất; tuy nhiên, chúng tôi còn quan ngại về nguồn vốn.",
+          "I appreciate the rationale behind X; however, ...",
+          "I appreciate the rationale behind the proposal; however, we still have concerns about funding.",
+          "I understand the reasoning, although funding remains a concern for us.",
+          "Ghi nhận cụ thể, không khen sáo rỗng."
+        ],
+        [
+          "Có thể chúng ta đang nhìn vấn đề từ các góc độ khác nhau.",
+          "We may be looking at this from different perspectives.",
+          "We may be looking at this from different perspectives.",
+          "We seem to be approaching the issue from different perspectives.",
+          "May để tránh quy kết."
+        ],
+        [
+          "Tôi không muốn ủng hộ quyết định nếu chưa xác nhận chi phí.",
+          "I would be reluctant to + V without + N/V-ing.",
+          "I would be reluctant to endorse the decision without confirming the costs.",
+          "I would prefer not to endorse the decision until the costs have been confirmed.",
+          "Reluctant to."
+        ],
+        [
+          "Chúng ta có thể tìm cách giữ tiến độ đồng thời kiểm soát rủi ro không?",
+          "Could we find a way to + V while + V-ing?",
+          "Could we find a way to maintain the schedule while managing the risk?",
+          "Can we explore an approach that keeps the schedule on track without taking excessive risks?",
+          "While + V-ing."
+        ],
+        [
+          "Có lẽ cách xây dựng nhất là thống nhất định nghĩa trước.",
+          "Perhaps the most constructive approach would be to + V.",
+          "Perhaps the most constructive approach would be to agree on the definitions first.",
+          "It may be more productive to align the definitions before continuing.",
+          "Perhaps không làm yếu yêu cầu bắt buộc."
+        ],
+        [
+          "Phản hồi ngoại giao có thể vừa tôn trọng vừa kiên quyết.",
+          "",
+          "A diplomatic response can be both respectful and firm.",
+          "Tactful communication does not require giving up firmness.",
+          "adj + N"
+        ],
+        [
+          "Cần cách tế nhị để nêu quan ngại.",
+          "",
+          "We need a tactful way to raise the concern.",
+          "We should raise the concern with appropriate sensitivity.",
+          "adj + N"
+        ],
+        [
+          "Tôi không muốn phê duyệt dự toán nếu chưa có thêm bằng chứng.",
+          "",
+          "I would be reluctant to approve the estimate without further evidence.",
+          "I would prefer to withhold approval until further evidence is available.",
+          "reluctant to V"
+        ],
+        [
+          "Chỉ trích cá nhân có thể khiến người tham gia phòng thủ.",
+          "",
+          "Personal criticism may make participants defensive.",
+          "Participants may become less receptive when criticism becomes personal.",
+          "defensive about"
+        ],
+        [
+          "Chúng ta đã thống nhất mục tiêu, chưa thống nhất ngày triển khai.",
+          "",
+          "We have reached alignment on the objective, not the implementation date.",
+          "We agree on the objective, but the implementation date remains open.",
+          "alignment on/with"
+        ],
+        [
+          "Có thể có dư địa thỏa hiệp về trình tự các hoạt động.",
+          "",
+          "There may be room for compromise on the sequence of activities.",
+          "We may be able to agree on a different sequence.",
+          "compromise on/between"
+        ],
+        [
+          "Phải giữ ranh giới rõ giữa ủng hộ định hướng và phê duyệt.",
+          "",
+          "We must maintain a clear boundary between endorsement and approval.",
+          "Endorsement and formal approval must remain distinct.",
+          "boundary between"
+        ],
+        [
+          "Không nên quy động cơ khi chưa có bằng chứng.",
+          "",
+          "We should not attribute motives without evidence.",
+          "We should avoid assuming why the other party is acting in a particular way.",
+          "attribute X to Y"
+        ],
+        [
+          "Công việc chuẩn bị có thể tiếp tục trong phạm vi đã duyệt.",
+          "",
+          "Preparatory work can continue within the approved scope.",
+          "We can continue preparation as long as it remains within the authorized scope.",
+          "adj + N"
+        ],
+        [
+          "Tôi hy vọng nhóm vẫn sẵn sàng tiếp nhận đề xuất thay thế.",
+          "",
+          "I hope the team will remain receptive to alternative proposals.",
+          "I hope the team will stay open to other options.",
+          "receptive to"
+        ]
+      ],
+      "paragraph": [
+        "Tôi hiểu tầm quan trọng thương mại của việc mở bán sớm. Tuy nhiên, chúng tôi còn quan ngại vì một số phê duyệt chưa được xác nhận. Có thể chúng ta đang nhìn vấn đề từ các góc độ khác nhau. Chúng ta có thể tìm cách giữ tiến độ đồng thời kiểm soát các rủi ro trọng yếu không? Chúng tôi sẵn sàng tiếp tục công việc chuẩn bị trong phạm vi đã duyệt, nhưng chưa thể phê duyệt triển khai.",
+        "I appreciate the commercial importance of an earlier launch. However, we still have concerns because several approvals remain unconfirmed. We may be looking at the issue from different perspectives. Could we find a way to maintain the schedule while managing the material risks? We are willing to continue preparatory work within the approved scope, but we cannot authorize implementation yet.",
+        "Ghi nhận quan điểm, nêu ranh giới rõ ràng, tìm bước tiếp theo chung."
+      ]
+    },
+    "147": {
+      "vi": "Xử lý câu hỏi khó và ý kiến phản đối",
+      "objectives": [
+        "Lắng nghe và xác nhận đúng nội dung phản đối.",
+        "Trả lời dựa trên thông tin có sẵn và thừa nhận giới hạn.",
+        "Đề xuất hành động xác minh thay vì tranh luận vòng quanh."
+      ],
+      "warmup": "5 phút: tự trình bày một quan điểm và một đề xuất theo chủ đề. Sau khi dịch, ghi âm 60–90 giây mà không đọc đáp án.",
+      "structures": [
+        [
+          "If I understand your concern correctly, ...",
+          "Xác nhận nội dung phản đối.",
+          "If I understand your concern correctly, you are worried that the trial will delay the launch.",
+          "Nếu tôi hiểu đúng, bạn lo rằng thời gian thử nghiệm sẽ làm chậm mở bán.",
+          "Không suy diễn thêm."
+        ],
+        [
+          "That is a fair question. The distinction is that ...",
+          "Ghi nhận câu hỏi và làm rõ.",
+          "That is a fair question. The distinction is that the total estimate is not the cost already incurred.",
+          "Đó là câu hỏi hợp lý. Điểm khác là dự toán tổng không phải chi phí đã phát sinh.",
+          "Distinction between."
+        ],
+        [
+          "What we can say at this stage is that ...",
+          "Giới hạn thông tin.",
+          "What we can say at this stage is that the base-case result falls short of the target.",
+          "Điều chúng tôi có thể nói ở giai đoạn này là kết quả cơ sở thấp hơn mục tiêu.",
+          "Phân biệt confirmed model output và actual result."
+        ],
+        [
+          "I wouldn't want to speculate about X before + V-ing.",
+          "Tránh suy đoán.",
+          "I wouldn't want to speculate about the savings before checking the quotations.",
+          "Tôi không muốn suy đoán mức tiết kiệm trước khi kiểm tra báo giá.",
+          "Speculate about."
+        ],
+        [
+          "Would X address your concern?",
+          "Kiểm tra giải pháp.",
+          "Would a sensitivity analysis on schedule delays address your concern?",
+          "Một phân tích độ nhạy về chậm tiến độ có giải quyết quan ngại của bạn không?",
+          "Không ngụ ý chắc chắn."
+        ]
+      ],
+      "transcript": "A challenging question in a meeting can reveal an assumption that the presenter has not explained sufficiently. Imagine that an investment team recommends further evaluation of a revised development option. The partner objects that the projected return is still below the investment hurdle and asks why the team is spending additional time on the proposal.\n\nThe presenter should first clarify the objection. Is the partner concerned that the option is fundamentally unattractive, or that the proposed analysis may delay a decision on an alternative? These are related but distinct concerns. If the issue is the current return, the response should explain what changes are being investigated and why they could improve the modeled result. If the issue is timing, the response should focus on the duration and opportunity cost of further work.\n\nA useful reply might be that the team recognizes the current base-case return is below the hurdle and is not requesting implementation approval. The proposed work is intended to establish whether identified cost or design improvements could materially change that result. This answers the question without presenting the potential improvements as confirmed savings.\n\nA second question might concern the reliability of the construction estimate. Suppose the partner asks whether the forecast already includes every infrastructure package. If the presenter has verified the cost breakdown, a direct answer is appropriate. If several items remain unconfirmed, it is better to identify them than to offer an unsupported assurance. The presenter might explain that the estimate covers the main packages, but two items remain provisional and need contractor confirmation.\n\nSometimes a participant asks a question that cannot be answered from the available data. The presenter can explain why the information is missing and identify how it will be obtained. A response such as \"I wouldn't want to speculate about the exact amount before reviewing the quotations\" is more useful when followed by a concrete action, such as arranging a cost reconciliation and providing an updated comparison.\n\nIt is also important to check whether the response has actually addressed the concern. We might ask whether testing a delayed approval scenario would provide the information the partner needs. This gives the other party an opportunity to clarify its expectations rather than simply repeat the original objection.\n\nThe final response should distinguish between issues that have been resolved and issues that require additional analysis. If the parties disagree about the acceptable return threshold itself, the discussion may require a governance decision rather than another calculation.\n\nHandling objections well does not mean having an immediate answer to every question. It means understanding the question, answering accurately within the available evidence, and establishing an appropriate next step when information is incomplete. This approach can strengthen the credibility of a presentation even when some of the answers are not yet available.",
+      "questions": [
+        [
+          "What is the partner's first objection?",
+          "The return is below the hurdle."
+        ],
+        [
+          "What two possible concerns should be distinguished?",
+          "Fundamental attractiveness and delay to another decision."
+        ],
+        [
+          "What is further analysis intended to establish?",
+          "Whether cost or design improvements could change the result."
+        ],
+        [
+          "How should unconfirmed cost items be handled?",
+          "Identify them and obtain confirmation."
+        ],
+        [
+          "What should follow an acknowledgment of missing information?",
+          "A concrete verification action."
+        ],
+        [
+          "When might governance rather than calculation be required?",
+          "When the parties disagree on the acceptable return threshold."
+        ]
+      ],
+      "vocab": [
+        [
+          "objection",
+          "ý kiến phản đối",
+          "We should identify the underlying objection before responding.",
+          "əbˈdʒekʃən",
+          "address an objection",
+          "concern",
+          "endorsement",
+          "objection to"
+        ],
+        [
+          "underlying",
+          "nền tảng, thực chất",
+          "The underlying concern may relate to timing rather than cost.",
+          "ˌʌndərˈlaɪɪŋ",
+          "underlying concern",
+          "fundamental",
+          "superficial",
+          "adj + N"
+        ],
+        [
+          "fundamentally",
+          "về căn bản",
+          "We need to establish whether the option is fundamentally unviable.",
+          "ˌfʌndəˈmentəli",
+          "fundamentally unattractive",
+          "essentially",
+          "superficially",
+          "adverb"
+        ],
+        [
+          "assurance",
+          "sự bảo đảm",
+          "We cannot provide an assurance until the costs are verified.",
+          "əˈʃʊrəns",
+          "provide an assurance",
+          "guarantee (mạnh hơn)",
+          "uncertainty",
+          "assurance that"
+        ],
+        [
+          "quotation",
+          "báo giá",
+          "The estimate needs to be supported by contractor quotations.",
+          "kwoʊˈteɪʃən",
+          "obtain contractor quotations",
+          "price quote",
+          "—",
+          "quotation for"
+        ],
+        [
+          "credible",
+          "đáng tin cậy",
+          "A credible response should distinguish facts from assumptions.",
+          "ˈkredəbəl",
+          "credible explanation",
+          "believable",
+          "incredible",
+          "adj + N"
+        ],
+        [
+          "clarification",
+          "sự làm rõ",
+          "We need clarification of the cost scope.",
+          "ˌklerəfəˈkeɪʃən",
+          "seek clarification",
+          "explanation",
+          "confusion",
+          "clarification of/on"
+        ],
+        [
+          "outstanding",
+          "còn tồn đọng",
+          "Two questions remain outstanding after the discussion.",
+          "aʊtˈstændɪŋ",
+          "outstanding question",
+          "unresolved",
+          "resolved",
+          "adj + N"
+        ],
+        [
+          "deflect",
+          "lảng tránh, chuyển hướng",
+          "We should address the question rather than deflect it.",
+          "dɪˈflekt",
+          "deflect a question",
+          "evade",
+          "address",
+          "deflect + N"
+        ],
+        [
+          "follow-through",
+          "thực hiện đến cùng",
+          "Credibility depends on follow-through on agreed actions.",
+          "ˈfɑːloʊ θruː",
+          "ensure follow-through",
+          "completion of actions",
+          "—",
+          "follow-through on"
+        ],
+        [
+          "legitimate",
+          "hợp lý, chính đáng",
+          "That is a legitimate concern.",
+          "ləˈdʒɪtəmət",
+          "legitimate concern",
+          "valid",
+          "unjustified",
+          "adj + N"
+        ],
+        [
+          "verify",
+          "xác minh",
+          "Verify the cost inputs.",
+          "ˈverəfaɪ",
+          "verify the inputs",
+          "confirm",
+          "—",
+          "verify against"
+        ],
+        [
+          "threshold",
+          "ngưỡng",
+          "The threshold is not met.",
+          "ˈθreʃhoʊld",
+          "investment threshold",
+          "hurdle",
+          "—",
+          "threshold for"
+        ],
+        [
+          "response",
+          "phản hồi",
+          "Provide a specific response.",
+          "rɪˈspɑːns",
+          "provide a specific response",
+          "answer",
+          "—",
+          "response to"
+        ],
+        [
+          "acknowledge",
+          "ghi nhận",
+          "Acknowledge the limitation.",
+          "əkˈnɑːlɪdʒ",
+          "acknowledge the concern",
+          "recognize",
+          "dismiss",
+          "acknowledge that"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nếu tôi hiểu đúng, bạn lo rằng thời gian thử nghiệm sẽ làm chậm mở bán.",
+          "If I understand your concern correctly, ...",
+          "If I understand your concern correctly, you are worried that the trial will delay the launch.",
+          "Am I right in understanding that your concern is the potential launch delay?",
+          "Không suy diễn thêm."
+        ],
+        [
+          "Đó là câu hỏi hợp lý. Điểm khác là dự toán tổng không phải chi phí đã phát sinh.",
+          "That is a fair question. The distinction is that ...",
+          "That is a fair question. The distinction is that the total estimate is not the cost already incurred.",
+          "That's a valid question. We need to distinguish estimated total costs from actual costs.",
+          "Distinction between."
+        ],
+        [
+          "Điều chúng tôi có thể nói ở giai đoạn này là kết quả cơ sở thấp hơn mục tiêu.",
+          "What we can say at this stage is that ...",
+          "What we can say at this stage is that the base-case result falls short of the target.",
+          "At this point, we can confirm that the modeled base case is below the target.",
+          "Phân biệt confirmed model output và actual result."
+        ],
+        [
+          "Tôi không muốn suy đoán mức tiết kiệm trước khi kiểm tra báo giá.",
+          "I wouldn't want to speculate about X before + V-ing.",
+          "I wouldn't want to speculate about the savings before checking the quotations.",
+          "I'd prefer to verify the quotations before estimating the savings.",
+          "Speculate about."
+        ],
+        [
+          "Một phân tích độ nhạy về chậm tiến độ có giải quyết quan ngại của bạn không?",
+          "Would X address your concern?",
+          "Would a sensitivity analysis on schedule delays address your concern?",
+          "Would testing the financial impact of a delay help address your concern?",
+          "Không ngụ ý chắc chắn."
+        ],
+        [
+          "Cần xác định ý phản đối thực chất trước khi phản hồi.",
+          "",
+          "We should identify the underlying objection before responding.",
+          "We need to understand the reason for the objection before answering.",
+          "objection to"
+        ],
+        [
+          "Quan ngại thực chất có thể liên quan tiến độ thay vì chi phí.",
+          "",
+          "The underlying concern may relate to timing rather than cost.",
+          "Timing, rather than cost, may be the real concern.",
+          "adj + N"
+        ],
+        [
+          "Cần xác định liệu phương án về căn bản không khả thi hay không.",
+          "",
+          "We need to establish whether the option is fundamentally unviable.",
+          "We need to determine whether the option lacks fundamental viability.",
+          "adverb"
+        ],
+        [
+          "Chúng tôi chưa thể bảo đảm cho đến khi chi phí được xác minh.",
+          "",
+          "We cannot provide an assurance until the costs are verified.",
+          "We cannot guarantee the cost figures before verification.",
+          "assurance that"
+        ],
+        [
+          "Dự toán cần được hỗ trợ bằng báo giá nhà thầu.",
+          "",
+          "The estimate needs to be supported by contractor quotations.",
+          "Contractor quotes are needed to substantiate the estimate.",
+          "quotation for"
+        ],
+        [
+          "Phản hồi đáng tin cần phân biệt sự kiện và giả định.",
+          "",
+          "A credible response should distinguish facts from assumptions.",
+          "A trustworthy answer separates verified information from assumptions.",
+          "adj + N"
+        ],
+        [
+          "Cần làm rõ phạm vi chi phí.",
+          "",
+          "We need clarification of the cost scope.",
+          "The scope of the cost estimate needs to be clarified.",
+          "clarification of/on"
+        ],
+        [
+          "Hai câu hỏi vẫn chưa được giải quyết sau thảo luận.",
+          "",
+          "Two questions remain outstanding after the discussion.",
+          "Two issues remain open following the discussion.",
+          "adj + N"
+        ],
+        [
+          "Nên trả lời câu hỏi thay vì lảng tránh.",
+          "",
+          "We should address the question rather than deflect it.",
+          "We should respond to the actual concern instead of changing the subject.",
+          "deflect + N"
+        ],
+        [
+          "Uy tín phụ thuộc việc thực hiện các hành động đã thống nhất.",
+          "",
+          "Credibility depends on follow-through on agreed actions.",
+          "We build credibility by completing the actions we agreed to take.",
+          "follow-through on"
+        ]
+      ],
+      "paragraph": [
+        "Nếu tôi hiểu đúng, quan ngại của bạn là phương án chưa đạt ngưỡng hiệu quả và việc phân tích thêm có thể làm chậm quyết định. Chúng tôi ghi nhận kết quả hiện tại thấp hơn mục tiêu. Tuy nhiên, mục đích của công việc tiếp theo là kiểm tra liệu các cải thiện thiết kế có thể thay đổi kết quả hay không. Tôi không muốn suy đoán mức tiết kiệm trước khi xác minh báo giá. Liệu việc giới hạn phạm vi rà soát và xác định thời hạn rõ ràng có giải quyết được quan ngại của bạn không?",
+        "If I understand correctly, your concern is that the option falls short of the investment hurdle and further analysis could delay the decision. We acknowledge that the current result is below the target. However, the purpose of the next stage is to establish whether design improvements could change the result. I would not want to speculate about the savings before verifying the quotations. Would limiting the scope of the review and setting a clear deadline address your concern?",
+        "Clarify → acknowledge → answer → limitation → follow-up."
+      ]
+    },
+    "148": {
+      "vi": "Tư duy chiến lược và ưu tiên nguồn lực",
+      "objectives": [
+        "Phân biệt mục tiêu dài hạn và hành động ngắn hạn.",
+        "Đánh giá năng lực, nguồn lực, tính linh hoạt và thứ tự triển khai.",
+        "Diễn đạt định hướng chiến lược có điều kiện."
+      ],
+      "warmup": "5 phút: tự trình bày một quan điểm và một đề xuất theo chủ đề. Sau khi dịch, ghi âm 60–90 giây mà không đọc đáp án.",
+      "structures": [
+        [
+          "From a strategic standpoint, + clause",
+          "Nêu góc nhìn chiến lược.",
+          "From a strategic standpoint, we need to preserve capital flexibility.",
+          "Từ góc độ chiến lược, chúng ta cần giữ tính linh hoạt về vốn.",
+          "Standpoint."
+        ],
+        [
+          "X should be aligned with Y.",
+          "Nêu sự phù hợp.",
+          "The implementation plan should be aligned with organizational capacity.",
+          "Kế hoạch triển khai cần phù hợp năng lực tổ chức.",
+          "Aligned with."
+        ],
+        [
+          "Rather than optimizing X in isolation, ...",
+          "Tránh tối ưu cục bộ.",
+          "Rather than optimizing each project in isolation, we need to consider portfolio funding requirements.",
+          "Thay vì tối ưu từng dự án riêng lẻ, cần xem nhu cầu vốn danh mục.",
+          "In isolation."
+        ],
+        [
+          "The sequencing of X is critical to Y.",
+          "Nhấn trình tự.",
+          "The sequencing of development phases is critical to capital management.",
+          "Thứ tự phát triển các giai đoạn rất quan trọng đối với quản lý vốn.",
+          "Critical to."
+        ],
+        [
+          "X gives us the option to + V if + clause.",
+          "Nêu giá trị linh hoạt.",
+          "Phasing gives us the option to adjust the plan if market conditions change.",
+          "Phân kỳ cho phép điều chỉnh kế hoạch nếu điều kiện thị trường thay đổi.",
+          "Option to."
+        ]
+      ],
+      "transcript": "Strategic thinking involves examining a decision in relation to broader objectives and constraints rather than evaluating it as an isolated opportunity. Imagine a developer with several projects competing for a limited pool of capital, technical resources, and management attention. Each project may appear attractive when assessed individually, but the company cannot necessarily pursue all of them at the same time.\n\nThe first challenge is to distinguish the long-term objective from the immediate target. A company may aim to build a resilient portfolio of residential developments, while its short-term plan focuses on completing construction and generating customer receipts. These objectives should be aligned, but a decision that improves one year's reported profit may not always strengthen the company's longer-term position.\n\nFor instance, accelerating the launch of several projects could increase projected revenue over a particular period. However, it could also require substantial simultaneous construction expenditure and additional financing. If the organization has limited capacity to manage the work, the accelerated schedule may create execution risks that are not visible in each project's financial model.\n\nA strategic assessment should therefore consider the portfolio as a whole. We need to identify which projects are ready to proceed, which depend on outstanding approvals, and which offer flexibility in the timing of capital commitments. The sequencing of projects may be just as important as their individual projected returns.\n\nPreserving flexibility can have strategic value. A phased approach may allow the company to respond to new information about demand, costs, or funding availability. Nevertheless, flexibility is not free. Delaying a project may mean losing a commercial opportunity, while dividing work into smaller packages could increase costs. The value of preserving an option needs to be weighed against the cost of maintaining it.\n\nAnother important consideration is organizational capability. A strategy may look attractive in a financial presentation but be difficult to execute if the required personnel, systems, and decision-making processes are not available. Investment priorities should therefore reflect both the commercial opportunity and the ability to deliver it.\n\nA practical strategic plan would establish a sequence of actions, allocate resources to the highest-priority activities, and define conditions for reviewing the plan. It would also distinguish between commitments that are necessary now and decisions that can remain open until more information becomes available.\n\nThe purpose of strategy is not to forecast every future event correctly. It is to position the organization so that it can pursue valuable opportunities while adapting to changing conditions. This requires a clear understanding of priorities, constraints, trade-offs, and the relationships between individual decisions.\n\nFrom a strategic standpoint, the most attractive option may not be the one with the highest standalone return. It may be the option that makes the strongest contribution to the organization's overall objectives while keeping execution and funding risks within acceptable limits.",
+      "questions": [
+        [
+          "What resources are limited in the example?",
+          "Capital, technical resources and management attention."
+        ],
+        [
+          "How can accelerating several launches create risk?",
+          "Simultaneous costs, financing needs and execution pressure."
+        ],
+        [
+          "Why examine the portfolio as a whole?",
+          "Projects compete for shared resources."
+        ],
+        [
+          "What is the potential value of flexibility?",
+          "Ability to adapt to new information."
+        ],
+        [
+          "Why is flexibility not free?",
+          "Delay and smaller packages can impose costs."
+        ],
+        [
+          "What makes a strategic option attractive?",
+          "Contribution to overall objectives within acceptable risk."
+        ]
+      ],
+      "vocab": [
+        [
+          "standalone",
+          "xét độc lập",
+          "A high standalone return may not justify immediate implementation.",
+          "ˈstændəloʊn",
+          "standalone return",
+          "individual",
+          "portfolio-level (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "portfolio",
+          "danh mục đầu tư",
+          "We need to assess funding requirements across the portfolio.",
+          "pɔːrtˈfoʊlioʊ",
+          "portfolio allocation",
+          "collection of investments",
+          "—",
+          "portfolio of"
+        ],
+        [
+          "sequencing",
+          "sắp xếp thứ tự",
+          "Project sequencing can influence peak funding requirements.",
+          "ˈsiːkwənsɪŋ",
+          "project sequencing",
+          "ordering",
+          "—",
+          "sequencing of"
+        ],
+        [
+          "capability",
+          "năng lực",
+          "The plan must reflect our capability to execute it.",
+          "ˌkeɪpəˈbɪləti",
+          "organizational capability",
+          "ability",
+          "incapability",
+          "capability to/for"
+        ],
+        [
+          "resource allocation",
+          "phân bổ nguồn lực",
+          "Resource allocation should reflect strategic priorities.",
+          "ˈriːsɔːrs ˌæləˈkeɪʃən",
+          "optimize resource allocation",
+          "distribution of resources",
+          "—",
+          "allocation to"
+        ],
+        [
+          "resilient",
+          "có khả năng chống chịu",
+          "A resilient portfolio can better withstand adverse conditions.",
+          "rɪˈzɪliənt",
+          "resilient portfolio",
+          "robust",
+          "fragile",
+          "resilient to"
+        ],
+        [
+          "execution risk",
+          "rủi ro triển khai",
+          "Accelerating several projects simultaneously could increase execution risk.",
+          "ˌeksəˈkjuːʃən rɪsk",
+          "manage execution risk",
+          "implementation risk",
+          "—",
+          "risk of"
+        ],
+        [
+          "interdependency",
+          "sự phụ thuộc lẫn nhau",
+          "We should identify interdependencies between the projects.",
+          "ˌɪntərdɪˈpendənsi",
+          "project interdependencies",
+          "mutual dependence",
+          "independence",
+          "between"
+        ],
+        [
+          "optionality",
+          "khả năng giữ nhiều lựa chọn",
+          "A phased approach may preserve strategic optionality.",
+          "ˌɑːpʃəˈnæləti",
+          "preserve strategic optionality",
+          "flexibility of choices",
+          "—",
+          "optionality in"
+        ],
+        [
+          "optimize",
+          "tối ưu",
+          "Optimizing individual projects may not optimize portfolio performance.",
+          "ˈɑːptəmaɪz",
+          "optimize portfolio performance",
+          "improve efficiency",
+          "—",
+          "optimize + N"
+        ],
+        [
+          "simultaneous",
+          "đồng thời",
+          "Avoid unnecessary simultaneous commitments.",
+          "ˌsaɪməlˈteɪniəs",
+          "simultaneous commitments",
+          "concurrent",
+          "sequential",
+          "adj + N"
+        ],
+        [
+          "readiness",
+          "sự sẵn sàng",
+          "Assess readiness before committing resources.",
+          "ˈredinəs",
+          "assess project readiness",
+          "preparedness",
+          "unpreparedness",
+          "readiness for/to"
+        ],
+        [
+          "prioritize",
+          "ưu tiên",
+          "Prioritize the critical activities.",
+          "praɪˈɔːrətaɪz",
+          "prioritize scarce resources",
+          "give priority to",
+          "deprioritize",
+          "prioritize + N"
+        ],
+        [
+          "adapt",
+          "thích ứng",
+          "The strategy should adapt to changing conditions.",
+          "əˈdæpt",
+          "adapt to market conditions",
+          "adjust",
+          "—",
+          "adapt to"
+        ],
+        [
+          "standpoint",
+          "góc nhìn",
+          "Consider it from a strategic standpoint.",
+          "ˈstændpɔɪnt",
+          "strategic standpoint",
+          "perspective",
+          "—",
+          "from a standpoint"
+        ]
+      ],
+      "exercises": [
+        [
+          "Từ góc độ chiến lược, chúng ta cần giữ tính linh hoạt về vốn.",
+          "From a strategic standpoint, + clause",
+          "From a strategic standpoint, we need to preserve capital flexibility.",
+          "Strategically, retaining financial flexibility is important.",
+          "Standpoint."
+        ],
+        [
+          "Kế hoạch triển khai cần phù hợp năng lực tổ chức.",
+          "X should be aligned with Y.",
+          "The implementation plan should be aligned with organizational capacity.",
+          "The rollout should reflect the organization's available capabilities.",
+          "Aligned with."
+        ],
+        [
+          "Thay vì tối ưu từng dự án riêng lẻ, cần xem nhu cầu vốn danh mục.",
+          "Rather than optimizing X in isolation, ...",
+          "Rather than optimizing each project in isolation, we need to consider portfolio funding requirements.",
+          "We should evaluate funding needs across the portfolio instead of focusing on individual projects alone.",
+          "In isolation."
+        ],
+        [
+          "Thứ tự phát triển các giai đoạn rất quan trọng đối với quản lý vốn.",
+          "The sequencing of X is critical to Y.",
+          "The sequencing of development phases is critical to capital management.",
+          "Effective capital management depends on the order in which phases are developed.",
+          "Critical to."
+        ],
+        [
+          "Phân kỳ cho phép điều chỉnh kế hoạch nếu điều kiện thị trường thay đổi.",
+          "X gives us the option to + V if + clause.",
+          "Phasing gives us the option to adjust the plan if market conditions change.",
+          "A phased approach preserves the ability to adapt to changing market conditions.",
+          "Option to."
+        ],
+        [
+          "Hiệu quả xét riêng cao có thể chưa đủ để triển khai ngay.",
+          "",
+          "A high standalone return may not justify immediate implementation.",
+          "An attractive individual project return does not necessarily justify an immediate commitment.",
+          "adj + N"
+        ],
+        [
+          "Cần đánh giá nhu cầu vốn trên toàn danh mục.",
+          "",
+          "We need to assess funding requirements across the portfolio.",
+          "The funding assessment should cover all projects in the portfolio.",
+          "portfolio of"
+        ],
+        [
+          "Thứ tự triển khai dự án có thể ảnh hưởng nhu cầu vốn đỉnh.",
+          "",
+          "Project sequencing can influence peak funding requirements.",
+          "Peak funding may depend on the order in which projects proceed.",
+          "sequencing of"
+        ],
+        [
+          "Kế hoạch phải phản ánh năng lực triển khai của chúng tôi.",
+          "",
+          "The plan must reflect our capability to execute it.",
+          "The plan needs to match our ability to deliver.",
+          "capability to/for"
+        ],
+        [
+          "Phân bổ nguồn lực cần phản ánh ưu tiên chiến lược.",
+          "",
+          "Resource allocation should reflect strategic priorities.",
+          "Resources should be directed toward the highest strategic priorities.",
+          "allocation to"
+        ],
+        [
+          "Danh mục có khả năng chống chịu có thể ứng phó tốt hơn điều kiện bất lợi.",
+          "",
+          "A resilient portfolio can better withstand adverse conditions.",
+          "A robust portfolio may be less vulnerable to unfavorable changes.",
+          "resilient to"
+        ],
+        [
+          "Đẩy nhanh nhiều dự án cùng lúc có thể tăng rủi ro triển khai.",
+          "",
+          "Accelerating several projects simultaneously could increase execution risk.",
+          "Simultaneous acceleration may make delivery more difficult.",
+          "risk of"
+        ],
+        [
+          "Nên xác định sự phụ thuộc lẫn nhau giữa các dự án.",
+          "",
+          "We should identify interdependencies between the projects.",
+          "We need to understand how the projects depend on one another.",
+          "between"
+        ],
+        [
+          "Cách tiếp cận phân kỳ có thể giữ nhiều lựa chọn chiến lược.",
+          "",
+          "A phased approach may preserve strategic optionality.",
+          "Phasing may allow the company to retain flexibility for future decisions.",
+          "optionality in"
+        ],
+        [
+          "Tối ưu từng dự án có thể không tối ưu hiệu quả danh mục.",
+          "",
+          "Optimizing individual projects may not optimize portfolio performance.",
+          "The best outcomes for separate projects may not produce the best portfolio result.",
+          "optimize + N"
+        ]
+      ],
+      "paragraph": [
+        "Từ góc độ chiến lược, chúng ta không nên đánh giá từng dự án một cách độc lập. Việc đẩy nhanh nhiều dự án có thể tăng doanh thu dự kiến nhưng đồng thời làm tăng nhu cầu vốn và rủi ro triển khai. Thứ tự phát triển cần phù hợp nguồn lực và mức độ sẵn sàng của từng dự án. Phân kỳ có thể giúp duy trì tính linh hoạt, mặc dù việc trì hoãn cũng có chi phí cơ hội. Chúng tôi đề xuất ưu tiên theo mục tiêu danh mục và khả năng triển khai thực tế.",
+        "From a strategic standpoint, we should not assess each project in isolation. Accelerating several projects may increase projected revenue while also increasing funding requirements and execution risk. The development sequence should reflect available resources and each project's readiness. Phasing may preserve flexibility, although delaying a project also has an opportunity cost. We recommend prioritizing projects according to portfolio objectives and actual execution capability.",
+        "Strategic objective → shared constraint → sequencing → flexibility → portfolio decision."
+      ]
+    },
+    "149": {
+      "vi": "Rút ra kết luận và chuyển thành hành động",
+      "objectives": [
+        "Tổng hợp phát hiện thay vì lặp lại chi tiết.",
+        "Diễn đạt kết luận đúng phạm vi và mức độ bằng chứng.",
+        "Nêu quyết định, điều kiện và hành động tiếp theo."
+      ],
+      "warmup": "5 phút: tự trình bày một quan điểm và một đề xuất theo chủ đề. Sau khi dịch, ghi âm 60–90 giây mà không đọc đáp án.",
+      "structures": [
+        [
+          "Taken as a whole, the analysis indicates that ...",
+          "Tổng hợp kết quả.",
+          "Taken as a whole, the analysis indicates that the option has potential but involves significant funding risk.",
+          "Xét toàn bộ, phân tích cho thấy phương án có tiềm năng nhưng rủi ro vốn đáng kể.",
+          "Không đưa thông tin mới chưa phân tích."
+        ],
+        [
+          "On the basis of X, we conclude that Y.",
+          "Nêu cơ sở kết luận.",
+          "On the basis of the current assumptions, we conclude that the option falls short of the target.",
+          "Dựa trên các giả định hiện tại, chúng tôi kết luận phương án chưa đạt mục tiêu.",
+          "Nêu điều kiện."
+        ],
+        [
+          "The evidence warrants X rather than Y.",
+          "Nêu bước tương xứng.",
+          "The available evidence warrants further analysis rather than implementation approval.",
+          "Bằng chứng hiện tại hỗ trợ phân tích thêm thay vì phê duyệt triển khai.",
+          "Warrant + N/V-ing."
+        ],
+        [
+          "This conclusion remains subject to + N.",
+          "Nêu giới hạn.",
+          "This conclusion remains subject to confirmation of costs and sales assumptions.",
+          "Kết luận vẫn phụ thuộc vào xác nhận chi phí và giả định bán hàng.",
+          "Subject to + N."
+        ],
+        [
+          "The immediate priority is to ..., after which ...",
+          "Chốt hành động theo trình tự.",
+          "The immediate priority is to confirm the costs, after which we will rerun the model.",
+          "Ưu tiên trước mắt là xác nhận chi phí, sau đó chúng tôi sẽ chạy lại mô hình.",
+          "After which liên kết bước trước."
+        ]
+      ],
+      "transcript": "A conclusion should explain what the analysis means for the decision under consideration. It should not merely repeat the figures that have already been presented. Imagine that an investment team has compared two development strategies and evaluated their financial returns, funding needs, approval requirements, and sensitivity to market conditions.\n\nThe analysis suggests that Option B may provide a more attractive product mix and lower construction costs than Option A. However, the revised design could require additional approval, and the projected cost savings have not yet been confirmed. Under the current assumptions, Option B produces a stronger modeled return, but neither option reaches the investment hurdle used in the exercise.\n\nTaken as a whole, the findings indicate that Option B deserves further consideration but does not yet warrant implementation approval. This conclusion reflects both the relative advantages of the option and the absolute requirement that the investment meet the applicable decision criteria. Being better than an alternative is not the same as being sufficiently attractive on its own.\n\nThe conclusion should identify which assumptions matter most. In this case, the potential cost savings, approval timing, and achievable selling prices have a substantial effect on the modeled return. Rather than recommend a broad review of every possible variable, the team could prioritize these assumptions and establish the conditions under which the option would become financially acceptable.\n\nThere is also a distinction between the conclusion and the action requested. The analytical conclusion is that the current proposal has potential but remains below the required return. The recommended action is to conduct a focused assessment of the identified value drivers and risks. Management is being asked to approve the resources and scope of that assessment, not the full investment commitment.\n\nA useful conclusion acknowledges limitations without becoming indecisive. For instance, the financial results remain subject to the verification of key assumptions, but the available information is sufficient to identify where further work is needed. If the revised estimates do not support a material improvement in returns, the team should reconsider whether additional analysis remains justified.\n\nThe conclusion can also establish a decision point. Once the outstanding costs and legal requirements have been confirmed, the team will rerun the scenarios and compare the results with the investment hurdle and funding constraints. The next recommendation should explain whether the conditions have been met.\n\nWhen writing the final paragraph of a report or presenting the closing slide, I would therefore include four elements: the main finding, the reasoning behind it, the important uncertainty, and the proposed action. Each should be consistent with the analysis presented earlier.\n\nA strong conclusion is concise because the reasoning has already been established. It helps the audience understand what is known, what is not yet known, and what should happen next. Its strength comes from the quality and coherence of the evidence, not from the certainty of its wording.",
+      "questions": [
+        [
+          "How does B compare with A?",
+          "Potentially better product mix, lower costs and stronger modeled returns."
+        ],
+        [
+          "Does either option meet the hurdle?",
+          "No."
+        ],
+        [
+          "Why is being better than A insufficient?",
+          "B must also meet absolute investment requirements."
+        ],
+        [
+          "Which assumptions matter most?",
+          "Savings, approvals and selling prices."
+        ],
+        [
+          "What decision is management being asked to make?",
+          "Approve resources and scope for focused assessment."
+        ],
+        [
+          "What four elements belong in a conclusion?",
+          "Finding, reasoning, uncertainty and action."
+        ]
+      ],
+      "vocab": [
+        [
+          "warrant",
+          "đáng, có cơ sở để",
+          "The findings warrant further review, not immediate approval.",
+          "ˈwɔːrənt",
+          "warrant further review",
+          "justify",
+          "—",
+          "warrant + N/V-ing"
+        ],
+        [
+          "synthesis",
+          "sự tổng hợp",
+          "The conclusion should be a synthesis of the main findings.",
+          "ˈsɪnθəsɪs",
+          "synthesis of findings",
+          "integration",
+          "—",
+          "synthesis of"
+        ],
+        [
+          "relative",
+          "tương đối",
+          "A relative advantage does not guarantee an acceptable return.",
+          "ˈrelətɪv",
+          "relative advantage",
+          "comparative",
+          "absolute",
+          "relative to"
+        ],
+        [
+          "absolute",
+          "tuyệt đối",
+          "The option must also satisfy the absolute investment requirements.",
+          "ˈæbsəluːt",
+          "absolute requirement",
+          "fixed requirement",
+          "relative",
+          "adj + N"
+        ],
+        [
+          "decisive",
+          "mang tính quyết định",
+          "Approval timing may be a decisive factor in the comparison.",
+          "dɪˈsaɪsɪv",
+          "decisive factor",
+          "determining",
+          "inconclusive",
+          "decisive for"
+        ],
+        [
+          "contingent",
+          "có điều kiện",
+          "The final recommendation is contingent on cost validation.",
+          "kənˈtɪndʒənt",
+          "contingent recommendation",
+          "conditional",
+          "unconditional",
+          "contingent on"
+        ],
+        [
+          "inconclusive",
+          "chưa đủ để kết luận",
+          "The evidence remains inconclusive regarding long-term demand.",
+          "ˌɪnkənˈkluːsɪv",
+          "inconclusive evidence",
+          "indeterminate",
+          "conclusive",
+          "adj + N"
+        ],
+        [
+          "actionable",
+          "có thể chuyển thành hành động",
+          "An actionable conclusion should identify the next decision.",
+          "ˈækʃənəbəl",
+          "actionable conclusion",
+          "practical",
+          "impractical",
+          "adj + N"
+        ],
+        [
+          "reassess",
+          "đánh giá lại",
+          "We should reassess the recommendation if the assumptions change materially.",
+          "ˌriːəˈses",
+          "reassess the recommendation",
+          "reevaluate",
+          "—",
+          "reassess + N"
+        ],
+        [
+          "decision point",
+          "mốc ra quyết định",
+          "We need a clear decision point after the outstanding inputs are confirmed.",
+          "dɪˈsɪʒən pɔɪnt",
+          "set a decision point",
+          "review gate",
+          "—",
+          "point in"
+        ],
+        [
+          "finding",
+          "phát hiện",
+          "Summarize the main findings.",
+          "ˈfaɪndɪŋ",
+          "main finding",
+          "result",
+          "—",
+          "finding from"
+        ],
+        [
+          "prioritize",
+          "ưu tiên",
+          "Prioritize validation of critical inputs.",
+          "praɪˈɔːrətaɪz",
+          "prioritize validation",
+          "give priority to",
+          "deprioritize",
+          "prioritize + N"
+        ],
+        [
+          "coherence",
+          "tính mạch lạc",
+          "Check the coherence of the conclusion.",
+          "koʊˈhɪrəns",
+          "logical coherence",
+          "consistency",
+          "incoherence",
+          "coherence of"
+        ],
+        [
+          "reiterate",
+          "nhắc lại",
+          "Reiterate the key condition.",
+          "riˈɪtəreɪt",
+          "reiterate the key point",
+          "repeat",
+          "—",
+          "reiterate that"
+        ],
+        [
+          "sufficient",
+          "đủ",
+          "The evidence is sufficient for an initial review.",
+          "səˈfɪʃənt",
+          "sufficient evidence",
+          "adequate",
+          "insufficient",
+          "sufficient for/to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Xét toàn bộ, phân tích cho thấy phương án có tiềm năng nhưng rủi ro vốn đáng kể.",
+          "Taken as a whole, the analysis indicates that ...",
+          "Taken as a whole, the analysis indicates that the option has potential but involves significant funding risk.",
+          "Overall, the findings suggest potential benefits alongside substantial funding risk.",
+          "Không đưa thông tin mới chưa phân tích."
+        ],
+        [
+          "Dựa trên các giả định hiện tại, chúng tôi kết luận phương án chưa đạt mục tiêu.",
+          "On the basis of X, we conclude that Y.",
+          "On the basis of the current assumptions, we conclude that the option falls short of the target.",
+          "Under the current assumptions, the option does not meet the target.",
+          "Nêu điều kiện."
+        ],
+        [
+          "Bằng chứng hiện tại hỗ trợ phân tích thêm thay vì phê duyệt triển khai.",
+          "The evidence warrants X rather than Y.",
+          "The available evidence warrants further analysis rather than implementation approval.",
+          "The findings support continued evaluation, not immediate implementation.",
+          "Warrant + N/V-ing."
+        ],
+        [
+          "Kết luận vẫn phụ thuộc vào xác nhận chi phí và giả định bán hàng.",
+          "This conclusion remains subject to + N.",
+          "This conclusion remains subject to confirmation of costs and sales assumptions.",
+          "The conclusion may change once the outstanding cost and sales inputs are verified.",
+          "Subject to + N."
+        ],
+        [
+          "Ưu tiên trước mắt là xác nhận chi phí, sau đó chúng tôi sẽ chạy lại mô hình.",
+          "The immediate priority is to ..., after which ...",
+          "The immediate priority is to confirm the costs, after which we will rerun the model.",
+          "We should confirm the costs first and then rerun the model.",
+          "After which liên kết bước trước."
+        ],
+        [
+          "Kết quả hỗ trợ rà soát thêm, chưa phê duyệt ngay.",
+          "",
+          "The findings warrant further review, not immediate approval.",
+          "The evidence justifies continued assessment rather than immediate approval.",
+          "warrant + N/V-ing"
+        ],
+        [
+          "Kết luận cần tổng hợp các phát hiện chính.",
+          "",
+          "The conclusion should be a synthesis of the main findings.",
+          "The closing statement should bring the main findings together.",
+          "synthesis of"
+        ],
+        [
+          "Lợi thế tương đối không đảm bảo hiệu quả chấp nhận được.",
+          "",
+          "A relative advantage does not guarantee an acceptable return.",
+          "Being better than an alternative does not necessarily make an option acceptable.",
+          "relative to"
+        ],
+        [
+          "Phương án cũng phải đáp ứng các yêu cầu đầu tư tuyệt đối.",
+          "",
+          "The option must also satisfy the absolute investment requirements.",
+          "The proposal must meet the investment requirements in its own right.",
+          "adj + N"
+        ],
+        [
+          "Thời điểm phê duyệt có thể là yếu tố quyết định trong so sánh.",
+          "",
+          "Approval timing may be a decisive factor in the comparison.",
+          "The timing of approval could determine which option is preferable.",
+          "decisive for"
+        ],
+        [
+          "Khuyến nghị cuối phụ thuộc việc xác minh chi phí.",
+          "",
+          "The final recommendation is contingent on cost validation.",
+          "We can finalize the recommendation only after validating the costs.",
+          "contingent on"
+        ],
+        [
+          "Bằng chứng chưa đủ để kết luận về nhu cầu dài hạn.",
+          "",
+          "The evidence remains inconclusive regarding long-term demand.",
+          "The available evidence does not yet establish the long-term demand outlook.",
+          "adj + N"
+        ],
+        [
+          "Kết luận có thể thực hiện cần xác định quyết định tiếp theo.",
+          "",
+          "An actionable conclusion should identify the next decision.",
+          "A useful conclusion should state what needs to be decided next.",
+          "adj + N"
+        ],
+        [
+          "Nên đánh giá lại khuyến nghị nếu giả định thay đổi trọng yếu.",
+          "",
+          "We should reassess the recommendation if the assumptions change materially.",
+          "A material change in assumptions should trigger a review of the recommendation.",
+          "reassess + N"
+        ],
+        [
+          "Cần mốc ra quyết định rõ sau khi đầu vào còn mở được xác nhận.",
+          "",
+          "We need a clear decision point after the outstanding inputs are confirmed.",
+          "We should define when the option will be reconsidered after input confirmation.",
+          "point in"
+        ]
+      ],
+      "paragraph": [
+        "Xét toàn bộ, phương án B có lợi thế tương đối nhưng vẫn chưa đạt ngưỡng hiệu quả đầu tư. Kết luận phụ thuộc vào các giả định hiện tại và có thể thay đổi sau khi xác minh chi phí, giá bán và thời điểm phê duyệt. Bằng chứng hiện có hỗ trợ rà soát có trọng tâm thay vì phê duyệt triển khai. Ưu tiên trước mắt là xác nhận các yếu tố trọng yếu, sau đó chạy lại kịch bản. Chúng tôi sẽ đánh giá lại khuyến nghị tại mốc quyết định tiếp theo.",
+        "Taken as a whole, Option B has a relative advantage but still falls short of the investment hurdle. The conclusion depends on the current assumptions and may change once costs, selling prices, and approval timing have been verified. The available evidence warrants a focused review rather than implementation approval. The immediate priority is to confirm the critical inputs, after which we will rerun the scenarios. We will reassess the recommendation at the next decision point.",
+        "Finding → evidence → limitation → action → decision point."
+      ]
+    },
     "151": {
       "vi": "Một ý – nhiều cách diễn đạt linh hoạt",
       "objectives": [
