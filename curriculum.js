@@ -26178,6 +26178,1576 @@ window.FLUENT_DATA = {
         "Khuyến nghị theo nhu cầu, có hành động và tiêu chí kiểm tra."
       ]
     },
+    "85": {
+      "vi": "Văn phong trang trọng và thân mật",
+      "objectives": [
+        "Phân biệt văn phong hội thoại, email và báo cáo.",
+        "Chọn cách diễn đạt theo người nhận và mục đích.",
+        "Chuyển cùng nội dung giữa hai văn phong."
+      ],
+      "warmup": "5 phút: tự viết ba câu, đọc thành tiếng và thử viết lại cho rõ ràng hơn.",
+      "structures": [
+        [
+          "Could you send me ...? / Please provide ...",
+          "Yêu cầu thông thường và yêu cầu trang trọng.",
+          "Could you send me the updated file?",
+          "Bạn gửi tôi file đã cập nhật được không?",
+          "Please provide dùng trong yêu cầu chính thức."
+        ],
+        [
+          "Let me know / Please confirm",
+          "Hỏi phản hồi hoặc xác nhận.",
+          "Please confirm whether the figures are final.",
+          "Vui lòng xác nhận liệu số liệu đã là bản cuối chưa.",
+          "Confirm mạnh hơn let me know."
+        ],
+        [
+          "look into / investigate",
+          "Tìm hiểu vấn đề theo văn phong.",
+          "We'll look into the issue and get back to you.",
+          "Chúng tôi sẽ tìm hiểu vấn đề và phản hồi lại bạn.",
+          "Investigate thường chính thức hơn."
+        ],
+        [
+          "Sorry about ... / We apologize for ...",
+          "Xin lỗi theo ngữ cảnh.",
+          "We apologize for the delay in sending the report.",
+          "Chúng tôi xin lỗi vì gửi báo cáo chậm.",
+          "For + N/V-ing."
+        ],
+        [
+          "Thanks for ... / We appreciate ...",
+          "Cảm ơn.",
+          "We appreciate your assistance with the review.",
+          "Chúng tôi trân trọng sự hỗ trợ của bạn trong việc rà soát.",
+          "Appreciate + N/V-ing."
+        ]
+      ],
+      "transcript": "On a typical workday, I use English in several different situations. I might send a short message to a colleague in the morning, write an email to a partner in the afternoon, and prepare a management report before leaving the office. Although the information may be similar, the way I express it depends on who will receive it and why.\n\nFor example, if I need a file from a colleague I know well, I might write, \"Hi, could you send me the latest version when you get a chance?\" If the same request is part of a formal approval process, I might say, \"Please provide the latest approved version by Thursday so that we can complete the review.\" The second version specifies the required document, the deadline, and the purpose. It does not need to use complicated vocabulary to sound professional.\n\nThere are also differences between spoken and written explanations. During a meeting, I might say, \"We'll look into the issue and get back to you.\" In the minutes, the same commitment could be recorded as, \"The finance team will investigate the discrepancy and provide an update by Friday.\" The written version identifies who is responsible and when the action is expected to be completed.\n\nI used to think formal English meant avoiding contractions and choosing longer words whenever possible. Now I realize that formality is more about clarity, tone, and the relationship between the people communicating. An unnecessarily elaborate email can sound distant or difficult to understand. A short, courteous message is often entirely appropriate, even in professional settings.\n\nThe important thing is to preserve the original meaning when changing register. A casual request should not become a strict obligation simply because it is rewritten formally. Similarly, a confirmed commitment should not become a vague suggestion. The right style helps the message reach its intended audience without changing what the sender actually means.",
+      "questions": [
+        [
+          "Which three contexts does the speaker mention?",
+          "Colleague messages, partner emails and management reports."
+        ],
+        [
+          "What does the formal file request specify?",
+          "Document, deadline and purpose."
+        ],
+        [
+          "How does the meeting-minutes version differ?",
+          "It identifies responsibility and timing."
+        ],
+        [
+          "What did the speaker previously think formal English meant?",
+          "Avoid contractions and use longer words."
+        ],
+        [
+          "Can concise language be professional?",
+          "Yes, if clear and courteous."
+        ],
+        [
+          "What must remain unchanged when switching register?",
+          "Meaning and strength of commitment."
+        ]
+      ],
+      "vocab": [
+        [
+          "register",
+          "văn phong theo ngữ cảnh",
+          "Choose an appropriate register.",
+          "ˈredʒɪstər",
+          "formal register",
+          "style",
+          "—",
+          "register appropriate to"
+        ],
+        [
+          "recipient",
+          "người nhận",
+          "Consider the recipient.",
+          "rɪˈsɪpiənt",
+          "email recipient",
+          "receiver",
+          "sender",
+          "recipient of"
+        ],
+        [
+          "courteous",
+          "lịch sự",
+          "Keep the response courteous.",
+          "ˈkɜːrtiəs",
+          "courteous response",
+          "polite",
+          "rude",
+          "courteous to"
+        ],
+        [
+          "specify",
+          "nêu rõ",
+          "Please specify the deadline.",
+          "ˈspesəfaɪ",
+          "specify a deadline",
+          "state explicitly",
+          "leave unspecified",
+          "specify + N/that"
+        ],
+        [
+          "contraction",
+          "dạng rút gọn",
+          "Contractions are common in speech.",
+          "kənˈtrækʃən",
+          "use contractions",
+          "shortened form",
+          "full form",
+          "contraction of"
+        ],
+        [
+          "commitment",
+          "cam kết",
+          "The email records a commitment.",
+          "kəˈmɪtmənt",
+          "make a commitment",
+          "pledge",
+          "—",
+          "commitment to"
+        ],
+        [
+          "minutes",
+          "biên bản họp",
+          "Review the meeting minutes.",
+          "ˈmɪnɪts",
+          "meeting minutes",
+          "record of proceedings",
+          "—",
+          "minutes of"
+        ],
+        [
+          "elaborate",
+          "cầu kỳ, chi tiết",
+          "Avoid elaborate wording.",
+          "ɪˈlæbərət",
+          "elaborate wording",
+          "ornate",
+          "simple",
+          "adjective"
+        ],
+        [
+          "appropriate",
+          "phù hợp",
+          "This tone is appropriate.",
+          "əˈproʊpriət",
+          "appropriate tone",
+          "suitable",
+          "inappropriate",
+          "appropriate for"
+        ],
+        [
+          "obligation",
+          "nghĩa vụ",
+          "A request is not an obligation.",
+          "ˌɑːbləˈɡeɪʃən",
+          "legal obligation",
+          "duty",
+          "option (đối chiếu)",
+          "obligation to V"
+        ],
+        [
+          "audience",
+          "đối tượng tiếp nhận",
+          "Think about your audience.",
+          "ˈɔːdiəns",
+          "intended audience",
+          "readers/listeners",
+          "—",
+          "audience for"
+        ],
+        [
+          "tone",
+          "sắc thái",
+          "Use a friendly tone.",
+          "toʊn",
+          "professional tone",
+          "manner",
+          "—",
+          "tone of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bạn gửi tôi file đã cập nhật được không?",
+          "Could you send me ...? / Please provide ...",
+          "Could you send me the updated file?",
+          "",
+          "Please provide dùng trong yêu cầu chính thức."
+        ],
+        [
+          "Vui lòng xác nhận liệu số liệu đã là bản cuối chưa.",
+          "Let me know / Please confirm",
+          "Please confirm whether the figures are final.",
+          "",
+          "Confirm mạnh hơn let me know."
+        ],
+        [
+          "Chúng tôi sẽ tìm hiểu vấn đề và phản hồi lại bạn.",
+          "look into / investigate",
+          "We'll look into the issue and get back to you.",
+          "",
+          "Investigate thường chính thức hơn."
+        ],
+        [
+          "Chúng tôi xin lỗi vì gửi báo cáo chậm.",
+          "Sorry about ... / We apologize for ...",
+          "We apologize for the delay in sending the report.",
+          "",
+          "For + N/V-ing."
+        ],
+        [
+          "Chúng tôi trân trọng sự hỗ trợ của bạn trong việc rà soát.",
+          "Thanks for ... / We appreciate ...",
+          "We appreciate your assistance with the review.",
+          "",
+          "Appreciate + N/V-ing."
+        ],
+        [
+          "Hãy chọn văn phong phù hợp với người nhận.",
+          "Choose a …",
+          "Choose a register appropriate for the recipient.",
+          "Adapt your style to the person receiving the message.",
+          "Register."
+        ],
+        [
+          "Vui lòng nêu rõ phiên bản và thời hạn gửi.",
+          "Please specify …",
+          "Please specify the version and submission deadline.",
+          "Please indicate which version is required and when it is due.",
+          "Specify."
+        ],
+        [
+          "Tôi sẽ tìm hiểu và phản hồi bạn vào thứ Sáu.",
+          "I'll look …",
+          "I'll look into it and get back to you on Friday.",
+          "I will investigate the issue and provide an update on Friday.",
+          "Informal/formal equivalent."
+        ],
+        [
+          "Đề nghị ghi lại quyết định trong biên bản họp.",
+          "Please record …",
+          "Please record the decision in the meeting minutes.",
+          "Please ensure the decision is documented in the minutes.",
+          "Minutes plural."
+        ],
+        [
+          "Cảm ơn bạn đã gửi thông tin mới.",
+          "",
+          "Thanks for sending the updated information.",
+          "Thank you for providing the updated information.",
+          "Both polite."
+        ],
+        [
+          "Xin lỗi vì đã phản hồi chậm.",
+          "",
+          "Sorry for the late reply.",
+          "I apologize for the delayed response.",
+          "Apologize for."
+        ],
+        [
+          "Tôi muốn biết khi nào có bản cuối.",
+          "",
+          "I'd like to know when the final version will be ready.",
+          "Could you please confirm the expected completion date for the final version?",
+          "Indirect question."
+        ],
+        [
+          "Chúng tôi sẽ cung cấp bản cập nhật vào ngày mai.",
+          "",
+          "We'll send you an update tomorrow.",
+          "We will provide an update tomorrow.",
+          "Preserve commitment."
+        ],
+        [
+          "Một email trang trọng không cần có cách diễn đạt cầu kỳ.",
+          "",
+          "A formal email doesn't need elaborate wording.",
+          "Professional correspondence can be written in plain language.",
+          "Formal vs elaborate."
+        ],
+        [
+          "Đừng biến đề nghị thành nghĩa vụ bắt buộc.",
+          "",
+          "Don't turn a request into an obligation.",
+          "A request should not be rewritten as a mandatory requirement.",
+          "Preserve force."
+        ],
+        [
+          "Hãy giữ giọng điệu lịch sự nhưng rõ ràng về yêu cầu.",
+          "",
+          "Keep the tone courteous while making the request clear.",
+          "Be polite but explicit about what you need.",
+          "While V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Bạn gửi tôi bản mới nhất khi có thời gian được không? Tôi sẽ xem qua và phản hồi vào thứ Sáu. Nếu cần thêm thông tin, tôi sẽ liên hệ nhóm dự án. Xin lỗi vì sự chậm trễ lần trước. Cảm ơn bạn đã hỗ trợ.",
+        "Could you send me the latest version when you have a chance? I'll take a look and get back to you on Friday. If I need more information, I'll contact the project team. I'm sorry about the previous delay. Thanks for your help.",
+        "Viết lại trang trọng: Please provide..., I will review..., I apologize for..., Thank you for...; giữ mức độ yêu cầu và cam kết."
+      ]
+    },
+    "86": {
+      "vi": "Viết cô đọng, tránh diễn đạt rườm rà",
+      "objectives": [
+        "Nhận diện cụm dài không cần thiết.",
+        "Chuyển danh từ hóa sang động từ khi rõ hơn.",
+        "Rút gọn mà không bỏ điều kiện hay sắc thái."
+      ],
+      "warmup": "5 phút: tự viết ba câu, đọc thành tiếng và thử viết lại cho rõ ràng hơn.",
+      "structures": [
+        [
+          "due to the fact that → because",
+          "Rút cụm chỉ nguyên nhân.",
+          "We revised the plan because costs increased.",
+          "Chúng tôi điều chỉnh kế hoạch vì chi phí tăng.",
+          "Because + clause."
+        ],
+        [
+          "in order to → to",
+          "Rút gọn mục đích khi không cần nhấn mạnh.",
+          "We met to discuss the budget.",
+          "Chúng tôi họp để thảo luận ngân sách.",
+          "Không bỏ to chỉ mục đích."
+        ],
+        [
+          "make an assessment of → assess",
+          "Dùng động từ trực tiếp.",
+          "We need to assess the risks.",
+          "Chúng ta cần đánh giá các rủi ro.",
+          "Assess + N."
+        ],
+        [
+          "at this point in time → now/currently",
+          "Rút cụm thời gian.",
+          "We currently have two options.",
+          "Hiện chúng tôi có hai phương án.",
+          "Currently không cần at present kèm theo."
+        ],
+        [
+          "There is a need to → We need to",
+          "Nêu chủ thể rõ ràng.",
+          "We need to verify the figures.",
+          "Chúng tôi cần xác minh số liệu.",
+          "Chỉ dùng we khi đúng chủ thể."
+        ]
+      ],
+      "transcript": "I used to write business reports with long introductory phrases because I thought they sounded more professional. For example, instead of saying that we needed to review the costs, I would write that there was a need to conduct a further assessment of the costs. The longer sentence did not add any useful information, but it made the main action harder to identify.\n\nOne day, a colleague suggested reading each paragraph and asking what I actually wanted the reader to know or do. I started by identifying the main verb. In many sentences, I had used a noun such as assessment, evaluation, or implementation where a direct verb would have been clearer. I also found several phrases that could be shortened without changing the meaning. \"Due to the fact that\" could usually become \"because,\" and \"at this point in time\" could become \"now.\"\n\nHowever, reducing wordiness does not mean deleting every additional word. In financial analysis, qualifications such as \"preliminary,\" \"subject to approval,\" and \"under the base case\" can be essential. Removing them may make a sentence shorter but less accurate. Similarly, a polite request can become unnecessarily abrupt if we remove every phrase that softens the tone.\n\nI now use a simple editing routine. First, I identify the main message. Next, I remove repeated information and unnecessary introductory phrases. Then I check whether the subject and action are easy to find. Finally, I read the revised sentence aloud to make sure it sounds natural and still includes the necessary conditions.\n\nThis routine has also helped my spoken English. When I have difficulty expressing an idea, I try to make the first sentence short and clear. I can add further explanation afterward if the listener needs it. The goal is not to use the fewest possible words, but to express the complete idea without making the listener work harder than necessary.",
+      "questions": [
+        [
+          "Why did the speaker use long phrases?",
+          "Thought they sounded professional."
+        ],
+        [
+          "What did the colleague suggest?",
+          "Identify what readers need to know or do."
+        ],
+        [
+          "Which words must sometimes be retained?",
+          "Qualifications and conditions."
+        ],
+        [
+          "What is the first editing step?",
+          "Identify the main message."
+        ],
+        [
+          "How does the routine help speaking?",
+          "Start with a short clear sentence."
+        ],
+        [
+          "What is the goal of concise writing?",
+          "Complete meaning without unnecessary effort."
+        ]
+      ],
+      "vocab": [
+        [
+          "wordiness",
+          "sự rườm rà",
+          "Remove unnecessary wordiness.",
+          "ˈwɜːrdinəs",
+          "reduce wordiness",
+          "verbosity",
+          "concision",
+          "wordiness in"
+        ],
+        [
+          "concise",
+          "cô đọng",
+          "Keep it concise.",
+          "kənˈsaɪs",
+          "concise statement",
+          "brief",
+          "wordy",
+          "concise + N"
+        ],
+        [
+          "nominalization",
+          "danh từ hóa",
+          "Replace unnecessary nominalizations.",
+          "ˌnɑːmənələˈzeɪʃən",
+          "avoid excessive nominalization",
+          "noun formation",
+          "—",
+          "nominalization of"
+        ],
+        [
+          "qualification",
+          "điều kiện giới hạn nhận định",
+          "Keep the qualification.",
+          "ˌkwɑːləfəˈkeɪʃən",
+          "important qualification",
+          "caveat",
+          "—",
+          "qualification to"
+        ],
+        [
+          "essential",
+          "thiết yếu",
+          "This condition is essential.",
+          "ɪˈsenʃəl",
+          "essential information",
+          "necessary",
+          "unnecessary",
+          "essential to/for"
+        ],
+        [
+          "abrupt",
+          "cộc lốc, đột ngột",
+          "The reply sounds abrupt.",
+          "əˈbrʌpt",
+          "abrupt request",
+          "curt",
+          "courteous",
+          "abrupt with"
+        ],
+        [
+          "redundant",
+          "thừa",
+          "Remove redundant phrases.",
+          "rɪˈdʌndənt",
+          "redundant wording",
+          "superfluous",
+          "essential",
+          "redundant + N"
+        ],
+        [
+          "retain",
+          "giữ lại",
+          "Retain the conditions.",
+          "rɪˈteɪn",
+          "retain key details",
+          "preserve",
+          "remove",
+          "retain + N"
+        ],
+        [
+          "direct",
+          "trực tiếp",
+          "Use a direct verb.",
+          "dəˈrekt",
+          "direct wording",
+          "straightforward",
+          "indirect",
+          "direct about"
+        ],
+        [
+          "revise",
+          "chỉnh sửa",
+          "Revise this sentence.",
+          "rɪˈvaɪz",
+          "revise a sentence",
+          "edit",
+          "—",
+          "revise + N"
+        ],
+        [
+          "explicit",
+          "rõ ràng, tường minh",
+          "Make the condition explicit.",
+          "ɪkˈsplɪsɪt",
+          "explicit condition",
+          "clear",
+          "implicit",
+          "explicit about"
+        ],
+        [
+          "unnecessary",
+          "không cần thiết",
+          "Avoid unnecessary repetition.",
+          "ʌnˈnesəseri",
+          "unnecessary repetition",
+          "needless",
+          "necessary",
+          "unnecessary + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng tôi điều chỉnh kế hoạch vì chi phí tăng.",
+          "due to the fact that → because",
+          "We revised the plan because costs increased.",
+          "",
+          "Because + clause."
+        ],
+        [
+          "Chúng tôi họp để thảo luận ngân sách.",
+          "in order to → to",
+          "We met to discuss the budget.",
+          "",
+          "Không bỏ to chỉ mục đích."
+        ],
+        [
+          "Chúng ta cần đánh giá các rủi ro.",
+          "make an assessment of → assess",
+          "We need to assess the risks.",
+          "",
+          "Assess + N."
+        ],
+        [
+          "Hiện chúng tôi có hai phương án.",
+          "at this point in time → now/currently",
+          "We currently have two options.",
+          "",
+          "Currently không cần at present kèm theo."
+        ],
+        [
+          "Chúng tôi cần xác minh số liệu.",
+          "There is a need to → We need to",
+          "We need to verify the figures.",
+          "",
+          "Chỉ dùng we khi đúng chủ thể."
+        ],
+        [
+          "Chúng tôi đã tiến hành đánh giá các chi phí phát sinh.",
+          "We assessed …",
+          "We assessed the additional costs.",
+          "We reviewed the additional costs.",
+          "Assessed thay cho conducted an assessment of."
+        ],
+        [
+          "Hiện tại chúng tôi chưa có dữ liệu cuối cùng.",
+          "We don't …",
+          "We don't have the final data yet.",
+          "The final data is not yet available.",
+          "Không cần at the present moment in time."
+        ],
+        [
+          "Chúng tôi quyết định hoãn cuộc họp vì báo cáo chưa xong.",
+          "We postponed …",
+          "We postponed the meeting because the report wasn't ready.",
+          "The meeting was postponed because the report was incomplete.",
+          "Because."
+        ],
+        [
+          "Hãy giữ lại điều kiện phê duyệt trong câu.",
+          "Retain the …",
+          "Retain the approval condition in the sentence.",
+          "Keep the requirement for approval in the wording.",
+          "Retain."
+        ],
+        [
+          "Câu này có một số cụm từ thừa.",
+          "",
+          "This sentence contains some redundant phrases.",
+          "Some phrases in this sentence are unnecessary.",
+          "Redundant."
+        ],
+        [
+          "Lời yêu cầu có vẻ hơi cộc lốc.",
+          "",
+          "The request sounds a little abrupt.",
+          "The request could be phrased more politely.",
+          "Abrupt."
+        ],
+        [
+          "Hãy nêu rõ ai sẽ cập nhật mô hình.",
+          "",
+          "Specify who will update the model.",
+          "Make it clear who is responsible for updating the model.",
+          "Specify."
+        ],
+        [
+          "Dự kiến chi phí sẽ giảm trong kịch bản cơ sở.",
+          "",
+          "Costs are expected to fall under the base case.",
+          "The base case projects a reduction in costs.",
+          "Keep expected/base case."
+        ],
+        [
+          "Tôi muốn chỉnh câu để dễ hiểu hơn.",
+          "",
+          "I'd like to revise the sentence for clarity.",
+          "I want to make the sentence clearer.",
+          "For clarity."
+        ],
+        [
+          "Việc rút gọn không nên làm thay đổi nghĩa.",
+          "",
+          "Shortening the sentence should not change its meaning.",
+          "The shorter version must preserve the original meaning.",
+          "Preserve."
+        ],
+        [
+          "Hãy bắt đầu với thông điệp chính rồi bổ sung chi tiết nếu cần.",
+          "",
+          "Start with the main message and add details if needed.",
+          "Lead with the key point, then explain further if necessary.",
+          "Concise sequence."
+        ]
+      ],
+      "paragraph": [
+        "Hiện chúng tôi đang rà soát các giả định mới. Chúng tôi cần kiểm tra chi phí để cập nhật mô hình. Vì một số dữ liệu còn thiếu, kết quả vẫn chỉ mang tính sơ bộ. Chúng tôi sẽ gửi bản cập nhật sau khi được phê duyệt. Vui lòng thông báo nếu cần thêm thông tin.",
+        "We are reviewing the new assumptions. We need to check the costs to update the model. Because some data is missing, the results remain preliminary. We will send an update after approval. Please let us know if you need more information.",
+        "Giữ preliminary, after approval, if needed; bỏ cụm dài không cần thiết."
+      ]
+    },
+    "87": {
+      "vi": "Từ nối và chuyển ý tự nhiên",
+      "objectives": [
+        "Chọn từ nối theo quan hệ giữa các ý.",
+        "Chuyển chủ đề, bổ sung, đối chiếu và kết luận.",
+        "Tránh lặp từ nối máy móc."
+      ],
+      "warmup": "5 phút: tự viết ba câu, đọc thành tiếng và thử viết lại cho rõ ràng hơn.",
+      "structures": [
+        [
+          "Speaking of + N, ...",
+          "Chuyển sang chủ đề liên quan.",
+          "Speaking of costs, have we updated the estimate?",
+          "Nhắc đến chi phí, chúng ta cập nhật dự toán chưa?",
+          "Thường dùng hội thoại."
+        ],
+        [
+          "That said, + clause",
+          "Thừa nhận rồi bổ sung điểm trái chiều.",
+          "That said, we still need to check the risks.",
+          "Dù vậy, chúng ta vẫn cần kiểm tra rủi ro.",
+          "Không phủ định hoàn toàn ý trước."
+        ],
+        [
+          "As for + N, ...",
+          "Chuyển sang một khía cạnh khác.",
+          "As for the schedule, we'll discuss it tomorrow.",
+          "Còn về tiến độ, chúng ta sẽ thảo luận ngày mai.",
+          "As for + N."
+        ],
+        [
+          "In the meantime, + clause",
+          "Việc thực hiện trong lúc chờ.",
+          "In the meantime, we can review the previous model.",
+          "Trong lúc đó, chúng ta có thể rà soát mô hình trước.",
+          "Liên quan khoảng thời gian chờ."
+        ],
+        [
+          "With that in mind, + clause",
+          "Nối từ cân nhắc sang hành động.",
+          "With that in mind, I'd suggest a short review.",
+          "Với điều đó, tôi đề xuất một đợt rà soát ngắn.",
+          "That phải có nội dung tham chiếu rõ."
+        ]
+      ],
+      "transcript": "During a project meeting, I noticed that our discussion moved quickly from sales assumptions to construction costs, then to the timing of handover. The individual comments were useful, but it was sometimes difficult to understand how they were connected. A few people were still thinking about the previous topic when the conversation had already moved on.\n\nI began to pay closer attention to how experienced speakers managed transitions. One colleague introduced a new issue by saying, \"Speaking of the payment schedule, have we considered the impact on funding?\" This connected her question to the previous comment instead of making it sound like an unrelated interruption. Another colleague acknowledged a potential benefit and then said, \"That said, we still need to understand the risks.\" The phrase helped her make a contrasting point without rejecting everything that had just been discussed.\n\nWhen the conversation returned to the construction schedule, our manager said, \"As for the handover date, let's wait for confirmation from the project team.\" She then explained what we could do while waiting. \"In the meantime, we can check the cost assumptions and prepare the first scenario.\" The transition made it clear that the two actions belonged to different stages of the process.\n\nAt the end of the meeting, she summarized the important constraints and used the phrase \"With that in mind\" to introduce the proposed next steps. This was a natural way to connect the discussion with the decision.\n\nI have since tried to use these expressions in my own presentations. I also learned that adding a transition to every sentence is unnecessary. Sometimes the relationship between two ideas is obvious from their content, and a simple \"but\" or \"so\" is enough. Good transitions help listeners follow the logic, not merely make the language sound more advanced.",
+      "questions": [
+        [
+          "Why was the meeting hard to follow?",
+          "Topics changed without clear connections."
+        ],
+        [
+          "What did 'speaking of' accomplish?",
+          "Connected a related new question."
+        ],
+        [
+          "What did 'that said' introduce?",
+          "A contrasting concern."
+        ],
+        [
+          "Why did the manager use 'in the meantime'?",
+          "To explain what could be done while waiting."
+        ],
+        [
+          "What did 'with that in mind' connect?",
+          "Constraints and next steps."
+        ],
+        [
+          "Are transitions needed in every sentence?",
+          "No."
+        ]
+      ],
+      "vocab": [
+        [
+          "transition",
+          "sự chuyển ý",
+          "Use smooth transitions.",
+          "trænˈzɪʃən",
+          "smooth transition",
+          "connection",
+          "—",
+          "transition from/to"
+        ],
+        [
+          "speaking of",
+          "nhắc đến",
+          "Speaking of sales, I have a question.",
+          "ˈspiːkɪŋ əv",
+          "speaking of schedules",
+          "on the subject of",
+          "—",
+          "of + N"
+        ],
+        [
+          "that said",
+          "dù vậy",
+          "That said, we need more data.",
+          "ðæt sed",
+          "that said, ...",
+          "nevertheless",
+          "—",
+          "discourse marker"
+        ],
+        [
+          "as for",
+          "còn về",
+          "As for costs, they're unchanged.",
+          "æz fər",
+          "as for the budget",
+          "regarding",
+          "—",
+          "as for + N"
+        ],
+        [
+          "in the meantime",
+          "trong lúc chờ",
+          "In the meantime, let's review.",
+          "ɪn ðə ˈmiːntaɪm",
+          "in the meantime, ...",
+          "meanwhile",
+          "—",
+          "time marker"
+        ],
+        [
+          "with that in mind",
+          "xét đến điều đó",
+          "With that in mind, let's proceed.",
+          "wɪð ðæt ɪn maɪnd",
+          "with that in mind, ...",
+          "considering that",
+          "—",
+          "discourse marker"
+        ],
+        [
+          "by the way",
+          "nhân tiện",
+          "By the way, is the file ready?",
+          "baɪ ðə weɪ",
+          "by the way, ...",
+          "incidentally",
+          "—",
+          "introduces side topic"
+        ],
+        [
+          "come back to",
+          "quay lại",
+          "Let's come back to costs.",
+          "kʌm bæk tə",
+          "come back to a point",
+          "return to",
+          "move on from",
+          "to + N"
+        ],
+        [
+          "move on to",
+          "chuyển sang",
+          "Let's move on to the schedule.",
+          "muːv ɑːn tə",
+          "move on to the next topic",
+          "proceed to",
+          "stay on",
+          "to + N"
+        ],
+        [
+          "unrelated",
+          "không liên quan",
+          "The issue is unrelated to costs.",
+          "ˌʌnrɪˈleɪtɪd",
+          "unrelated topic",
+          "unconnected",
+          "related",
+          "unrelated to"
+        ],
+        [
+          "summarize",
+          "tóm tắt",
+          "Let's summarize the key points.",
+          "ˈsʌməraɪz",
+          "summarize the discussion",
+          "sum up",
+          "elaborate",
+          "summarize + N"
+        ],
+        [
+          "flow",
+          "mạch diễn đạt",
+          "This improves the flow.",
+          "floʊ",
+          "improve the flow",
+          "coherence",
+          "disjointedness",
+          "flow of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nhắc đến chi phí, chúng ta cập nhật dự toán chưa?",
+          "Speaking of + N, ...",
+          "Speaking of costs, have we updated the estimate?",
+          "",
+          "Thường dùng hội thoại."
+        ],
+        [
+          "Dù vậy, chúng ta vẫn cần kiểm tra rủi ro.",
+          "That said, + clause",
+          "That said, we still need to check the risks.",
+          "",
+          "Không phủ định hoàn toàn ý trước."
+        ],
+        [
+          "Còn về tiến độ, chúng ta sẽ thảo luận ngày mai.",
+          "As for + N, ...",
+          "As for the schedule, we'll discuss it tomorrow.",
+          "",
+          "As for + N."
+        ],
+        [
+          "Trong lúc đó, chúng ta có thể rà soát mô hình trước.",
+          "In the meantime, + clause",
+          "In the meantime, we can review the previous model.",
+          "",
+          "Liên quan khoảng thời gian chờ."
+        ],
+        [
+          "Với điều đó, tôi đề xuất một đợt rà soát ngắn.",
+          "With that in mind, + clause",
+          "With that in mind, I'd suggest a short review.",
+          "",
+          "That phải có nội dung tham chiếu rõ."
+        ],
+        [
+          "Nhân tiện, bạn đã nhận bản dự toán mới chưa?",
+          "By the …",
+          "By the way, have you received the new estimate?",
+          "Incidentally, did you get the updated estimate?",
+          "Side topic."
+        ],
+        [
+          "Hãy quay lại vấn đề chi phí sau.",
+          "Let's come …",
+          "Let's come back to the cost issue later.",
+          "We can return to costs later.",
+          "Come back to."
+        ],
+        [
+          "Bây giờ hãy chuyển sang kế hoạch bán hàng.",
+          "Now let's …",
+          "Now let's move on to the sales plan.",
+          "Let's turn to the sales plan next.",
+          "Move on to."
+        ],
+        [
+          "Vấn đề đó không liên quan đến giả định này.",
+          "That issue …",
+          "That issue is unrelated to this assumption.",
+          "That issue has nothing to do with this assumption.",
+          "Unrelated to."
+        ],
+        [
+          "Tôi muốn tóm tắt những gì chúng ta đã thống nhất.",
+          "",
+          "I'd like to summarize what we've agreed on.",
+          "Let me sum up the points we've agreed on.",
+          "Summarize."
+        ],
+        [
+          "Từ nối này giúp cải thiện mạch diễn đạt.",
+          "",
+          "This transition improves the flow.",
+          "This linking phrase makes the ideas easier to follow.",
+          "Flow."
+        ],
+        [
+          "Chúng tôi đang chờ phê duyệt. Trong lúc đó, hãy kiểm tra số liệu.",
+          "",
+          "We're waiting for approval. In the meantime, let's check the figures.",
+          "While we wait for approval, we can review the figures.",
+          "In the meantime."
+        ],
+        [
+          "Phương án có nhiều lợi ích. Dù vậy, chi phí vẫn cần được đánh giá.",
+          "",
+          "The option offers several benefits. That said, the costs still need to be assessed.",
+          "The option is promising, but we still need to assess costs.",
+          "That said."
+        ],
+        [
+          "Còn về dữ liệu bán hàng, tôi sẽ cập nhật vào ngày mai.",
+          "",
+          "As for the sales data, I'll provide an update tomorrow.",
+          "Regarding sales data, I'll update you tomorrow.",
+          "As for."
+        ],
+        [
+          "Xét đến những hạn chế đó, chúng tôi đề xuất một phương án nhỏ hơn.",
+          "",
+          "With those constraints in mind, we suggest a smaller option.",
+          "Given those limitations, we recommend a smaller option.",
+          "With X in mind."
+        ],
+        [
+          "Hãy kết nối các ý theo logic thay vì thêm từ nối vào mọi câu.",
+          "",
+          "Connect your ideas logically rather than adding a transition to every sentence.",
+          "Focus on the relationship between ideas instead of overusing linking phrases.",
+          "Rather than."
+        ]
+      ],
+      "paragraph": [
+        "Nhắc đến lịch thanh toán, chúng ta cần đánh giá tác động đến dòng tiền. Dù vậy, phương án cũng có thể thu hút thêm khách hàng. Còn về chi phí xây dựng, chúng tôi đang chờ dự toán mới. Trong lúc đó, chúng ta có thể chạy kịch bản sơ bộ. Xét đến các hạn chế hiện tại, tôi đề xuất chưa đưa ra kết luận cuối cùng.",
+        "Speaking of the payment schedule, we need to assess its impact on cash flow. That said, the option may also attract more buyers. As for construction costs, we're waiting for a revised estimate. In the meantime, we can run a preliminary scenario. With the current limitations in mind, I suggest holding off on a final conclusion.",
+        "Chọn từ nối theo quan hệ ý, không dùng however cho mọi chuyển ý."
+      ]
+    },
+    "88": {
+      "vi": "Các lỗi thường gặp khi dịch từ tiếng Việt",
+      "objectives": [
+        "Nhận diện lỗi dịch từng từ, thiếu chủ ngữ và sai loại từ.",
+        "Sửa giới từ, danh từ không đếm được và mẫu động từ.",
+        "Kiểm tra lỗi hay gặp trong văn nói và email."
+      ],
+      "warmup": "5 phút: tự viết ba câu, đọc thành tiếng và thử viết lại cho rõ ràng hơn.",
+      "structures": [
+        [
+          "discuss + topic (không about)",
+          "Discuss đã bao hàm ý thảo luận về.",
+          "We discussed the budget yesterday.",
+          "Hôm qua chúng tôi thảo luận về ngân sách.",
+          "Have a discussion about đúng."
+        ],
+        [
+          "explain + thing + to + person",
+          "Trật tự tân ngữ sau explain.",
+          "Could you explain the model to me?",
+          "Bạn giải thích mô hình cho tôi được không?",
+          "Không explain me the model."
+        ],
+        [
+          "information / advice / feedback",
+          "Danh từ không đếm được.",
+          "We need more information before deciding.",
+          "Chúng ta cần thêm thông tin trước khi quyết định.",
+          "Không informations/advices/feedbacks."
+        ],
+        [
+          "I agree / It depends on",
+          "Dùng động từ thay vì be + động từ.",
+          "I agree with your recommendation.",
+          "Tôi đồng ý với khuyến nghị của bạn.",
+          "Không I am agree; depend on."
+        ],
+        [
+          "S + be + adjective / S + V + adverb",
+          "Phân biệt loại từ.",
+          "She explains the figures clearly.",
+          "Cô ấy giải thích số liệu rõ ràng.",
+          "Clearly bổ nghĩa explains."
+        ]
+      ],
+      "transcript": "When I began translating Vietnamese sentences into English, I often tried to find an English equivalent for each individual word. This seemed like a logical approach, but it led to several recurring mistakes. For instance, I would sometimes add a preposition after a verb simply because the Vietnamese expression contained a word meaning \"about\" or \"with.\" I learned that \"discuss the issue\" is correct, whereas \"discuss about the issue\" is not the usual standard construction.\n\nAnother difficulty was choosing the correct form of a word. In Vietnamese, the same expression may describe a person or an action without a clear change in form. English often distinguishes between an adjective and an adverb. A colleague can be clear in her explanation, or she can explain something clearly. The two structures express a similar idea but use different grammatical forms.\n\nI also had to pay more attention to countable and uncountable nouns. Words such as information, advice, and feedback are normally uncountable in general use. Instead of asking for \"an advice,\" I can ask for \"some advice\" or \"a piece of advice.\" These small details make a significant difference in everyday English.\n\nA further problem involved sentence structure. Vietnamese sometimes allows the subject to be omitted when the context is clear. In English, a complete statement normally needs a subject and a finite verb. Instead of translating an expression such as \"rất khó để hiểu\" without a subject, I can say, \"It's very difficult to understand.\"\n\nI now keep a short list of patterns that I frequently get wrong. When I notice a repeated mistake, I write a correct example and practice using it with different details. Rather than memorizing a list of rules, I try to develop a habit of checking the verb pattern, word form, and sentence structure whenever I write. Over time, the correct forms become easier to retrieve naturally.",
+      "questions": [
+        [
+          "What caused recurring mistakes?",
+          "Translating individual words."
+        ],
+        [
+          "Which preposition error is mentioned?",
+          "Discuss about instead of discuss the issue."
+        ],
+        [
+          "What difference exists between clear and clearly?",
+          "Adjective versus adverb."
+        ],
+        [
+          "Which nouns are normally uncountable?",
+          "Information, advice and feedback."
+        ],
+        [
+          "What does a complete English statement normally need?",
+          "Subject and finite verb."
+        ],
+        [
+          "How does the speaker practice correcting mistakes?",
+          "Write a correct example and vary details."
+        ]
+      ],
+      "vocab": [
+        [
+          "recurring",
+          "lặp lại",
+          "Track recurring mistakes.",
+          "rɪˈkɜːrɪŋ",
+          "recurring mistake",
+          "repeated",
+          "one-off",
+          "recurring + N"
+        ],
+        [
+          "equivalent",
+          "từ tương đương",
+          "Find a suitable equivalent.",
+          "ɪˈkwɪvələnt",
+          "English equivalent",
+          "counterpart",
+          "—",
+          "equivalent of/to"
+        ],
+        [
+          "preposition",
+          "giới từ",
+          "Check the preposition.",
+          "ˌprepəˈzɪʃən",
+          "incorrect preposition",
+          "—",
+          "—",
+          "preposition after"
+        ],
+        [
+          "countable",
+          "đếm được",
+          "Question is countable.",
+          "ˈkaʊntəbəl",
+          "countable noun",
+          "enumerable",
+          "uncountable",
+          "countable + N"
+        ],
+        [
+          "uncountable",
+          "không đếm được",
+          "Advice is uncountable.",
+          "ʌnˈkaʊntəbəl",
+          "uncountable noun",
+          "mass noun",
+          "countable",
+          "uncountable + N"
+        ],
+        [
+          "adjective",
+          "tính từ",
+          "Clear is an adjective.",
+          "ˈædʒɪktɪv",
+          "descriptive adjective",
+          "—",
+          "—",
+          "adjective after be"
+        ],
+        [
+          "adverb",
+          "trạng từ",
+          "Clearly is an adverb.",
+          "ˈædvɜːrb",
+          "adverb of manner",
+          "—",
+          "—",
+          "adverb modifying a verb"
+        ],
+        [
+          "omit",
+          "lược bỏ",
+          "Don't omit the subject.",
+          "oʊˈmɪt",
+          "omit the subject",
+          "leave out",
+          "include",
+          "omit + N"
+        ],
+        [
+          "finite verb",
+          "động từ hữu hạn",
+          "A complete statement needs a finite verb.",
+          "ˈfaɪnaɪt vɜːrb",
+          "use a finite verb",
+          "tensed verb (gần nghĩa)",
+          "nonfinite verb",
+          "verb in a clause"
+        ],
+        [
+          "word form",
+          "dạng từ",
+          "Check the word form.",
+          "wɜːrd fɔːrm",
+          "correct word form",
+          "grammatical form",
+          "—",
+          "form of"
+        ],
+        [
+          "word order",
+          "trật tự từ",
+          "Check the word order.",
+          "wɜːrd ˈɔːrdər",
+          "natural word order",
+          "sentence order",
+          "—",
+          "order of"
+        ],
+        [
+          "interference",
+          "ảnh hưởng gây lỗi",
+          "Translation can cause language interference.",
+          "ˌɪntərˈfɪrəns",
+          "first-language interference",
+          "language transfer (gần nghĩa)",
+          "—",
+          "interference from"
+        ]
+      ],
+      "exercises": [
+        [
+          "Hôm qua chúng tôi thảo luận về ngân sách.",
+          "discuss + topic (không about)",
+          "We discussed the budget yesterday.",
+          "",
+          "Have a discussion about đúng."
+        ],
+        [
+          "Bạn giải thích mô hình cho tôi được không?",
+          "explain + thing + to + person",
+          "Could you explain the model to me?",
+          "",
+          "Không explain me the model."
+        ],
+        [
+          "Chúng ta cần thêm thông tin trước khi quyết định.",
+          "information / advice / feedback",
+          "We need more information before deciding.",
+          "",
+          "Không informations/advices/feedbacks."
+        ],
+        [
+          "Tôi đồng ý với khuyến nghị của bạn.",
+          "I agree / It depends on",
+          "I agree with your recommendation.",
+          "",
+          "Không I am agree; depend on."
+        ],
+        [
+          "Cô ấy giải thích số liệu rõ ràng.",
+          "S + be + adjective / S + V + adverb",
+          "She explains the figures clearly.",
+          "",
+          "Clearly bổ nghĩa explains."
+        ],
+        [
+          "Chúng tôi đã thảo luận về giả định này trong cuộc họp.",
+          "We discussed …",
+          "We discussed this assumption during the meeting.",
+          "We had a discussion about this assumption during the meeting.",
+          "Discuss không about."
+        ],
+        [
+          "Tôi muốn xin một lời khuyên.",
+          "I'd like …",
+          "I'd like some advice.",
+          "I'd like a piece of advice.",
+          "Không an advice."
+        ],
+        [
+          "Cảm ơn bạn đã góp ý.",
+          "Thank you …",
+          "Thank you for your feedback.",
+          "Thanks for giving me feedback.",
+          "Feedback không đếm được."
+        ],
+        [
+          "Tôi đồng ý với ý kiến của cô ấy.",
+          "I agree …",
+          "I agree with her opinion.",
+          "I share her view.",
+          "Không am agree."
+        ],
+        [
+          "Kết quả phụ thuộc vào nhu cầu của khách hàng.",
+          "",
+          "The result depends on customer demand.",
+          "The outcome is determined by customer demand.",
+          "Depends on."
+        ],
+        [
+          "Cô ấy trình bày rất chuyên nghiệp.",
+          "",
+          "She presents very professionally.",
+          "Her presentation is very professional.",
+          "Professional vs professionally."
+        ],
+        [
+          "Rất khó để hiểu các giả định này.",
+          "",
+          "It's very difficult to understand these assumptions.",
+          "These assumptions are difficult to understand.",
+          "It chủ ngữ giả."
+        ],
+        [
+          "Tôi đã làm việc ở đây được ba năm.",
+          "",
+          "I've worked here for three years.",
+          "I've been working here for three years.",
+          "Perfect for ongoing state."
+        ],
+        [
+          "Chúng ta cần kiểm tra lại thông tin.",
+          "",
+          "We need to check the information again.",
+          "We should review the information again.",
+          "Information uncountable."
+        ],
+        [
+          "Tôi rất quan tâm đến dự án này.",
+          "",
+          "I'm very interested in this project.",
+          "This project interests me a great deal.",
+          "Interested in."
+        ],
+        [
+          "Tôi mất 20 phút để đi làm mỗi ngày.",
+          "",
+          "It takes me twenty minutes to get to work each day.",
+          "My daily commute takes twenty minutes.",
+          "It takes me."
+        ]
+      ],
+      "paragraph": [
+        "Tôi muốn thảo luận về báo cáo với bạn. Chúng tôi cần thêm thông tin vì một số giả định chưa rõ. Bạn có thể giải thích cách tính chi phí cho tôi không? Tôi đồng ý với đề xuất cập nhật mô hình, nhưng kết quả sẽ phụ thuộc vào dữ liệu mới. Cảm ơn bạn đã góp ý.",
+        "I'd like to discuss the report with you. We need more information because some assumptions are unclear. Could you explain the cost calculation to me? I agree with the proposal to update the model, but the results will depend on the new data. Thank you for your feedback.",
+        "Tự rà discuss, information, explain X to Y, agree with, depend on, feedback."
+      ]
+    },
+    "89": {
+      "vi": "Dịch theo ngữ cảnh, không theo từng chữ",
+      "objectives": [
+        "Xác định người nói, người nghe, mục đích và sắc thái.",
+        "Chọn nghĩa đúng của từ đa nghĩa và collocation.",
+        "Dịch cùng ý sang nhiều tình huống."
+      ],
+      "warmup": "5 phút: tự viết ba câu, đọc thành tiếng và thử viết lại cho rõ ràng hơn.",
+      "structures": [
+        [
+          "điều chỉnh → adjust / revise / amend",
+          "Chọn theo đối tượng.",
+          "We need to revise the forecast.",
+          "Chúng ta cần điều chỉnh dự báo.",
+          "Adjust a setting; amend a contract."
+        ],
+        [
+          "phù hợp → suitable / appropriate / fit",
+          "Chọn theo chức năng.",
+          "This option fits our budget.",
+          "Phương án này phù hợp với ngân sách.",
+          "Suitable for; appropriate for; fit + N."
+        ],
+        [
+          "theo dõi → monitor / track / follow up on",
+          "Chọn theo loại hành động.",
+          "We need to monitor cash flow.",
+          "Chúng ta cần theo dõi dòng tiền.",
+          "Track tiến độ; follow up on việc còn mở."
+        ],
+        [
+          "xử lý → address / handle / resolve",
+          "Phân biệt xử lý và giải quyết xong.",
+          "We need to address the funding issue.",
+          "Chúng ta cần xử lý vấn đề vốn.",
+          "Resolve hàm ý giải quyết."
+        ],
+        [
+          "hỗ trợ → support / help / assist / subsidy",
+          "Phân biệt hành động và khoản tài chính.",
+          "The company offers an interest subsidy.",
+          "Công ty cung cấp khoản hỗ trợ lãi suất.",
+          "Subsidy dùng cho hỗ trợ tài chính cụ thể."
+        ]
+      ],
+      "transcript": "One of the most useful changes in my approach to translation has been to pay attention to context before choosing individual words. A Vietnamese expression may have several English equivalents, and the best choice often depends on what the speaker is trying to communicate.\n\nFor example, the Vietnamese word for adjusting something could refer to changing a model assumption, revising a forecast, or amending a legal agreement. In English, \"adjust,\" \"revise,\" and \"amend\" overlap in meaning, but they are not interchangeable in every situation. I would usually adjust a setting, revise a financial forecast, and amend a contract. Each combination tells the listener something about the nature of the change.\n\nThe same principle applies to the word \"support.\" In a conversation with a colleague, I may ask for help checking a report. In a project proposal, customer support could refer to a specific financial benefit. If the developer pays part of a buyer's bank interest, an interest subsidy may be a more precise description. However, if the arrangement has not yet been defined, I should not assume that the support is necessarily a subsidy.\n\nI also consider whether the original sentence describes a process, a result, or an intention. Saying that a team is addressing a problem does not mean the problem has already been resolved. Similarly, following up on a payment is different from monitoring the project's overall cash flow. A translation that sounds fluent but changes these distinctions is not a good translation.\n\nBefore writing a difficult sentence, I now ask myself three questions. Who is communicating with whom? What exactly is happening? What is the intended effect of the message? Once I understand these things, I can choose an expression that fits the context. I may produce two different versions for a meeting and a formal report, but both should preserve the same facts and degree of certainty. That is the balance between accuracy and natural English that I want to develop.",
+      "questions": [
+        [
+          "Why can one Vietnamese word have several English translations?",
+          "Meaning depends on context and purpose."
+        ],
+        [
+          "Which verb is suggested for a forecast?",
+          "Revise."
+        ],
+        [
+          "When may 'interest subsidy' be appropriate?",
+          "When part of a buyer's interest is paid as support."
+        ],
+        [
+          "Does addressing a problem mean it has been resolved?",
+          "No."
+        ],
+        [
+          "What distinguishes following up from monitoring?",
+          "Specific pending item versus ongoing observation."
+        ],
+        [
+          "What should meeting and report versions preserve?",
+          "Facts and degree of certainty."
+        ]
+      ],
+      "vocab": [
+        [
+          "context",
+          "ngữ cảnh",
+          "Choose words in context.",
+          "ˈkɑːntekst",
+          "in a specific context",
+          "setting",
+          "—",
+          "context of"
+        ],
+        [
+          "interchangeable",
+          "có thể thay thế nhau",
+          "These words aren't always interchangeable.",
+          "ˌɪntərˈtʃeɪndʒəbəl",
+          "not always interchangeable",
+          "substitutable",
+          "noninterchangeable",
+          "interchangeable with"
+        ],
+        [
+          "adjust",
+          "điều chỉnh",
+          "Adjust the setting.",
+          "əˈdʒʌst",
+          "adjust a setting",
+          "modify",
+          "—",
+          "adjust to/adjust X"
+        ],
+        [
+          "revise",
+          "điều chỉnh nội dung",
+          "We revised the forecast.",
+          "rɪˈvaɪz",
+          "revise a forecast",
+          "update",
+          "—",
+          "revise + N"
+        ],
+        [
+          "amend",
+          "sửa đổi chính thức",
+          "The agreement was amended.",
+          "əˈmend",
+          "amend a contract",
+          "modify formally",
+          "—",
+          "amend + N"
+        ],
+        [
+          "appropriate",
+          "thích hợp",
+          "Choose appropriate wording.",
+          "əˈproʊpriət",
+          "appropriate wording",
+          "suitable",
+          "inappropriate",
+          "appropriate for"
+        ],
+        [
+          "monitor",
+          "giám sát liên tục",
+          "Monitor cash flow regularly.",
+          "ˈmɑːnətər",
+          "monitor cash flow",
+          "observe",
+          "ignore",
+          "monitor + N"
+        ],
+        [
+          "track",
+          "theo dõi tiến độ",
+          "We track outstanding items.",
+          "træk",
+          "track project progress",
+          "keep track of",
+          "lose track of",
+          "track + N"
+        ],
+        [
+          "address",
+          "xử lý, đề cập",
+          "We are addressing the issue.",
+          "əˈdres",
+          "address a concern",
+          "deal with",
+          "ignore",
+          "address + N"
+        ],
+        [
+          "resolve",
+          "giải quyết xong",
+          "The issue has been resolved.",
+          "rɪˈzɑːlv",
+          "resolve a dispute",
+          "settle",
+          "leave unresolved",
+          "resolve + N"
+        ],
+        [
+          "assist",
+          "hỗ trợ",
+          "She assisted with the review.",
+          "əˈsɪst",
+          "assist with a review",
+          "help",
+          "hinder",
+          "assist O with/in"
+        ],
+        [
+          "nuance",
+          "sắc thái tinh tế",
+          "Preserve the nuance.",
+          "ˈnuːɑːns",
+          "preserve nuance",
+          "subtle distinction",
+          "—",
+          "nuance of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng ta cần điều chỉnh dự báo.",
+          "điều chỉnh → adjust / revise / amend",
+          "We need to revise the forecast.",
+          "",
+          "Adjust a setting; amend a contract."
+        ],
+        [
+          "Phương án này phù hợp với ngân sách.",
+          "phù hợp → suitable / appropriate / fit",
+          "This option fits our budget.",
+          "",
+          "Suitable for; appropriate for; fit + N."
+        ],
+        [
+          "Chúng ta cần theo dõi dòng tiền.",
+          "theo dõi → monitor / track / follow up on",
+          "We need to monitor cash flow.",
+          "",
+          "Track tiến độ; follow up on việc còn mở."
+        ],
+        [
+          "Chúng ta cần xử lý vấn đề vốn.",
+          "xử lý → address / handle / resolve",
+          "We need to address the funding issue.",
+          "",
+          "Resolve hàm ý giải quyết."
+        ],
+        [
+          "Công ty cung cấp khoản hỗ trợ lãi suất.",
+          "hỗ trợ → support / help / assist / subsidy",
+          "The company offers an interest subsidy.",
+          "",
+          "Subsidy dùng cho hỗ trợ tài chính cụ thể."
+        ],
+        [
+          "Tôi muốn điều chỉnh độ sáng màn hình.",
+          "I want …",
+          "I want to adjust the screen brightness.",
+          "I'd like to change the brightness setting.",
+          "Adjust a setting."
+        ],
+        [
+          "Hai bên cần sửa đổi hợp đồng.",
+          "The two …",
+          "The two parties need to amend the contract.",
+          "Both parties need to make an amendment to the contract.",
+          "Amend contract."
+        ],
+        [
+          "Chúng tôi đang xử lý vấn đề nhưng chưa giải quyết xong.",
+          "We're addressing …",
+          "We're addressing the issue, but it hasn't been resolved yet.",
+          "We're dealing with the problem, but it's still outstanding.",
+          "Process vs result."
+        ],
+        [
+          "Vui lòng theo dõi tiến độ bàn giao.",
+          "Please track …",
+          "Please track the handover progress.",
+          "Please monitor progress toward handover.",
+          "Track/monitor."
+        ],
+        [
+          "Tôi sẽ liên hệ lại khách hàng về khoản thanh toán còn thiếu.",
+          "",
+          "I'll follow up with the customer on the outstanding payment.",
+          "I'll contact the customer again about the unpaid amount.",
+          "Follow up with/on."
+        ],
+        [
+          "Lịch thanh toán này phù hợp với nhu cầu của người mua.",
+          "",
+          "This payment schedule is suitable for buyers' needs.",
+          "These payment terms meet buyers' needs.",
+          "Suitable for."
+        ],
+        [
+          "Cách diễn đạt này phù hợp hơn trong email chính thức.",
+          "",
+          "This wording is more appropriate in a formal email.",
+          "This expression is better suited to formal correspondence.",
+          "Register."
+        ],
+        [
+          "Bạn có thể hỗ trợ tôi kiểm tra báo cáo không?",
+          "",
+          "Could you help me review the report?",
+          "Could you assist me with reviewing the report?",
+          "Help vs assist."
+        ],
+        [
+          "Chúng tôi chưa xác định hình thức hỗ trợ tài chính cụ thể.",
+          "",
+          "We haven't determined the exact form of financial support yet.",
+          "The specific financial assistance has not yet been defined.",
+          "Don't invent subsidy."
+        ],
+        [
+          "Hai thuật ngữ này không thể thay thế nhau trong mọi trường hợp.",
+          "",
+          "These two terms aren't interchangeable in every situation.",
+          "The terms cannot always be used in place of each other.",
+          "Interchangeable."
+        ],
+        [
+          "Bản dịch cần giữ sắc thái không chắc chắn của câu gốc.",
+          "",
+          "The translation needs to preserve the uncertainty in the original sentence.",
+          "The translation should retain the original degree of certainty.",
+          "Nuance."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi đang điều chỉnh dự báo bán hàng và theo dõi dòng tiền. Một số vấn đề về chi phí đang được xử lý nhưng chưa giải quyết xong. Nhóm bán hàng đề xuất hỗ trợ tài chính cho khách hàng, tuy nhiên hình thức cụ thể chưa được xác định. Chúng tôi sẽ liên hệ lại các bộ phận để làm rõ. Sau đó, chúng tôi sẽ đánh giá liệu phương án có phù hợp với mục tiêu tài chính không.",
+        "We are revising the sales forecast and monitoring cash flow. Several cost issues are being addressed but have not yet been resolved. The sales team has proposed financial support for customers, although the specific form has not been determined. We will follow up with the departments for clarification. We will then assess whether the option aligns with our financial objectives.",
+        "Chọn động từ theo đối tượng, phân biệt tiến trình/kết quả và không thêm giả định."
+      ]
+    },
     "91": {
       "vi": "Giới thiệu bản thân trong môi trường chuyên nghiệp",
       "objectives": [
