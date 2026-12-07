@@ -24,6 +24,11 @@ for name in modules:
     raw = (ROOT / name).read_text(encoding="utf-8").strip()
     assert raw.startswith(PREFIX) and raw.endswith(");"), name
     curriculum["lessons"].update(json.loads(raw[len(PREFIX):-2]))
+quality_file=ROOT / "curriculum-quality.js"
+if quality_file.exists():
+    quality=json.loads(quality_file.read_text(encoding="utf-8").strip().removeprefix("window.FLUENT_QUALITY = ").removesuffix(";"))
+    for day, patch in quality["lessons"].items():
+        curriculum["lessons"][day].update(patch)
 assert set(curriculum["lessons"]) == {str(i) for i in range(1,181)}
 manifest = json.loads((AUDIO / "manifest-en-US.json").read_text(encoding="utf-8"))
 required = set()
