@@ -16,6 +16,12 @@ for module in sorted(ROOT.glob("month06-*.js")):
     if not raw.startswith(prefix) or not raw.strip().endswith(");"):
         raise ValueError(f"Unexpected lesson module: {module.name}")
     data["lessons"].update(json.loads(raw.strip()[len(prefix):-2]))
+# Apply the active Phase 3 patch after all original lesson modules.
+quality_file=ROOT/"curriculum-quality.js"
+if quality_file.exists():
+    quality=json.loads(quality_file.read_text(encoding="utf-8").strip().removeprefix("window.FLUENT_QUALITY = ").removesuffix(";"))
+    for day, patch in quality["lessons"].items():
+        data["lessons"][day].update(patch)
 # Validate the complete merged curriculum, including the C1 overlay modules.
 assert set(data["lessons"]) == {str(d) for d in range(1,181)}, "Missing or unexpected lesson IDs"
 for day, lesson in data["lessons"].items():
