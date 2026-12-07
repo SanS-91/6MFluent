@@ -986,6 +986,580 @@ window.FLUENT_DATA = {
           "Cụm V-ing làm chủ ngữ số ít."
         ]
       ]
+    },
+    "31": {
+      "vi": "Mệnh đề quan hệ – bổ sung thông tin trong câu",
+      "objectives": [
+        "Phân biệt mệnh đề xác định và không xác định.",
+        "Dùng who, which, that, whose, where và lược bỏ đại từ khi phù hợp.",
+        "Kết nối hai câu đơn thành một câu có thông tin đầy đủ."
+      ],
+      "warmup": "5 phút: dịch Tôi gặp một người. Người đó làm việc trong ngành tài chính. Sau đó thử ghép hai ý.",
+      "structures": [
+        [
+          "N + who/that + V",
+          "Mệnh đề xác định bổ nghĩa cho người.",
+          "I work with a colleague who specialises in market research.",
+          "Tôi làm việc với một đồng nghiệp chuyên nghiên cứu thị trường.",
+          "Không lược who khi làm chủ ngữ."
+        ],
+        [
+          "N + which/that + S + V",
+          "Bổ nghĩa cho vật; có thể bỏ đại từ khi là tân ngữ.",
+          "The report that we reviewed yesterday is useful.",
+          "Báo cáo chúng ta xem hôm qua rất hữu ích.",
+          "The report we reviewed cũng đúng."
+        ],
+        [
+          "N, who/which + ... ,",
+          "Thông tin bổ sung, dùng dấu phẩy.",
+          "Our office, which opened last year, is near the station.",
+          "Văn phòng của chúng tôi, mở cửa năm ngoái, gần nhà ga.",
+          "Không dùng that trong mệnh đề không xác định."
+        ],
+        [
+          "N + whose + N + V",
+          "Diễn đạt quan hệ sở hữu.",
+          "I met a client whose company is expanding.",
+          "Tôi gặp một khách hàng có công ty đang mở rộng.",
+          "Whose không chỉ dùng cho người."
+        ],
+        [
+          "place + where + S + V",
+          "Mô tả địa điểm mà sự việc diễn ra.",
+          "This is the room where we hold meetings.",
+          "Đây là phòng chúng tôi tổ chức họp.",
+          "Where tương đương in which trong ngữ cảnh này."
+        ],
+        [
+          "the reason why + S + V",
+          "Nêu lý do.",
+          "The reason why I chose this job is simple.",
+          "Lý do tôi chọn công việc này rất đơn giản.",
+          "Có thể bỏ why."
+        ]
+      ],
+      "transcript": "Last month, our company moved to an office that is much closer to the city centre. The building, which was renovated recently, has several facilities that make working there more convenient. There is a café on the ground floor where employees can have informal discussions. I usually meet my colleague Daniel there. Daniel, who joined our team two years ago, is responsible for reviewing market data. He introduced me to a consultant whose firm provides independent research. The consultant sent us a report that covered several new residential developments. We were particularly interested in a project which is located near a future train station. However, some of the assumptions in the report were unclear. We arranged a meeting with the consultant, who explained how the figures had been calculated. The information we received helped us identify a few important risks. One of the concerns that we raised was the reliability of the sales forecast. The consultant agreed to send a revised version which would include more recent transactions. I appreciated the way he responded to our questions. The reason why we work with external specialists is that they bring perspectives that our internal team may overlook. Still, we need to check the evidence ourselves before drawing conclusions. Our manager, whose experience in the industry is extensive, reminded us that a report is only as useful as the assumptions behind it. By the end of the meeting, we had a clearer understanding of the market and a list of issues that needed further investigation.",
+      "questions": [
+        [
+          "What makes the new office convenient?",
+          "It is closer to the city centre and has useful facilities."
+        ],
+        [
+          "Who introduced the consultant?",
+          "Daniel."
+        ],
+        [
+          "What does the consultant's firm provide?",
+          "Independent research."
+        ],
+        [
+          "Which project interested the team?",
+          "A residential project near a future train station."
+        ],
+        [
+          "What concern did the team raise?",
+          "The reliability of the sales forecast."
+        ],
+        [
+          "Why does the company work with external specialists?",
+          "They bring perspectives the internal team may overlook."
+        ]
+      ],
+      "vocab": [
+        [
+          "renovate",
+          "cải tạo",
+          "The building was renovated recently."
+        ],
+        [
+          "facility",
+          "tiện ích, cơ sở vật chất",
+          "The office has several facilities."
+        ],
+        [
+          "informal discussion",
+          "thảo luận không chính thức",
+          "We had an informal discussion."
+        ],
+        [
+          "specialise in",
+          "chuyên về",
+          "She specialises in market research."
+        ],
+        [
+          "independent research",
+          "nghiên cứu độc lập",
+          "We commissioned independent research."
+        ],
+        [
+          "residential development",
+          "dự án nhà ở",
+          "The report covers residential developments."
+        ],
+        [
+          "assumption",
+          "giả định",
+          "We reviewed the assumptions."
+        ],
+        [
+          "identify risks",
+          "xác định rủi ro",
+          "We identified several risks."
+        ],
+        [
+          "raise a concern",
+          "nêu mối quan ngại",
+          "She raised a concern."
+        ],
+        [
+          "sales forecast",
+          "dự báo bán hàng",
+          "The sales forecast needs updating."
+        ],
+        [
+          "revised version",
+          "phiên bản điều chỉnh",
+          "Please send a revised version."
+        ],
+        [
+          "external specialist",
+          "chuyên gia bên ngoài",
+          "We consulted an external specialist."
+        ],
+        [
+          "overlook",
+          "bỏ sót",
+          "We may overlook important details."
+        ],
+        [
+          "draw a conclusion",
+          "rút ra kết luận",
+          "Do not draw a conclusion too early."
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi làm việc với một người chuyên về tài chính.",
+          "who + V",
+          "I work with someone who specialises in finance.",
+          "I work with a person who specialises in finance.",
+          "Who làm chủ ngữ."
+        ],
+        [
+          "Báo cáo mà chúng tôi xem hôm qua rất hữu ích.",
+          "that + S + V",
+          "The report that we reviewed yesterday is very useful.",
+          "The report we reviewed yesterday is very useful.",
+          "Có thể bỏ that làm tân ngữ."
+        ],
+        [
+          "Đây là nơi chúng tôi thường tổ chức họp.",
+          "where",
+          "This is the place where we usually hold meetings.",
+          "This is where we usually hold meetings.",
+          "Where chỉ địa điểm."
+        ],
+        [
+          "Tôi gặp một khách hàng có công ty đang mở rộng.",
+          "whose",
+          "I met a client whose company is expanding.",
+          "I met a client whose business is growing.",
+          "Whose + danh từ."
+        ],
+        [
+          "Văn phòng của chúng tôi, được cải tạo năm ngoái, rất sáng sủa.",
+          "which + passive",
+          "Our office, which was renovated last year, is very bright.",
+          "Our office, renovated last year, is very bright.",
+          "Dấu phẩy cho thông tin thêm."
+        ],
+        [
+          "Lý do tôi chọn công việc này khá đơn giản.",
+          "the reason why",
+          "The reason why I chose this job is quite simple.",
+          "The reason I chose this job is quite simple.",
+          "Có thể bỏ why."
+        ],
+        [
+          "Tôi thích những tiện ích giúp công việc thuận tiện hơn.",
+          "facilities",
+          "I like the facilities that make work more convenient.",
+          "I appreciate facilities that make working easier.",
+          "That làm chủ ngữ."
+        ],
+        [
+          "Chúng tôi cần một chuyên gia có kinh nghiệm phù hợp.",
+          "relevant experience",
+          "We need a specialist who has relevant experience.",
+          "We need a specialist with relevant experience.",
+          "Có thể dùng with."
+        ],
+        [
+          "Dự án mà chúng tôi quan tâm nằm gần nhà ga.",
+          "project / interested in",
+          "The project that we are interested in is near the station.",
+          "The project we are interested in is close to the station.",
+          "Giới từ in đứng cuối tự nhiên."
+        ],
+        [
+          "Công ty này cung cấp nghiên cứu mà chúng tôi có thể sử dụng.",
+          "independent research",
+          "This company provides research that we can use.",
+          "This company provides research we can use.",
+          "Đại từ tân ngữ có thể bỏ."
+        ],
+        [
+          "Có một số giả định cần được xem xét lại.",
+          "assumptions",
+          "There are several assumptions that need to be reviewed.",
+          "Several assumptions need further review.",
+          "That làm chủ ngữ."
+        ],
+        [
+          "Người quản lý của tôi, người có nhiều kinh nghiệm, đã nêu một mối quan ngại.",
+          "",
+          "My manager, who has extensive experience, raised a concern.",
+          "My manager, who is very experienced, raised a concern.",
+          "Không dùng that giữa dấu phẩy."
+        ],
+        [
+          "Tôi đánh giá cao cách anh ấy trả lời câu hỏi.",
+          "",
+          "I appreciate the way he answers questions.",
+          "I appreciate how he answers questions.",
+          "Không cần how sau the way."
+        ],
+        [
+          "Đó là một vấn đề mà nhóm của chúng tôi có thể đã bỏ sót.",
+          "",
+          "That is an issue that our team may have overlooked.",
+          "That is an issue our team may have overlooked.",
+          "May have + phân từ diễn đạt khả năng quá khứ."
+        ],
+        [
+          "Thông tin chúng tôi nhận được giúp xác định các rủi ro.",
+          "",
+          "The information we received helped us identify the risks.",
+          "The information that we received helped us identify risks.",
+          "Help + object + nguyên mẫu."
+        ],
+        [
+          "Chúng tôi hợp tác với những chuyên gia có thể mang lại góc nhìn mới.",
+          "",
+          "We work with specialists who can bring new perspectives.",
+          "We collaborate with specialists who offer fresh perspectives.",
+          "Collocation bring new perspectives."
+        ],
+        [
+          "Báo cáo, vốn bao gồm dữ liệu mới, vẫn cần được kiểm tra.",
+          "",
+          "The report, which includes new data, still needs to be checked.",
+          "The report, which contains recent data, still requires verification.",
+          "Mệnh đề bổ sung không dùng that."
+        ],
+        [
+          "Chúng tôi chỉ nên rút ra kết luận dựa trên bằng chứng mà chúng tôi đã kiểm tra.",
+          "",
+          "We should only draw conclusions based on evidence that we have checked.",
+          "We should draw conclusions only from evidence we have verified.",
+          "Evidence không đếm được."
+        ]
+      ]
+    },
+    "61": {
+      "vi": "Tư duy theo cụm từ – dịch tự nhiên",
+      "objectives": [
+        "Nhận biết cụm từ cố định trong bài nghe.",
+        "Thay cách dịch từng chữ bằng collocations và chunks.",
+        "Viết lại cùng một ý theo hai cách tự nhiên."
+      ],
+      "warmup": "5 phút: dịch Tôi chưa quyết định; Tôi cần cân nhắc; Việc đó không diễn ra như dự kiến. Không tra từ trước.",
+      "structures": [
+        [
+          "make up one's mind",
+          "Quyết định sau khi cân nhắc.",
+          "I haven't made up my mind yet.",
+          "Tôi vẫn chưa quyết định.",
+          "Không dịch make a mind."
+        ],
+        [
+          "take something into account",
+          "Tính đến yếu tố nào đó.",
+          "We need to take the cost into account.",
+          "Chúng ta cần tính đến chi phí.",
+          "Có thể dùng take into account the cost."
+        ],
+        [
+          "get used to + noun/V-ing",
+          "Dần làm quen với điều gì.",
+          "I'm getting used to my new schedule.",
+          "Tôi đang dần quen lịch trình mới.",
+          "Khác used to + V."
+        ],
+        [
+          "It turns out that + clause",
+          "Hóa ra, phát hiện bất ngờ.",
+          "It turns out that we have more time.",
+          "Hóa ra chúng ta có thêm thời gian.",
+          "Turns out hiện tại, turned out quá khứ."
+        ],
+        [
+          "make the most of + noun",
+          "Tận dụng tốt nhất.",
+          "I try to make the most of my free time.",
+          "Tôi cố tận dụng thời gian rảnh.",
+          "Không dịch use maximum."
+        ],
+        [
+          "come up with + noun",
+          "Nghĩ ra ý tưởng/giải pháp.",
+          "We came up with a practical solution.",
+          "Chúng tôi nghĩ ra giải pháp thiết thực.",
+          "Come up with khác come up."
+        ]
+      ],
+      "transcript": "When I started my new job, I expected the transition to be fairly straightforward. I had worked in a similar field before, so I thought I knew what to expect. It turned out that the way the new team worked was quite different. People relied on short discussions rather than long emails, and decisions were often made during informal conversations. At first, I found it difficult to keep up with everything. I worried that I might miss important information, and I spent too much time trying to prepare for every possible situation. A colleague noticed that I was putting a lot of pressure on myself. She suggested that I take things one step at a time and make the most of the opportunities to learn from others. Instead of trying to have all the answers, I began to ask more questions. Whenever I came across a term I did not understand, I made a note of it and asked for clarification later. Gradually, I got used to the new environment. I also realised that being effective at work does not necessarily mean doing everything on your own. Sometimes it makes more sense to ask for help or work things out with someone else. Recently, our team had to come up with a solution to a difficult scheduling problem. We had several options on the table, but we could not make up our minds at first. Once we took everyone's priorities into account, we were able to reach an agreement. The experience taught me that good communication is often more about understanding people than finding the perfect words. It also changed the way I approach learning English. Rather than memorising individual words, I now pay attention to how words are used together. I try to pick up useful expressions from conversations, practise them in different contexts and use them whenever I have the chance. I still make mistakes, of course, but I no longer let them hold me back. Learning takes time, and small improvements can make a real difference in the long run.",
+      "questions": [
+        [
+          "What did the speaker expect about the new job?",
+          "A straightforward transition."
+        ],
+        [
+          "How did the team communicate?",
+          "Short discussions and informal conversations."
+        ],
+        [
+          "What advice did the colleague give?",
+          "Take things one step at a time and learn from others."
+        ],
+        [
+          "What helped the team reach agreement?",
+          "Taking everyone's priorities into account."
+        ],
+        [
+          "How has the speaker changed their English learning?",
+          "They focus on how words are used together."
+        ],
+        [
+          "What does 'hold me back' mean here?",
+          "Prevent me from progressing."
+        ],
+        [
+          "What is the main message?",
+          "Small improvements and natural communication matter over time."
+        ]
+      ],
+      "vocab": [
+        [
+          "straightforward",
+          "đơn giản, dễ xử lý",
+          "The process is fairly straightforward."
+        ],
+        [
+          "keep up with",
+          "theo kịp",
+          "I struggle to keep up with the changes."
+        ],
+        [
+          "put pressure on oneself",
+          "tự gây áp lực",
+          "I put too much pressure on myself."
+        ],
+        [
+          "one step at a time",
+          "từng bước một",
+          "Take things one step at a time."
+        ],
+        [
+          "make the most of",
+          "tận dụng tối đa",
+          "Make the most of your time."
+        ],
+        [
+          "come across",
+          "tình cờ gặp",
+          "I came across a useful expression."
+        ],
+        [
+          "make a note of",
+          "ghi chú lại",
+          "Make a note of this phrase."
+        ],
+        [
+          "ask for clarification",
+          "yêu cầu làm rõ",
+          "I asked for clarification."
+        ],
+        [
+          "get used to",
+          "dần quen",
+          "I got used to the new system."
+        ],
+        [
+          "make sense",
+          "hợp lý",
+          "That makes sense to me."
+        ],
+        [
+          "work things out",
+          "cùng tìm cách giải quyết",
+          "We can work things out."
+        ],
+        [
+          "on the table",
+          "đang được cân nhắc",
+          "Several options are on the table."
+        ],
+        [
+          "take into account",
+          "tính đến",
+          "Take the risks into account."
+        ],
+        [
+          "reach an agreement",
+          "đạt thỏa thuận",
+          "We reached an agreement."
+        ],
+        [
+          "hold someone back",
+          "cản trở ai",
+          "Fear can hold you back."
+        ],
+        [
+          "in the long run",
+          "về lâu dài",
+          "It helps in the long run."
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi vẫn chưa quyết định.",
+          "make up my mind",
+          "I haven't made up my mind yet.",
+          "I haven't decided yet.",
+          "Yet thường ở cuối câu phủ định."
+        ],
+        [
+          "Chúng ta cần tính đến chi phí phát sinh.",
+          "take into account",
+          "We need to take the additional costs into account.",
+          "We need to factor in the additional costs.",
+          "Factor in là cách nói tự nhiên."
+        ],
+        [
+          "Tôi đang dần quen với công việc mới.",
+          "get used to",
+          "I'm getting used to my new job.",
+          "I'm gradually adjusting to my new job.",
+          "Get used to nhấn mạnh quá trình."
+        ],
+        [
+          "Hóa ra vấn đề không quá phức tạp.",
+          "it turned out",
+          "It turned out that the problem wasn't too complicated.",
+          "The problem turned out to be fairly simple.",
+          "Turn out to be cũng tự nhiên."
+        ],
+        [
+          "Tôi muốn tận dụng tối đa thời gian rảnh.",
+          "make the most of",
+          "I want to make the most of my free time.",
+          "I'd like to use my spare time as effectively as possible.",
+          "Free time không đếm được."
+        ],
+        [
+          "Chúng tôi đã nghĩ ra một giải pháp thiết thực.",
+          "come up with",
+          "We came up with a practical solution.",
+          "We thought of a practical solution.",
+          "Come up with + danh từ."
+        ],
+        [
+          "Tôi khó theo kịp những thay đổi này.",
+          "keep up with",
+          "I find it hard to keep up with these changes.",
+          "I'm struggling to keep up with these changes.",
+          "Find it + adjective + to V."
+        ],
+        [
+          "Tôi thường tự gây quá nhiều áp lực.",
+          "put pressure on",
+          "I often put too much pressure on myself.",
+          "I tend to be too hard on myself.",
+          "Be hard on oneself tự nhiên."
+        ],
+        [
+          "Tôi sẽ ghi chú lại cụm từ này.",
+          "make a note",
+          "I'll make a note of this expression.",
+          "I'll write down this expression.",
+          "Write down cũng đúng."
+        ],
+        [
+          "Chúng ta nên giải quyết từng việc một.",
+          "one step at a time",
+          "We should take things one step at a time.",
+          "We should deal with one thing at a time.",
+          "Take things là chunk."
+        ],
+        [
+          "Tôi tình cờ gặp một bài viết hữu ích.",
+          "come across",
+          "I came across a useful article.",
+          "I happened to find a useful article.",
+          "Come across diễn đạt tình cờ."
+        ],
+        [
+          "Tôi không chắc lời giải thích đó có hợp lý không.",
+          "",
+          "I'm not sure that explanation makes sense.",
+          "I'm not sure whether that explanation is logical.",
+          "Make sense không có tân ngữ trực tiếp."
+        ],
+        [
+          "Có một vài phương án đang được cân nhắc.",
+          "",
+          "There are a few options on the table.",
+          "We have several options to consider.",
+          "On the table không dịch theo nghĩa đen."
+        ],
+        [
+          "Cuối cùng chúng tôi đã đạt được thỏa thuận.",
+          "",
+          "We eventually reached an agreement.",
+          "We finally came to an agreement.",
+          "Reach an agreement."
+        ],
+        [
+          "Đừng để nỗi sợ mắc lỗi cản trở bạn.",
+          "",
+          "Don't let the fear of making mistakes hold you back.",
+          "Don't allow your fear of mistakes to stop you from progressing.",
+          "Let + object + V."
+        ],
+        [
+          "Về lâu dài, những thay đổi nhỏ có thể tạo ra khác biệt lớn.",
+          "",
+          "In the long run, small changes can make a big difference.",
+          "Small changes can have a significant impact over time.",
+          "Make a difference."
+        ],
+        [
+          "Thay vì học thuộc từng từ, tôi chú ý cách các từ kết hợp với nhau.",
+          "",
+          "Rather than memorising individual words, I pay attention to how words are used together.",
+          "Instead of learning words in isolation, I focus on how they are combined.",
+          "In isolation là cụm tự nhiên."
+        ],
+        [
+          "Khi chúng tôi tính đến ưu tiên của mọi người, việc tìm giải pháp trở nên dễ dàng hơn.",
+          "",
+          "Once we took everyone's priorities into account, it became easier to find a solution.",
+          "It was easier to find a solution once we factored in everyone's priorities.",
+          "Once nêu thời điểm/điều kiện."
+        ]
+      ]
     }
   }
 };
