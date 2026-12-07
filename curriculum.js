@@ -2314,6 +2314,897 @@ window.FLUENT_DATA = {
         "Dùng tiếp diễn cho bối cảnh, đơn cho sự kiện chính."
       ]
     },
+    "9": {
+      "vi": "Trải nghiệm với hiện tại hoàn thành",
+      "objectives": [
+        "Dùng have/has + quá khứ phân từ cho trải nghiệm.",
+        "Phân biệt ever, never, before, already và yet.",
+        "So sánh với quá khứ đơn có mốc thời gian."
+      ],
+      "warmup": "Dành 5 phút nhắc lại 3 cấu trúc cũ và tự nói 2 câu liên quan chủ đề hôm nay.",
+      "structures": [
+        [
+          "S + have/has + V3",
+          "Trải nghiệm không nêu thời điểm cụ thể.",
+          "I have visited Singapore twice.",
+          "Tôi đã đến Singapore hai lần.",
+          "Visit → visited."
+        ],
+        [
+          "Have/Has + S + ever + V3?",
+          "Hỏi trải nghiệm.",
+          "Have you ever worked abroad?",
+          "Bạn đã từng làm việc ở nước ngoài chưa?",
+          "Ever trước V3."
+        ],
+        [
+          "S + have/has never + V3",
+          "Chưa từng trải nghiệm.",
+          "She has never given a presentation in English.",
+          "Cô ấy chưa từng thuyết trình bằng tiếng Anh.",
+          "Never đã mang nghĩa phủ định."
+        ],
+        [
+          "S + have/has already + V3 / not ... yet",
+          "Việc đã hoặc chưa hoàn thành.",
+          "We have already sent the report.",
+          "Chúng tôi đã gửi báo cáo rồi.",
+          "Already thường trước V3; yet cuối câu."
+        ],
+        [
+          "S + V-ed + finished time",
+          "Sự kiện có thời điểm quá khứ kết thúc.",
+          "I visited Singapore last year.",
+          "Tôi đến Singapore năm ngoái.",
+          "Không dùng present perfect với last year."
+        ]
+      ],
+      "transcript": "I have worked in finance for several years, but I have never stopped learning. Over the years, I have taken part in many project discussions and met people from different countries. I have also attended several meetings in English. My first meeting with an overseas partner took place three years ago. I was nervous because I had little experience speaking English at work. Since then, I have become more comfortable asking questions and explaining simple ideas. I have tried several ways to improve my English, including listening to podcasts and translating short sentences. I have not taken an international language exam yet, but I have already made a study plan. One colleague has offered to help me practice. She has lived abroad before and understands how difficult it can be to communicate in a second language. I hope these experiences will help me become more confident.",
+      "questions": [
+        [
+          "What field has the speaker worked in?",
+          "Finance."
+        ],
+        [
+          "When was the first meeting with an overseas partner?",
+          "Three years ago."
+        ],
+        [
+          "How has the speaker tried to improve English?",
+          "Listening to podcasts and translating short sentences."
+        ],
+        [
+          "Has the speaker taken an international exam?",
+          "No, not yet."
+        ],
+        [
+          "Why can the colleague understand the difficulty?",
+          "She has lived abroad before."
+        ]
+      ],
+      "vocab": [
+        [
+          "abroad",
+          "ở nước ngoài",
+          "She has lived abroad.",
+          "əˈbrɔːd",
+          "work abroad; study abroad",
+          "overseas",
+          "at home",
+          "không dùng in abroad"
+        ],
+        [
+          "take part in",
+          "tham gia",
+          "I took part in a discussion.",
+          "teɪk pɑːrt ɪn",
+          "take part in a meeting",
+          "participate in",
+          "—",
+          "in + noun"
+        ],
+        [
+          "overseas partner",
+          "đối tác nước ngoài",
+          "We met an overseas partner.",
+          "ˌoʊvərˈsiːz ˈpɑːrtnər",
+          "overseas partner",
+          "international partner",
+          "domestic partner",
+          "partner in a project"
+        ],
+        [
+          "experience",
+          "kinh nghiệm",
+          "I have little experience.",
+          "ɪkˈspɪriəns",
+          "gain experience",
+          "expertise (gần nghĩa)",
+          "inexperience",
+          "experience in + field"
+        ],
+        [
+          "since then",
+          "kể từ đó",
+          "I have improved since then.",
+          "sɪns ðen",
+          "since then",
+          "from that time",
+          "—",
+          "thường với present perfect"
+        ],
+        [
+          "comfortable",
+          "thoải mái",
+          "I feel comfortable speaking.",
+          "ˈkʌmftərbəl",
+          "comfortable speaking English",
+          "at ease",
+          "uncomfortable",
+          "comfortable with"
+        ],
+        [
+          "podcast",
+          "chương trình âm thanh",
+          "I listen to podcasts.",
+          "ˈpɑːdkæst",
+          "listen to a podcast",
+          "audio show",
+          "—",
+          "podcast about"
+        ],
+        [
+          "exam",
+          "kỳ thi",
+          "I have not taken the exam.",
+          "ɪɡˈzæm",
+          "take an exam; pass an exam",
+          "test",
+          "—",
+          "exam in a subject"
+        ],
+        [
+          "offer",
+          "đề nghị",
+          "She offered to help.",
+          "ˈɔːfər",
+          "offer help",
+          "volunteer",
+          "refuse",
+          "offer to + V"
+        ],
+        [
+          "second language",
+          "ngôn ngữ thứ hai",
+          "English is my second language.",
+          "ˈsekənd ˈlæŋɡwɪdʒ",
+          "learn a second language",
+          "additional language",
+          "native language (đối chiếu)",
+          "language for communication"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi đã đến Singapore hai lần.",
+          "S + have/has + V3",
+          "I have visited Singapore twice.",
+          "I have visited Singapore twice.",
+          "Visit → visited."
+        ],
+        [
+          "Bạn đã từng làm việc ở nước ngoài chưa?",
+          "Have/Has + S + ever + V3?",
+          "Have you ever worked abroad?",
+          "Have you ever worked abroad?",
+          "Ever trước V3."
+        ],
+        [
+          "Cô ấy chưa từng thuyết trình bằng tiếng Anh.",
+          "S + have/has never + V3",
+          "She has never given a presentation in English.",
+          "She has never given a presentation in English.",
+          "Never đã mang nghĩa phủ định."
+        ],
+        [
+          "Chúng tôi đã gửi báo cáo rồi.",
+          "S + have/has already + V3 / not ... yet",
+          "We have already sent the report.",
+          "We have already sent the report.",
+          "Already thường trước V3; yet cuối câu."
+        ],
+        [
+          "Tôi đến Singapore năm ngoái.",
+          "S + V-ed + finished time",
+          "I visited Singapore last year.",
+          "I visited Singapore last year.",
+          "Không dùng present perfect với last year."
+        ],
+        [
+          "Bạn đã từng tham gia cuộc họp bằng tiếng Anh chưa?",
+          "ever",
+          "Have you ever taken part in a meeting in English?",
+          "Have you ever attended an English-language meeting?",
+          "Have + V3."
+        ],
+        [
+          "Tôi chưa từng làm việc ở nước ngoài.",
+          "never",
+          "I have never worked abroad.",
+          "I've never worked overseas.",
+          "Không dùng not với never."
+        ],
+        [
+          "Cô ấy đã sống ở nước ngoài trước đây.",
+          "before",
+          "She has lived abroad before.",
+          "She has lived overseas before.",
+          "Before cuối câu."
+        ],
+        [
+          "Tôi vẫn chưa nhận được phản hồi.",
+          "yet",
+          "I have not received feedback yet.",
+          "I haven't heard back yet.",
+          "Yet trong phủ định."
+        ],
+        [
+          "Chúng tôi đã hoàn thành kế hoạch rồi.",
+          "already",
+          "We have already completed the plan.",
+          "We've finished the plan already.",
+          "Complete → completed."
+        ],
+        [
+          "Tôi gặp đối tác lần đầu cách đây ba năm.",
+          "ago",
+          "I met the partner for the first time three years ago.",
+          "My first meeting with the partner was three years ago.",
+          "Ago dùng quá khứ đơn."
+        ],
+        [
+          "Tôi đã tham dự nhiều cuộc họp trong sự nghiệp.",
+          "",
+          "I have attended many meetings in my career.",
+          "I've been to many meetings during my career.",
+          "Trải nghiệm đến hiện tại."
+        ],
+        [
+          "Kể từ đó tôi tự tin hơn.",
+          "",
+          "Since then, I have become more confident.",
+          "I've gained confidence since then.",
+          "Become → become."
+        ],
+        [
+          "Anh ấy chưa từng thi chứng chỉ tiếng Anh quốc tế.",
+          "",
+          "He has never taken an international English exam.",
+          "He has never sat an international English exam.",
+          "Take → taken."
+        ],
+        [
+          "Tôi đã thử nhiều cách để cải thiện tiếng Anh.",
+          "",
+          "I have tried several ways to improve my English.",
+          "I've experimented with different ways to improve my English.",
+          "Try → tried."
+        ],
+        [
+          "Bạn đã gửi báo cáo chưa?",
+          "",
+          "Have you sent the report yet?",
+          "Have you already sent the report?",
+          "Yet hoặc already tùy sắc thái."
+        ],
+        [
+          "Tôi học một khóa tiếng Anh vào năm ngoái.",
+          "",
+          "I took an English course last year.",
+          "I attended an English course last year.",
+          "Mốc đã kết thúc."
+        ]
+      ],
+      "paragraph": [
+        "Tôi đã làm việc trong lĩnh vực tài chính nhiều năm. Tôi đã tham gia nhiều cuộc họp với đối tác nước ngoài. Trước đây tôi chưa từng tự tin nói tiếng Anh trong cuộc họp. Kể từ năm ngoái, tôi đã thử nhiều cách học khác nhau. Tôi vẫn chưa thi chứng chỉ quốc tế nhưng đã lập kế hoạch học tập.",
+        "I have worked in finance for many years. I have taken part in many meetings with overseas partners. I have never really felt confident speaking English in meetings. Since last year, I have tried several different learning methods. I have not taken an international exam yet, but I have already made a study plan.",
+        "Dùng have/has + V3 cho kinh nghiệm đến hiện tại."
+      ]
+    },
+    "10": {
+      "vi": "Thay đổi từ quá khứ đến hiện tại",
+      "objectives": [
+        "Dùng for và since để nói về thời gian kéo dài.",
+        "Dùng present perfect continuous cho hoạt động đang tiếp diễn.",
+        "Nêu kết quả và xu hướng thay đổi."
+      ],
+      "warmup": "Dành 5 phút nhắc lại 3 cấu trúc cũ và tự nói 2 câu liên quan chủ đề hôm nay.",
+      "structures": [
+        [
+          "S + have/has + V3 + for + duration",
+          "Trạng thái kéo dài đến hiện tại.",
+          "I have lived here for five years.",
+          "Tôi đã sống ở đây năm năm.",
+          "For + khoảng thời gian."
+        ],
+        [
+          "S + have/has + V3 + since + starting point",
+          "Bắt đầu tại mốc quá khứ.",
+          "She has worked here since 2024.",
+          "Cô ấy làm ở đây từ năm 2024.",
+          "Since + mốc."
+        ],
+        [
+          "S + have/has been + V-ing",
+          "Hoạt động kéo dài hoặc vừa diễn ra.",
+          "I have been studying English every day.",
+          "Tôi đã và đang học tiếng Anh mỗi ngày.",
+          "Nhấn mạnh quá trình."
+        ],
+        [
+          "S + have/has become + comparative",
+          "Thay đổi đến hiện tại.",
+          "The market has become more competitive.",
+          "Thị trường đã trở nên cạnh tranh hơn.",
+          "Become là V3."
+        ],
+        [
+          "How long + have/has + S + V3?",
+          "Hỏi thời gian kéo dài.",
+          "How long have you lived here?",
+          "Bạn đã sống ở đây bao lâu?",
+          "Không dùng since với khoảng thời gian."
+        ]
+      ],
+      "transcript": "Over the past six months, my daily routine has changed considerably. I used to spend most evenings watching videos, but I have been studying English regularly since June. At first, I could only write very short sentences. I have gradually become more comfortable with basic grammar, and my listening skills have improved. I have also been going to the gym three times a week. I have followed the same training schedule for two months, so I am beginning to feel stronger. At work, our team has introduced a new reporting process. We have been using it since September, and it has helped us reduce the time needed to prepare reports. There are still a few problems, but we have made noticeable progress. I have learned that improvement takes time. Rather than expecting immediate results, I try to focus on small, consistent changes.",
+      "questions": [
+        [
+          "How long has the routine been changing?",
+          "Over the past six months."
+        ],
+        [
+          "Since when has the speaker studied English regularly?",
+          "Since June."
+        ],
+        [
+          "What skill has improved?",
+          "Listening."
+        ],
+        [
+          "How long has the speaker followed the training schedule?",
+          "Two months."
+        ],
+        [
+          "What has the reporting process helped reduce?",
+          "Time needed to prepare reports."
+        ]
+      ],
+      "vocab": [
+        [
+          "considerably",
+          "đáng kể",
+          "Things have changed considerably.",
+          "kənˈsɪdərəbli",
+          "improve considerably",
+          "significantly",
+          "slightly",
+          "bổ nghĩa động từ"
+        ],
+        [
+          "gradually",
+          "dần dần",
+          "I gradually improved.",
+          "ˈɡrædʒuəli",
+          "gradually increase",
+          "slowly",
+          "suddenly",
+          "trạng từ"
+        ],
+        [
+          "regularly",
+          "đều đặn",
+          "I study regularly.",
+          "ˈreɡjələrli",
+          "exercise regularly",
+          "consistently",
+          "irregularly",
+          "trạng từ"
+        ],
+        [
+          "improve",
+          "cải thiện",
+          "My skills have improved.",
+          "ɪmˈpruːv",
+          "improve performance",
+          "enhance",
+          "worsen",
+          "improve at/in"
+        ],
+        [
+          "introduce",
+          "đưa vào sử dụng",
+          "We introduced a new process.",
+          "ˌɪntrəˈduːs",
+          "introduce a system",
+          "implement",
+          "withdraw",
+          "introduce X to Y"
+        ],
+        [
+          "process",
+          "quy trình",
+          "The process is simple.",
+          "ˈprɑːses",
+          "reporting process",
+          "procedure",
+          "—",
+          "process of + V-ing"
+        ],
+        [
+          "reduce",
+          "giảm",
+          "We reduced the cost.",
+          "rɪˈduːs",
+          "reduce costs",
+          "decrease",
+          "increase",
+          "reduce by/to"
+        ],
+        [
+          "noticeable",
+          "dễ nhận thấy",
+          "We made noticeable progress.",
+          "ˈnoʊtɪsəbəl",
+          "noticeable improvement",
+          "visible",
+          "unnoticeable",
+          "noticeable in"
+        ],
+        [
+          "consistent",
+          "nhất quán",
+          "Be consistent.",
+          "kənˈsɪstənt",
+          "consistent effort",
+          "steady",
+          "inconsistent",
+          "consistent with"
+        ],
+        [
+          "immediate",
+          "ngay lập tức",
+          "I want immediate results.",
+          "ɪˈmiːdiət",
+          "immediate effect",
+          "instant",
+          "delayed",
+          "immediate + noun"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi đã sống ở đây năm năm.",
+          "S + have/has + V3 + for + duration",
+          "I have lived here for five years.",
+          "I have lived here for five years.",
+          "For + khoảng thời gian."
+        ],
+        [
+          "Cô ấy làm ở đây từ năm 2024.",
+          "S + have/has + V3 + since + starting point",
+          "She has worked here since 2024.",
+          "She has worked here since 2024.",
+          "Since + mốc."
+        ],
+        [
+          "Tôi đã và đang học tiếng Anh mỗi ngày.",
+          "S + have/has been + V-ing",
+          "I have been studying English every day.",
+          "I have been studying English every day.",
+          "Nhấn mạnh quá trình."
+        ],
+        [
+          "Thị trường đã trở nên cạnh tranh hơn.",
+          "S + have/has become + comparative",
+          "The market has become more competitive.",
+          "The market has become more competitive.",
+          "Become là V3."
+        ],
+        [
+          "Bạn đã sống ở đây bao lâu?",
+          "How long + have/has + S + V3?",
+          "How long have you lived here?",
+          "How long have you lived here?",
+          "Không dùng since với khoảng thời gian."
+        ],
+        [
+          "Tôi đã học tiếng Anh từ tháng Sáu.",
+          "since",
+          "I have been studying English since June.",
+          "I have studied English since June.",
+          "Since + mốc."
+        ],
+        [
+          "Cô ấy đã làm công việc này ba năm.",
+          "for",
+          "She has been doing this job for three years.",
+          "She has done this job for three years.",
+          "For + thời lượng."
+        ],
+        [
+          "Kỹ năng nghe của tôi đã cải thiện đáng kể.",
+          "improve",
+          "My listening skills have improved considerably.",
+          "My listening has improved significantly.",
+          "Skills số nhiều."
+        ],
+        [
+          "Chúng tôi đang sử dụng quy trình này từ tháng Chín.",
+          "since",
+          "We have been using this process since September.",
+          "We have used this process since September.",
+          "Kéo dài đến nay."
+        ],
+        [
+          "Tôi đã dần trở nên tự tin hơn.",
+          "gradually",
+          "I have gradually become more confident.",
+          "I've gained confidence gradually.",
+          "Become V3."
+        ],
+        [
+          "Chi phí đã giảm trong vài tháng qua.",
+          "over the past",
+          "Costs have decreased over the past few months.",
+          "Costs have fallen in recent months.",
+          "Không có mốc đã kết thúc."
+        ],
+        [
+          "Bạn làm việc ở công ty này bao lâu rồi?",
+          "",
+          "How long have you worked for this company?",
+          "How long have you been working here?",
+          "How long."
+        ],
+        [
+          "Chúng tôi đã đạt tiến bộ rõ rệt.",
+          "",
+          "We have made noticeable progress.",
+          "We've made significant progress.",
+          "Make progress."
+        ],
+        [
+          "Tôi đã và đang cố gắng duy trì thói quen tốt.",
+          "",
+          "I have been trying to maintain good habits.",
+          "I've been making an effort to maintain good habits.",
+          "Try to + V."
+        ],
+        [
+          "Kết quả chưa cải thiện nhiều.",
+          "",
+          "The results have not improved much.",
+          "There has not been much improvement in the results.",
+          "Not much."
+        ],
+        [
+          "Thị trường đã trở nên khó dự đoán hơn.",
+          "",
+          "The market has become harder to predict.",
+          "The market has become less predictable.",
+          "Become + adj."
+        ],
+        [
+          "Tôi đã nhận ra rằng tiến bộ cần thời gian.",
+          "",
+          "I have realized that progress takes time.",
+          "I've come to realize that improvement takes time.",
+          "Hiện tại đơn cho chân lý."
+        ]
+      ],
+      "paragraph": [
+        "Trong sáu tháng qua, thói quen của tôi đã thay đổi đáng kể. Tôi đã học tiếng Anh đều đặn từ tháng Sáu. Kỹ năng nghe và khả năng viết câu của tôi đã cải thiện. Tôi cũng đã tập thể dục đều đặn trong hai tháng. Tôi nhận ra rằng những nỗ lực nhất quán quan trọng hơn kết quả tức thì.",
+        "Over the past six months, my habits have changed considerably. I have been studying English regularly since June. My listening skills and ability to write sentences have improved. I have also been exercising regularly for two months. I have realized that consistent effort is more important than immediate results.",
+        "Phân biệt for/since và quá trình/kết quả."
+      ]
+    },
+    "11": {
+      "vi": "Kế hoạch và dự định",
+      "objectives": [
+        "Phân biệt will, be going to và present continuous cho tương lai.",
+        "Nêu dự định, lịch hẹn, dự đoán và quyết định tức thời.",
+        "Trình bày kế hoạch tuần tới."
+      ],
+      "warmup": "Dành 5 phút nhắc lại 3 cấu trúc cũ và tự nói 2 câu liên quan chủ đề hôm nay.",
+      "structures": [
+        [
+          "S + be going to + V",
+          "Dự định có trước.",
+          "I am going to study English tonight.",
+          "Tôi dự định học tiếng Anh tối nay.",
+          "Be + going to."
+        ],
+        [
+          "S + be + V-ing + future time",
+          "Lịch đã sắp xếp.",
+          "We are meeting the partner on Friday.",
+          "Chúng tôi sẽ gặp đối tác vào thứ Sáu.",
+          "Cần ngữ cảnh tương lai."
+        ],
+        [
+          "S + will + V",
+          "Quyết định ngay lúc nói hoặc dự đoán.",
+          "I will send you the file now.",
+          "Tôi sẽ gửi file cho bạn ngay.",
+          "Will + V."
+        ],
+        [
+          "S + plan/intend to + V",
+          "Nêu kế hoạch.",
+          "I plan to finish the report tomorrow.",
+          "Tôi dự định hoàn thành báo cáo ngày mai.",
+          "Plan to."
+        ],
+        [
+          "I hope + clause / hope to + V",
+          "Mong muốn tương lai.",
+          "I hope to improve my English this year.",
+          "Tôi hy vọng cải thiện tiếng Anh năm nay.",
+          "Hope to + V."
+        ]
+      ],
+      "transcript": "Next week is going to be quite busy. On Monday, I am meeting my manager to discuss our priorities for the month. We are going to review the project budget and decide which assumptions need to be updated. On Wednesday, I am attending a training session about financial modeling. I hope to learn a few techniques that will help me work more efficiently. I also plan to spend ninety minutes practicing English every evening. On Friday, my team is meeting an overseas partner, so I am going to prepare a short introduction in English. I am not sure how the meeting will go, but I will do my best. At the weekend, I plan to relax and spend time with my family. If I have enough time, I will cook a new dish. I believe a clear plan will help me stay organized.",
+      "questions": [
+        [
+          "What is happening on Monday?",
+          "Meeting the manager."
+        ],
+        [
+          "What will the team review?",
+          "The project budget."
+        ],
+        [
+          "What is Wednesday's training about?",
+          "Financial modeling."
+        ],
+        [
+          "Why will the speaker prepare an introduction?",
+          "Meeting an overseas partner on Friday."
+        ],
+        [
+          "What does the speaker plan to do at the weekend?",
+          "Relax and spend time with family."
+        ]
+      ],
+      "vocab": [
+        [
+          "priority",
+          "ưu tiên",
+          "We discuss our priorities.",
+          "praɪˈɔːrəti",
+          "set priorities",
+          "main concern",
+          "—",
+          "priority for"
+        ],
+        [
+          "training session",
+          "buổi đào tạo",
+          "I am attending training.",
+          "ˈtreɪnɪŋ ˈseʃən",
+          "attend a training session",
+          "workshop",
+          "—",
+          "training on/in"
+        ],
+        [
+          "technique",
+          "kỹ thuật",
+          "I learned a new technique.",
+          "tekˈniːk",
+          "effective technique",
+          "method",
+          "—",
+          "technique for"
+        ],
+        [
+          "efficiently",
+          "hiệu quả",
+          "We work efficiently.",
+          "ɪˈfɪʃəntli",
+          "work more efficiently",
+          "effectively (gần nghĩa)",
+          "inefficiently",
+          "trạng từ"
+        ],
+        [
+          "introduction",
+          "giới thiệu",
+          "Prepare an introduction.",
+          "ˌɪntrəˈdʌkʃən",
+          "brief introduction",
+          "opening",
+          "conclusion",
+          "introduction to"
+        ],
+        [
+          "intend",
+          "dự định",
+          "I intend to study.",
+          "ɪnˈtend",
+          "intend to finish",
+          "plan to",
+          "—",
+          "intend to + V"
+        ],
+        [
+          "relax",
+          "thư giãn",
+          "I plan to relax.",
+          "rɪˈlæks",
+          "relax after work",
+          "unwind",
+          "tense up",
+          "relax after"
+        ],
+        [
+          "organized",
+          "có tổ chức",
+          "Stay organized.",
+          "ˈɔːrɡənaɪzd",
+          "stay organized",
+          "systematic",
+          "disorganized",
+          "organized approach"
+        ],
+        [
+          "enough",
+          "đủ",
+          "I have enough time.",
+          "ɪˈnʌf",
+          "enough time",
+          "sufficient",
+          "insufficient",
+          "enough + noun"
+        ],
+        [
+          "do one's best",
+          "cố gắng hết sức",
+          "I will do my best.",
+          "duː wʌnz best",
+          "do your best",
+          "try your hardest",
+          "—",
+          "best to + V"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi dự định học tiếng Anh tối nay.",
+          "S + be going to + V",
+          "I am going to study English tonight.",
+          "I am going to study English tonight.",
+          "Be + going to."
+        ],
+        [
+          "Chúng tôi sẽ gặp đối tác vào thứ Sáu.",
+          "S + be + V-ing + future time",
+          "We are meeting the partner on Friday.",
+          "We are meeting the partner on Friday.",
+          "Cần ngữ cảnh tương lai."
+        ],
+        [
+          "Tôi sẽ gửi file cho bạn ngay.",
+          "S + will + V",
+          "I will send you the file now.",
+          "I will send you the file now.",
+          "Will + V."
+        ],
+        [
+          "Tôi dự định hoàn thành báo cáo ngày mai.",
+          "S + plan/intend to + V",
+          "I plan to finish the report tomorrow.",
+          "I plan to finish the report tomorrow.",
+          "Plan to."
+        ],
+        [
+          "Tôi hy vọng cải thiện tiếng Anh năm nay.",
+          "I hope + clause / hope to + V",
+          "I hope to improve my English this year.",
+          "I hope to improve my English this year.",
+          "Hope to + V."
+        ],
+        [
+          "Tôi sẽ gặp quản lý vào sáng thứ Hai.",
+          "scheduled meeting",
+          "I am meeting my manager on Monday morning.",
+          "I have a meeting with my manager on Monday morning.",
+          "Lịch đã xếp."
+        ],
+        [
+          "Chúng tôi dự định rà soát ngân sách.",
+          "going to",
+          "We are going to review the budget.",
+          "We plan to review the budget.",
+          "Dự định."
+        ],
+        [
+          "Tôi sẽ gửi tài liệu cho bạn ngay.",
+          "will",
+          "I will send you the document right away.",
+          "I'll send the document to you now.",
+          "Quyết định tức thời."
+        ],
+        [
+          "Cô ấy dự định tham dự buổi đào tạo.",
+          "plan to",
+          "She plans to attend the training session.",
+          "She's going to attend the training session.",
+          "Plan + to."
+        ],
+        [
+          "Tôi hy vọng học thêm các kỹ thuật hữu ích.",
+          "hope to",
+          "I hope to learn more useful techniques.",
+          "I hope I can learn some useful techniques.",
+          "Hope to."
+        ],
+        [
+          "Chúng tôi sẽ gặp đối tác vào thứ Sáu.",
+          "arrangement",
+          "We are meeting the partner on Friday.",
+          "We are scheduled to meet the partner on Friday.",
+          "On Friday."
+        ],
+        [
+          "Tôi sẽ cố gắng hết sức.",
+          "",
+          "I will do my best.",
+          "I'll try my hardest.",
+          "Will."
+        ],
+        [
+          "Cuối tuần tôi dự định dành thời gian cho gia đình.",
+          "",
+          "I plan to spend time with my family on the weekend.",
+          "I'm going to spend time with my family this weekend.",
+          "Spend time with."
+        ],
+        [
+          "Tôi nghĩ tuần tới sẽ khá bận.",
+          "",
+          "I think next week will be quite busy.",
+          "I expect next week to be quite busy.",
+          "Dự đoán."
+        ],
+        [
+          "Bạn định làm gì tối nay?",
+          "",
+          "What are you going to do tonight?",
+          "What are your plans for tonight?",
+          "Going to."
+        ],
+        [
+          "Tôi không định làm việc vào Chủ nhật.",
+          "",
+          "I am not going to work on Sunday.",
+          "I don't plan to work on Sunday.",
+          "Phủ định be."
+        ],
+        [
+          "Một kế hoạch rõ ràng sẽ giúp tôi làm việc hiệu quả hơn.",
+          "",
+          "A clear plan will help me work more efficiently.",
+          "A clear plan will make it easier for me to work efficiently.",
+          "Help + O + V."
+        ]
+      ],
+      "paragraph": [
+        "Tuần tới tôi sẽ gặp quản lý để thảo luận về các ưu tiên. Chúng tôi dự định rà soát ngân sách dự án. Vào thứ Tư tôi sẽ tham dự một buổi đào tạo. Tôi cũng dự định luyện tiếng Anh mỗi tối. Tôi hy vọng một kế hoạch rõ ràng sẽ giúp mình làm việc hiệu quả hơn.",
+        "Next week, I am meeting my manager to discuss our priorities. We are going to review the project budget. On Wednesday, I am attending a training session. I also plan to practice English every evening. I hope a clear plan will help me work more efficiently.",
+        "Dùng present continuous cho lịch hẹn; going to/plan to cho dự định."
+      ]
+    },
     "31": {
       "vi": "Mệnh đề quan hệ – bổ sung thông tin trong câu",
       "objectives": [
