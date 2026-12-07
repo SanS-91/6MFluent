@@ -45467,6 +45467,1691 @@ window.FLUENT_DATA = {
         "Phân biệt trade-off, opportunity cost, minimum requirement và preference."
       ]
     },
+    "139": {
+      "vi": "Diễn đạt các diễn biến kinh tế",
+      "objectives": [
+        "Mô tả tăng trưởng, lạm phát, lãi suất và sức mua.",
+        "Giải thích cơ chế truyền dẫn và tác động khác nhau.",
+        "Phân biệt diễn biến quan sát được với dự báo."
+      ],
+      "warmup": "5 phút: nêu một nhận định, một nguyên nhân và một giới hạn về chủ đề. Các tình huống trong bài là ví dụ học ngôn ngữ, không phải báo cáo dữ liệu hiện hành.",
+      "structures": [
+        [
+          "Against a backdrop of + N, ...",
+          "Nêu bối cảnh.",
+          "Against a backdrop of higher borrowing costs, households may postpone home purchases.",
+          "Trong bối cảnh chi phí vay cao hơn, hộ gia đình có thể trì hoãn mua nhà.",
+          "Backdrop of."
+        ],
+        [
+          "X may put downward/upward pressure on Y.",
+          "Nêu áp lực lên xu hướng.",
+          "Higher financing costs may put downward pressure on demand.",
+          "Chi phí vốn cao có thể gây áp lực giảm nhu cầu.",
+          "Pressure on."
+        ],
+        [
+          "The extent to which X depends on Y.",
+          "Nêu mức độ phụ thuộc.",
+          "The extent to which inflation affects purchasing power depends on income growth.",
+          "Mức độ lạm phát ảnh hưởng sức mua phụ thuộc vào tăng trưởng thu nhập.",
+          "The extent to which + clause."
+        ],
+        [
+          "X could spill over into Y.",
+          "Tác động lan sang lĩnh vực khác.",
+          "A slowdown in construction could spill over into related industries.",
+          "Sự suy giảm trong xây dựng có thể lan sang các ngành liên quan.",
+          "Spill over into."
+        ],
+        [
+          "X in itself does not necessarily indicate Y.",
+          "Giới hạn diễn giải.",
+          "Revenue growth in itself does not necessarily indicate stronger real demand.",
+          "Tăng trưởng doanh thu tự nó chưa chắc cho thấy nhu cầu thực tăng.",
+          "In itself."
+        ]
+      ],
+      "transcript": "A useful way to discuss economic developments is to consider how changes in one part of the economy affect decisions elsewhere. Imagine an economy experiencing higher borrowing costs and a gradual slowdown in household spending. The effects would not be identical across industries, regions, or income groups.\n\nFor households considering a home purchase, higher interest rates may increase monthly financing costs. Even if the advertised purchase price remains unchanged, the total cost of borrowing may rise. Some prospective buyers could respond by delaying their purchase, choosing a smaller home, or increasing the amount of their initial payment. The extent of this response would depend on income, savings, access to credit, and the availability of suitable alternatives.\n\nDevelopers may also face higher financing costs. A project that requires substantial capital before receiving customer payments may become less attractive if the cost of borrowing rises. However, an increase in financing costs does not necessarily lead to a reduction in all construction activity. Developers with strong balance sheets, sufficient liquidity, or flexible development schedules may be better able to adapt.\n\nInflation adds another dimension. Higher material and labor costs could increase development expenditure, while rising consumer prices may reduce households' purchasing power if wages do not keep pace. Nevertheless, nominal revenue may still increase because selling prices are higher. It is therefore important to distinguish changes in monetary values from changes in the volume of goods or services purchased.\n\nEconomic effects can also spill over into related sectors. A slowdown in residential development may affect suppliers, contractors, and businesses serving new communities. On the other hand, the relationship is not necessarily immediate or uniform. Existing contracts, delayed investment decisions, and differences in local demand may influence the timing of the effects.\n\nWhen analyzing a possible economic recovery, a single positive indicator is not enough to establish that all sectors are improving. We should examine whether stronger spending is accompanied by changes in employment, household incomes, credit availability, and business confidence. We should also consider whether the improvement is broad-based or concentrated in a limited number of activities.\n\nIn a business discussion, it is useful to explain both the direction of a possible impact and the mechanism behind it. Instead of saying that higher interest rates are simply bad for the property market, we can explain that they may reduce affordability for borrowers, increase the cost of development financing, and alter the timing of investment decisions. This more precise explanation helps decision-makers identify the assumptions that should be tested rather than relying on general economic statements. The purpose is not to predict every movement, but to understand the channels through which changing economic conditions could affect a particular decision.",
+      "questions": [
+        [
+          "How can higher borrowing costs affect households?",
+          "They may delay purchases, buy smaller homes or increase upfront payments."
+        ],
+        [
+          "Why are developers affected differently?",
+          "Liquidity, balance sheets and flexibility vary."
+        ],
+        [
+          "When can inflation reduce purchasing power?",
+          "When incomes fail to keep pace with prices."
+        ],
+        [
+          "Why can nominal revenue increase despite weaker real demand?",
+          "Higher prices may lift monetary revenue."
+        ],
+        [
+          "What does spillover mean in the example?",
+          "Construction changes affect related businesses."
+        ],
+        [
+          "Which factors should be checked before concluding recovery is broad?",
+          "Employment, income, credit, confidence and sector coverage."
+        ]
+      ],
+      "vocab": [
+        [
+          "borrowing costs",
+          "chi phí vay",
+          "Higher borrowing costs could weaken housing demand.",
+          "ˈbɑːroʊɪŋ kɔːsts",
+          "rising borrowing costs",
+          "cost of debt",
+          "—",
+          "costs of borrowing"
+        ],
+        [
+          "purchasing power",
+          "sức mua",
+          "Inflation can erode purchasing power if wages remain unchanged.",
+          "ˈpɜːrtʃəsɪŋ ˈpaʊər",
+          "erode purchasing power",
+          "buying power",
+          "—",
+          "power of"
+        ],
+        [
+          "liquidity",
+          "thanh khoản",
+          "The company needs sufficient liquidity to meet near-term obligations.",
+          "lɪˈkwɪdəti",
+          "maintain sufficient liquidity",
+          "availability of cash",
+          "illiquidity",
+          "liquidity position"
+        ],
+        [
+          "nominal",
+          "danh nghĩa",
+          "Nominal revenue growth does not necessarily reflect higher sales volumes.",
+          "ˈnɑːmənəl",
+          "nominal revenue growth",
+          "not inflation-adjusted",
+          "real (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "real terms",
+          "theo giá trị thực",
+          "We should compare income growth in real terms.",
+          "ˈriːəl tɜːrmz",
+          "growth in real terms",
+          "inflation-adjusted terms",
+          "nominal terms",
+          "in real terms"
+        ],
+        [
+          "spillover",
+          "tác động lan tỏa",
+          "The slowdown could have spillover effects on suppliers.",
+          "ˈspɪloʊvər",
+          "spillover effects",
+          "indirect effects",
+          "—",
+          "spillover into"
+        ],
+        [
+          "credit availability",
+          "khả năng tiếp cận tín dụng",
+          "Credit availability influences buyers' financing options.",
+          "ˈkredɪt əˌveɪləˈbɪləti",
+          "improve credit availability",
+          "access to borrowing",
+          "credit constraints",
+          "availability of"
+        ],
+        [
+          "broad-based",
+          "trên diện rộng",
+          "The evidence does not yet establish a broad-based recovery.",
+          "ˈbrɔːd beɪst",
+          "broad-based recovery",
+          "widespread",
+          "narrowly concentrated",
+          "adj + N"
+        ],
+        [
+          "channel",
+          "kênh truyền dẫn",
+          "We need to identify the channels through which interest rates affect demand.",
+          "ˈtʃænəl",
+          "transmission channel",
+          "mechanism",
+          "—",
+          "channel through which"
+        ],
+        [
+          "keep pace with",
+          "theo kịp",
+          "Income growth may fail to keep pace with inflation.",
+          "kiːp peɪs wɪð",
+          "wages keep pace with prices",
+          "keep up with",
+          "lag behind",
+          "with + N"
+        ],
+        [
+          "downward pressure",
+          "áp lực giảm",
+          "Higher costs put pressure on margins.",
+          "ˈdaʊnwərd ˈpreʃər",
+          "put downward pressure on",
+          "weakening influence",
+          "upward pressure",
+          "on + N"
+        ],
+        [
+          "prospective buyer",
+          "người mua tiềm năng",
+          "Prospective buyers may postpone decisions.",
+          "prəˈspektɪv ˈbaɪər",
+          "attract prospective buyers",
+          "potential buyer",
+          "—",
+          "buyer of"
+        ],
+        [
+          "balance sheet",
+          "bảng cân đối kế toán",
+          "A strong balance sheet may support resilience.",
+          "ˈbæləns ʃiːt",
+          "strong balance sheet",
+          "statement of financial position",
+          "—",
+          "balance sheet of"
+        ],
+        [
+          "uniform",
+          "đồng đều",
+          "The impact is not uniform across sectors.",
+          "ˈjuːnəfɔːrm",
+          "uniform impact",
+          "consistent",
+          "uneven",
+          "uniform across"
+        ],
+        [
+          "confidence",
+          "niềm tin",
+          "Business confidence may influence investment.",
+          "ˈkɑːnfədəns",
+          "business confidence",
+          "optimism",
+          "pessimism",
+          "confidence in"
+        ]
+      ],
+      "exercises": [
+        [
+          "Trong bối cảnh chi phí vay cao hơn, hộ gia đình có thể trì hoãn mua nhà.",
+          "Against a backdrop of + N, ...",
+          "Against a backdrop of higher borrowing costs, households may postpone home purchases.",
+          "With borrowing costs rising, households may delay buying homes.",
+          "Backdrop of."
+        ],
+        [
+          "Chi phí vốn cao có thể gây áp lực giảm nhu cầu.",
+          "X may put downward/upward pressure on Y.",
+          "Higher financing costs may put downward pressure on demand.",
+          "Higher financing costs could weaken demand.",
+          "Pressure on."
+        ],
+        [
+          "Mức độ lạm phát ảnh hưởng sức mua phụ thuộc vào tăng trưởng thu nhập.",
+          "The extent to which X depends on Y.",
+          "The extent to which inflation affects purchasing power depends on income growth.",
+          "Inflation's effect on purchasing power depends on how incomes change.",
+          "The extent to which + clause."
+        ],
+        [
+          "Sự suy giảm trong xây dựng có thể lan sang các ngành liên quan.",
+          "X could spill over into Y.",
+          "A slowdown in construction could spill over into related industries.",
+          "Weaker construction activity may affect associated industries.",
+          "Spill over into."
+        ],
+        [
+          "Tăng trưởng doanh thu tự nó chưa chắc cho thấy nhu cầu thực tăng.",
+          "X in itself does not necessarily indicate Y.",
+          "Revenue growth in itself does not necessarily indicate stronger real demand.",
+          "Higher revenue alone does not establish an increase in real demand.",
+          "In itself."
+        ],
+        [
+          "Chi phí vay cao hơn có thể làm suy yếu nhu cầu nhà ở.",
+          "",
+          "Higher borrowing costs could weaken housing demand.",
+          "Housing demand may weaken as borrowing becomes more expensive.",
+          "costs of borrowing"
+        ],
+        [
+          "Lạm phát có thể làm giảm sức mua nếu tiền lương không đổi.",
+          "",
+          "Inflation can erode purchasing power if wages remain unchanged.",
+          "If wages do not rise, inflation may reduce consumers' buying power.",
+          "power of"
+        ],
+        [
+          "Công ty cần đủ thanh khoản để đáp ứng nghĩa vụ ngắn hạn.",
+          "",
+          "The company needs sufficient liquidity to meet near-term obligations.",
+          "The company needs enough available cash to cover upcoming obligations.",
+          "liquidity position"
+        ],
+        [
+          "Doanh thu danh nghĩa tăng không nhất thiết phản ánh khối lượng bán cao hơn.",
+          "",
+          "Nominal revenue growth does not necessarily reflect higher sales volumes.",
+          "Higher monetary revenue does not automatically mean more units were sold.",
+          "adj + N"
+        ],
+        [
+          "Chúng ta nên so sánh tăng trưởng thu nhập theo giá trị thực.",
+          "",
+          "We should compare income growth in real terms.",
+          "Income growth should be adjusted for inflation.",
+          "in real terms"
+        ],
+        [
+          "Sự suy giảm có thể gây tác động lan tỏa đến nhà cung cấp.",
+          "",
+          "The slowdown could have spillover effects on suppliers.",
+          "Suppliers may also be affected by the slowdown.",
+          "spillover into"
+        ],
+        [
+          "Khả năng tiếp cận tín dụng ảnh hưởng lựa chọn tài trợ của người mua.",
+          "",
+          "Credit availability influences buyers' financing options.",
+          "Buyers' financing options depend partly on access to credit.",
+          "availability of"
+        ],
+        [
+          "Bằng chứng chưa xác lập sự phục hồi trên diện rộng.",
+          "",
+          "The evidence does not yet establish a broad-based recovery.",
+          "We do not yet know whether the recovery extends across the economy.",
+          "adj + N"
+        ],
+        [
+          "Cần xác định các kênh mà qua đó lãi suất ảnh hưởng nhu cầu.",
+          "",
+          "We need to identify the channels through which interest rates affect demand.",
+          "We need to understand how changes in interest rates affect demand.",
+          "channel through which"
+        ],
+        [
+          "Tăng trưởng thu nhập có thể không theo kịp lạm phát.",
+          "",
+          "Income growth may fail to keep pace with inflation.",
+          "Incomes may rise more slowly than consumer prices.",
+          "with + N"
+        ]
+      ],
+      "paragraph": [
+        "Trong bối cảnh chi phí vay tăng, khả năng chi trả của người mua có thể suy giảm. Mức độ tác động phụ thuộc thu nhập, tiền tiết kiệm và khả năng tiếp cận tín dụng. Chi phí vốn cao cũng có thể ảnh hưởng tiến độ đầu tư của chủ đầu tư. Tuy nhiên, doanh thu danh nghĩa tăng chưa chắc cho thấy khối lượng bán tăng. Chúng tôi cần xem xét nhiều chỉ báo trước khi kết luận nền kinh tế đang phục hồi trên diện rộng.",
+        "Against a backdrop of rising borrowing costs, buyers' affordability may deteriorate. The extent of the impact depends on income, savings, and credit availability. Higher financing costs may also affect developers' investment schedules. However, nominal revenue growth does not necessarily indicate an increase in sales volumes. We need to examine several indicators before concluding that the economy is undergoing a broad-based recovery.",
+        "Ví dụ kinh tế giả định; giải thích channel, direction, uncertainty, nominal vs real."
+      ]
+    },
+    "140": {
+      "vi": "Xu hướng xã hội và thay đổi hành vi",
+      "objectives": [
+        "Mô tả thay đổi trong lối sống, hộ gia đình và công việc.",
+        "Tránh khái quát hóa quá mức từ nhóm nhỏ.",
+        "Đánh giá tác động xã hội theo nhiều nhóm."
+      ],
+      "warmup": "5 phút: nêu một nhận định, một nguyên nhân và một giới hạn về chủ đề. Các tình huống trong bài là ví dụ học ngôn ngữ, không phải báo cáo dữ liệu hiện hành.",
+      "structures": [
+        [
+          "There has been a gradual shift toward + N/V-ing.",
+          "Nêu chuyển dịch.",
+          "There has been a gradual shift toward more flexible working arrangements.",
+          "Có sự chuyển dịch dần sang lịch làm việc linh hoạt hơn.",
+          "Toward + N/V-ing."
+        ],
+        [
+          "X is increasingly seen as + N/adj",
+          "Nêu thay đổi nhận thức.",
+          "Public space is increasingly seen as essential.",
+          "Không gian công cộng ngày càng được xem là thiết yếu.",
+          "Không suy rộng nếu thiếu dữ liệu."
+        ],
+        [
+          "This is particularly evident among + group.",
+          "Nêu nhóm rõ ràng.",
+          "This is particularly evident among remote workers.",
+          "Điều này đặc biệt rõ ở những người làm việc từ xa.",
+          "Among + group."
+        ],
+        [
+          "X varies considerably depending on + N",
+          "Nêu khác biệt.",
+          "Housing preferences vary considerably depending on household circumstances.",
+          "Sở thích nhà ở khác nhau đáng kể tùy hoàn cảnh gia đình.",
+          "Vary depending on."
+        ],
+        [
+          "Rather than treating X as homogeneous, ...",
+          "Tránh xem mọi người giống nhau.",
+          "Rather than treating younger buyers as a homogeneous group, we need to distinguish their incomes and needs.",
+          "Thay vì xem người mua trẻ là nhóm đồng nhất, chúng ta cần phân biệt thu nhập và nhu cầu.",
+          "Homogeneous group."
+        ]
+      ],
+      "transcript": "Changes in working arrangements, household structures, and personal priorities can influence how people choose where and how to live. Imagine a city in which some employers have introduced hybrid working arrangements. Employees are no longer required to travel to the office every day, although the degree of flexibility varies considerably between occupations and companies.\n\nFor some households, the reduced frequency of commuting may make locations outside the central business district more attractive. A larger home, a quieter neighborhood, or access to outdoor space may become more important when people spend more time at home. Others may continue to prefer central locations because their work, social activities, or family commitments require frequent travel.\n\nIt would therefore be misleading to conclude that everyone working remotely has the same housing preferences. A young professional living alone may place greater value on restaurants and convenient transport, while a household with children may prioritize schools, childcare, and sufficient living space. Even within these groups, purchasing power and personal circumstances can lead to different decisions.\n\nSocial expectations can change as well. Public spaces may increasingly be regarded as important not simply for recreation but also for social interaction and a sense of belonging. A neighborhood that offers safe and accessible places to meet may provide benefits that are not captured by the size of an individual apartment. However, such benefits depend on how the spaces are designed, maintained, and used.\n\nAnother relevant consideration is the distribution of flexibility. Employees in some occupations can work remotely, while others need to be physically present at a workplace. Housing strategies based entirely on the assumption that commuting will become less important may overlook the needs of these workers. Similarly, a development that appeals to high-income professionals may not address the needs of households with tighter budgets.\n\nWhen studying social trends, it is helpful to distinguish between a change in preferences and a change in actual behavior. People may express a desire for more space or a healthier environment but ultimately choose a different home because of affordability or practical constraints. Surveys can provide insight into preferences, while observed decisions may reveal the trade-offs people are prepared to make.\n\nA careful assessment should therefore examine who is experiencing the change, how their circumstances differ, and whether the pattern is likely to persist. Rather than treating an entire generation or income group as homogeneous, we should identify the characteristics that are relevant to the decision. This approach makes social analysis more accurate and more useful. It also encourages us to recognize that changes in lifestyle may create opportunities for some people while leaving the needs of others relatively unchanged.",
+      "questions": [
+        [
+          "What working change is illustrated?",
+          "Hybrid work arrangements."
+        ],
+        [
+          "Why could some households prefer suburban areas?",
+          "Less frequent commuting and more space or quiet."
+        ],
+        [
+          "Why might others still choose central locations?",
+          "Work, social and family travel needs."
+        ],
+        [
+          "How can public spaces benefit residents?",
+          "Social interaction and belonging."
+        ],
+        [
+          "Who may be overlooked by remote-work assumptions?",
+          "Workers who must be physically present."
+        ],
+        [
+          "How do preferences differ from behavior?",
+          "Actual choices reflect affordability and practical constraints."
+        ]
+      ],
+      "vocab": [
+        [
+          "hybrid working",
+          "làm việc kết hợp",
+          "Hybrid working may change commuting patterns.",
+          "ˈhaɪbrɪd ˈwɜːrkɪŋ",
+          "hybrid working arrangements",
+          "partly remote working",
+          "fully on-site (đối chiếu)",
+          "working arrangement"
+        ],
+        [
+          "household circumstances",
+          "hoàn cảnh hộ gia đình",
+          "Preferences vary according to household circumstances.",
+          "ˈhaʊshoʊld ˈsɜːrkəmstænsɪz",
+          "vary by household circumstances",
+          "family situation",
+          "—",
+          "circumstances of"
+        ],
+        [
+          "homogeneous",
+          "đồng nhất",
+          "Younger buyers are not a homogeneous group.",
+          "ˌhoʊməˈdʒiːniəs",
+          "homogeneous group",
+          "uniform",
+          "heterogeneous",
+          "adj + N"
+        ],
+        [
+          "belonging",
+          "cảm giác thuộc về",
+          "Shared spaces can foster a sense of belonging.",
+          "bɪˈlɔːŋɪŋ",
+          "sense of belonging",
+          "connectedness",
+          "alienation",
+          "sense of"
+        ],
+        [
+          "foster",
+          "thúc đẩy",
+          "Accessible public spaces can foster social interaction.",
+          "ˈfɔːstər",
+          "foster social interaction",
+          "encourage",
+          "hinder",
+          "foster + N"
+        ],
+        [
+          "distribution",
+          "sự phân bổ",
+          "We need to examine the distribution of benefits across income groups.",
+          "ˌdɪstrəˈbjuːʃən",
+          "distribution of benefits",
+          "allocation",
+          "—",
+          "distribution of"
+        ],
+        [
+          "preference",
+          "sở thích, ưu tiên",
+          "Stated preferences may differ from actual choices.",
+          "ˈprefərəns",
+          "stated preferences",
+          "priority",
+          "aversion",
+          "preference for"
+        ],
+        [
+          "occupation",
+          "nghề nghiệp",
+          "Working flexibility differs by occupation.",
+          "ˌɑːkjəˈpeɪʃən",
+          "vary by occupation",
+          "profession",
+          "—",
+          "occupation of"
+        ],
+        [
+          "persist",
+          "kéo dài",
+          "We do not yet know whether the pattern will persist.",
+          "pərˈsɪst",
+          "a trend may persist",
+          "continue",
+          "fade",
+          "persist over time"
+        ],
+        [
+          "constraint",
+          "ràng buộc",
+          "Practical constraints can outweigh personal preferences.",
+          "kənˈstreɪnt",
+          "practical constraints",
+          "limitation",
+          "—",
+          "constraint on"
+        ],
+        [
+          "demographic",
+          "thuộc nhân khẩu học",
+          "Demographic changes may affect housing demand.",
+          "ˌdeməˈɡræfɪk",
+          "demographic change",
+          "population-related",
+          "—",
+          "adj + N"
+        ],
+        [
+          "childcare",
+          "dịch vụ chăm sóc trẻ",
+          "Access to childcare matters to some families.",
+          "ˈtʃaɪldker",
+          "access to childcare",
+          "child care",
+          "—",
+          "childcare for"
+        ],
+        [
+          "heterogeneous",
+          "đa dạng, không đồng nhất",
+          "The population is heterogeneous.",
+          "ˌhetərəˈdʒiːniəs",
+          "heterogeneous population",
+          "diverse",
+          "homogeneous",
+          "adj + N"
+        ],
+        [
+          "segment",
+          "phân khúc",
+          "Segment customers by relevant needs.",
+          "ˈseɡmənt",
+          "segment customers by income",
+          "categorize",
+          "—",
+          "by + criterion"
+        ],
+        [
+          "social interaction",
+          "tương tác xã hội",
+          "Design can encourage social interaction.",
+          "ˈsoʊʃəl ˌɪntərˈækʃən",
+          "encourage social interaction",
+          "social contact",
+          "isolation",
+          "interaction among"
+        ]
+      ],
+      "exercises": [
+        [
+          "Có sự chuyển dịch dần sang lịch làm việc linh hoạt hơn.",
+          "There has been a gradual shift toward + N/V-ing.",
+          "There has been a gradual shift toward more flexible working arrangements.",
+          "Working arrangements have gradually become more flexible.",
+          "Toward + N/V-ing."
+        ],
+        [
+          "Không gian công cộng ngày càng được xem là thiết yếu.",
+          "X is increasingly seen as + N/adj",
+          "Public space is increasingly seen as essential.",
+          "People increasingly regard public space as essential.",
+          "Không suy rộng nếu thiếu dữ liệu."
+        ],
+        [
+          "Điều này đặc biệt rõ ở những người làm việc từ xa.",
+          "This is particularly evident among + group.",
+          "This is particularly evident among remote workers.",
+          "The pattern is especially noticeable among people working remotely.",
+          "Among + group."
+        ],
+        [
+          "Sở thích nhà ở khác nhau đáng kể tùy hoàn cảnh gia đình.",
+          "X varies considerably depending on + N",
+          "Housing preferences vary considerably depending on household circumstances.",
+          "Different household circumstances can lead to very different housing preferences.",
+          "Vary depending on."
+        ],
+        [
+          "Thay vì xem người mua trẻ là nhóm đồng nhất, chúng ta cần phân biệt thu nhập và nhu cầu.",
+          "Rather than treating X as homogeneous, ...",
+          "Rather than treating younger buyers as a homogeneous group, we need to distinguish their incomes and needs.",
+          "We should segment younger buyers by income and needs rather than assume they are all alike.",
+          "Homogeneous group."
+        ],
+        [
+          "Làm việc kết hợp có thể thay đổi mô hình đi lại.",
+          "",
+          "Hybrid working may change commuting patterns.",
+          "Hybrid work could affect how often people commute.",
+          "working arrangement"
+        ],
+        [
+          "Sở thích thay đổi tùy hoàn cảnh hộ gia đình.",
+          "",
+          "Preferences vary according to household circumstances.",
+          "Households' situations influence their preferences.",
+          "circumstances of"
+        ],
+        [
+          "Người mua trẻ không phải nhóm đồng nhất.",
+          "",
+          "Younger buyers are not a homogeneous group.",
+          "Young buyers have diverse characteristics and needs.",
+          "adj + N"
+        ],
+        [
+          "Không gian chung có thể nuôi dưỡng cảm giác thuộc về.",
+          "",
+          "Shared spaces can foster a sense of belonging.",
+          "Communal areas may help residents feel connected.",
+          "sense of"
+        ],
+        [
+          "Không gian công cộng dễ tiếp cận có thể thúc đẩy tương tác xã hội.",
+          "",
+          "Accessible public spaces can foster social interaction.",
+          "Well-connected public spaces may encourage people to interact.",
+          "foster + N"
+        ],
+        [
+          "Cần xem xét phân bổ lợi ích giữa các nhóm thu nhập.",
+          "",
+          "We need to examine the distribution of benefits across income groups.",
+          "We should assess which income groups benefit.",
+          "distribution of"
+        ],
+        [
+          "Sở thích được nêu có thể khác lựa chọn thực tế.",
+          "",
+          "Stated preferences may differ from actual choices.",
+          "What people say they prefer may not match what they choose.",
+          "preference for"
+        ],
+        [
+          "Tính linh hoạt công việc khác nhau tùy nghề.",
+          "",
+          "Working flexibility differs by occupation.",
+          "Different occupations offer different levels of flexibility.",
+          "occupation of"
+        ],
+        [
+          "Chưa biết mô hình này có kéo dài hay không.",
+          "",
+          "We do not yet know whether the pattern will persist.",
+          "It remains unclear whether the trend will continue.",
+          "persist over time"
+        ],
+        [
+          "Ràng buộc thực tế có thể lấn át sở thích cá nhân.",
+          "",
+          "Practical constraints can outweigh personal preferences.",
+          "Practical limitations may matter more than individual preferences.",
+          "constraint on"
+        ]
+      ],
+      "paragraph": [
+        "Có sự chuyển dịch dần sang lịch làm việc linh hoạt ở một số ngành. Điều này có thể làm thay đổi ưu tiên về vị trí và không gian sống. Tuy nhiên, người làm việc từ xa không phải một nhóm đồng nhất. Sở thích được nêu cũng có thể khác lựa chọn thực tế vì hạn chế ngân sách. Chúng ta cần phân tích nhu cầu theo hoàn cảnh cụ thể thay vì khái quát hóa cho cả một thế hệ.",
+        "There has been a gradual shift toward flexible working arrangements in some industries. This may change priorities regarding location and living space. However, remote workers are not a homogeneous group. Stated preferences may also differ from actual choices because of budget constraints. We need to analyze demand according to specific circumstances rather than generalize across an entire generation.",
+        "Luyện cách nêu xu hướng có điều kiện và phân biệt preference/behavior."
+      ]
+    },
+    "141": {
+      "vi": "Công nghệ và đổi mới: lợi ích, giới hạn và áp dụng",
+      "objectives": [
+        "Mô tả khả năng ứng dụng công nghệ và năng suất.",
+        "Phân biệt tự động hóa, hỗ trợ và thay thế con người.",
+        "Thảo luận triển khai, kiểm soát và đánh giá hiệu quả."
+      ],
+      "warmup": "5 phút: nêu một nhận định, một nguyên nhân và một giới hạn về chủ đề. Các tình huống trong bài là ví dụ học ngôn ngữ, không phải báo cáo dữ liệu hiện hành.",
+      "structures": [
+        [
+          "X has the potential to + V",
+          "Nêu tiềm năng.",
+          "Automation has the potential to reduce repetitive work.",
+          "Tự động hóa có tiềm năng giảm công việc lặp lại.",
+          "Potential không bảo đảm."
+        ],
+        [
+          "The effectiveness of X depends on how + clause",
+          "Nêu điều kiện.",
+          "The effectiveness of the tool depends on how it is integrated into the workflow.",
+          "Hiệu quả công cụ phụ thuộc vào cách tích hợp vào quy trình.",
+          "Depends on how."
+        ],
+        [
+          "Rather than replacing X, Y can complement it.",
+          "Phân biệt thay thế và hỗ trợ.",
+          "Rather than replacing professional judgment, technology can complement it.",
+          "Thay vì thay thế nhận định chuyên môn, công nghệ có thể bổ trợ.",
+          "Complement khác compliment."
+        ],
+        [
+          "X introduces new risks that need to be addressed.",
+          "Nêu rủi ro mới.",
+          "New technology introduces risks that need to be addressed.",
+          "Công nghệ mới tạo ra rủi ro cần xử lý.",
+          "Address a risk."
+        ],
+        [
+          "The benefits should be measured against + N",
+          "Đánh giá ròng.",
+          "The benefits should be measured against implementation costs.",
+          "Lợi ích cần được đánh giá so với chi phí triển khai.",
+          "Measured against."
+        ]
+      ],
+      "transcript": "Organizations often introduce new technology in the expectation that it will improve productivity. Imagine an investment team considering an automated tool that can extract information from financial reports, identify inconsistent inputs, and prepare draft explanations of budget variances. The tool has the potential to reduce repetitive work, but its effectiveness would depend on how it is used.\n\nOne obvious benefit is that analysts may spend less time transferring figures between files. If the system can reliably identify the latest source document and apply consistent definitions, it could also reduce certain types of manual error. This may allow the team to spend more time reviewing assumptions and assessing the commercial implications of changes.\n\nHowever, automation does not automatically guarantee reliable results. A system may extract a figure correctly while interpreting its meaning incorrectly. For example, the value of awarded contracts might include expenditure that has already been recorded as actual cost. If the tool adds the two figures together without recognizing the overlap, the resulting forecast could contain a material error.\n\nThere is also a distinction between preparing a draft explanation and exercising professional judgment. A tool may identify that projected investment returns have changed, but a qualified analyst needs to assess whether the apparent drivers are supported by the underlying model. The analyst must also determine which assumptions remain uncertain and which decisions require authorization.\n\nThe implementation process should therefore include clear validation requirements. Rather than applying the tool to every workstream immediately, the team could start with a limited pilot. It could compare the automated results with manually verified outputs, record recurring errors, and assess the time required to review and correct the drafts. The benefits should be measured against the cost of setting up and maintaining the system, including the additional effort required to supervise it.\n\nInformation security is another consideration. A tool that handles confidential financial data must be assessed in relation to the organization's data protection requirements. The fact that a system is convenient does not mean that all information is appropriate to upload or share.\n\nThe most useful approach may be to identify tasks where technology complements human expertise rather than attempting to replace an entire professional role. Repetitive processing, initial checks, and draft preparation may be suitable areas for automation, while accountability for the final decision remains with the authorized individuals.\n\nA successful implementation should be judged by improvements in the quality and efficiency of the workflow, not simply by the number of automated steps. Technology creates value when it addresses an identifiable problem, produces reliable outputs, and fits the needs of the people using it. A careful evaluation should consider these outcomes alongside the risks and the resources required to achieve them.",
+      "questions": [
+        [
+          "What is the hypothetical tool intended to do?",
+          "Extract data, detect inconsistencies and draft variance explanations."
+        ],
+        [
+          "What time-saving benefit is possible?",
+          "Less manual transfer of figures."
+        ],
+        [
+          "What cost error is illustrated?",
+          "Double-counting actual costs included in awarded contracts."
+        ],
+        [
+          "Why is professional judgment still needed?",
+          "Validate drivers, uncertainty and decisions."
+        ],
+        [
+          "How should the pilot be evaluated?",
+          "Compare verified outputs, errors, time and implementation costs."
+        ],
+        [
+          "What additional consideration is raised?",
+          "Confidential data and information security."
+        ]
+      ],
+      "vocab": [
+        [
+          "automation",
+          "tự động hóa",
+          "Automation may reduce repetitive data entry.",
+          "ˌɔːtəˈmeɪʃən",
+          "workflow automation",
+          "automated processing",
+          "manual processing",
+          "automation of"
+        ],
+        [
+          "complement",
+          "bổ trợ",
+          "The tool should complement professional judgment.",
+          "ˈkɑːmpləment",
+          "complement human expertise",
+          "supplement",
+          "replace (đối chiếu)",
+          "complement + N"
+        ],
+        [
+          "integrate",
+          "tích hợp",
+          "We need to integrate the tool into the existing workflow.",
+          "ˈɪntəɡreɪt",
+          "integrate into a workflow",
+          "incorporate",
+          "separate",
+          "integrate X into Y"
+        ],
+        [
+          "overlap",
+          "chồng lấn",
+          "We must check for overlap between actual and committed costs.",
+          "ˌoʊvərˈlæp",
+          "overlapping cost figures",
+          "duplication",
+          "separation",
+          "overlap between"
+        ],
+        [
+          "validation",
+          "xác minh",
+          "The system needs clear validation requirements.",
+          "ˌvæləˈdeɪʃən",
+          "validation requirements",
+          "verification",
+          "—",
+          "validation of"
+        ],
+        [
+          "pilot",
+          "thử nghiệm giới hạn",
+          "A limited pilot would help identify recurring errors.",
+          "ˈpaɪlət",
+          "conduct a pilot",
+          "trial",
+          "full rollout (đối chiếu)",
+          "pilot of"
+        ],
+        [
+          "rollout",
+          "triển khai rộng",
+          "A phased rollout may reduce implementation risk.",
+          "ˈroʊlaʊt",
+          "phased rollout",
+          "deployment",
+          "withdrawal",
+          "rollout of"
+        ],
+        [
+          "oversight",
+          "giám sát",
+          "Human oversight remains essential for material decisions.",
+          "ˈoʊvərsaɪt",
+          "human oversight",
+          "supervision",
+          "—",
+          "oversight of"
+        ],
+        [
+          "confidential",
+          "bảo mật",
+          "Confidential information must be handled appropriately.",
+          "ˌkɑːnfəˈdenʃəl",
+          "confidential information",
+          "private",
+          "public",
+          "adj + N"
+        ],
+        [
+          "productivity",
+          "năng suất",
+          "Productivity gains should be measured against review costs.",
+          "ˌproʊdəkˈtɪvəti",
+          "measure productivity gains",
+          "output efficiency",
+          "—",
+          "productivity of"
+        ],
+        [
+          "repetitive",
+          "lặp lại",
+          "Repetitive tasks may be automated.",
+          "rɪˈpetətɪv",
+          "repetitive tasks",
+          "routine",
+          "varied",
+          "adj + N"
+        ],
+        [
+          "deployment",
+          "triển khai",
+          "Deployment requires preparation.",
+          "dɪˈplɔɪmənt",
+          "technology deployment",
+          "implementation",
+          "—",
+          "deployment of"
+        ],
+        [
+          "accountability",
+          "trách nhiệm giải trình",
+          "Accountability remains with the team.",
+          "əˌkaʊntəˈbɪləti",
+          "retain accountability",
+          "responsibility",
+          "—",
+          "accountability for"
+        ],
+        [
+          "safeguard",
+          "biện pháp bảo vệ",
+          "Establish safeguards against data misuse.",
+          "ˈseɪfɡɑːrd",
+          "appropriate safeguards",
+          "protection",
+          "—",
+          "safeguard against"
+        ],
+        [
+          "reliably",
+          "đáng tin cậy",
+          "The system must perform reliably.",
+          "rɪˈlaɪəbli",
+          "perform reliably",
+          "dependably",
+          "unreliably",
+          "adverb"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tự động hóa có tiềm năng giảm công việc lặp lại.",
+          "X has the potential to + V",
+          "Automation has the potential to reduce repetitive work.",
+          "Automation could reduce the amount of repetitive work.",
+          "Potential không bảo đảm."
+        ],
+        [
+          "Hiệu quả công cụ phụ thuộc vào cách tích hợp vào quy trình.",
+          "The effectiveness of X depends on how + clause",
+          "The effectiveness of the tool depends on how it is integrated into the workflow.",
+          "How the tool fits into the workflow determines its effectiveness.",
+          "Depends on how."
+        ],
+        [
+          "Thay vì thay thế nhận định chuyên môn, công nghệ có thể bổ trợ.",
+          "Rather than replacing X, Y can complement it.",
+          "Rather than replacing professional judgment, technology can complement it.",
+          "Technology can support professional judgment instead of substituting for it.",
+          "Complement khác compliment."
+        ],
+        [
+          "Công nghệ mới tạo ra rủi ro cần xử lý.",
+          "X introduces new risks that need to be addressed.",
+          "New technology introduces risks that need to be addressed.",
+          "New tools may create additional risks that require attention.",
+          "Address a risk."
+        ],
+        [
+          "Lợi ích cần được đánh giá so với chi phí triển khai.",
+          "The benefits should be measured against + N",
+          "The benefits should be measured against implementation costs.",
+          "We should assess the benefits in relation to the cost of implementation.",
+          "Measured against."
+        ],
+        [
+          "Tự động hóa có thể giảm nhập dữ liệu lặp lại.",
+          "",
+          "Automation may reduce repetitive data entry.",
+          "Automated processing could reduce manual data entry.",
+          "automation of"
+        ],
+        [
+          "Công cụ nên bổ trợ nhận định chuyên môn.",
+          "",
+          "The tool should complement professional judgment.",
+          "The tool should support rather than replace professional judgment.",
+          "complement + N"
+        ],
+        [
+          "Cần tích hợp công cụ vào quy trình hiện tại.",
+          "",
+          "We need to integrate the tool into the existing workflow.",
+          "The tool needs to fit into the existing process.",
+          "integrate X into Y"
+        ],
+        [
+          "Phải kiểm tra chồng lấn giữa chi phí thực tế và cam kết.",
+          "",
+          "We must check for overlap between actual and committed costs.",
+          "We should ensure that actual and committed costs are not double-counted.",
+          "overlap between"
+        ],
+        [
+          "Hệ thống cần yêu cầu xác minh rõ ràng.",
+          "",
+          "The system needs clear validation requirements.",
+          "We should define how its outputs will be verified.",
+          "validation of"
+        ],
+        [
+          "Thử nghiệm giới hạn sẽ giúp xác định lỗi lặp lại.",
+          "",
+          "A limited pilot would help identify recurring errors.",
+          "A small-scale trial could reveal repeated mistakes.",
+          "pilot of"
+        ],
+        [
+          "Triển khai theo giai đoạn có thể giảm rủi ro.",
+          "",
+          "A phased rollout may reduce implementation risk.",
+          "Gradual deployment could help manage implementation risks.",
+          "rollout of"
+        ],
+        [
+          "Giám sát của con người vẫn thiết yếu cho quyết định trọng yếu.",
+          "",
+          "Human oversight remains essential for material decisions.",
+          "Material decisions still require human supervision.",
+          "oversight of"
+        ],
+        [
+          "Thông tin bảo mật phải được xử lý phù hợp.",
+          "",
+          "Confidential information must be handled appropriately.",
+          "Sensitive information requires appropriate safeguards.",
+          "adj + N"
+        ],
+        [
+          "Mức tăng năng suất cần được đánh giá so với chi phí rà soát.",
+          "",
+          "Productivity gains should be measured against review costs.",
+          "We should compare efficiency improvements with the effort needed to review outputs.",
+          "productivity of"
+        ]
+      ],
+      "paragraph": [
+        "Tự động hóa có tiềm năng giảm công việc nhập liệu và đối chiếu lặp lại. Tuy nhiên, hiệu quả phụ thuộc vào chất lượng dữ liệu và cách tích hợp công cụ vào quy trình. Công nghệ nên bổ trợ nhận định chuyên môn thay vì thay thế trách nhiệm của người ra quyết định. Chúng tôi đề xuất thử nghiệm giới hạn và so sánh kết quả với dữ liệu đã xác minh. Lợi ích năng suất cần được đánh giá so với chi phí triển khai và giám sát.",
+        "Automation has the potential to reduce repetitive data entry and reconciliation. However, its effectiveness depends on data quality and how the tool is integrated into the workflow. Technology should complement professional judgment rather than replace the decision-maker's accountability. We recommend a limited pilot and comparison with verified outputs. Productivity gains should be assessed against implementation and oversight costs.",
+        "Luyện nêu benefit → mechanism → risk → pilot → evaluation."
+      ]
+    },
+    "142": {
+      "vi": "Phát triển đô thị và chất lượng sống",
+      "objectives": [
+        "Mô tả đô thị hóa, kết nối và dịch vụ công cộng.",
+        "Đánh giá tác động đến cư dân theo điều kiện thực tế.",
+        "Phân biệt hạ tầng đã vận hành với tiềm năng tương lai."
+      ],
+      "warmup": "5 phút: nêu một nhận định, một nguyên nhân và một giới hạn về chủ đề. Các tình huống trong bài là ví dụ học ngôn ngữ, không phải báo cáo dữ liệu hiện hành.",
+      "structures": [
+        [
+          "X plays a crucial role in + N/V-ing",
+          "Nêu vai trò.",
+          "Transport connectivity plays a crucial role in access to employment.",
+          "Kết nối giao thông đóng vai trò quan trọng trong khả năng tiếp cận việc làm.",
+          "Role in."
+        ],
+        [
+          "X needs to keep pace with Y.",
+          "Nêu nhu cầu đồng bộ.",
+          "Infrastructure needs to keep pace with population growth.",
+          "Hạ tầng cần theo kịp tốc độ tăng dân số.",
+          "Keep pace with."
+        ],
+        [
+          "The benefits are contingent on + N",
+          "Nêu điều kiện lợi ích.",
+          "The benefits are contingent on completion timing and the quality of connectivity.",
+          "Lợi ích phụ thuộc thời điểm hoàn thành và chất lượng kết nối.",
+          "Contingent on."
+        ],
+        [
+          "X is better assessed in terms of + N",
+          "Nêu tiêu chí thực chất.",
+          "Accessibility is better assessed in terms of actual travel time.",
+          "Khả năng tiếp cận nên được đánh giá theo thời gian đi lại thực tế.",
+          "In terms of."
+        ],
+        [
+          "It is essential to distinguish between A and B.",
+          "Phân biệt thực tế và dự kiến.",
+          "It is essential to distinguish between operational amenities and planned facilities.",
+          "Cần phân biệt tiện ích đang vận hành và tiện ích quy hoạch.",
+          "Between."
+        ]
+      ],
+      "transcript": "Urban development can improve the opportunities available to residents, but the benefits of a new project depend on how it interacts with the surrounding city. Consider a hypothetical residential neighborhood located near a river and a proposed transport corridor. The setting may offer attractive views and access to future infrastructure, yet these features do not automatically guarantee a convenient daily life.\n\nA useful assessment begins with the needs of the people who will live there. Residents may need to travel to work, take children to school, buy groceries, obtain healthcare, or participate in social and recreational activities. The quality of the location should therefore be assessed in terms of actual access to these destinations rather than distance on a map alone.\n\nA shopping center that appears close may be difficult to reach if the road network is incomplete or pedestrian routes are unsafe. Conversely, a destination that is farther away may be convenient if a reliable transport connection is available. Travel time can vary substantially by time of day, mode of transport, and the condition of local roads.\n\nThe distinction between current and future amenities is equally important. A proposed bridge, school, or commercial center may add to the long-term potential of an area, but its benefits are contingent on completion and operation. Residents moving into a development before these facilities open may experience several years of limited convenience. An assessment should identify which services are available at handover and which are expected only at a later stage.\n\nPopulation growth can create opportunities for local businesses. As more households move into an area, demand for restaurants, supermarkets, and other services may increase. Nevertheless, the growth of residential supply alone does not guarantee that sufficient commercial facilities will appear immediately. The viability of such businesses depends on customer spending, accessibility, operating costs, and the number of people actually living nearby.\n\nPublic infrastructure must also keep pace with population growth. Roads, drainage, public spaces, and other shared facilities may face increasing pressure if new development is not accompanied by adequate investment. An attractive individual development can still experience difficulties if the surrounding urban systems are unable to accommodate additional residents.\n\nFor these reasons, urban quality is best understood as a combination of location, accessibility, available services, environmental conditions, and the timing of development. A thoughtful assessment recognizes the difference between a project's potential and its current living conditions. It also identifies the improvements that would make the area more convenient over time. This approach allows us to discuss future opportunities without presenting unconfirmed infrastructure or amenities as benefits that residents already enjoy.",
+      "questions": [
+        [
+          "What features make the hypothetical location potentially attractive?",
+          "River views and a proposed transport corridor."
+        ],
+        [
+          "Why is map distance insufficient?",
+          "Actual access depends on routes, traffic and modes."
+        ],
+        [
+          "What distinguishes current from future amenities?",
+          "Whether they are operational."
+        ],
+        [
+          "What determines viability of local businesses?",
+          "Spending, accessibility, costs and actual residents."
+        ],
+        [
+          "What infrastructure needs to keep pace?",
+          "Roads, drainage and shared facilities."
+        ],
+        [
+          "How should urban quality be assessed?",
+          "Through access, services, environment and timing."
+        ]
+      ],
+      "vocab": [
+        [
+          "accessibility",
+          "khả năng tiếp cận",
+          "Accessibility should reflect actual travel conditions.",
+          "əkˌsesəˈbɪləti",
+          "assess accessibility",
+          "ease of access",
+          "inaccessibility",
+          "accessibility to/of"
+        ],
+        [
+          "connectivity",
+          "khả năng kết nối",
+          "Improved connectivity may expand access to employment.",
+          "ˌkɑːnekˈtɪvəti",
+          "transport connectivity",
+          "connectedness",
+          "isolation",
+          "connectivity between"
+        ],
+        [
+          "pedestrian",
+          "thuộc người đi bộ",
+          "Safe pedestrian routes can improve daily convenience.",
+          "pəˈdestriən",
+          "pedestrian infrastructure",
+          "walking-related",
+          "vehicular (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "operational",
+          "đang hoạt động",
+          "Only operational facilities provide immediate access.",
+          "ˌɑːpəˈreɪʃənəl",
+          "operational amenities",
+          "in service",
+          "nonoperational",
+          "adj + N"
+        ],
+        [
+          "catchment",
+          "vùng phục vụ, thu hút khách",
+          "Retail viability depends partly on the local catchment.",
+          "ˈkætʃmənt",
+          "customer catchment area",
+          "service area",
+          "—",
+          "catchment for"
+        ],
+        [
+          "occupancy",
+          "mức độ cư trú, lấp đầy",
+          "Actual occupancy may be lower than the number of completed units suggests.",
+          "ˈɑːkjəpənsi",
+          "residential occupancy",
+          "occupation rate",
+          "vacancy",
+          "occupancy of"
+        ],
+        [
+          "accommodate",
+          "đáp ứng, chứa",
+          "Public infrastructure must accommodate additional residents.",
+          "əˈkɑːmədeɪt",
+          "accommodate population growth",
+          "provide capacity for",
+          "—",
+          "accommodate + N"
+        ],
+        [
+          "drainage",
+          "thoát nước",
+          "Drainage capacity needs to be assessed alongside road access.",
+          "ˈdreɪnɪdʒ",
+          "improve drainage capacity",
+          "water removal system",
+          "—",
+          "drainage of"
+        ],
+        [
+          "contingent",
+          "phụ thuộc điều kiện",
+          "Future benefits are contingent on timely completion.",
+          "kənˈtɪndʒənt",
+          "contingent on completion",
+          "dependent",
+          "unconditional",
+          "on + N"
+        ],
+        [
+          "livability",
+          "chất lượng, mức độ đáng sống",
+          "Livability depends on more than the quality of individual homes.",
+          "ˌlɪvəˈbɪləti",
+          "improve urban livability",
+          "quality of living",
+          "—",
+          "livability of"
+        ],
+        [
+          "corridor",
+          "hành lang",
+          "The proposed corridor may improve access.",
+          "ˈkɔːrədər",
+          "transport corridor",
+          "route",
+          "—",
+          "corridor connecting"
+        ],
+        [
+          "commute",
+          "đi lại đi làm",
+          "Assess the actual commute.",
+          "kəˈmjuːt",
+          "daily commute",
+          "work journey",
+          "—",
+          "commute to"
+        ],
+        [
+          "viability",
+          "tính khả thi",
+          "Retail viability depends on spending.",
+          "ˌvaɪəˈbɪləti",
+          "retail viability",
+          "commercial feasibility",
+          "—",
+          "viability of"
+        ],
+        [
+          "surrounding",
+          "xung quanh",
+          "Assess surrounding services.",
+          "səˈraʊndɪŋ",
+          "surrounding neighborhood",
+          "nearby",
+          "—",
+          "adj + N"
+        ],
+        [
+          "handover",
+          "bàn giao",
+          "Services should be assessed at handover.",
+          "ˈhændoʊvər",
+          "available at handover",
+          "delivery",
+          "—",
+          "handover of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Kết nối giao thông đóng vai trò quan trọng trong khả năng tiếp cận việc làm.",
+          "X plays a crucial role in + N/V-ing",
+          "Transport connectivity plays a crucial role in access to employment.",
+          "Transport links are important for connecting residents to jobs.",
+          "Role in."
+        ],
+        [
+          "Hạ tầng cần theo kịp tốc độ tăng dân số.",
+          "X needs to keep pace with Y.",
+          "Infrastructure needs to keep pace with population growth.",
+          "Infrastructure capacity must expand in line with population growth.",
+          "Keep pace with."
+        ],
+        [
+          "Lợi ích phụ thuộc thời điểm hoàn thành và chất lượng kết nối.",
+          "The benefits are contingent on + N",
+          "The benefits are contingent on completion timing and the quality of connectivity.",
+          "The benefits depend on when the infrastructure opens and how well it connects the area.",
+          "Contingent on."
+        ],
+        [
+          "Khả năng tiếp cận nên được đánh giá theo thời gian đi lại thực tế.",
+          "X is better assessed in terms of + N",
+          "Accessibility is better assessed in terms of actual travel time.",
+          "Actual travel time is a more useful measure of accessibility.",
+          "In terms of."
+        ],
+        [
+          "Cần phân biệt tiện ích đang vận hành và tiện ích quy hoạch.",
+          "It is essential to distinguish between A and B.",
+          "It is essential to distinguish between operational amenities and planned facilities.",
+          "We must separate existing amenities from those that are only planned.",
+          "Between."
+        ],
+        [
+          "Khả năng tiếp cận cần phản ánh điều kiện đi lại thực tế.",
+          "",
+          "Accessibility should reflect actual travel conditions.",
+          "Real travel conditions should inform accessibility assessments.",
+          "accessibility to/of"
+        ],
+        [
+          "Kết nối tốt hơn có thể mở rộng khả năng tiếp cận việc làm.",
+          "",
+          "Improved connectivity may expand access to employment.",
+          "Better transport links could connect residents to more jobs.",
+          "connectivity between"
+        ],
+        [
+          "Lối đi bộ an toàn có thể cải thiện tiện lợi hằng ngày.",
+          "",
+          "Safe pedestrian routes can improve daily convenience.",
+          "Safe walking routes may make everyday journeys easier.",
+          "adj + N"
+        ],
+        [
+          "Chỉ tiện ích đang hoạt động mới có thể tiếp cận ngay.",
+          "",
+          "Only operational facilities provide immediate access.",
+          "Residents can use only facilities that are already in service.",
+          "adj + N"
+        ],
+        [
+          "Tính khả thi bán lẻ phần nào phụ thuộc vùng khách hàng.",
+          "",
+          "Retail viability depends partly on the local catchment.",
+          "Shops depend partly on the surrounding customer base.",
+          "catchment for"
+        ],
+        [
+          "Mức độ cư trú thực tế có thể thấp hơn số căn hoàn thành gợi ra.",
+          "",
+          "Actual occupancy may be lower than the number of completed units suggests.",
+          "Completed housing units do not necessarily represent occupied homes.",
+          "occupancy of"
+        ],
+        [
+          "Hạ tầng công cộng phải đáp ứng thêm cư dân.",
+          "",
+          "Public infrastructure must accommodate additional residents.",
+          "Public services need enough capacity for more residents.",
+          "accommodate + N"
+        ],
+        [
+          "Năng lực thoát nước cần được đánh giá cùng khả năng tiếp cận đường bộ.",
+          "",
+          "Drainage capacity needs to be assessed alongside road access.",
+          "The review should cover drainage as well as roads.",
+          "drainage of"
+        ],
+        [
+          "Lợi ích tương lai phụ thuộc hoàn thành đúng hạn.",
+          "",
+          "Future benefits are contingent on timely completion.",
+          "Future benefits depend on the infrastructure being completed on time.",
+          "on + N"
+        ],
+        [
+          "Mức độ đáng sống phụ thuộc nhiều hơn chất lượng từng căn nhà.",
+          "",
+          "Livability depends on more than the quality of individual homes.",
+          "The quality of urban life involves more than individual housing quality.",
+          "livability of"
+        ]
+      ],
+      "paragraph": [
+        "Dự án có thể có lợi thế về tầm nhìn và kết nối tương lai. Tuy nhiên, chất lượng sống cần được đánh giá theo thời gian đi lại và khả năng tiếp cận các dịch vụ hằng ngày. Cần phân biệt tiện ích đang vận hành với những tiện ích mới quy hoạch. Hạ tầng công cộng phải theo kịp dân số thực tế. Vì vậy, chúng tôi đánh giá cả điều kiện sống tại thời điểm bàn giao và tiềm năng cải thiện trong dài hạn.",
+        "The project may offer advantages in terms of views and future connectivity. However, livability needs to be assessed in terms of travel times and access to everyday services. Operational amenities must be distinguished from facilities that are only planned. Public infrastructure needs to keep pace with the actual population. We therefore assess both living conditions at handover and the potential for longer-term improvements.",
+        "Phân biệt existing/committed/planned; access thực tế thay vì bán kính đơn thuần."
+      ]
+    },
+    "143": {
+      "vi": "Phát triển bền vững và đánh giá tác động dài hạn",
+      "objectives": [
+        "Thảo luận hiệu quả tài nguyên và chi phí vòng đời.",
+        "Phân biệt mục tiêu, chỉ số và bằng chứng thực hiện.",
+        "Cân bằng lợi ích môi trường, xã hội và tài chính."
+      ],
+      "warmup": "5 phút: nêu một nhận định, một nguyên nhân và một giới hạn về chủ đề. Các tình huống trong bài là ví dụ học ngôn ngữ, không phải báo cáo dữ liệu hiện hành.",
+      "structures": [
+        [
+          "X should be assessed over its entire life cycle.",
+          "Đánh giá cả vòng đời.",
+          "The cost of the design should be assessed over its entire life cycle.",
+          "Chi phí của thiết kế cần được đánh giá suốt vòng đời.",
+          "Life cycle."
+        ],
+        [
+          "X may involve higher upfront costs but lower operating costs.",
+          "So sánh đầu tư và vận hành.",
+          "An energy-efficient design may involve higher upfront costs but lower operating costs.",
+          "Thiết kế tiết kiệm năng lượng có thể có chi phí ban đầu cao nhưng vận hành thấp hơn.",
+          "May."
+        ],
+        [
+          "The extent of the environmental benefit depends on + N",
+          "Nêu điều kiện.",
+          "The extent of the environmental benefit depends on actual operating practices.",
+          "Mức lợi ích môi trường phụ thuộc cách vận hành thực tế.",
+          "Extent of."
+        ],
+        [
+          "X needs to be backed by measurable indicators.",
+          "Yêu cầu bằng chứng.",
+          "Sustainability objectives need to be backed by measurable indicators.",
+          "Mục tiêu bền vững cần được hỗ trợ bằng chỉ số đo lường.",
+          "Backed by."
+        ],
+        [
+          "Rather than focusing solely on X, we should consider Y.",
+          "Mở rộng tiêu chí.",
+          "Rather than focusing solely on construction costs, we should consider residents' long-term expenses.",
+          "Thay vì chỉ tập trung chi phí xây dựng, cần xét chi phí dài hạn của cư dân.",
+          "Solely on."
+        ]
+      ],
+      "transcript": "Sustainable development is sometimes discussed as though environmental performance and financial performance were completely separate objectives. In practice, their relationship can be more complex. Imagine a developer considering several design changes intended to reduce the energy and water consumption of a new residential building.\n\nSome of these measures may require additional upfront investment. Better insulation, more efficient equipment, or improved water management systems could increase the initial construction budget. However, they may also reduce operating expenses over the life of the building. A comparison based only on construction costs would therefore provide an incomplete picture.\n\nA life-cycle assessment considers costs and impacts beyond the initial development period. From a financial perspective, the analysis might include the cost of installation, maintenance, replacement, and expected energy consumption. These costs occur at different times, so an appropriate comparison should consider their timing as well as their total amount. The assumptions about usage, maintenance, and equipment performance need to be clearly stated.\n\nThe distribution of costs and benefits is also important. The developer may bear the cost of a more efficient design, while residents receive much of the benefit through lower utility bills. Whether the additional investment is commercially attractive to the developer may depend on customers' willingness to pay, the pricing strategy, and the ownership or management arrangements.\n\nEnvironmental benefits also require careful verification. A building designed to consume less energy may not achieve the expected performance if the equipment is operated inefficiently or if maintenance is inadequate. A sustainability claim should therefore distinguish between designed performance, modeled estimates, and measured results after occupancy.\n\nSocial considerations may be relevant as well. Safe public spaces, accessible facilities, and comfortable walking routes can contribute to residents' well-being. However, the practical value of these features depends on their design, maintenance, accessibility, and actual use. Simply including a feature in a development plan does not establish that it will achieve the intended social outcome.\n\nA useful sustainability assessment should identify the objectives, define measurable indicators, and establish how performance will be monitored. For example, a team might compare expected energy consumption per square meter, maintenance costs, and the accessibility of common areas. It should also explain the limitations of the available evidence.\n\nThe goal is not to assume that every sustainable design measure automatically generates a financial return. Some measures may be justified by long-term environmental or social benefits, while others may provide measurable cost savings. A well-structured assessment makes these distinctions explicit and evaluates the trade-offs. It helps decision-makers understand what they are investing in, who is expected to benefit, and how the results can be verified over time.",
+      "questions": [
+        [
+          "Why might a sustainable design cost more initially?",
+          "Efficient equipment and improved systems require investment."
+        ],
+        [
+          "What does life-cycle cost consider?",
+          "Installation, maintenance, replacement and operating costs over time."
+        ],
+        [
+          "Why does distribution of benefits matter?",
+          "Developer may pay while residents benefit."
+        ],
+        [
+          "Why distinguish modeled and measured performance?",
+          "Actual operation may differ from design estimates."
+        ],
+        [
+          "What social benefits are discussed?",
+          "Accessible facilities, public space and well-being."
+        ],
+        [
+          "What should an assessment define?",
+          "Objectives, indicators, monitoring and limitations."
+        ]
+      ],
+      "vocab": [
+        [
+          "life-cycle cost",
+          "chi phí vòng đời",
+          "Life-cycle costs should include maintenance and replacement.",
+          "ˈlaɪf ˌsaɪkəl kɔːst",
+          "assess life-cycle costs",
+          "whole-life cost",
+          "initial cost (đối chiếu)",
+          "cost of"
+        ],
+        [
+          "energy-efficient",
+          "tiết kiệm năng lượng",
+          "Energy-efficient equipment may reduce operating expenses.",
+          "ˈenərdʒi ɪˈfɪʃənt",
+          "energy-efficient equipment",
+          "energy-saving",
+          "energy-intensive",
+          "adj + N"
+        ],
+        [
+          "upfront expenditure",
+          "chi phí ban đầu",
+          "Higher upfront expenditure may be justified by long-term savings.",
+          "ˌʌpˈfrʌnt ɪkˈspendɪtʃər",
+          "higher upfront expenditure",
+          "initial outlay",
+          "deferred expenditure",
+          "expenditure on"
+        ],
+        [
+          "utility bill",
+          "hóa đơn tiện ích",
+          "Residents may benefit from lower utility bills.",
+          "juːˈtɪləti bɪl",
+          "reduce utility bills",
+          "energy/water bill",
+          "—",
+          "bill for"
+        ],
+        [
+          "consumption",
+          "mức tiêu thụ",
+          "Actual energy consumption needs to be monitored.",
+          "kənˈsʌmpʃən",
+          "monitor energy consumption",
+          "usage",
+          "—",
+          "consumption of"
+        ],
+        [
+          "willingness to pay",
+          "mức sẵn lòng chi trả",
+          "We need to assess buyers' willingness to pay for efficient designs.",
+          "ˈwɪlɪŋnəs tə peɪ",
+          "assess willingness to pay",
+          "readiness to pay",
+          "—",
+          "for + N"
+        ],
+        [
+          "measurable",
+          "có thể đo lường",
+          "Sustainability objectives should have measurable indicators.",
+          "ˈmeʒərəbəl",
+          "measurable indicator",
+          "quantifiable",
+          "unmeasurable",
+          "adj + N"
+        ],
+        [
+          "performance gap",
+          "chênh lệch hiệu suất",
+          "A performance gap may arise between design and actual operation.",
+          "pərˈfɔːrməns ɡæp",
+          "design-performance gap",
+          "difference in performance",
+          "—",
+          "gap between"
+        ],
+        [
+          "maintenance",
+          "bảo trì",
+          "Inadequate maintenance could reduce expected benefits.",
+          "ˈmeɪntənəns",
+          "ongoing maintenance",
+          "upkeep",
+          "neglect",
+          "maintenance of"
+        ],
+        [
+          "verify",
+          "xác minh",
+          "We should verify the actual outcomes after occupancy.",
+          "ˈverəfaɪ",
+          "verify measured outcomes",
+          "confirm",
+          "—",
+          "verify against"
+        ],
+        [
+          "insulation",
+          "vật liệu/cách nhiệt",
+          "Better insulation may reduce cooling needs.",
+          "ˌɪnsəˈleɪʃən",
+          "improve insulation",
+          "thermal protection",
+          "—",
+          "insulation of"
+        ],
+        [
+          "replacement",
+          "thay thế",
+          "Account for equipment replacement.",
+          "rɪˈpleɪsmənt",
+          "equipment replacement",
+          "renewal",
+          "—",
+          "replacement of"
+        ],
+        [
+          "well-being",
+          "sức khỏe và chất lượng sống",
+          "Design can support well-being.",
+          "ˌwel ˈbiːɪŋ",
+          "support residents' well-being",
+          "welfare",
+          "—",
+          "well-being of"
+        ],
+        [
+          "sustainability",
+          "tính bền vững",
+          "Define sustainability objectives.",
+          "səˌsteɪnəˈbɪləti",
+          "sustainability objectives",
+          "long-term viability (gần nghĩa)",
+          "unsustainability",
+          "sustainability of"
+        ],
+        [
+          "trade-off",
+          "đánh đổi",
+          "Identify the trade-offs.",
+          "ˈtreɪd ɔːf",
+          "assess environmental trade-offs",
+          "compromise",
+          "—",
+          "between"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chi phí của thiết kế cần được đánh giá suốt vòng đời.",
+          "X should be assessed over its entire life cycle.",
+          "The cost of the design should be assessed over its entire life cycle.",
+          "We need to evaluate the design's costs throughout its life cycle.",
+          "Life cycle."
+        ],
+        [
+          "Thiết kế tiết kiệm năng lượng có thể có chi phí ban đầu cao nhưng vận hành thấp hơn.",
+          "X may involve higher upfront costs but lower operating costs.",
+          "An energy-efficient design may involve higher upfront costs but lower operating costs.",
+          "Energy-efficient design may cost more initially but less to operate.",
+          "May."
+        ],
+        [
+          "Mức lợi ích môi trường phụ thuộc cách vận hành thực tế.",
+          "The extent of the environmental benefit depends on + N",
+          "The extent of the environmental benefit depends on actual operating practices.",
+          "Environmental benefits depend on how the building is actually operated.",
+          "Extent of."
+        ],
+        [
+          "Mục tiêu bền vững cần được hỗ trợ bằng chỉ số đo lường.",
+          "X needs to be backed by measurable indicators.",
+          "Sustainability objectives need to be backed by measurable indicators.",
+          "We need measurable indicators to support sustainability objectives.",
+          "Backed by."
+        ],
+        [
+          "Thay vì chỉ tập trung chi phí xây dựng, cần xét chi phí dài hạn của cư dân.",
+          "Rather than focusing solely on X, we should consider Y.",
+          "Rather than focusing solely on construction costs, we should consider residents' long-term expenses.",
+          "We should consider residents' long-term expenses alongside construction costs.",
+          "Solely on."
+        ],
+        [
+          "Chi phí vòng đời cần bao gồm bảo trì và thay thế.",
+          "",
+          "Life-cycle costs should include maintenance and replacement.",
+          "Maintenance and replacement should form part of whole-life costing.",
+          "cost of"
+        ],
+        [
+          "Thiết bị tiết kiệm năng lượng có thể giảm chi phí vận hành.",
+          "",
+          "Energy-efficient equipment may reduce operating expenses.",
+          "Efficient equipment could lower energy-related operating costs.",
+          "adj + N"
+        ],
+        [
+          "Chi phí ban đầu cao hơn có thể hợp lý nhờ tiết kiệm dài hạn.",
+          "",
+          "Higher upfront expenditure may be justified by long-term savings.",
+          "Long-term savings could justify a larger initial outlay.",
+          "expenditure on"
+        ],
+        [
+          "Cư dân có thể hưởng lợi từ hóa đơn tiện ích thấp hơn.",
+          "",
+          "Residents may benefit from lower utility bills.",
+          "Lower household utility costs may benefit residents.",
+          "bill for"
+        ],
+        [
+          "Cần theo dõi tiêu thụ năng lượng thực tế.",
+          "",
+          "Actual energy consumption needs to be monitored.",
+          "We should monitor how much energy is actually used.",
+          "consumption of"
+        ],
+        [
+          "Cần đánh giá mức sẵn lòng chi trả cho thiết kế tiết kiệm.",
+          "",
+          "We need to assess buyers' willingness to pay for efficient designs.",
+          "We should investigate whether buyers value energy-efficient designs enough to pay more.",
+          "for + N"
+        ],
+        [
+          "Mục tiêu bền vững cần có chỉ số đo lường được.",
+          "",
+          "Sustainability objectives should have measurable indicators.",
+          "We need quantifiable indicators for sustainability objectives.",
+          "adj + N"
+        ],
+        [
+          "Có thể có chênh lệch giữa thiết kế và vận hành thực tế.",
+          "",
+          "A performance gap may arise between design and actual operation.",
+          "Actual operating performance may differ from design expectations.",
+          "gap between"
+        ],
+        [
+          "Bảo trì không đầy đủ có thể làm giảm lợi ích dự kiến.",
+          "",
+          "Inadequate maintenance could reduce expected benefits.",
+          "Poor maintenance may undermine the expected benefits.",
+          "maintenance of"
+        ],
+        [
+          "Nên xác minh kết quả thực tế sau khi cư dân vào ở.",
+          "",
+          "We should verify the actual outcomes after occupancy.",
+          "Measured outcomes should be checked once the building is occupied.",
+          "verify against"
+        ]
+      ],
+      "paragraph": [
+        "Thiết kế tiết kiệm năng lượng có thể làm tăng chi phí đầu tư ban đầu nhưng giảm chi phí vận hành. Cần đánh giá chi phí suốt vòng đời, bao gồm bảo trì và thay thế thiết bị. Lợi ích của chủ đầu tư có thể khác lợi ích của cư dân. Chúng tôi cần phân biệt hiệu suất thiết kế với kết quả đo lường thực tế. Các mục tiêu bền vững nên gắn với chỉ số, trách nhiệm và phương pháp theo dõi rõ ràng.",
+        "An energy-efficient design may increase upfront investment but reduce operating costs. Costs should be assessed over the entire life cycle, including maintenance and equipment replacement. The benefits to the developer may differ from those to residents. We need to distinguish designed performance from measured results. Sustainability objectives should be linked to clear indicators, responsibilities, and monitoring methods.",
+        "Luyện life-cycle assessment, distribution of benefits và đo lường kết quả."
+      ]
+    },
     "151": {
       "vi": "Một ý – nhiều cách diễn đạt linh hoạt",
       "objectives": [
