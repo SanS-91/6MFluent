@@ -10,21 +10,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "First listen: write only the speaker's main point; no transcript.",
     "structures": [
       [
-        "Independent reformulation",
+        "S + looked + adjective but + be + adjective",
         "Promising ≠ conclusive.",
         "The initial results looked encouraging but were difficult to interpret.",
         "Kết quả ban đầu có vẻ khả quan nhưng khó diễn giải.",
         "Early findings were promising, although their interpretation was not straightforward."
       ],
       [
-        "Independent reformulation",
+        "coincide with + noun",
         "Coincide with.",
         "The rollout coincided with a quieter reporting period.",
         "Việc triển khai trùng với giai đoạn ít báo cáo hơn.",
         "The system was introduced during a less busy reporting period."
       ],
       [
-        "Independent reformulation",
+        "It remains unclear how much ... is attributable to ...",
         "Extent to which.",
         "It remains unclear how much of the improvement is attributable to the new system.",
         "Chưa rõ bao nhiêu phần cải thiện đến từ hệ thống mới.",
@@ -311,14 +311,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Điều khiến các quản lý lo ngại không hẳn là con số báo cáo mà là cách diễn giải nó.",
         "",
         "It is not so much the reported figure as its interpretation that concerns the managers.",
-        "",
+        "The managers are concerned primarily with how the figure is interpreted rather than the figure itself.",
         "parallel elements"
       ],
       [
         "Phải thừa nhận kết quả ban đầu khả quan; tuy nhiên cần xác minh thêm.",
         "",
         "Admittedly, the initial results are encouraging; nevertheless, further verification is needed.",
-        "",
+        "The initial findings look promising, but they still require verification.",
         "concession and contrast"
       ],
       [
@@ -377,21 +377,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Say a cautious recommendation without using the word maybe.",
     "structures": [
       [
-        "Independent reformulation",
+        "S + be + adjective; however, ...",
         "Không bỏ nhượng bộ.",
         "The commercial rationale is understandable; however, the schedule depends on several prerequisites.",
         "Lý do thương mại là hợp lý, tuy nhiên tiến độ phụ thuộc vào một số điều kiện tiên quyết.",
         "Although the commercial rationale is sound, the schedule remains conditional on several prerequisites."
       ],
       [
-        "Independent reformulation",
+        "distinguish A from B",
         "Incremental vs total.",
         "We need to distinguish overall project performance from the incremental impact of the change.",
         "Cần phân biệt hiệu quả toàn dự án với tác động tăng thêm của thay đổi.",
         "The incremental effect should be assessed separately from total project performance."
       ],
       [
-        "Independent reformulation",
+        "If + passive clause, S + could + V",
         "Giữ điều kiện.",
         "If costs are brought forward without an improvement in collections, funding requirements could increase.",
         "Nếu chi phí phát sinh sớm mà các khoản thu không cải thiện, nhu cầu vốn có thể tăng.",
@@ -664,14 +664,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Chỉ khi mặt bất lợi vẫn có thể kiểm soát được, chúng tôi mới đề xuất triển khai.",
         "",
         "Only if the downside remains manageable would we recommend implementation.",
-        "",
+        "We would recommend implementation only if the downside remained manageable.",
         "đảo trợ động từ sau only if ở đầu câu"
       ],
       [
         "Nhu cầu vốn có thể tăng ngay cả khi tổng lợi nhuận không đổi.",
         "",
         "Funding needs could rise even if total profit remains unchanged.",
-        "",
+        "Funding requirements might increase despite unchanged overall profit.",
         "even if + clause"
       ],
       [
@@ -730,21 +730,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Correct aloud: We discussed about the result yesterday and it is depend on demand.",
     "structures": [
       [
-        "Independent reformulation",
+        "S + discussed + object + past time",
         "Không dùng discussed about; yesterday → past simple.",
         "We discussed the results yesterday.",
         "Chúng tôi đã thảo luận kết quả hôm qua.",
         "We talked about the results yesterday."
       ],
       [
-        "Independent reformulation",
+        "S + depends on + noun",
         "Không dùng is depend on.",
         "The outcome depends on market demand.",
         "Kết quả phụ thuộc vào nhu cầu thị trường.",
         "The outcome is dependent on market demand."
       ],
       [
-        "Independent reformulation",
+        "S + have/has worked + for + duration",
         "For + duration; nếu còn làm việc.",
         "I've worked here for three years.",
         "Tôi đã làm việc ở đây được ba năm.",
@@ -1013,14 +1013,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Sau khi nhận diện mẫu lỗi lặp lại, tôi luyện nó trong một số ngữ cảnh mới.",
         "",
         "Having identified the recurring pattern, I practiced it in several new contexts.",
-        "",
+        "After identifying the recurring error, I practiced the pattern in several unfamiliar contexts.",
         "perfect participle clause"
       ],
       [
         "Mãi đến khi nói không có kịch bản tôi mới nhận ra một số lỗi lặp lại.",
         "",
         "It is not until I speak without a script that I notice some of my recurring errors.",
-        "",
+        "I only notice some recurring mistakes when I speak without a prepared script.",
         "cleft structure"
       ],
       [
@@ -1079,21 +1079,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Answer aloud immediately: What is one skill you want to improve?",
     "structures": [
       [
-        "Independent reformulation",
+        "If we are talking about X, the main challenge is Y",
         "Narrow the scope.",
         "If we're talking about my work, the main challenge is communication.",
         "Nếu đang nói về công việc của tôi, thách thức chính là giao tiếp.",
         "In terms of my work, communication is the main challenge."
       ],
       [
-        "Independent reformulation",
+        "Let me + V + for a moment",
         "Natural filler; không lặp quá nhiều.",
         "Let me think about that for a moment.",
         "Cho tôi suy nghĩ một chút về câu hỏi đó.",
         "Give me a second to think about that."
       ],
       [
-        "Independent reformulation",
+        "Do you mean X or Y?",
         "Clarify scope.",
         "Do you mean in the short term or the long term?",
         "Ý bạn là trong ngắn hạn hay dài hạn?",
@@ -1362,14 +1362,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Điều tôi có thể khẳng định là lịch thu tiền đã thay đổi.",
         "",
         "What I can say with confidence is that the collection schedule has changed.",
-        "",
+        "The change in the collection schedule is something we can establish with confidence.",
         "what-clause + is"
       ],
       [
         "Nếu ý bạn khi nói hiệu quả là lợi nhuận, câu trả lời phụ thuộc vào giả định chi phí.",
         "",
         "If by performance you mean profitability, the answer depends on the cost assumptions.",
-        "",
+        "If you are referring to profitability, the answer depends on the cost assumptions.",
         "clarification structure"
       ],
       [
@@ -1428,21 +1428,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Do not open Structures or vocabulary before finishing the listening task.",
     "structures": [
       [
-        "Independent reformulation",
+        "S + offers X but + Y",
         "Distinguish risk from return.",
         "The first option offers moderate returns but a narrower range of potential outcomes.",
         "Phương án đầu tiên có hiệu quả vừa phải nhưng kết quả ít biến động hơn.",
         "The first proposal has a moderate expected return with less variability in outcomes."
       ],
       [
-        "Independent reformulation",
+        "S + be based on + noun",
         "Based on.",
         "The demand forecast for the new service is based on limited evidence.",
         "Dự báo nhu cầu của dịch vụ mới dựa trên bằng chứng hạn chế.",
         "There is limited evidence to support the new service's demand forecast."
       ],
       [
-        "Independent reformulation",
+        "S + be insufficient to + V",
         "Justify.",
         "The desire to diversify is insufficient to justify the investment.",
         "Mong muốn đa dạng hóa không đủ để chứng minh nên đầu tư.",
@@ -1719,14 +1719,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Thử nghiệm nên kiểm tra không chỉ sự quan tâm của khách hàng mà cả chi phí cung cấp dịch vụ.",
         "",
         "The pilot should test not only customer interest but also the cost of delivery.",
-        "",
+        "The pilot should measure both customer interest and delivery costs.",
         "parallel elements"
       ],
       [
         "Chúng ta có thể tiến hành thử nghiệm với điều kiện tiêu chí đánh giá được thống nhất.",
         "",
         "We could proceed with the pilot provided that the evaluation criteria are agreed.",
-        "",
+        "The pilot could go ahead on condition that the evaluation criteria are agreed.",
         "+ clause"
       ],
       [
@@ -1785,21 +1785,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Không mở gợi ý. Ghi âm câu trả lời đầu tiên: How has your English changed over the past six months?",
     "structures": [
       [
-        "Independent reformulation",
+        "S + have/has been + V-ing + for + duration",
         "Present perfect continuous; keep contrast.",
         "I've been studying English for six months, but I still need to work on my response speed.",
         "Tôi đã học tiếng Anh được sáu tháng, nhưng vẫn cần luyện phản xạ.",
         "Although I've studied English for six months, I still need to improve spontaneous retrieval."
       ],
       [
-        "Independent reformulation",
+        "V-ing + does not mean + clause",
         "Recognition vs production.",
         "Recognizing an expression does not mean I can use it naturally.",
         "Nhận ra một cụm từ không có nghĩa tôi có thể sử dụng nó tự nhiên.",
         "Being able to recognize a phrase is not the same as using it naturally."
       ],
       [
-        "Independent reformulation",
+        "Although + clause, there is insufficient evidence to + V",
         "Concession and certainty.",
         "Although the figures are encouraging, there is insufficient evidence to draw a firm conclusion.",
         "Mặc dù số liệu khả quan, chưa có đủ bằng chứng để kết luận chắc chắn.",
@@ -2100,14 +2100,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Tiến bộ có ý nghĩa trong chừng mực tôi có thể áp dụng những gì đã học trong tình huống mới.",
         "",
         "Progress is meaningful to the extent that I can apply what I have learned in new situations.",
-        "",
+        "My progress matters insofar as I can use what I have learned in unfamiliar contexts.",
         "+ clause"
       ],
       [
         "Thay vì dựa vào câu trả lời học thuộc, tôi cố tổ chức ý tưởng độc lập.",
         "",
         "Rather than relying on memorized responses, I try to organize my ideas independently.",
-        "",
+        "I aim to organize my ideas myself instead of depending on memorized answers.",
         "rely on + noun"
       ],
       [
