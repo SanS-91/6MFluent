@@ -24608,6 +24608,1576 @@ window.FLUENT_DATA = {
         "Paraphrase giữ thời gian, mức độ chắc chắn và ý chính."
       ]
     },
+    "79": {
+      "vi": "Kể chuyện mạch lạc",
+      "objectives": [
+        "Thiết lập bối cảnh, diễn biến và kết quả.",
+        "Dùng cụm nối thời gian tự nhiên.",
+        "Kể một sự kiện bất ngờ và bài học."
+      ],
+      "warmup": "5 phút: nói 3 câu về một trải nghiệm thực tế và thử nối chúng thành một ý hoàn chỉnh.",
+      "structures": [
+        [
+          "It all started when + clause",
+          "Mở đầu câu chuyện.",
+          "It all started when I missed my train.",
+          "Mọi chuyện bắt đầu khi tôi lỡ chuyến tàu.",
+          "Dùng past simple."
+        ],
+        [
+          "At first, ... but eventually, ...",
+          "Nêu diễn biến từ đầu đến cuối.",
+          "At first, I was worried, but eventually I found a solution.",
+          "Ban đầu tôi lo, nhưng cuối cùng tìm ra giải pháp.",
+          "Eventually là cuối cùng sau quá trình."
+        ],
+        [
+          "Just as + clause, ...",
+          "Sự kiện xảy ra đúng lúc.",
+          "Just as I was leaving, my phone rang.",
+          "Đúng lúc tôi chuẩn bị rời đi, điện thoại reo.",
+          "Just as nhấn mạnh đồng thời."
+        ],
+        [
+          "To my surprise, + clause",
+          "Nêu điều bất ngờ.",
+          "To my surprise, the meeting was canceled.",
+          "Tôi bất ngờ khi cuộc họp bị hủy.",
+          "To one's surprise."
+        ],
+        [
+          "In the end, + clause",
+          "Kết quả cuối cùng.",
+          "In the end, everything worked out.",
+          "Cuối cùng mọi chuyện ổn thỏa.",
+          "In the end khác at the end of."
+        ]
+      ],
+      "transcript": "It all started when I booked a short weekend trip with a friend. We planned to leave early on Saturday and spend the day exploring a small coastal town. Unfortunately, I overslept and woke up twenty minutes before we were supposed to meet. I quickly packed my bag and rushed to the station. Just as I was getting out of the taxi, my friend called to say that our train had been delayed.\n\nAt first, I was relieved because I thought I had been given extra time. However, the delay turned out to be much longer than expected. We decided to get breakfast while waiting. As we were sitting in a café near the station, we started talking about the places we had wanted to visit. My friend suggested changing our plans altogether and taking a bus to a different town.\n\nI was hesitant because I had already spent quite a lot of time planning our original itinerary. Eventually, I agreed to give the new plan a try. We found a bus that was leaving shortly afterward. When we arrived, we discovered a quiet market and a small restaurant overlooking the water. To my surprise, the town was much less crowded than the place we had originally planned to visit.\n\nWe spent the afternoon walking around, taking photos, and trying local food. In the end, the trip turned out to be one of the most enjoyable weekends I had had in months. We did not follow our original plan, but we had plenty of time to relax and talk.\n\nLooking back, I think the experience was a useful reminder that not every unexpected change is a problem. Sometimes a change of plan can lead to something better, provided that you are willing to adjust your expectations.",
+      "questions": [
+        [
+          "Why was the speaker late?",
+          "They overslept."
+        ],
+        [
+          "What happened to the train?",
+          "It was delayed."
+        ],
+        [
+          "What alternative did the friend suggest?",
+          "Taking a bus to a different town."
+        ],
+        [
+          "Why was the speaker hesitant?",
+          "They had planned the original itinerary."
+        ],
+        [
+          "What surprised the speaker?",
+          "The new town was less crowded."
+        ],
+        [
+          "What lesson did the trip teach?",
+          "Unexpected changes can lead to good outcomes."
+        ]
+      ],
+      "vocab": [
+        [
+          "oversleep",
+          "ngủ quên",
+          "I overslept yesterday.",
+          "ˌoʊvərˈsliːp",
+          "oversleep on a workday",
+          "sleep too long",
+          "wake up on time",
+          "overslept (past)"
+        ],
+        [
+          "rush",
+          "vội vã",
+          "I rushed to the station.",
+          "rʌʃ",
+          "rush to the station",
+          "hurry",
+          "take one's time",
+          "rush to"
+        ],
+        [
+          "be supposed to",
+          "được dự kiến/phải",
+          "We're supposed to meet at nine.",
+          "bi səˈpoʊzd tə",
+          "be supposed to meet",
+          "be expected to",
+          "—",
+          "to V"
+        ],
+        [
+          "turn out",
+          "hóa ra",
+          "It turned out well.",
+          "tɜːrn aʊt",
+          "turn out to be useful",
+          "prove to be",
+          "—",
+          "to be/that"
+        ],
+        [
+          "altogether",
+          "hoàn toàn",
+          "We changed our plans altogether.",
+          "ˌɔːltəˈɡeðər",
+          "change the plan altogether",
+          "completely",
+          "partly",
+          "adverb"
+        ],
+        [
+          "hesitant",
+          "do dự",
+          "I was hesitant to agree.",
+          "ˈhezətənt",
+          "feel hesitant about",
+          "reluctant",
+          "eager",
+          "about V-ing/to V"
+        ],
+        [
+          "itinerary",
+          "lịch trình chuyến đi",
+          "Our itinerary changed.",
+          "aɪˈtɪnəˌreri",
+          "plan an itinerary",
+          "travel schedule",
+          "—",
+          "itinerary for"
+        ],
+        [
+          "shortly afterward",
+          "ngay sau đó",
+          "We left shortly afterward.",
+          "ˈʃɔːrtli ˈæftərwərd",
+          "leave shortly afterward",
+          "soon after",
+          "—",
+          "time phrase"
+        ],
+        [
+          "overlook",
+          "nhìn ra, bỏ sót",
+          "The hotel overlooks the water.",
+          "ˌoʊvərˈlʊk",
+          "a restaurant overlooking the sea",
+          "face (view sense)",
+          "—",
+          "overlook + N"
+        ],
+        [
+          "crowded",
+          "đông đúc",
+          "The market was crowded.",
+          "ˈkraʊdɪd",
+          "a crowded market",
+          "packed",
+          "uncrowded",
+          "crowded with"
+        ],
+        [
+          "work out",
+          "diễn ra ổn thỏa",
+          "Everything worked out in the end.",
+          "wɜːrk aʊt",
+          "everything worked out",
+          "turn out well",
+          "go wrong",
+          "intransitive here"
+        ],
+        [
+          "adjust expectations",
+          "điều chỉnh kỳ vọng",
+          "We adjusted our expectations.",
+          "əˈdʒʌst ˌekspekˈteɪʃənz",
+          "adjust your expectations",
+          "reassess expectations",
+          "—",
+          "adjust to changes"
+        ]
+      ],
+      "exercises": [
+        [
+          "Mọi chuyện bắt đầu khi tôi lỡ chuyến tàu.",
+          "It all started when + clause",
+          "It all started when I missed my train.",
+          "",
+          "Dùng past simple."
+        ],
+        [
+          "Ban đầu tôi lo, nhưng cuối cùng tìm ra giải pháp.",
+          "At first, ... but eventually, ...",
+          "At first, I was worried, but eventually I found a solution.",
+          "",
+          "Eventually là cuối cùng sau quá trình."
+        ],
+        [
+          "Đúng lúc tôi chuẩn bị rời đi, điện thoại reo.",
+          "Just as + clause, ...",
+          "Just as I was leaving, my phone rang.",
+          "",
+          "Just as nhấn mạnh đồng thời."
+        ],
+        [
+          "Tôi bất ngờ khi cuộc họp bị hủy.",
+          "To my surprise, + clause",
+          "To my surprise, the meeting was canceled.",
+          "",
+          "To one's surprise."
+        ],
+        [
+          "Cuối cùng mọi chuyện ổn thỏa.",
+          "In the end, + clause",
+          "In the end, everything worked out.",
+          "",
+          "In the end khác at the end of."
+        ],
+        [
+          "Tôi ngủ quên và thức dậy muộn.",
+          "I overslept …",
+          "I overslept and woke up late.",
+          "I slept through my alarm and got up late.",
+          "Overslept."
+        ],
+        [
+          "Chúng tôi dự kiến gặp nhau lúc tám giờ.",
+          "We were …",
+          "We were supposed to meet at eight.",
+          "We had planned to meet at eight.",
+          "Supposed to."
+        ],
+        [
+          "Tôi vội ra nhà ga.",
+          "I rushed …",
+          "I rushed to the station.",
+          "I hurried to the station.",
+          "Rush to."
+        ],
+        [
+          "Hóa ra chuyến tàu bị trễ lâu hơn dự kiến.",
+          "The train …",
+          "The train delay turned out to be longer than expected.",
+          "It turned out that the train was delayed for longer than we'd expected.",
+          "Turn out."
+        ],
+        [
+          "Chúng tôi quyết định thay đổi hoàn toàn kế hoạch.",
+          "",
+          "We decided to change our plans altogether.",
+          "We decided to make a completely different plan.",
+          "Altogether."
+        ],
+        [
+          "Tôi hơi do dự khi đồng ý.",
+          "",
+          "I was a little hesitant to agree.",
+          "I was somewhat reluctant to agree.",
+          "Hesitant to."
+        ],
+        [
+          "Chúng tôi rời đi ngay sau đó.",
+          "",
+          "We left shortly afterward.",
+          "We set off soon after that.",
+          "Afterward US."
+        ],
+        [
+          "Nhà hàng nhìn ra biển.",
+          "",
+          "The restaurant overlooks the sea.",
+          "The restaurant has a view of the ocean.",
+          "Overlook in view sense."
+        ],
+        [
+          "Nơi đó ít đông đúc hơn tôi nghĩ.",
+          "",
+          "It was less crowded than I'd expected.",
+          "There were fewer people than I had expected.",
+          "Comparative."
+        ],
+        [
+          "Cuối cùng mọi chuyện diễn ra ổn thỏa.",
+          "",
+          "Everything worked out in the end.",
+          "Things turned out fine eventually.",
+          "Work out."
+        ],
+        [
+          "Nhìn lại, tôi vui vì đã thay đổi kế hoạch.",
+          "",
+          "Looking back, I'm glad we changed our plans.",
+          "In hindsight, I'm happy we chose a different plan.",
+          "Looking back."
+        ]
+      ],
+      "paragraph": [
+        "Mọi chuyện bắt đầu khi tôi lỡ chuyến tàu. Ban đầu tôi rất lo, nhưng hóa ra bạn tôi cũng đang chờ vì tàu bị trễ. Đúng lúc chúng tôi chuẩn bị đi ăn sáng, cô ấy đề xuất một điểm đến khác. Tôi bất ngờ vì nơi đó rất yên tĩnh và đẹp. Cuối cùng, chuyến đi diễn ra tốt hơn dự kiến.",
+        "It all started when I missed my train. At first, I was very worried, but it turned out that my friend was also waiting because the train was delayed. Just as we were about to get breakfast, she suggested a different destination. To my surprise, the place was peaceful and beautiful. In the end, the trip turned out better than expected.",
+        "Bối cảnh → sự kiện bất ngờ → lựa chọn → kết quả."
+      ]
+    },
+    "80": {
+      "vi": "Mô tả thay đổi và xu hướng tự nhiên",
+      "objectives": [
+        "Dùng cụm chỉ thay đổi dần dần, đột ngột và ổn định.",
+        "Phân biệt xu hướng và biến động nhất thời.",
+        "Nêu điểm xuất phát và kết quả."
+      ],
+      "warmup": "5 phút: nói 3 câu về một trải nghiệm thực tế và thử nối chúng thành một ý hoàn chỉnh.",
+      "structures": [
+        [
+          "S + has/have gradually become + adj",
+          "Thay đổi dần.",
+          "The area has gradually become more developed.",
+          "Khu vực dần phát triển hơn.",
+          "Gradually bổ nghĩa become."
+        ],
+        [
+          "There has been a shift from A to B",
+          "Chuyển dịch.",
+          "There has been a shift from cash to digital payments.",
+          "Có sự chuyển dịch từ tiền mặt sang thanh toán số.",
+          "From A to B."
+        ],
+        [
+          "S + has started to pick up",
+          "Bắt đầu cải thiện/tăng.",
+          "Sales have started to pick up.",
+          "Doanh số đã bắt đầu cải thiện.",
+          "Pick up theo ngữ cảnh."
+        ],
+        [
+          "S + has remained relatively stable",
+          "Duy trì tương đối ổn định.",
+          "Demand has remained relatively stable.",
+          "Nhu cầu vẫn tương đối ổn định.",
+          "Remain + adj."
+        ],
+        [
+          "S + fluctuated between A and B",
+          "Dao động trong khoảng.",
+          "Prices fluctuated between 50 and 55.",
+          "Giá dao động từ 50 đến 55.",
+          "Between A and B."
+        ]
+      ],
+      "transcript": "Over the past few years, the neighborhood where I live has changed considerably. When I first moved there, most of the shops were small local businesses, and the streets were relatively quiet in the evenings. There were only a few places to eat within walking distance. Gradually, new apartment buildings were completed, and more people moved into the area.\n\nAs the population increased, there was a shift in the types of businesses serving the neighborhood. Several cafés opened, followed by supermarkets, fitness studios, and convenience stores. Some older shops closed because they could no longer afford the higher rents. The area became more convenient, although it also became noticeably busier.\n\nTraffic has started to pick up during rush hour, particularly near the main intersection. In contrast, public transportation options have remained relatively stable. A new bus route was introduced last year, but many residents still rely on private vehicles. The time it takes me to get to work has fluctuated depending on the day and the weather.\n\nI have also noticed a change in how residents use public spaces. A small park that used to be almost empty in the morning is now popular with people exercising before work. On weekends, families often gather there in the late afternoon. This gradual increase in activity has made the neighborhood feel more lively.\n\nIt is easy to focus only on the positive aspects of development, such as new shops and services. However, the growth in population also creates demand for better roads, drainage, and public facilities. If these improvements do not keep pace with development, everyday convenience may begin to decline. Overall, the area has become more attractive, but its long-term quality of life will depend on how well the infrastructure adapts to the changes.",
+      "questions": [
+        [
+          "How was the neighborhood originally?",
+          "Quiet with few shops and eateries."
+        ],
+        [
+          "What caused more businesses to open?",
+          "More residents."
+        ],
+        [
+          "Why did some older shops close?",
+          "Higher rents."
+        ],
+        [
+          "What has remained relatively stable?",
+          "Public transportation options."
+        ],
+        [
+          "How has use of the park changed?",
+          "More exercise and family activities."
+        ],
+        [
+          "What will long-term quality of life depend on?",
+          "Infrastructure keeping pace with development."
+        ]
+      ],
+      "vocab": [
+        [
+          "considerably",
+          "đáng kể",
+          "The area has changed considerably.",
+          "kənˈsɪdərəbli",
+          "change considerably",
+          "substantially",
+          "slightly",
+          "adverb"
+        ],
+        [
+          "shift",
+          "sự chuyển dịch",
+          "There has been a shift in demand.",
+          "ʃɪft",
+          "a shift in demand",
+          "transition",
+          "stability",
+          "from A to B"
+        ],
+        [
+          "noticeably",
+          "rõ rệt",
+          "Traffic is noticeably heavier.",
+          "ˈnoʊtɪsəbli",
+          "noticeably busier",
+          "visibly",
+          "imperceptibly",
+          "adverb"
+        ],
+        [
+          "pick up",
+          "tăng lên, cải thiện",
+          "Demand is picking up.",
+          "pɪk ʌp",
+          "sales pick up",
+          "recover",
+          "slow down",
+          "intransitive"
+        ],
+        [
+          "rush hour",
+          "giờ cao điểm",
+          "Avoid rush hour.",
+          "rʌʃ aʊər",
+          "during rush hour",
+          "peak traffic period",
+          "off-peak hours",
+          "during"
+        ],
+        [
+          "remain stable",
+          "duy trì ổn định",
+          "Prices remained stable.",
+          "rɪˈmeɪn ˈsteɪbəl",
+          "remain relatively stable",
+          "stay steady",
+          "fluctuate",
+          "remain + adj"
+        ],
+        [
+          "fluctuate",
+          "dao động",
+          "Travel times fluctuate.",
+          "ˈflʌktʃueɪt",
+          "fluctuate over time",
+          "vary",
+          "remain steady",
+          "between A and B"
+        ],
+        [
+          "rely on",
+          "phụ thuộc vào",
+          "Residents rely on cars.",
+          "rɪˈlaɪ ɑːn",
+          "rely on private vehicles",
+          "depend on",
+          "—",
+          "on + N"
+        ],
+        [
+          "lively",
+          "sôi động",
+          "The area feels lively.",
+          "ˈlaɪvli",
+          "lively neighborhood",
+          "vibrant",
+          "quiet",
+          "lively + N"
+        ],
+        [
+          "drainage",
+          "thoát nước",
+          "The area needs better drainage.",
+          "ˈdreɪnɪdʒ",
+          "drainage system",
+          "water drainage",
+          "—",
+          "drainage of"
+        ],
+        [
+          "keep pace with",
+          "theo kịp",
+          "Infrastructure must keep pace with demand.",
+          "kiːp peɪs wɪð",
+          "keep pace with growth",
+          "keep up with",
+          "lag behind",
+          "with + N"
+        ],
+        [
+          "adapt",
+          "thích ứng",
+          "The system must adapt.",
+          "əˈdæpt",
+          "adapt to changes",
+          "adjust",
+          "resist change",
+          "to + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Khu vực dần phát triển hơn.",
+          "S + has/have gradually become + adj",
+          "The area has gradually become more developed.",
+          "",
+          "Gradually bổ nghĩa become."
+        ],
+        [
+          "Có sự chuyển dịch từ tiền mặt sang thanh toán số.",
+          "There has been a shift from A to B",
+          "There has been a shift from cash to digital payments.",
+          "",
+          "From A to B."
+        ],
+        [
+          "Doanh số đã bắt đầu cải thiện.",
+          "S + has started to pick up",
+          "Sales have started to pick up.",
+          "",
+          "Pick up theo ngữ cảnh."
+        ],
+        [
+          "Nhu cầu vẫn tương đối ổn định.",
+          "S + has remained relatively stable",
+          "Demand has remained relatively stable.",
+          "",
+          "Remain + adj."
+        ],
+        [
+          "Giá dao động từ 50 đến 55.",
+          "S + fluctuated between A and B",
+          "Prices fluctuated between 50 and 55.",
+          "",
+          "Between A and B."
+        ],
+        [
+          "Khu vực đã thay đổi đáng kể trong vài năm qua.",
+          "The area …",
+          "The area has changed considerably over the past few years.",
+          "The neighborhood has undergone substantial changes in recent years.",
+          "Perfect."
+        ],
+        [
+          "Đường phố đông hơn rõ rệt vào buổi tối.",
+          "The streets …",
+          "The streets are noticeably busier in the evenings.",
+          "The streets have become much busier at night.",
+          "Noticeably."
+        ],
+        [
+          "Một số cửa hàng không còn đủ khả năng trả tiền thuê.",
+          "Some stores …",
+          "Some stores can no longer afford the rent.",
+          "Some shops are unable to pay the higher rent anymore.",
+          "Afford."
+        ],
+        [
+          "Người dân vẫn phụ thuộc vào phương tiện cá nhân.",
+          "Residents still …",
+          "Residents still rely on private vehicles.",
+          "People in the area still depend on their own vehicles.",
+          "Rely on."
+        ],
+        [
+          "Thời gian di chuyển thay đổi tùy theo thời tiết.",
+          "",
+          "Travel times fluctuate depending on the weather.",
+          "The journey time varies with the weather.",
+          "Depending on."
+        ],
+        [
+          "Công viên hiện sôi động hơn trước.",
+          "",
+          "The park is more lively than it used to be.",
+          "The park has become more vibrant.",
+          "Lively."
+        ],
+        [
+          "Hạ tầng cần theo kịp tốc độ tăng dân số.",
+          "",
+          "Infrastructure needs to keep pace with population growth.",
+          "Infrastructure improvements must keep up with the growing population.",
+          "Keep pace with."
+        ],
+        [
+          "Nhu cầu tiện ích công cộng đang tăng.",
+          "",
+          "Demand for public facilities is increasing.",
+          "There is growing demand for public amenities.",
+          "Demand for."
+        ],
+        [
+          "Một số thay đổi mang lại lợi ích, trong khi những thay đổi khác gây bất tiện.",
+          "",
+          "Some changes bring benefits, while others create inconvenience.",
+          "Some developments are beneficial, whereas others make daily life less convenient.",
+          "While."
+        ],
+        [
+          "Chất lượng sống dài hạn phụ thuộc vào việc khu vực thích ứng như thế nào.",
+          "",
+          "Long-term quality of life depends on how the area adapts.",
+          "How the area responds to change will determine its long-term quality of life.",
+          "Depends on how."
+        ],
+        [
+          "Chúng ta cần phân biệt xu hướng dài hạn và biến động ngắn hạn.",
+          "",
+          "We need to distinguish long-term trends from short-term fluctuations.",
+          "We should separate lasting changes from temporary movements.",
+          "Distinguish from."
+        ]
+      ],
+      "paragraph": [
+        "Trong vài năm qua, khu vực này dần trở nên sôi động hơn. Có sự chuyển dịch từ các cửa hàng nhỏ sang nhiều dịch vụ đa dạng hơn. Lưu lượng giao thông đã bắt đầu tăng, trong khi giao thông công cộng vẫn tương đối ổn định. Thời gian đi làm dao động tùy ngày. Hạ tầng cần theo kịp tốc độ phát triển.",
+        "Over the past few years, the area has gradually become more lively. There has been a shift from small shops to a wider range of services. Traffic has started to pick up, while public transportation has remained relatively stable. Commute times fluctuate depending on the day. Infrastructure needs to keep pace with development.",
+        "Dùng đúng thì, không suy diễn từ một biến động thành xu hướng."
+      ]
+    },
+    "81": {
+      "vi": "Giải thích quy trình theo trình tự",
+      "objectives": [
+        "Mô tả các bước theo thứ tự.",
+        "Dùng câu bị động và cụm nối tự nhiên.",
+        "Nêu điều kiện, kiểm tra và kết quả đầu ra."
+      ],
+      "warmup": "5 phút: nói 3 câu về một trải nghiệm thực tế và thử nối chúng thành một ý hoàn chỉnh.",
+      "structures": [
+        [
+          "The first step is to + V",
+          "Mở quy trình.",
+          "The first step is to gather the required information.",
+          "Bước đầu tiên là thu thập thông tin cần thiết.",
+          "To V sau is."
+        ],
+        [
+          "Once + clause, ...",
+          "Chuyển sang bước sau.",
+          "Once the data is ready, we can run the model.",
+          "Khi dữ liệu sẵn sàng, chúng ta có thể chạy mô hình.",
+          "Present for future."
+        ],
+        [
+          "Before moving on to + N, ...",
+          "Kiểm tra trước khi chuyển bước.",
+          "Before moving on to the next stage, check the totals.",
+          "Trước khi chuyển bước, kiểm tra tổng số.",
+          "To + N."
+        ],
+        [
+          "This is followed by + N/V-ing",
+          "Trình tự trong văn viết.",
+          "This is followed by an internal review.",
+          "Tiếp theo là rà soát nội bộ.",
+          "Bị động."
+        ],
+        [
+          "The purpose of this step is to + V",
+          "Giải thích mục đích.",
+          "The purpose of this step is to identify inconsistencies.",
+          "Mục đích của bước này là phát hiện điểm không nhất quán.",
+          "Purpose of."
+        ]
+      ],
+      "transcript": "Preparing a monthly financial review involves several steps, but the process is easier to understand when each step has a clear purpose. The first step is to establish the scope of the review. We need to know which projects, reporting periods, and financial indicators are included. Without a clear scope, different departments may prepare information that cannot be compared.\n\nNext, we collect the required inputs from the relevant teams. Sales provides its latest forecast, construction confirms the budget, and finance shares the actual results. Once the information is available, we check whether the reporting dates and assumptions are consistent. If something is missing, we record the outstanding item and contact the person responsible.\n\nBefore moving on to the financial model, we check that the total figures match the supporting documents. The purpose of this step is to identify discrepancies early rather than discover them after preparing the presentation. The confirmed information is then entered into the model. We run the base case and any alternative scenarios required for the review.\n\nThis is followed by an analysis of the differences between the previous forecast and the updated results. We identify the most important changes and prepare a brief explanation of their causes. The findings are discussed internally before the report is shared with management.\n\nFinally, we record the decisions made during the meeting and agree on the next steps. Any unresolved questions are assigned to the relevant department with a clear deadline. The process does not end simply because the presentation is complete. The purpose is to ensure that the information leads to useful decisions and that agreed actions are followed up. A well-defined process makes it easier to maintain consistent quality, even when different people are responsible for preparing individual reports.",
+      "questions": [
+        [
+          "What is the first step?",
+          "Establish the review scope."
+        ],
+        [
+          "Which teams provide inputs?",
+          "Sales, construction and finance."
+        ],
+        [
+          "What is checked before model entry?",
+          "Totals against supporting documents."
+        ],
+        [
+          "Why are discrepancies checked early?",
+          "To avoid discovering them after presentation preparation."
+        ],
+        [
+          "What follows scenario runs?",
+          "Analyze changes and explain causes."
+        ],
+        [
+          "What happens after management discussion?",
+          "Record decisions, assign actions and deadlines."
+        ]
+      ],
+      "vocab": [
+        [
+          "scope",
+          "phạm vi",
+          "Define the scope first.",
+          "skoʊp",
+          "establish the scope",
+          "extent",
+          "—",
+          "scope of"
+        ],
+        [
+          "reporting period",
+          "kỳ báo cáo",
+          "Check the reporting period.",
+          "rɪˈpɔːrtɪŋ ˈpɪriəd",
+          "current reporting period",
+          "accounting period (tùy nghĩa)",
+          "—",
+          "during"
+        ],
+        [
+          "required input",
+          "đầu vào cần thiết",
+          "We collected the required inputs.",
+          "rɪˈkwaɪərd ˈɪnpʊt",
+          "collect required inputs",
+          "necessary data",
+          "output",
+          "input for"
+        ],
+        [
+          "outstanding item",
+          "hạng mục tồn đọng",
+          "Record outstanding items.",
+          "aʊtˈstændɪŋ ˈaɪtəm",
+          "track outstanding items",
+          "unresolved task",
+          "completed item",
+          "item on"
+        ],
+        [
+          "match",
+          "khớp",
+          "The totals match the source.",
+          "mætʃ",
+          "match supporting documents",
+          "correspond to",
+          "differ from",
+          "match + N"
+        ],
+        [
+          "supporting document",
+          "tài liệu hỗ trợ",
+          "Check the supporting documents.",
+          "səˈpɔːrtɪŋ ˈdɑːkjəmənt",
+          "review supporting documents",
+          "source document",
+          "—",
+          "document for"
+        ],
+        [
+          "inconsistency",
+          "điểm không nhất quán",
+          "We found an inconsistency.",
+          "ˌɪnkənˈsɪstənsi",
+          "identify inconsistencies",
+          "discrepancy",
+          "consistency",
+          "in/between"
+        ],
+        [
+          "enter into",
+          "nhập vào",
+          "Enter the figures into the model.",
+          "ˈentər ˈɪntu",
+          "enter data into a model",
+          "input",
+          "remove from",
+          "into + N"
+        ],
+        [
+          "run",
+          "chạy, thực hiện",
+          "Run the base case.",
+          "rʌn",
+          "run a scenario",
+          "execute",
+          "—",
+          "run + N"
+        ],
+        [
+          "findings",
+          "kết quả phát hiện",
+          "Discuss the findings.",
+          "ˈfaɪndɪŋz",
+          "present key findings",
+          "results",
+          "—",
+          "findings from"
+        ],
+        [
+          "assign",
+          "giao việc",
+          "Assign each task to someone.",
+          "əˈsaɪn",
+          "assign an action",
+          "allocate",
+          "—",
+          "assign X to Y"
+        ],
+        [
+          "well-defined",
+          "được xác định rõ",
+          "We need a well-defined process.",
+          "ˌwel dɪˈfaɪnd",
+          "well-defined process",
+          "clearly specified",
+          "ill-defined",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bước đầu tiên là thu thập thông tin cần thiết.",
+          "The first step is to + V",
+          "The first step is to gather the required information.",
+          "",
+          "To V sau is."
+        ],
+        [
+          "Khi dữ liệu sẵn sàng, chúng ta có thể chạy mô hình.",
+          "Once + clause, ...",
+          "Once the data is ready, we can run the model.",
+          "",
+          "Present for future."
+        ],
+        [
+          "Trước khi chuyển bước, kiểm tra tổng số.",
+          "Before moving on to + N, ...",
+          "Before moving on to the next stage, check the totals.",
+          "",
+          "To + N."
+        ],
+        [
+          "Tiếp theo là rà soát nội bộ.",
+          "This is followed by + N/V-ing",
+          "This is followed by an internal review.",
+          "",
+          "Bị động."
+        ],
+        [
+          "Mục đích của bước này là phát hiện điểm không nhất quán.",
+          "The purpose of this step is to + V",
+          "The purpose of this step is to identify inconsistencies.",
+          "",
+          "Purpose of."
+        ],
+        [
+          "Hãy xác định phạm vi trước khi thu thập số liệu.",
+          "Define the …",
+          "Define the scope before collecting the figures.",
+          "Establish the scope before gathering data.",
+          "Before V-ing."
+        ],
+        [
+          "Các bộ phận cần sử dụng cùng kỳ báo cáo.",
+          "The departments …",
+          "The departments need to use the same reporting period.",
+          "All teams should report for the same period.",
+          "Same."
+        ],
+        [
+          "Ghi lại những hạng mục còn thiếu.",
+          "Record the …",
+          "Record the outstanding items.",
+          "Keep a record of the missing inputs.",
+          "Outstanding."
+        ],
+        [
+          "Tổng số phải khớp với tài liệu hỗ trợ.",
+          "The totals …",
+          "The totals must match the supporting documents.",
+          "The total figures must agree with the source documents.",
+          "Match."
+        ],
+        [
+          "Kiểm tra này giúp phát hiện điểm không nhất quán.",
+          "",
+          "This check helps identify inconsistencies.",
+          "This step helps detect discrepancies.",
+          "Help + V."
+        ],
+        [
+          "Sau đó nhập các giả định đã xác nhận vào mô hình.",
+          "",
+          "Then enter the confirmed assumptions into the model.",
+          "The confirmed assumptions are then entered into the model.",
+          "Into."
+        ],
+        [
+          "Chạy kịch bản cơ sở trước khi kiểm tra các phương án khác.",
+          "",
+          "Run the base case before testing alternatives.",
+          "Start with the base case, then assess the other scenarios.",
+          "Sequence."
+        ],
+        [
+          "Các phát hiện chính được thảo luận nội bộ.",
+          "",
+          "The key findings are discussed internally.",
+          "The team discusses the main findings internally.",
+          "Passive."
+        ],
+        [
+          "Mỗi hành động cần được giao cho một bộ phận cụ thể.",
+          "",
+          "Each action needs to be assigned to a specific department.",
+          "Assign each action to a responsible department.",
+          "Assign to."
+        ],
+        [
+          "Quy trình không kết thúc khi slide hoàn thành.",
+          "",
+          "The process doesn't end when the slides are finished.",
+          "Completing the slides is not the final step of the process.",
+          "When."
+        ],
+        [
+          "Một quy trình rõ ràng giúp duy trì chất lượng nhất quán.",
+          "",
+          "A well-defined process helps maintain consistent quality.",
+          "A clear process makes it easier to maintain consistent quality.",
+          "Well-defined."
+        ]
+      ],
+      "paragraph": [
+        "Bước đầu tiên là xác định phạm vi rà soát. Khi dữ liệu đã sẵn sàng, chúng tôi kiểm tra số liệu với tài liệu hỗ trợ. Trước khi chuyển sang bước tiếp theo, các giả định phải được xác nhận. Tiếp theo là phân tích chênh lệch và rà soát nội bộ. Cuối cùng, nhóm ghi nhận quyết định và giao các hành động cần thực hiện.",
+        "The first step is to define the scope of the review. Once the data is ready, we check the figures against the supporting documents. Before moving on to the next step, the assumptions must be confirmed. This is followed by a variance analysis and an internal review. Finally, the team records the decisions and assigns the required actions.",
+        "Nêu rõ thứ tự, chủ thể, điều kiện và kết quả."
+      ]
+    },
+    "82": {
+      "vi": "So sánh lựa chọn và đánh đổi",
+      "objectives": [
+        "Dùng cụm ưu nhược điểm tự nhiên.",
+        "So sánh theo tiêu chí thay vì chỉ theo giá.",
+        "Giải thích sự đánh đổi và lựa chọn phù hợp."
+      ],
+      "warmup": "5 phút: nói 3 câu về một trải nghiệm thực tế và thử nối chúng thành một ý hoàn chỉnh.",
+      "structures": [
+        [
+          "The main advantage of A is + N/that-clause",
+          "Nêu điểm mạnh.",
+          "The main advantage of A is its flexibility.",
+          "Lợi thế chính của A là tính linh hoạt.",
+          "Advantage of."
+        ],
+        [
+          "On the downside, + clause",
+          "Nêu bất lợi.",
+          "On the downside, it requires more time.",
+          "Mặt bất lợi là nó cần nhiều thời gian hơn.",
+          "Dùng khi so sánh."
+        ],
+        [
+          "A has an edge over B in terms of + N",
+          "Có lợi thế hơn theo tiêu chí.",
+          "A has an edge over B in terms of location.",
+          "A có lợi thế hơn B về vị trí.",
+          "Edge over; in terms of."
+        ],
+        [
+          "There is a trade-off between A and B",
+          "Đánh đổi giữa hai yếu tố.",
+          "There is a trade-off between cost and convenience.",
+          "Có sự đánh đổi giữa chi phí và sự thuận tiện.",
+          "Between A and B."
+        ],
+        [
+          "A is better suited to + N",
+          "Phù hợp hơn với đối tượng/mục tiêu.",
+          "This option is better suited to our current needs.",
+          "Phương án này phù hợp hơn với nhu cầu hiện tại.",
+          "Suited to."
+        ]
+      ],
+      "transcript": "A friend recently asked me to help her choose between two apartments. Both were within her budget, but they offered very different living experiences. The first apartment was close to her workplace and several restaurants. Its main advantage was convenience. She could walk to work in fifteen minutes and buy most of the things she needed nearby.\n\nOn the downside, the apartment was relatively small, and the building was located on a busy street. The second apartment was farther from the city center but had a larger living room, better natural light, and access to a quiet park. It also offered slightly lower monthly rent. In terms of space and comfort, the second apartment clearly had an edge over the first.\n\nWe decided to compare the total monthly cost rather than look at rent alone. The second apartment would require more spending on transportation, and the longer commute could take away time that my friend would otherwise spend exercising or meeting people. The first apartment would be more expensive per square meter, but its location might make her daily routine easier.\n\nThere was a clear trade-off between space and convenience. Instead of trying to determine which apartment was objectively better, I asked my friend to think about what she valued most. She worked from home twice a week and enjoyed cooking, so a comfortable living space was important to her. At the same time, she did not want to spend too much time commuting.\n\nIn the end, she decided to test the journey from the second apartment during rush hour before making her decision. That practical test was more useful than another comparison of the advertised features. The best choice was the one better suited to her actual routine, not necessarily the one with the longest list of advantages.",
+      "questions": [
+        [
+          "What is the first apartment's main advantage?",
+          "Convenience and location."
+        ],
+        [
+          "What is its downside?",
+          "Small size and busy street."
+        ],
+        [
+          "What advantages does the second apartment offer?",
+          "Space, natural light, park and lower rent."
+        ],
+        [
+          "What extra cost might the second involve?",
+          "Transportation."
+        ],
+        [
+          "What is the trade-off?",
+          "Space versus convenience."
+        ],
+        [
+          "What practical test did the friend choose?",
+          "Test the commute during rush hour."
+        ]
+      ],
+      "vocab": [
+        [
+          "advantage",
+          "lợi thế",
+          "Location is its main advantage.",
+          "ədˈvæntɪdʒ",
+          "main advantage",
+          "benefit",
+          "disadvantage",
+          "advantage of/over"
+        ],
+        [
+          "downside",
+          "mặt bất lợi",
+          "The downside is the commute.",
+          "ˈdaʊnsaɪd",
+          "on the downside",
+          "drawback",
+          "upside",
+          "downside of"
+        ],
+        [
+          "within budget",
+          "trong ngân sách",
+          "Both are within budget.",
+          "wɪˈðɪn ˈbʌdʒɪt",
+          "stay within budget",
+          "affordable",
+          "over budget",
+          "within + N"
+        ],
+        [
+          "living experience",
+          "trải nghiệm sống",
+          "Compare the living experience.",
+          "ˈlɪvɪŋ ɪkˈspɪriəns",
+          "different living experiences",
+          "residential experience",
+          "—",
+          "experience of"
+        ],
+        [
+          "have an edge",
+          "có lợi thế",
+          "This option has an edge.",
+          "hæv ən edʒ",
+          "have an edge over a rival",
+          "have an advantage",
+          "be at a disadvantage",
+          "over + N"
+        ],
+        [
+          "in terms of",
+          "xét về",
+          "Compare them in terms of cost.",
+          "ɪn tɜːrmz əv",
+          "in terms of convenience",
+          "with respect to",
+          "—",
+          "of + N"
+        ],
+        [
+          "trade-off",
+          "sự đánh đổi",
+          "There's a trade-off.",
+          "ˈtreɪd ɔːf",
+          "a trade-off between cost and quality",
+          "compromise",
+          "—",
+          "between A and B"
+        ],
+        [
+          "otherwise",
+          "nếu không thì",
+          "I'd otherwise stay home.",
+          "ˈʌðərwaɪz",
+          "time otherwise spent commuting",
+          "alternatively",
+          "—",
+          "adverb"
+        ],
+        [
+          "objectively",
+          "một cách khách quan",
+          "Compare the options objectively.",
+          "əbˈdʒektɪvli",
+          "assess objectively",
+          "impartially",
+          "subjectively",
+          "adverb"
+        ],
+        [
+          "value",
+          "coi trọng",
+          "I value quiet surroundings.",
+          "ˈvæljuː",
+          "value convenience",
+          "prioritize",
+          "disregard",
+          "value + N"
+        ],
+        [
+          "practical test",
+          "thử nghiệm thực tế",
+          "Try a practical test.",
+          "ˈpræktɪkəl test",
+          "conduct a practical test",
+          "real-world trial",
+          "—",
+          "test of"
+        ],
+        [
+          "suited to",
+          "phù hợp với",
+          "This is suited to your needs.",
+          "ˈsuːtɪd tə",
+          "well suited to families",
+          "appropriate for",
+          "unsuited to",
+          "to + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Lợi thế chính của A là tính linh hoạt.",
+          "The main advantage of A is + N/that-clause",
+          "The main advantage of A is its flexibility.",
+          "",
+          "Advantage of."
+        ],
+        [
+          "Mặt bất lợi là nó cần nhiều thời gian hơn.",
+          "On the downside, + clause",
+          "On the downside, it requires more time.",
+          "",
+          "Dùng khi so sánh."
+        ],
+        [
+          "A có lợi thế hơn B về vị trí.",
+          "A has an edge over B in terms of + N",
+          "A has an edge over B in terms of location.",
+          "",
+          "Edge over; in terms of."
+        ],
+        [
+          "Có sự đánh đổi giữa chi phí và sự thuận tiện.",
+          "There is a trade-off between A and B",
+          "There is a trade-off between cost and convenience.",
+          "",
+          "Between A and B."
+        ],
+        [
+          "Phương án này phù hợp hơn với nhu cầu hiện tại.",
+          "A is better suited to + N",
+          "This option is better suited to our current needs.",
+          "",
+          "Suited to."
+        ],
+        [
+          "Cả hai lựa chọn đều nằm trong ngân sách.",
+          "Both options …",
+          "Both options are within budget.",
+          "Both choices fit our budget.",
+          "Within."
+        ],
+        [
+          "Hai căn hộ mang lại trải nghiệm sống rất khác nhau.",
+          "The two …",
+          "The two apartments offer very different living experiences.",
+          "Living in the two apartments would be quite different.",
+          "Offer."
+        ],
+        [
+          "Xét về ánh sáng tự nhiên, căn thứ hai tốt hơn.",
+          "In terms …",
+          "In terms of natural light, the second apartment is better.",
+          "The second apartment gets better natural light.",
+          "In terms of."
+        ],
+        [
+          "Chi phí đi lại có thể làm mất lợi thế giá thuê thấp.",
+          "Transportation costs …",
+          "Transportation costs may offset the lower rent.",
+          "Higher commuting costs could cancel out the rent savings.",
+          "Offset."
+        ],
+        [
+          "Tôi coi trọng sự yên tĩnh hơn diện tích.",
+          "",
+          "I value peace and quiet more than space.",
+          "Quiet surroundings matter more to me than size.",
+          "Value."
+        ],
+        [
+          "Chúng ta cần đánh giá lựa chọn một cách khách quan.",
+          "",
+          "We need to assess the options objectively.",
+          "We should compare the options without bias.",
+          "Objectively."
+        ],
+        [
+          "Tôi muốn thử tuyến đường vào giờ cao điểm.",
+          "",
+          "I'd like to test the route during rush hour.",
+          "I want to try the commute at peak time.",
+          "Test."
+        ],
+        [
+          "Tôi có thể dành thời gian đó cho gia đình.",
+          "",
+          "I could otherwise spend that time with my family.",
+          "I could use that time for my family instead.",
+          "Otherwise."
+        ],
+        [
+          "Giá thuê thấp hơn không nhất thiết đồng nghĩa với tổng chi phí thấp hơn.",
+          "",
+          "Lower rent does not necessarily mean lower total costs.",
+          "Cheaper rent doesn't always translate into lower overall costs.",
+          "Not necessarily."
+        ],
+        [
+          "Lựa chọn tốt nhất phụ thuộc vào điều bạn coi trọng.",
+          "",
+          "The best choice depends on what you value.",
+          "The right option depends on your priorities.",
+          "Depends on."
+        ],
+        [
+          "Hãy so sánh chi phí, thời gian và chất lượng sống trước khi quyết định.",
+          "",
+          "Compare costs, time, and quality of life before deciding.",
+          "Consider the financial and lifestyle trade-offs before making a decision.",
+          "Parallel."
+        ]
+      ],
+      "paragraph": [
+        "Căn đầu tiên thuận tiện hơn về vị trí. Mặt bất lợi là diện tích nhỏ và đường phố đông. Căn thứ hai có lợi thế về không gian và ánh sáng. Tuy nhiên, có sự đánh đổi giữa diện tích và thời gian đi làm. Tôi sẽ chọn căn phù hợp hơn với thói quen sinh hoạt thực tế.",
+        "The first apartment is more convenient in terms of location. On the downside, it is small and situated on a busy street. The second has an edge in terms of space and natural light. However, there is a trade-off between space and commuting time. I'll choose the apartment better suited to my actual daily routine.",
+        "Không đánh đồng một ưu điểm với lựa chọn tốt nhất."
+      ]
+    },
+    "83": {
+      "vi": "Đưa ra khuyến nghị thiết thực",
+      "objectives": [
+        "Dùng mẫu khuyến nghị có lý do và điều kiện.",
+        "Điều chỉnh mức độ mạnh của lời khuyên.",
+        "Nêu bước tiếp theo rõ ràng."
+      ],
+      "warmup": "5 phút: nói 3 câu về một trải nghiệm thực tế và thử nối chúng thành một ý hoàn chỉnh.",
+      "structures": [
+        [
+          "I'd recommend + V-ing",
+          "Khuyến nghị lịch sự.",
+          "I'd recommend starting with a smaller target.",
+          "Tôi đề xuất bắt đầu với mục tiêu nhỏ hơn.",
+          "Recommend V-ing."
+        ],
+        [
+          "You might want to consider + N/V-ing",
+          "Gợi ý nhẹ.",
+          "You might want to consider changing your routine.",
+          "Bạn có thể cân nhắc thay đổi thói quen.",
+          "Consider V-ing."
+        ],
+        [
+          "It would make sense to + V",
+          "Nêu phương án hợp lý.",
+          "It would make sense to review the data first.",
+          "Rà soát dữ liệu trước sẽ hợp lý.",
+          "Make sense to V."
+        ],
+        [
+          "If your priority is X, I'd suggest Y",
+          "Khuyến nghị theo nhu cầu.",
+          "If your priority is convenience, I'd suggest the first option.",
+          "Nếu ưu tiên sự thuận tiện, tôi đề xuất phương án đầu.",
+          "Nêu điều kiện."
+        ],
+        [
+          "A good starting point would be + N/to V",
+          "Bước khởi đầu.",
+          "A good starting point would be to identify the main issue.",
+          "Bước đầu phù hợp là xác định vấn đề chính.",
+          "Would be to V."
+        ]
+      ],
+      "transcript": "A colleague recently asked me for advice on improving her spoken English. She wanted to become more confident in meetings, but she was not sure whether to focus on grammar, vocabulary, or pronunciation. She had tried several learning apps and often found herself spending more time choosing resources than practicing.\n\nI asked her to describe the situations in which she found English most difficult. She explained that she could understand the general meaning of a discussion but needed too much time to formulate a response. In that case, I thought it would make sense to focus on retrieving familiar expressions rather than learning more isolated vocabulary.\n\nA good starting point would be to identify a few common situations, such as asking for clarification, explaining a change, or expressing a concern. I suggested that she prepare several short examples for each situation and practice using them with different details. If her priority was to speak more naturally, she might also want to record herself and compare her delivery with a short model recording.\n\nI did not recommend trying to memorize an entire meeting script. A script can be useful for preparation, but real conversations rarely follow a predictable sequence. Instead, I encouraged her to practice adapting a few sentence patterns to new questions.\n\nWe agreed on a simple routine: ten minutes of listening, ten minutes of speaking, and a few minutes of reflection. After a week, she could review which expressions she was able to recall without looking at her notes. If the routine proved too demanding, she could adjust the length rather than abandon it.\n\nGood advice should fit the person and the problem. Rather than recommending a method simply because it works for me, I try to understand the other person's goals, available time, and preferences. A practical recommendation includes not only what to do but also how to begin and how to check whether it is helping.",
+      "questions": [
+        [
+          "What was the colleague's goal?",
+          "Speak more confidently in meetings."
+        ],
+        [
+          "What was her main difficulty?",
+          "Formulating responses quickly."
+        ],
+        [
+          "What did the speaker suggest focusing on?",
+          "Retrieving familiar expressions."
+        ],
+        [
+          "Which situations were suggested?",
+          "Clarification, explaining changes and concerns."
+        ],
+        [
+          "Why not memorize a full script?",
+          "Conversations rarely follow a predictable sequence."
+        ],
+        [
+          "How would she check progress?",
+          "Recall expressions without notes after a week."
+        ]
+      ],
+      "vocab": [
+        [
+          "formulate",
+          "hình thành, diễn đạt",
+          "I need time to formulate a response.",
+          "ˈfɔːrmjəleɪt",
+          "formulate a response",
+          "construct",
+          "—",
+          "formulate + N"
+        ],
+        [
+          "retrieve",
+          "truy xuất, nhớ lại",
+          "Practice retrieving phrases.",
+          "rɪˈtriːv",
+          "retrieve familiar expressions",
+          "recall",
+          "forget",
+          "retrieve from"
+        ],
+        [
+          "isolated",
+          "riêng lẻ",
+          "Avoid learning words in isolation.",
+          "ˈaɪsəleɪtɪd",
+          "isolated vocabulary",
+          "separate",
+          "connected",
+          "isolated from"
+        ],
+        [
+          "delivery",
+          "cách trình bày",
+          "Compare your delivery.",
+          "dɪˈlɪvəri",
+          "improve speaking delivery",
+          "presentation style",
+          "—",
+          "delivery of"
+        ],
+        [
+          "predictable",
+          "có thể dự đoán",
+          "The discussion isn't predictable.",
+          "prɪˈdɪktəbəl",
+          "predictable sequence",
+          "foreseeable",
+          "unpredictable",
+          "predictable + N"
+        ],
+        [
+          "adapt",
+          "điều chỉnh, thích ứng",
+          "Adapt the pattern to the context.",
+          "əˈdæpt",
+          "adapt a pattern to a question",
+          "modify",
+          "—",
+          "adapt X to Y"
+        ],
+        [
+          "recall",
+          "nhớ lại",
+          "Can you recall the phrase?",
+          "rɪˈkɔːl",
+          "recall a phrase",
+          "remember",
+          "forget",
+          "recall + N"
+        ],
+        [
+          "prove",
+          "tỏ ra, chứng minh",
+          "The routine proved helpful.",
+          "pruːv",
+          "prove useful",
+          "turn out to be",
+          "—",
+          "prove + adj"
+        ],
+        [
+          "demanding",
+          "đòi hỏi nhiều",
+          "The routine is demanding.",
+          "dɪˈmændɪŋ",
+          "demanding routine",
+          "challenging",
+          "easy",
+          "demanding for"
+        ],
+        [
+          "preference",
+          "ưu tiên, sở thích",
+          "Consider her preferences.",
+          "ˈprefərəns",
+          "personal preferences",
+          "liking",
+          "—",
+          "preference for"
+        ],
+        [
+          "practical",
+          "thiết thực",
+          "Offer practical advice.",
+          "ˈpræktɪkəl",
+          "practical recommendation",
+          "realistic",
+          "impractical",
+          "practical for"
+        ],
+        [
+          "starting point",
+          "điểm bắt đầu",
+          "This is a good starting point.",
+          "ˈstɑːrtɪŋ pɔɪnt",
+          "a good starting point",
+          "first step",
+          "—",
+          "starting point for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi đề xuất bắt đầu với mục tiêu nhỏ hơn.",
+          "I'd recommend + V-ing",
+          "I'd recommend starting with a smaller target.",
+          "",
+          "Recommend V-ing."
+        ],
+        [
+          "Bạn có thể cân nhắc thay đổi thói quen.",
+          "You might want to consider + N/V-ing",
+          "You might want to consider changing your routine.",
+          "",
+          "Consider V-ing."
+        ],
+        [
+          "Rà soát dữ liệu trước sẽ hợp lý.",
+          "It would make sense to + V",
+          "It would make sense to review the data first.",
+          "",
+          "Make sense to V."
+        ],
+        [
+          "Nếu ưu tiên sự thuận tiện, tôi đề xuất phương án đầu.",
+          "If your priority is X, I'd suggest Y",
+          "If your priority is convenience, I'd suggest the first option.",
+          "",
+          "Nêu điều kiện."
+        ],
+        [
+          "Bước đầu phù hợp là xác định vấn đề chính.",
+          "A good starting point would be + N/to V",
+          "A good starting point would be to identify the main issue.",
+          "",
+          "Would be to V."
+        ],
+        [
+          "Tôi cần thời gian để hình thành câu trả lời.",
+          "I need …",
+          "I need time to formulate a response.",
+          "It takes me a while to put together an answer.",
+          "Formulate."
+        ],
+        [
+          "Hãy luyện nhớ lại các cụm quen thuộc.",
+          "Practice retrieving …",
+          "Practice retrieving familiar expressions.",
+          "Practice recalling expressions you already know.",
+          "Retrieve."
+        ],
+        [
+          "Tôi không muốn chỉ học từ riêng lẻ.",
+          "I don't …",
+          "I don't want to learn only isolated words.",
+          "I'd rather not memorize vocabulary in isolation.",
+          "In isolation."
+        ],
+        [
+          "Bạn có thể so sánh cách nói của mình với bản ghi âm mẫu.",
+          "You can …",
+          "You can compare your delivery with a model recording.",
+          "Try comparing how you speak with a sample recording.",
+          "Compare with."
+        ],
+        [
+          "Cuộc hội thoại thực tế hiếm khi có trình tự dễ đoán.",
+          "",
+          "Real conversations rarely follow a predictable sequence.",
+          "Actual discussions don't usually follow a fixed script.",
+          "Rarely."
+        ],
+        [
+          "Hãy điều chỉnh mẫu câu cho phù hợp câu hỏi mới.",
+          "",
+          "Adapt the sentence pattern to the new question.",
+          "Modify the structure to fit the new question.",
+          "Adapt to."
+        ],
+        [
+          "Tôi muốn kiểm tra mình có thể nhớ lại bao nhiêu cụm từ.",
+          "",
+          "I want to check how many expressions I can recall.",
+          "I'd like to see how many phrases I remember.",
+          "How many."
+        ],
+        [
+          "Nếu lịch học tỏ ra quá khó, hãy giảm thời lượng.",
+          "",
+          "If the routine proves too demanding, reduce the duration.",
+          "If the schedule turns out to be too challenging, shorten the sessions.",
+          "Prove + adj."
+        ],
+        [
+          "Lời khuyên nên phù hợp với mục tiêu của người học.",
+          "",
+          "Advice should fit the learner's goals.",
+          "Recommendations should be tailored to the learner's objectives.",
+          "Advice uncountable."
+        ],
+        [
+          "Chúng ta có thể xem xét tiến độ sau một tuần.",
+          "",
+          "We can review the progress after a week.",
+          "Let's check how things are going after one week.",
+          "Review."
+        ],
+        [
+          "Một khuyến nghị tốt cần chỉ rõ cách bắt đầu và kiểm tra hiệu quả.",
+          "",
+          "A good recommendation should explain how to start and how to check its effectiveness.",
+          "Useful advice includes a starting point and a way to measure progress.",
+          "Parallel how clauses."
+        ]
+      ],
+      "paragraph": [
+        "Tôi đề xuất bắt đầu bằng các tình huống giao tiếp thường gặp. Nếu ưu tiên của bạn là nói tự nhiên, bạn có thể cân nhắc ghi âm giọng nói. Việc luyện nhớ lại những cụm từ quen thuộc sẽ hợp lý hơn học thuộc cả bài. Bước đầu phù hợp là luyện vài câu mỗi ngày. Sau một tuần, hãy kiểm tra những gì bạn có thể sử dụng mà không nhìn ghi chú.",
+        "I'd recommend starting with common communication situations. If your priority is speaking naturally, you might want to consider recording yourself. It would make more sense to practice retrieving familiar expressions than to memorize an entire script. A good starting point would be to practice a few sentences each day. After a week, check what you can use without looking at your notes.",
+        "Khuyến nghị theo nhu cầu, có hành động và tiêu chí kiểm tra."
+      ]
+    },
     "91": {
       "vi": "Giới thiệu bản thân trong môi trường chuyên nghiệp",
       "objectives": [
