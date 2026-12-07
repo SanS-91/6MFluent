@@ -9,6 +9,13 @@ OUT=ROOT/"audio"
 OUT.mkdir(exist_ok=True)
 VOICE="en-US-JennyNeural"
 data=json.loads((ROOT/"curriculum.js").read_text(encoding="utf-8").split("=",1)[1].strip().removesuffix(";"))
+# Month 06 is stored separately to avoid rewriting the large base curriculum.
+for module in sorted(ROOT.glob("month06-*.js")):
+    raw=module.read_text(encoding="utf-8")
+    prefix="Object.assign(window.FLUENT_DATA.lessons, "
+    if not raw.startswith(prefix) or not raw.strip().endswith(");"):
+        raise ValueError(f"Unexpected lesson module: {module.name}")
+    data["lessons"].update(json.loads(raw.strip()[len(prefix):-2]))
 texts=set()
 passages=set()
 for lesson in data["lessons"].values():
