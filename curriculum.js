@@ -282,62 +282,122 @@ window.FLUENT_DATA = {
         [
           "financial analyst",
           "nhân viên phân tích tài chính",
-          "She is a financial analyst."
+          "She is a financial analyst.",
+          "faɪˈnænʃəl ˈænəlɪst",
+          "financial analysis; senior analyst",
+          "finance analyst",
+          "—",
+          "work as an analyst; analyst at a firm"
         ],
         [
           "property company",
           "công ty bất động sản",
-          "I work for a property company."
+          "I work for a property company.",
+          "ˈprɑːpərti ˈkʌmpəni",
+          "property development company; real estate firm",
+          "real estate company",
+          "—",
+          "work for a company"
         ],
         [
           "review project costs",
           "rà soát chi phí dự án",
-          "We review project costs every month."
+          "We review project costs every month.",
+          "rɪˈvjuː ˈprɑːdʒekt kɔːsts",
+          "review the cost estimate; review monthly costs",
+          "check project costs",
+          "—",
+          "review + noun; review costs for a project"
         ],
         [
           "prepare a report",
           "chuẩn bị báo cáo",
-          "I prepare a report for my manager."
+          "I prepare a report for my manager.",
+          "prɪˈper ə rɪˈpɔːrt",
+          "prepare a monthly report; draft a report",
+          "compile a report",
+          "—",
+          "prepare a report for someone; on a topic"
         ],
         [
           "be responsible for",
           "chịu trách nhiệm về",
-          "She is responsible for the budget."
+          "She is responsible for the budget.",
+          "bi rɪˈspɑːnsəbəl fər",
+          "be responsible for a budget; take responsibility",
+          "be in charge of",
+          "—",
+          "for + noun/V-ing"
         ],
         [
           "check the figures",
           "kiểm tra số liệu",
-          "Please check the figures."
+          "Please check the figures.",
+          "tʃek ðə ˈfɪɡjərz",
+          "double-check the figures; verify the data",
+          "verify the numbers",
+          "—",
+          "check figures against a source"
         ],
         [
           "attend a meeting",
           "tham dự cuộc họp",
-          "I attend a meeting every Monday."
+          "I attend a meeting every Monday.",
+          "əˈtend ə ˈmiːtɪŋ",
+          "attend a meeting; attend a conference",
+          "go to a meeting",
+          "miss a meeting",
+          "attend + noun, không dùng attend to a meeting"
         ],
         [
           "department",
           "phòng ban",
-          "He works in another department."
+          "He works in another department.",
+          "dɪˈpɑːrtmənt",
+          "finance department; sales department",
+          "division; unit (tùy tổ chức)",
+          "—",
+          "in a department; head of a department"
         ],
         [
           "share ideas",
           "chia sẻ ý tưởng",
-          "We share ideas in meetings."
+          "We share ideas in meetings.",
+          "ʃer aɪˈdiːəz",
+          "share ideas; exchange views",
+          "exchange ideas",
+          "withhold ideas (đối lập)",
+          "share ideas with someone"
         ],
         [
           "make a decision",
           "đưa ra quyết định",
-          "We need to make a decision."
+          "We need to make a decision.",
+          "meɪk ə dɪˈsɪʒən",
+          "make an informed decision; reach a decision",
+          "decide",
+          "defer a decision (đối lập)",
+          "decision on/about something; decide to + V"
         ],
         [
           "provide information",
           "cung cấp thông tin",
-          "They provide useful information."
+          "They provide useful information.",
+          "prəˈvaɪd ˌɪnfərˈmeɪʃən",
+          "provide useful information; supply data",
+          "supply information",
+          "withhold information",
+          "provide information to someone; provide someone with information"
         ],
         [
           "enjoy",
           "thích, tận hưởng",
-          "I enjoy my work."
+          "I enjoy my work.",
+          "ɪnˈdʒɔɪ",
+          "enjoy a meal; enjoy working",
+          "like; take pleasure in",
+          "dislike",
+          "enjoy + noun/V-ing, không dùng to V"
         ]
       ],
       "exercises": [
@@ -541,62 +601,122 @@ window.FLUENT_DATA = {
         [
           "modern",
           "hiện đại",
-          "It is a modern office."
+          "It is a modern office.",
+          "ˈmɑːdərn",
+          "modern building; modern design",
+          "contemporary; up-to-date",
+          "old-fashioned; outdated",
+          "modern + noun"
         ],
         [
           "spacious",
           "rộng rãi",
-          "The meeting room is spacious."
+          "The meeting room is spacious.",
+          "ˈspeɪʃəs",
+          "spacious room; spacious apartment",
+          "roomy",
+          "cramped",
+          "spacious + noun; be spacious"
         ],
         [
           "comfortable",
           "thoải mái",
-          "The chairs are comfortable."
+          "The chairs are comfortable.",
+          "ˈkʌmftərbəl",
+          "comfortable chair; feel comfortable",
+          "cozy; at ease (về cảm giác)",
+          "uncomfortable",
+          "comfortable with + noun; comfortable doing something"
         ],
         [
           "reception area",
           "khu vực lễ tân",
-          "Wait in the reception area."
+          "Wait in the reception area.",
+          "rɪˈsepʃən ˈeriə",
+          "main reception area; reception desk",
+          "lobby (gần nghĩa)",
+          "—",
+          "in/at the reception area"
         ],
         [
           "reliable",
           "đáng tin cậy",
-          "He is a reliable colleague."
+          "He is a reliable colleague.",
+          "rɪˈlaɪəbəl",
+          "reliable colleague; reliable source",
+          "dependable; trustworthy",
+          "unreliable",
+          "rely on someone (động từ liên quan)"
         ],
         [
           "explain clearly",
           "giải thích rõ ràng",
-          "She explains clearly."
+          "She explains clearly.",
+          "ɪkˈspleɪn ˈklɪrli",
+          "explain a concept clearly",
+          "clarify; explain plainly",
+          "explain unclearly",
+          "explain something to someone"
         ],
         [
           "listen carefully",
           "lắng nghe cẩn thận",
-          "Please listen carefully."
+          "Please listen carefully.",
+          "ˈlɪsən ˈkerfəli",
+          "listen carefully to instructions",
+          "pay close attention",
+          "listen inattentively",
+          "listen to + noun"
         ],
         [
           "supportive",
           "hay hỗ trợ",
-          "My manager is supportive."
+          "My manager is supportive.",
+          "səˈpɔːrtɪv",
+          "supportive manager; supportive environment",
+          "encouraging; helpful",
+          "unsupportive",
+          "supportive of someone/something"
         ],
         [
           "patient",
           "kiên nhẫn",
-          "She is patient with new staff."
+          "She is patient with new staff.",
+          "ˈpeɪʃənt",
+          "patient teacher; remain patient",
+          "tolerant; understanding",
+          "impatient",
+          "patient with someone"
         ],
         [
           "convenient",
           "thuận tiện",
-          "The location is convenient."
+          "The location is convenient.",
+          "kənˈviːniənt",
+          "convenient location; convenient time",
+          "handy; practical",
+          "inconvenient",
+          "convenient for someone; convenient to do"
         ],
         [
           "close to",
           "gần",
-          "It is close to the station."
+          "It is close to the station.",
+          "kloʊs tə",
+          "close to the station; close to home",
+          "near; nearby (khác cấu trúc)",
+          "far from",
+          "close to + noun"
         ],
         [
           "pleasant",
           "dễ chịu",
-          "It is a pleasant place to work."
+          "It is a pleasant place to work.",
+          "ˈplezənt",
+          "pleasant experience; pleasant place",
+          "enjoyable; agreeable",
+          "unpleasant",
+          "pleasant to + V; pleasant for someone"
         ]
       ],
       "exercises": [
@@ -800,62 +920,122 @@ window.FLUENT_DATA = {
         [
           "plan my day",
           "lên kế hoạch trong ngày",
-          "I plan my day every morning."
+          "I plan my day every morning.",
+          "plæn maɪ deɪ",
+          "plan my day; plan ahead",
+          "organize my day",
+          "—",
+          "plan to + V; plan for an event"
         ],
         [
           "tend to",
           "có xu hướng",
-          "I tend to stay up late."
+          "I tend to stay up late.",
+          "tend tə",
+          "tend to stay up late; tend to be cautious",
+          "be inclined to",
+          "—",
+          "tend to + V"
         ],
         [
           "change a habit",
           "thay đổi thói quen",
-          "I want to change a habit."
+          "I want to change a habit.",
+          "tʃeɪndʒ ə ˈhæbɪt",
+          "change a habit; break a bad habit",
+          "alter a routine",
+          "maintain a habit (đối lập)",
+          "habit of + V-ing"
         ],
         [
           "make an effort",
           "cố gắng",
-          "I make an effort to exercise."
+          "I make an effort to exercise.",
+          "meɪk ən ˈefərt",
+          "make a conscious effort; make an effort to improve",
+          "try; make an attempt",
+          "make no effort",
+          "make an effort to + V"
         ],
         [
           "stay focused",
           "duy trì tập trung",
-          "I try to stay focused."
+          "I try to stay focused.",
+          "steɪ ˈfoʊkəst",
+          "stay focused on work; remain focused",
+          "concentrate; stay on task",
+          "get distracted",
+          "focused on + noun/V-ing"
         ],
         [
           "complete a task",
           "hoàn thành công việc",
-          "She completes her tasks first."
+          "She completes her tasks first.",
+          "kəmˈpliːt ə tæsk",
+          "complete a task on time; finish a task",
+          "finish a task",
+          "leave a task unfinished",
+          "complete + noun"
         ],
         [
           "spend time doing",
           "dành thời gian làm gì",
-          "I spend time reading."
+          "I spend time reading.",
+          "spend taɪm ˈduːɪŋ",
+          "spend time reading; spend time with family",
+          "devote time to",
+          "—",
+          "spend time + V-ing; spend time on + noun"
         ],
         [
           "be used to",
           "quen với",
-          "I am used to getting up early."
+          "I am used to getting up early.",
+          "bi ˈjuːst tə",
+          "be used to getting up early",
+          "be accustomed to",
+          "be unaccustomed to",
+          "be used to + noun/V-ing; khác used to + V"
         ],
         [
           "busy schedule",
           "lịch trình bận rộn",
-          "I have a busy schedule."
+          "I have a busy schedule.",
+          "ˈbɪzi ˈskedʒuːl",
+          "have a busy schedule; a tight schedule",
+          "packed schedule",
+          "light schedule",
+          "fit something into a schedule"
         ],
         [
           "maintain good habits",
           "duy trì thói quen tốt",
-          "We maintain good habits."
+          "We maintain good habits.",
+          "meɪnˈteɪn ɡʊd ˈhæbɪts",
+          "maintain healthy habits; keep a routine",
+          "keep up good habits",
+          "abandon good habits",
+          "maintain + noun"
         ],
         [
           "productive",
           "làm việc hiệu quả",
-          "I feel productive today."
+          "I feel productive today.",
+          "prəˈdʌktɪv",
+          "productive day; productive meeting",
+          "efficient (gần nghĩa); fruitful",
+          "unproductive",
+          "be productive; productive use of time"
         ],
         [
           "make time for",
           "thu xếp thời gian cho",
-          "I make time for my family."
+          "I make time for my family.",
+          "meɪk taɪm fər",
+          "make time for family; make time to study",
+          "set aside time for",
+          "—",
+          "for + noun/V-ing; to + V"
         ]
       ],
       "exercises": [
@@ -1070,72 +1250,142 @@ window.FLUENT_DATA = {
         [
           "renovate",
           "cải tạo",
-          "The building was renovated recently."
+          "The building was renovated recently.",
+          "ˈrenəveɪt",
+          "renovate a building; renovate an apartment",
+          "refurbish; remodel",
+          "—",
+          "renovate + noun"
         ],
         [
           "facility",
           "tiện ích, cơ sở vật chất",
-          "The office has several facilities."
+          "The office has several facilities.",
+          "fəˈsɪləti",
+          "sports facility; office facilities",
+          "amenity (tùy nghĩa)",
+          "—",
+          "facility for + noun/V-ing; facilities at a site"
         ],
         [
           "informal discussion",
           "thảo luận không chính thức",
-          "We had an informal discussion."
+          "We had an informal discussion.",
+          "ɪnˈfɔːrməl dɪˈskʌʃən",
+          "have an informal discussion",
+          "casual conversation",
+          "formal discussion",
+          "discussion about/on a topic; with someone"
         ],
         [
           "specialise in",
           "chuyên về",
-          "She specialises in market research."
+          "She specialises in market research.",
+          "ˈspeʃəlaɪz ɪn",
+          "specialize in finance; specialize in research",
+          "focus on",
+          "—",
+          "specialize in + noun/V-ing"
         ],
         [
           "independent research",
           "nghiên cứu độc lập",
-          "We commissioned independent research."
+          "We commissioned independent research.",
+          "ˌɪndɪˈpendənt ˈriːsɜːrtʃ",
+          "conduct independent research",
+          "unbiased research (gần nghĩa)",
+          "—",
+          "research on/into a topic"
         ],
         [
           "residential development",
           "dự án nhà ở",
-          "The report covers residential developments."
+          "The report covers residential developments.",
+          "ˌrezɪˈdenʃəl dɪˈveləpmənt",
+          "new residential development; mixed-use development",
+          "housing development",
+          "commercial development (đối chiếu)",
+          "development of a site"
         ],
         [
           "assumption",
           "giả định",
-          "We reviewed the assumptions."
+          "We reviewed the assumptions.",
+          "əˈsʌmpʃən",
+          "key assumption; underlying assumption",
+          "premise; supposition",
+          "—",
+          "assumption about; assumption that + clause"
         ],
         [
           "identify risks",
           "xác định rủi ro",
-          "We identified several risks."
+          "We identified several risks.",
+          "aɪˈdentəfaɪ rɪsks",
+          "identify potential risks; identify key risks",
+          "recognize risks",
+          "overlook risks",
+          "risk of + noun/V-ing; risk to a project"
         ],
         [
           "raise a concern",
           "nêu mối quan ngại",
-          "She raised a concern."
+          "She raised a concern.",
+          "reɪz ə kənˈsɜːrn",
+          "raise a concern about costs",
+          "voice a concern; flag an issue",
+          "—",
+          "concern about/over + noun"
         ],
         [
           "sales forecast",
           "dự báo bán hàng",
-          "The sales forecast needs updating."
+          "The sales forecast needs updating.",
+          "seɪlz ˈfɔːrkæst",
+          "update a sales forecast; annual sales forecast",
+          "sales projection",
+          "—",
+          "forecast for a period; forecast of sales"
         ],
         [
           "revised version",
           "phiên bản điều chỉnh",
-          "Please send a revised version."
+          "Please send a revised version.",
+          "rɪˈvaɪzd ˈvɜːrʒən",
+          "send a revised version; latest version",
+          "updated version",
+          "original version",
+          "version of a report"
         ],
         [
           "external specialist",
           "chuyên gia bên ngoài",
-          "We consulted an external specialist."
+          "We consulted an external specialist.",
+          "ɪkˈstɜːrnəl ˈspeʃəlɪst",
+          "consult an external specialist",
+          "outside expert",
+          "in-house specialist",
+          "specialist in a field"
         ],
         [
           "overlook",
           "bỏ sót",
-          "We may overlook important details."
+          "We may overlook important details.",
+          "ˌoʊvərˈlʊk",
+          "overlook a detail; overlook a risk",
+          "miss; fail to notice",
+          "notice; identify",
+          "overlook + noun; không dùng overlook at"
         ],
         [
           "draw a conclusion",
           "rút ra kết luận",
-          "Do not draw a conclusion too early."
+          "Do not draw a conclusion too early.",
+          "drɔː ə kənˈkluːʒən",
+          "draw a firm conclusion; draw conclusions from data",
+          "reach a conclusion",
+          "—",
+          "conclusion about; draw conclusions from evidence"
         ]
       ],
       "exercises": [
@@ -1354,82 +1604,162 @@ window.FLUENT_DATA = {
         [
           "straightforward",
           "đơn giản, dễ xử lý",
-          "The process is fairly straightforward."
+          "The process is fairly straightforward.",
+          "ˌstreɪtˈfɔːrwərd",
+          "straightforward process; straightforward answer",
+          "simple; uncomplicated",
+          "complicated; ambiguous",
+          "straightforward to + V"
         ],
         [
           "keep up with",
           "theo kịp",
-          "I struggle to keep up with the changes."
+          "I struggle to keep up with the changes.",
+          "kiːp ʌp wɪð",
+          "keep up with changes; keep up with colleagues",
+          "stay abreast of",
+          "fall behind",
+          "with + noun"
         ],
         [
           "put pressure on oneself",
           "tự gây áp lực",
-          "I put too much pressure on myself."
+          "I put too much pressure on myself.",
+          "pʊt ˈpreʃər ɑːn wʌnˈself",
+          "put too much pressure on yourself",
+          "be hard on oneself",
+          "ease the pressure on oneself",
+          "pressure on someone; pressure to + V"
         ],
         [
           "one step at a time",
           "từng bước một",
-          "Take things one step at a time."
+          "Take things one step at a time.",
+          "wʌn step ət ə taɪm",
+          "take things one step at a time",
+          "step by step",
+          "all at once",
+          "dùng như cụm trạng ngữ"
         ],
         [
           "make the most of",
           "tận dụng tối đa",
-          "Make the most of your time."
+          "Make the most of your time.",
+          "meɪk ðə moʊst əv",
+          "make the most of an opportunity",
+          "maximize; take full advantage of",
+          "waste an opportunity",
+          "of + noun"
         ],
         [
           "come across",
           "tình cờ gặp",
-          "I came across a useful expression."
+          "I came across a useful expression.",
+          "kʌm əˈkrɔːs",
+          "come across an article; come across an old friend",
+          "encounter; stumble upon",
+          "—",
+          "come across + noun; come across as = tạo ấn tượng"
         ],
         [
           "make a note of",
           "ghi chú lại",
-          "Make a note of this phrase."
+          "Make a note of this phrase.",
+          "meɪk ə noʊt əv",
+          "make a note of a phrase",
+          "write down; jot down",
+          "—",
+          "of + noun; note that + clause"
         ],
         [
           "ask for clarification",
           "yêu cầu làm rõ",
-          "I asked for clarification."
+          "I asked for clarification.",
+          "æsk fər ˌklerəfəˈkeɪʃən",
+          "ask for clarification on a point",
+          "seek clarification",
+          "—",
+          "ask for + noun; clarification of/on"
         ],
         [
           "get used to",
           "dần quen",
-          "I got used to the new system."
+          "I got used to the new system.",
+          "ɡet ˈjuːst tə",
+          "get used to a new routine",
+          "adjust to; become accustomed to",
+          "—",
+          "to + noun/V-ing"
         ],
         [
           "make sense",
           "hợp lý",
-          "That makes sense to me."
+          "That makes sense to me.",
+          "meɪk sens",
+          "make perfect sense; make sense of data",
+          "be logical; be reasonable",
+          "make no sense",
+          "make sense to someone; make sense of something"
         ],
         [
           "work things out",
           "cùng tìm cách giải quyết",
-          "We can work things out."
+          "We can work things out.",
+          "wɜːrk θɪŋz aʊt",
+          "work things out together",
+          "resolve matters; sort things out",
+          "—",
+          "work out a solution; work something out with someone"
         ],
         [
           "on the table",
           "đang được cân nhắc",
-          "Several options are on the table."
+          "Several options are on the table.",
+          "ɑːn ðə ˈteɪbəl",
+          "options on the table; put a proposal on the table",
+          "under consideration",
+          "off the table",
+          "on/off the table"
         ],
         [
           "take into account",
           "tính đến",
-          "Take the risks into account."
+          "Take the risks into account.",
+          "teɪk ˈɪntu əˈkaʊnt",
+          "take costs into account; take into account risks",
+          "factor in; consider",
+          "disregard; ignore",
+          "take + noun + into account"
         ],
         [
           "reach an agreement",
           "đạt thỏa thuận",
-          "We reached an agreement."
+          "We reached an agreement.",
+          "riːtʃ ən əˈɡriːmənt",
+          "reach a mutual agreement",
+          "come to an agreement",
+          "fail to agree",
+          "agreement on/about a topic; with someone"
         ],
         [
           "hold someone back",
           "cản trở ai",
-          "Fear can hold you back."
+          "Fear can hold you back.",
+          "hoʊld ˈsʌmwʌn bæk",
+          "hold someone back from progressing",
+          "hinder; impede",
+          "encourage; help someone progress",
+          "hold someone back from + V-ing"
         ],
         [
           "in the long run",
           "về lâu dài",
-          "It helps in the long run."
+          "It helps in the long run.",
+          "ɪn ðə lɔːŋ rʌn",
+          "benefit in the long run",
+          "over time; in the long term",
+          "in the short run",
+          "cụm trạng ngữ chỉ thời gian"
         ]
       ],
       "exercises": [
@@ -1659,92 +1989,182 @@ window.FLUENT_DATA = {
         [
           "professional background",
           "nền tảng chuyên môn",
-          "My professional background is in finance."
+          "My professional background is in finance.",
+          "prəˈfeʃənəl ˈbækɡraʊnd",
+          "strong professional background",
+          "career background",
+          "—",
+          "background in finance"
         ],
         [
           "financial model",
           "mô hình tài chính",
-          "We maintain a financial model."
+          "We maintain a financial model.",
+          "faɪˈnænʃəl ˈmɑːdəl",
+          "build a financial model; update a model",
+          "financial projection model",
+          "—",
+          "model for a project; model of cash flows"
         ],
         [
           "feasibility study",
           "nghiên cứu khả thi",
-          "The feasibility study needs updating."
+          "The feasibility study needs updating.",
+          "ˌfiːzəˈbɪləti ˈstʌdi",
+          "conduct a feasibility study",
+          "viability assessment",
+          "—",
+          "study of/on a project"
         ],
         [
           "sales absorption",
           "khả năng hấp thụ sản phẩm",
-          "We revised the sales absorption forecast."
+          "We revised the sales absorption forecast.",
+          "seɪlz əbˈzɔːrpʃən",
+          "sales absorption rate; forecast absorption",
+          "market take-up (gần nghĩa)",
+          "—",
+          "absorption of units; rate of absorption"
         ],
         [
           "payment schedule",
           "lịch thanh toán",
-          "The payment schedule affects cash flow."
+          "The payment schedule affects cash flow.",
+          "ˈpeɪmənt ˈskedʒuːl",
+          "extend a payment schedule; revised schedule",
+          "payment timetable",
+          "—",
+          "schedule for payments; payment by installments"
         ],
         [
           "product mix",
           "cơ cấu sản phẩm",
-          "We proposed a different product mix."
+          "We proposed a different product mix.",
+          "ˈprɑːdʌkt mɪks",
+          "adjust the product mix; optimal product mix",
+          "product composition",
+          "—",
+          "mix of product types"
         ],
         [
           "commercial decision",
           "quyết định kinh doanh",
-          "The model supports commercial decisions."
+          "The model supports commercial decisions.",
+          "kəˈmɜːrʃəl dɪˈsɪʒən",
+          "make a commercial decision",
+          "business decision",
+          "—",
+          "decision on a proposal"
         ],
         [
           "assess the impact",
           "đánh giá tác động",
-          "We assess the financial impact."
+          "We assess the financial impact.",
+          "əˈses ði ˈɪmpækt",
+          "assess the financial impact",
+          "evaluate the effect",
+          "—",
+          "impact of X on Y"
         ],
         [
           "alternative scenario",
           "kịch bản thay thế",
-          "We prepared alternative scenarios."
+          "We prepared alternative scenarios.",
+          "ɔːlˈtɜːrnətɪv səˈnerioʊ",
+          "test alternative scenarios",
+          "different scenario",
+          "base case (đối chiếu)",
+          "scenario for a project; under a scenario"
         ],
         [
           "projected return",
           "hiệu quả đầu tư dự kiến",
-          "Projected returns depend on assumptions."
+          "Projected returns depend on assumptions.",
+          "prəˈdʒektɪd rɪˈtɜːrn",
+          "projected investment return",
+          "expected return; forecast return",
+          "actual return (đối chiếu)",
+          "return on investment"
         ],
         [
           "require validation",
           "cần xác minh",
-          "These assumptions require validation."
+          "These assumptions require validation.",
+          "rɪˈkwaɪər ˌvæləˈdeɪʃən",
+          "assumptions require validation",
+          "need verification",
+          "—",
+          "validate against evidence; validation of assumptions"
         ],
         [
           "technical constraint",
           "ràng buộc kỹ thuật",
-          "There are several technical constraints."
+          "There are several technical constraints.",
+          "ˈteknɪkəl kənˈstreɪnt",
+          "technical constraints on design",
+          "technical limitation",
+          "—",
+          "constraint on something"
         ],
         [
           "structured basis",
           "cơ sở có hệ thống",
-          "The analysis provides a structured basis."
+          "The analysis provides a structured basis.",
+          "ˈstrʌktʃərd ˈbeɪsɪs",
+          "provide a structured basis for discussion",
+          "systematic foundation",
+          "—",
+          "basis for + noun/V-ing; on the basis of"
         ],
         [
           "weigh benefits and risks",
           "cân nhắc lợi ích và rủi ro",
-          "We need to weigh the benefits and risks."
+          "We need to weigh the benefits and risks.",
+          "weɪ ˈbenəfɪts ænd rɪsks",
+          "weigh potential benefits and risks",
+          "balance pros and cons",
+          "—",
+          "weigh X against Y"
         ],
         [
           "open dialogue",
           "trao đổi cởi mở",
-          "We encourage an open dialogue."
+          "We encourage an open dialogue.",
+          "ˈoʊpən ˈdaɪəlɔːɡ",
+          "maintain an open dialogue",
+          "open discussion",
+          "—",
+          "dialogue with/between stakeholders"
         ],
         [
           "in a timely manner",
           "kịp thời",
-          "Please share information in a timely manner."
+          "Please share information in a timely manner.",
+          "ɪn ə ˈtaɪmli ˈmænər",
+          "respond in a timely manner",
+          "promptly; without undue delay",
+          "belatedly",
+          "cụm trạng ngữ; timely + noun"
         ],
         [
           "commercially viable",
           "khả thi về mặt kinh doanh",
-          "We need a commercially viable plan."
+          "We need a commercially viable plan.",
+          "kəˈmɜːrʃəli ˈvaɪəbəl",
+          "commercially viable plan",
+          "economically feasible (gần nghĩa)",
+          "commercially unviable",
+          "viable for a business; viability of a plan"
         ],
         [
           "resolve an issue",
           "giải quyết vấn đề",
-          "We aim to resolve issues early."
+          "We aim to resolve issues early.",
+          "rɪˈzɑːlv ən ˈɪʃuː",
+          "resolve a complex issue",
+          "address; settle a problem",
+          "leave an issue unresolved",
+          "resolve + noun; resolution of an issue"
         ]
       ],
       "exercises": [
@@ -1964,92 +2384,182 @@ window.FLUENT_DATA = {
         [
           "overstate",
           "phóng đại, nói quá mức",
-          "We should not overstate the benefits."
+          "We should not overstate the benefits.",
+          "ˌoʊvərˈsteɪt",
+          "overstate the benefits; overstate certainty",
+          "exaggerate",
+          "understate",
+          "overstate + noun"
         ],
         [
           "time frame",
           "khung thời gian",
-          "Management has a limited time frame."
+          "Management has a limited time frame.",
+          "taɪm freɪm",
+          "limited time frame; within a time frame",
+          "period; timeframe",
+          "—",
+          "within a time frame; time frame for"
         ],
         [
           "in favour of",
           "ủng hộ",
-          "There is an argument in favour of the proposal."
+          "There is an argument in favour of the proposal.",
+          "ɪn ˈfeɪvər əv",
+          "argument in favor of; vote in favor of",
+          "in support of",
+          "against; opposed to",
+          "of + noun/V-ing"
         ],
         [
           "accessible to",
           "dễ tiếp cận đối với",
-          "The product may be more accessible to buyers."
+          "The product may be more accessible to buyers.",
+          "əkˈsesəbəl tə",
+          "accessible to buyers; accessible information",
+          "available to; reachable by",
+          "inaccessible to",
+          "accessible to + noun"
         ],
         [
           "translate into",
           "chuyển thành kết quả",
-          "Enquiries may not translate into sales."
+          "Enquiries may not translate into sales.",
+          "trænzˈleɪt ˈɪntu",
+          "translate enquiries into sales; translate ideas into action",
+          "lead to; result in",
+          "—",
+          "translate X into Y"
         ],
         [
           "premature",
           "quá sớm",
-          "It is premature to draw a conclusion."
+          "It is premature to draw a conclusion.",
+          "ˌpriːməˈtʃʊr",
+          "premature conclusion; premature decision",
+          "too early; untimely",
+          "—",
+          "premature to + V"
         ],
         [
           "net effect",
           "tác động ròng",
-          "The net effect remains uncertain."
+          "The net effect remains uncertain.",
+          "net ɪˈfekt",
+          "net effect on cash flow",
+          "overall impact",
+          "gross effect (đối chiếu, tùy ngữ cảnh)",
+          "effect of X on Y"
         ],
         [
           "offset",
           "bù đắp",
-          "Higher revenue may offset the cost increase."
+          "Higher revenue may offset the cost increase.",
+          "ˈɔːfset",
+          "offset additional costs; offset losses",
+          "counterbalance; compensate for",
+          "—",
+          "offset X with/by Y"
         ],
         [
           "inventory turnover",
           "tốc độ quay vòng hàng tồn kho",
-          "Inventory turnover could improve."
+          "Inventory turnover could improve.",
+          "ˈɪnvəntɔːri ˈtɜːrnˌoʊvər",
+          "inventory turnover rate; faster inventory turnover",
+          "inventory turnover ratio (khi nói tỷ số)",
+          "—",
+          "turnover of inventory"
         ],
         [
           "corresponding increase",
           "mức tăng tương ứng",
-          "There was no corresponding increase in returns."
+          "There was no corresponding increase in returns.",
+          "ˌkɔːrəˈspɑːndɪŋ ˈɪnkriːs",
+          "corresponding increase in revenue",
+          "matching rise",
+          "corresponding decrease",
+          "increase in + noun"
         ],
         [
           "preliminary",
           "sơ bộ",
-          "The preliminary model suggests a benefit."
+          "The preliminary model suggests a benefit.",
+          "prɪˈlɪməneri",
+          "preliminary findings; preliminary assessment",
+          "initial; provisional",
+          "final; definitive",
+          "preliminary to + noun (ít gặp)"
         ],
         [
           "broadly in line with",
           "nhìn chung phù hợp với",
-          "Costs are broadly in line with the budget."
+          "Costs are broadly in line with the budget.",
+          "ˈbrɔːdli ɪn laɪn wɪð",
+          "broadly in line with expectations",
+          "generally consistent with",
+          "inconsistent with",
+          "with + noun"
         ],
         [
           "rule out",
           "loại trừ",
-          "We cannot rule out delays."
+          "We cannot rule out delays.",
+          "ruːl aʊt",
+          "rule out a possibility; cannot rule out delays",
+          "exclude; eliminate",
+          "consider; allow for (đối lập)",
+          "rule out + noun/V-ing"
         ],
         [
           "materially affect",
           "ảnh hưởng trọng yếu",
-          "Costs may materially affect returns."
+          "Costs may materially affect returns.",
+          "məˈtɪriəli əˈfekt",
+          "materially affect returns; materially affect the outcome",
+          "significantly affect",
+          "have little effect on",
+          "affect + noun (không dùng on)"
         ],
         [
           "endorse unconditionally",
           "ủng hộ vô điều kiện",
-          "We should not endorse the plan unconditionally."
+          "We should not endorse the plan unconditionally.",
+          "ɪnˈdɔːrs ˌʌnkənˈdɪʃənəli",
+          "endorse a proposal unconditionally",
+          "support without reservation",
+          "reject; oppose",
+          "endorse + noun; endorsement of"
         ],
         [
           "test sensitivity",
           "kiểm tra độ nhạy",
-          "We need to test sensitivity to pricing."
+          "We need to test sensitivity to pricing.",
+          "test ˌsensəˈtɪvəti",
+          "test sensitivity to price changes",
+          "conduct sensitivity analysis",
+          "—",
+          "sensitivity to + noun"
         ],
         [
           "financing arrangement",
           "thỏa thuận tài trợ vốn",
-          "Review the financing arrangements."
+          "Review the financing arrangements.",
+          "faɪˈnænsɪŋ əˈreɪndʒmənt",
+          "review financing arrangements; debt financing",
+          "funding arrangement",
+          "—",
+          "arrangement for financing; with a lender"
         ],
         [
           "acknowledge limitations",
           "thừa nhận giới hạn",
-          "We should acknowledge the limitations."
+          "We should acknowledge the limitations.",
+          "əkˈnɑːlɪdʒ ˌlɪməˈteɪʃənz",
+          "acknowledge the limitations of a study",
+          "recognize constraints",
+          "ignore limitations",
+          "limitations of/on; acknowledge that"
         ]
       ],
       "exercises": [
@@ -2262,92 +2772,182 @@ window.FLUENT_DATA = {
         [
           "depending on",
           "tùy thuộc vào",
-          "Choose your wording depending on the audience."
+          "Choose your wording depending on the audience.",
+          "dɪˈpendɪŋ ɑːn",
+          "depending on the context; depending on demand",
+          "according to (tùy ngữ cảnh); contingent on",
+          "regardless of",
+          "on + noun/wh-clause"
         ],
         [
           "have reservations about",
           "có băn khoăn về",
-          "I have reservations about the proposal."
+          "I have reservations about the proposal.",
+          "hæv ˌrezərˈveɪʃənz əˈbaʊt",
+          "have serious reservations about a proposal",
+          "have doubts about",
+          "fully support (đối lập)",
+          "about + noun/V-ing"
         ],
         [
           "dismissive",
           "phủ nhận, xem nhẹ",
-          "Avoid sounding dismissive."
+          "Avoid sounding dismissive.",
+          "dɪsˈmɪsɪv",
+          "dismissive attitude; sound dismissive",
+          "disdainful; disregardful (ít dùng)",
+          "receptive; respectful",
+          "dismissive of + noun"
         ],
         [
           "viability",
           "tính khả thi",
-          "The viability remains uncertain."
+          "The viability remains uncertain.",
+          "ˌvaɪəˈbɪləti",
+          "commercial viability; assess viability",
+          "feasibility",
+          "nonviability",
+          "viability of a plan"
         ],
         [
           "formulation",
           "cách diễn đạt",
-          "Choose a clearer formulation."
+          "Choose a clearer formulation.",
+          "ˌfɔːrmjəˈleɪʃən",
+          "precise formulation; alternative formulation",
+          "wording; phrasing",
+          "—",
+          "formulation of an idea"
         ],
         [
           "level of formality",
           "mức độ trang trọng",
-          "Adjust the level of formality."
+          "Adjust the level of formality.",
+          "ˈlevəl əv fɔːrˈmæləti",
+          "adjust the level of formality",
+          "degree of formality",
+          "—",
+          "level of + noun; formality in communication"
         ],
         [
           "come under pressure",
           "chịu áp lực",
-          "Cash flow may come under pressure."
+          "Cash flow may come under pressure.",
+          "kʌm ˈʌndər ˈpreʃər",
+          "cash flow comes under pressure",
+          "face pressure; be under strain",
+          "be relieved of pressure",
+          "pressure from; pressure to + V"
         ],
         [
           "adverse implications",
           "hệ quả bất lợi",
-          "The change may have adverse implications."
+          "The change may have adverse implications.",
+          "ˈædvɜːrs ˌɪmpləˈkeɪʃənz",
+          "adverse implications for returns",
+          "negative consequences",
+          "beneficial implications",
+          "implications for + noun"
         ],
         [
           "deterioration",
           "sự suy giảm",
-          "We observed a deterioration in cash flow."
+          "We observed a deterioration in cash flow.",
+          "dɪˌtɪriəˈreɪʃən",
+          "deterioration in performance",
+          "decline; worsening",
+          "improvement",
+          "deterioration in/of + noun"
         ],
         [
           "paraphrase",
           "diễn đạt lại",
-          "Paraphrase without changing meaning."
+          "Paraphrase without changing meaning.",
+          "ˈpærəfreɪz",
+          "paraphrase a sentence; accurate paraphrase",
+          "reword; restate",
+          "quote verbatim (đối chiếu)",
+          "paraphrase + noun; in your own words"
         ],
         [
           "preserve a distinction",
           "giữ sự phân biệt",
-          "Preserve the distinction between revenue and profit."
+          "Preserve the distinction between revenue and profit.",
+          "prɪˈzɜːrv ə dɪˈstɪŋkʃən",
+          "preserve a clear distinction",
+          "maintain a distinction",
+          "blur a distinction",
+          "distinction between A and B"
         ],
         [
           "misleading",
           "gây hiểu nhầm",
-          "That wording could be misleading."
+          "That wording could be misleading.",
+          "ˌmɪsˈliːdɪŋ",
+          "misleading statement; misleading impression",
+          "deceptive; inaccurate (tùy nghĩa)",
+          "accurate; truthful",
+          "misleading about + noun; mislead someone into + V-ing"
         ],
         [
           "reject outright",
           "bác bỏ hoàn toàn",
-          "Do not reject the idea outright."
+          "Do not reject the idea outright.",
+          "rɪˈdʒekt ˌaʊtˈraɪt",
+          "reject a proposal outright",
+          "reject completely",
+          "accept unconditionally",
+          "reject + noun; outright reject"
         ],
         [
           "draw attention to",
           "lưu ý, làm nổi bật",
-          "I'd like to draw attention to this issue."
+          "I'd like to draw attention to this issue.",
+          "drɔː əˈtenʃən tə",
+          "draw attention to a risk",
+          "highlight; point out",
+          "—",
+          "to + noun; draw someone's attention to"
         ],
         [
           "add nuance",
           "bổ sung sắc thái",
-          "This expression adds nuance."
+          "This expression adds nuance.",
+          "æd ˈnuːɑːns",
+          "add nuance to an argument",
+          "add subtlety; qualify",
+          "oversimplify (đối lập)",
+          "nuance in; add nuance to + noun"
         ],
         [
           "reformulate",
           "tái diễn đạt",
-          "Try to reformulate the sentence."
+          "Try to reformulate the sentence.",
+          "riːˈfɔːrmjəleɪt",
+          "reformulate a sentence; reformulate an idea",
+          "rephrase; recast",
+          "—",
+          "reformulate + noun"
         ],
         [
           "degree of certainty",
           "mức độ chắc chắn",
-          "Maintain the same degree of certainty."
+          "Maintain the same degree of certainty.",
+          "dɪˈɡriː əv ˈsɜːrtənti",
+          "high degree of certainty; express certainty",
+          "level of confidence (gần nghĩa)",
+          "degree of uncertainty (đối chiếu)",
+          "certainty about; certainty that"
         ],
         [
           "in real time",
           "ngay trong lúc diễn ra",
-          "Adapt your language in real time."
+          "Adapt your language in real time.",
+          "ɪn riːl taɪm",
+          "respond in real time; real-time feedback",
+          "as it happens",
+          "with a delay",
+          "in real time; real-time + noun"
         ]
       ],
       "exercises": [
