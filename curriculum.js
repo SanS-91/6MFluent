@@ -31468,6 +31468,1691 @@ window.FLUENT_DATA = {
         "Nêu rõ owner, version, confirmation và follow-up."
       ]
     },
+    "97": {
+      "vi": "Mở đầu và định hướng cuộc họp",
+      "objectives": [
+        "Mở đầu cuộc họp tự nhiên và chuyên nghiệp.",
+        "Nêu mục đích, phạm vi và kết quả mong muốn.",
+        "Chuyển từ lời chào sang nội dung chính."
+      ],
+      "warmup": "5 phút: tự nói mở đầu một cuộc họp theo chủ đề hôm nay. Sau khi học, thu âm và thực hành lại mà không đọc script.",
+      "structures": [
+        [
+          "Thanks for making the time to + V",
+          "Cảm ơn người tham dự.",
+          "Thanks for making the time to join today's review.",
+          "Cảm ơn mọi người đã dành thời gian tham gia buổi rà soát hôm nay.",
+          "Making the time tự nhiên khi người nghe bận."
+        ],
+        [
+          "The purpose of today's meeting is to + V",
+          "Nêu mục đích.",
+          "The purpose of today's meeting is to assess the financial impact of the proposal.",
+          "Mục đích cuộc họp là đánh giá tác động tài chính của đề xuất.",
+          "Purpose of."
+        ],
+        [
+          "I'd like to start by + V-ing",
+          "Bắt đầu bằng một nội dung.",
+          "I'd like to start by summarizing the key changes.",
+          "Tôi muốn bắt đầu bằng việc tóm tắt các thay đổi chính.",
+          "By V-ing."
+        ],
+        [
+          "By the end of this meeting, we hope to + V",
+          "Nêu kết quả mong muốn.",
+          "By the end of this meeting, we hope to agree on the assumptions.",
+          "Cuối cuộc họp, chúng tôi hy vọng thống nhất các giả định.",
+          "Hope to, không bảo đảm."
+        ],
+        [
+          "Shall we get started? / Let's get started.",
+          "Chuyển sang phần chính.",
+          "Let's get started with the overview.",
+          "Chúng ta bắt đầu với phần tổng quan nhé.",
+          "Let's + V."
+        ]
+      ],
+      "transcript": "Good morning, everyone. Thanks for making the time to join today's project review. We have colleagues from Sales, Finance, Construction, and our joint venture partner on the call. Before getting into the details, I'd like to briefly explain why we have arranged this discussion.\n\nThe purpose of today's meeting is to review the financial implications of the revised development plan. Since our previous review, the project team has updated the construction schedule, and Sales has proposed changes to the product mix and payment terms. Our team has incorporated the available information into a working version of the feasibility study.\n\nI want to emphasize that the figures we are presenting today are preliminary. Several construction costs are still pending confirmation, so we should focus on understanding the direction of the changes and identifying the assumptions that need further validation. We are not asking for final investment approval at this stage.\n\nI'd like to start by summarizing the main changes against the approved plan. We will then walk through the financial results, including projected profit, investment returns, and peak funding requirements. After that, we can discuss the two alternative scenarios and the key risks associated with each one.\n\nPlease feel free to interrupt if an assumption is unclear. For more detailed technical questions, we may need to refer to the supporting calculations after the meeting. I suggest that we reserve the last part of the session for agreeing on the outstanding inputs and assigning follow-up actions.\n\nBy the end of the meeting, we hope to have a shared understanding of the revised proposal and a clear direction for the next round of analysis. If there are no additional points before we begin, let's get started with the overview. I'll keep the presentation focused on the key changes rather than go through every figure in the model.",
+      "questions": [
+        [
+          "Who is attending?",
+          "Internal departments and the joint venture partner."
+        ],
+        [
+          "What is the meeting's purpose?",
+          "Review financial implications of the revised development plan."
+        ],
+        [
+          "Why are the figures preliminary?",
+          "Some construction costs are unconfirmed."
+        ],
+        [
+          "Is final investment approval being requested?",
+          "No."
+        ],
+        [
+          "What will follow the overview?",
+          "Financial results, scenarios and risks."
+        ],
+        [
+          "What outcome is expected?",
+          "Shared understanding and clear next steps."
+        ]
+      ],
+      "vocab": [
+        [
+          "make the time",
+          "dành thời gian",
+          "Thanks for making the time.",
+          "meɪk ðə taɪm",
+          "make the time to attend",
+          "set aside time",
+          "—",
+          "to V"
+        ],
+        [
+          "join a call",
+          "tham gia cuộc gọi",
+          "Please join the call.",
+          "dʒɔɪn ə kɔːl",
+          "join the review call",
+          "attend remotely",
+          "leave a call",
+          "join + N"
+        ],
+        [
+          "arrange",
+          "sắp xếp",
+          "We arranged a review.",
+          "əˈreɪndʒ",
+          "arrange a discussion",
+          "organize",
+          "cancel",
+          "arrange for/to"
+        ],
+        [
+          "implications",
+          "tác động, hàm ý",
+          "Consider the implications for funding.",
+          "ˌɪmpləˈkeɪʃənz",
+          "financial implications",
+          "consequences",
+          "—",
+          "implications for"
+        ],
+        [
+          "working version",
+          "bản đang xử lý",
+          "This is a working version.",
+          "ˈwɜːrkɪŋ ˈvɜːrʒən",
+          "working version of the model",
+          "draft",
+          "final version",
+          "version of"
+        ],
+        [
+          "at this stage",
+          "ở giai đoạn này",
+          "Approval is not required at this stage.",
+          "ət ðɪs steɪdʒ",
+          "not required at this stage",
+          "for now",
+          "—",
+          "fixed phrase"
+        ],
+        [
+          "get into the details",
+          "đi vào chi tiết",
+          "Let's get into the details.",
+          "ɡet ˈɪntu ðə dɪˈteɪlz",
+          "get into the technical details",
+          "examine specifics",
+          "—",
+          "of + N"
+        ],
+        [
+          "walk through",
+          "trình bày lần lượt",
+          "I'll walk you through the results.",
+          "wɔːk θruː",
+          "walk through the results",
+          "guide through",
+          "—",
+          "walk O through N"
+        ],
+        [
+          "against",
+          "so với mốc tham chiếu",
+          "Compare actuals against budget.",
+          "əˈɡenst",
+          "compare against the plan",
+          "relative to",
+          "—",
+          "against + N"
+        ],
+        [
+          "reserve",
+          "dành riêng",
+          "Let's reserve ten minutes.",
+          "rɪˈzɜːrv",
+          "reserve time for questions",
+          "set aside",
+          "use up",
+          "reserve X for Y"
+        ],
+        [
+          "interrupt",
+          "ngắt lời",
+          "Please interrupt if needed.",
+          "ˌɪntəˈrʌpt",
+          "feel free to interrupt",
+          "interject",
+          "—",
+          "interrupt + O"
+        ],
+        [
+          "supporting calculation",
+          "tính toán hỗ trợ",
+          "We can share supporting calculations.",
+          "səˈpɔːrtɪŋ ˌkælkjəˈleɪʃən",
+          "review supporting calculations",
+          "backup calculation",
+          "—",
+          "calculation of"
+        ],
+        [
+          "shared understanding",
+          "cách hiểu thống nhất",
+          "We need a shared understanding.",
+          "ʃerd ˌʌndərˈstændɪŋ",
+          "reach a shared understanding",
+          "common understanding",
+          "misunderstanding",
+          "understanding of"
+        ],
+        [
+          "follow-up",
+          "theo dõi tiếp",
+          "Arrange a follow-up discussion.",
+          "ˈfɑːloʊ ʌp",
+          "follow-up discussion",
+          "subsequent action",
+          "—",
+          "follow-up on"
+        ],
+        [
+          "overview",
+          "tổng quan",
+          "I'll give a brief overview.",
+          "ˈoʊvərvjuː",
+          "give a brief overview",
+          "summary",
+          "detail",
+          "overview of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Cảm ơn mọi người đã dành thời gian tham gia buổi rà soát hôm nay.",
+          "Thanks for making the time to + V",
+          "Thanks for making the time to join today's review.",
+          "Thank you all for joining today's review.",
+          "Making the time tự nhiên khi người nghe bận."
+        ],
+        [
+          "Mục đích cuộc họp là đánh giá tác động tài chính của đề xuất.",
+          "The purpose of today's meeting is to + V",
+          "The purpose of today's meeting is to assess the financial impact of the proposal.",
+          "Today, we'd like to review the proposal's financial impact.",
+          "Purpose of."
+        ],
+        [
+          "Tôi muốn bắt đầu bằng việc tóm tắt các thay đổi chính.",
+          "I'd like to start by + V-ing",
+          "I'd like to start by summarizing the key changes.",
+          "Let me begin with a summary of the main changes.",
+          "By V-ing."
+        ],
+        [
+          "Cuối cuộc họp, chúng tôi hy vọng thống nhất các giả định.",
+          "By the end of this meeting, we hope to + V",
+          "By the end of this meeting, we hope to agree on the assumptions.",
+          "Our goal is to reach agreement on the assumptions today.",
+          "Hope to, không bảo đảm."
+        ],
+        [
+          "Chúng ta bắt đầu với phần tổng quan nhé.",
+          "Shall we get started? / Let's get started.",
+          "Let's get started with the overview.",
+          "Shall we begin with a brief overview?",
+          "Let's + V."
+        ],
+        [
+          "Trước khi đi vào chi tiết, tôi muốn nêu bối cảnh.",
+          "",
+          "Before we get into the details, I'd like to explain the context.",
+          "Let me briefly set the scene before we discuss the details.",
+          "Set the scene."
+        ],
+        [
+          "Chúng tôi không xin phê duyệt cuối cùng ở giai đoạn này.",
+          "",
+          "We're not seeking final approval at this stage.",
+          "Final approval is not being requested at this stage.",
+          "Seek approval."
+        ],
+        [
+          "Tôi sẽ trình bày lần lượt các kết quả chính.",
+          "",
+          "I'll walk you through the key results.",
+          "Let me take you through the main findings.",
+          "Walk O through."
+        ],
+        [
+          "Vui lòng ngắt lời nếu có giả định chưa rõ.",
+          "",
+          "Please feel free to interrupt if an assumption is unclear.",
+          "If anything is unclear, feel free to ask a question.",
+          "Feel free to."
+        ],
+        [
+          "Chúng ta sẽ so sánh với phương án đã được phê duyệt.",
+          "",
+          "We'll compare the results against the approved option.",
+          "We'll benchmark the results against the approved plan.",
+          "Against."
+        ],
+        [
+          "Các số liệu hôm nay vẫn mang tính sơ bộ.",
+          "",
+          "Today's figures are still preliminary.",
+          "The figures presented today are not yet final.",
+          "Preliminary."
+        ],
+        [
+          "Hãy dành mười phút cuối cho các câu hỏi.",
+          "",
+          "Let's reserve the last ten minutes for questions.",
+          "Let's leave ten minutes at the end for questions.",
+          "Reserve for."
+        ],
+        [
+          "Chúng tôi muốn đạt được cách hiểu thống nhất về đề xuất.",
+          "",
+          "We'd like to reach a shared understanding of the proposal.",
+          "Our aim is to ensure everyone understands the proposal in the same way.",
+          "Shared understanding."
+        ],
+        [
+          "Nếu không có nội dung bổ sung, chúng ta chuyển sang phần tiếp theo.",
+          "",
+          "If there are no additional points, let's move on to the next section.",
+          "Unless anyone has anything to add, let's continue.",
+          "Unless."
+        ],
+        [
+          "Tôi sẽ tập trung vào những thay đổi trọng yếu thay vì trình bày mọi con số.",
+          "",
+          "I'll focus on the material changes rather than go through every figure.",
+          "I'll highlight the most significant changes instead of reviewing every number.",
+          "Rather than."
+        ]
+      ],
+      "paragraph": [
+        "Cảm ơn mọi người đã tham gia cuộc họp hôm nay. Mục đích là rà soát tác động tài chính của kế hoạch phát triển mới. Tôi sẽ bắt đầu bằng việc tóm tắt thay đổi chính, sau đó trình bày các kết quả tài chính. Xin lưu ý rằng số liệu vẫn là bản sơ bộ. Cuối cuộc họp, chúng tôi hy vọng thống nhất các giả định còn mở và bước tiếp theo.",
+        "Thank you all for joining today's meeting. The purpose is to review the financial impact of the revised development plan. I'll start by summarizing the key changes and then walk you through the financial results. Please note that the figures are still preliminary. By the end of the meeting, we hope to agree on the outstanding assumptions and next steps.",
+        "Luyện nói mở đầu 45–60 giây, không đọc từng chữ."
+      ]
+    },
+    "98": {
+      "vi": "Trình bày agenda và điều phối nội dung",
+      "objectives": [
+        "Giới thiệu agenda theo thứ tự logic.",
+        "Quản lý thời gian, chuyển chủ đề và giữ phạm vi.",
+        "Xác định nội dung cần quyết định và nội dung chỉ để cập nhật."
+      ],
+      "warmup": "5 phút: tự nói mở đầu một cuộc họp theo chủ đề hôm nay. Sau khi học, thu âm và thực hành lại mà không đọc script.",
+      "structures": [
+        [
+          "We've divided today's agenda into + N",
+          "Giới thiệu bố cục.",
+          "We've divided today's agenda into three sections.",
+          "Chúng tôi chia agenda hôm nay thành ba phần.",
+          "Divide into."
+        ],
+        [
+          "First ..., followed by ...",
+          "Nêu trình tự.",
+          "First, we'll cover the market update, followed by the financial assessment.",
+          "Đầu tiên là cập nhật thị trường, tiếp theo là đánh giá tài chính.",
+          "Followed by + N."
+        ],
+        [
+          "I'd like to allocate + time + to + N",
+          "Phân bổ thời gian.",
+          "I'd like to allocate twenty minutes to the scenario discussion.",
+          "Tôi muốn dành 20 phút cho việc thảo luận kịch bản.",
+          "Allocate to."
+        ],
+        [
+          "Let's park this for now.",
+          "Tạm để nội dung lại.",
+          "Let's park this issue for now and come back to it later.",
+          "Chúng ta tạm để vấn đề này và quay lại sau nhé.",
+          "Park informal workplace."
+        ],
+        [
+          "This item is for discussion/decision only.",
+          "Nêu mục đích của mục.",
+          "This item is for discussion only, not for a decision.",
+          "Mục này chỉ để thảo luận, chưa yêu cầu quyết định.",
+          "Không nhầm discussion với approval."
+        ]
+      ],
+      "transcript": "Before we begin the review, let me outline today's agenda. We've divided the session into four sections. The first section is a brief update on the current market conditions and the latest sales assumptions. This will establish the context for the revised feasibility study.\n\nThe second section covers the changes to the development plan. We will focus on the proposed phasing, construction schedule, and updated product mix. These items are closely connected, so I suggest that we discuss them together rather than review each assumption in isolation.\n\nThe third section is the financial assessment. We will compare the updated results with the approved feasibility study and explain the main drivers of the difference. This part includes a review of projected profit, investment returns, and the funding profile. I'd like to allocate approximately twenty minutes to this section because it is the main focus of today's meeting.\n\nFinally, we will discuss the outstanding assumptions and agree on the next steps. The decision we are seeking today is limited to the scope of the additional analysis. We are not seeking approval of the revised business plan itself. I have identified which agenda items are for information, which require discussion, and which require agreement.\n\nWe have one hour in total, so we may need to manage detailed questions carefully. If a technical issue requires a separate calculation, let's record it and come back to it after the main presentation. We should not lose sight of the overall objective simply because one assumption takes longer to explain.\n\nIf anyone has an urgent item to add, please raise it now. Otherwise, we'll follow the proposed order and leave a few minutes at the end to confirm the action items. I want to make sure that everyone leaves the meeting with a clear understanding of what has been discussed and what needs to happen next.",
+      "questions": [
+        [
+          "How many sections are there?",
+          "Four."
+        ],
+        [
+          "What establishes the context?",
+          "Market and sales update."
+        ],
+        [
+          "Why are development assumptions discussed together?",
+          "They are interconnected."
+        ],
+        [
+          "How long is allocated to financial assessment?",
+          "Approximately twenty minutes."
+        ],
+        [
+          "What decision is sought?",
+          "Scope of further analysis only."
+        ],
+        [
+          "How will detailed technical questions be handled?",
+          "Record and revisit them later."
+        ]
+      ],
+      "vocab": [
+        [
+          "agenda",
+          "chương trình cuộc họp",
+          "Let's review the agenda.",
+          "əˈdʒendə",
+          "outline the agenda",
+          "schedule of topics",
+          "—",
+          "item on the agenda"
+        ],
+        [
+          "outline",
+          "phác thảo",
+          "I'll outline the agenda.",
+          "ˈaʊtlaɪn",
+          "outline the main points",
+          "summarize",
+          "elaborate",
+          "outline + N"
+        ],
+        [
+          "establish context",
+          "thiết lập bối cảnh",
+          "This establishes the context.",
+          "ɪˈstæblɪʃ ˈkɑːntekst",
+          "establish the context",
+          "set the scene",
+          "—",
+          "context for"
+        ],
+        [
+          "phasing",
+          "phân kỳ",
+          "Review the proposed phasing.",
+          "ˈfeɪzɪŋ",
+          "development phasing",
+          "staging",
+          "—",
+          "phasing of"
+        ],
+        [
+          "interconnected",
+          "liên kết lẫn nhau",
+          "These issues are interconnected.",
+          "ˌɪntərkəˈnektɪd",
+          "closely interconnected assumptions",
+          "interrelated",
+          "independent",
+          "with"
+        ],
+        [
+          "allocate",
+          "phân bổ",
+          "Allocate time to discussion.",
+          "ˈæləkeɪt",
+          "allocate time",
+          "assign",
+          "—",
+          "allocate X to Y"
+        ],
+        [
+          "funding profile",
+          "diễn biến nhu cầu vốn",
+          "The funding profile has changed.",
+          "ˈfʌndɪŋ ˈproʊfaɪl",
+          "review the funding profile",
+          "funding pattern",
+          "—",
+          "profile of"
+        ],
+        [
+          "driver",
+          "yếu tố dẫn dắt",
+          "Identify the main drivers.",
+          "ˈdraɪvər",
+          "key driver of variance",
+          "factor",
+          "—",
+          "driver of"
+        ],
+        [
+          "for information",
+          "để cập nhật thông tin",
+          "This item is for information.",
+          "fər ˌɪnfərˈmeɪʃən",
+          "item for information",
+          "for awareness",
+          "for decision",
+          "for + N"
+        ],
+        [
+          "seek agreement",
+          "xin thống nhất",
+          "We seek agreement on scope.",
+          "siːk əˈɡriːmənt",
+          "seek agreement on scope",
+          "request alignment",
+          "—",
+          "on + N"
+        ],
+        [
+          "park an issue",
+          "tạm gác vấn đề",
+          "Let's park that issue.",
+          "pɑːrk ən ˈɪʃuː",
+          "park an issue for later",
+          "set aside",
+          "address immediately",
+          "for later"
+        ],
+        [
+          "revisit",
+          "quay lại xem xét",
+          "We'll revisit the assumption.",
+          "riːˈvɪzɪt",
+          "revisit an assumption",
+          "review again",
+          "—",
+          "revisit + N"
+        ],
+        [
+          "lose sight of",
+          "quên mất trọng tâm",
+          "Don't lose sight of the goal.",
+          "luːz saɪt əv",
+          "lose sight of the objective",
+          "overlook",
+          "keep in focus",
+          "of + N"
+        ],
+        [
+          "urgent",
+          "khẩn cấp",
+          "Raise any urgent item now.",
+          "ˈɜːrdʒənt",
+          "urgent agenda item",
+          "pressing",
+          "nonurgent",
+          "urgent + N"
+        ],
+        [
+          "action item",
+          "việc cần thực hiện",
+          "Confirm the action items.",
+          "ˈækʃən ˈaɪtəm",
+          "confirm action items",
+          "follow-up task",
+          "—",
+          "item for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng tôi chia agenda hôm nay thành ba phần.",
+          "We've divided today's agenda into + N",
+          "We've divided today's agenda into three sections.",
+          "Today's discussion is organized into three parts.",
+          "Divide into."
+        ],
+        [
+          "Đầu tiên là cập nhật thị trường, tiếp theo là đánh giá tài chính.",
+          "First ..., followed by ...",
+          "First, we'll cover the market update, followed by the financial assessment.",
+          "We'll begin with the market update and then move on to the financial assessment.",
+          "Followed by + N."
+        ],
+        [
+          "Tôi muốn dành 20 phút cho việc thảo luận kịch bản.",
+          "I'd like to allocate + time + to + N",
+          "I'd like to allocate twenty minutes to the scenario discussion.",
+          "Let's set aside twenty minutes for discussing the scenarios.",
+          "Allocate to."
+        ],
+        [
+          "Chúng ta tạm để vấn đề này và quay lại sau nhé.",
+          "Let's park this for now.",
+          "Let's park this issue for now and come back to it later.",
+          "Let's set this issue aside and revisit it later.",
+          "Park informal workplace."
+        ],
+        [
+          "Mục này chỉ để thảo luận, chưa yêu cầu quyết định.",
+          "This item is for discussion/decision only.",
+          "This item is for discussion only, not for a decision.",
+          "We're discussing this item today rather than seeking approval.",
+          "Không nhầm discussion với approval."
+        ],
+        [
+          "Phần đầu sẽ thiết lập bối cảnh cho nghiên cứu khả thi mới.",
+          "",
+          "The first section will establish the context for the revised feasibility study.",
+          "We'll start by setting the context for the updated feasibility study.",
+          "Establish context."
+        ],
+        [
+          "Các giả định này có liên hệ chặt chẽ với nhau.",
+          "",
+          "These assumptions are closely interconnected.",
+          "These assumptions are strongly interrelated.",
+          "Interrelated."
+        ],
+        [
+          "Chúng tôi sẽ giải thích các yếu tố chính tạo ra chênh lệch.",
+          "",
+          "We'll explain the key drivers of the variance.",
+          "We'll identify the main reasons for the difference.",
+          "Drivers of."
+        ],
+        [
+          "Hôm nay chúng tôi chỉ xin thống nhất phạm vi phân tích thêm.",
+          "",
+          "Today, we're only seeking agreement on the scope of further analysis.",
+          "The only decision we need today concerns the scope of additional analysis.",
+          "Only modifies scope."
+        ],
+        [
+          "Mục này để cập nhật thông tin, không cần quyết định.",
+          "",
+          "This item is for information only and does not require a decision.",
+          "No decision is required on this item; it's for awareness.",
+          "For information."
+        ],
+        [
+          "Chúng ta có tổng cộng một giờ.",
+          "",
+          "We have one hour in total.",
+          "The session is scheduled to last one hour.",
+          "In total."
+        ],
+        [
+          "Hãy ghi nhận câu hỏi kỹ thuật và quay lại sau.",
+          "",
+          "Let's record the technical question and revisit it later.",
+          "Let's note the question and come back to it after the presentation.",
+          "Revisit."
+        ],
+        [
+          "Đừng để mất trọng tâm của cuộc họp.",
+          "",
+          "Let's not lose sight of the meeting's objective.",
+          "Let's stay focused on the purpose of the meeting.",
+          "Lose sight of."
+        ],
+        [
+          "Có ai muốn bổ sung nội dung khẩn cấp không?",
+          "",
+          "Does anyone have an urgent item to add?",
+          "Is there anything urgent that anyone would like to raise?",
+          "Anyone singular."
+        ],
+        [
+          "Cuối cuộc họp, hãy xác nhận ai làm gì và khi nào.",
+          "",
+          "At the end of the meeting, let's confirm who will do what and by when.",
+          "Let's close by confirming the action owners and deadlines.",
+          "By when."
+        ]
+      ],
+      "paragraph": [
+        "Agenda hôm nay gồm ba phần. Đầu tiên, chúng tôi sẽ cập nhật các thay đổi chính về kế hoạch phát triển. Tiếp theo là đánh giá tài chính và so sánh kịch bản. Cuối cùng, chúng ta sẽ thống nhất các hành động tiếp theo. Mục đích hôm nay là thảo luận và xác định phạm vi phân tích thêm, chưa xin phê duyệt kế hoạch.",
+        "Today's agenda consists of three sections. First, we'll provide an update on the key development plan changes. This will be followed by the financial assessment and scenario comparison. Finally, we'll agree on the next steps. The purpose today is to discuss the proposal and define the scope of further analysis, not to seek approval of the plan.",
+        "Phân biệt information, discussion, agreement và approval."
+      ]
+    },
+    "99": {
+      "vi": "Nêu quan ngại trong cuộc họp",
+      "objectives": [
+        "Nêu quan ngại có trọng tâm và căn cứ.",
+        "Phân biệt rủi ro tiềm ẩn với vấn đề đã xác nhận.",
+        "Đặt câu hỏi hoặc đề xuất hướng xử lý mang tính xây dựng."
+      ],
+      "warmup": "5 phút: tự nói mở đầu một cuộc họp theo chủ đề hôm nay. Sau khi học, thu âm và thực hành lại mà không đọc script.",
+      "structures": [
+        [
+          "My main concern is + N/that-clause",
+          "Nêu mối quan ngại chính.",
+          "My main concern is the increase in funding requirements during construction.",
+          "Mối quan ngại chính của tôi là nhu cầu vốn tăng trong giai đoạn xây dựng.",
+          "Concern about."
+        ],
+        [
+          "I'd like to flag + N",
+          "Nêu vấn đề cần lưu ý.",
+          "I'd like to flag an issue related to the interest subsidy cost.",
+          "Tôi muốn lưu ý một vấn đề liên quan đến chi phí hỗ trợ lãi suất.",
+          "Flag, không đồng nghĩa khẳng định lỗi."
+        ],
+        [
+          "I'm not sure whether + clause",
+          "Nêu điểm chưa chắc.",
+          "I'm not sure whether the sales forecast fully reflects the level of competition.",
+          "Tôi chưa chắc dự báo bán hàng phản ánh đầy đủ mức độ cạnh tranh.",
+          "Whether."
+        ],
+        [
+          "This could lead to + N",
+          "Nêu hệ quả tiềm ẩn.",
+          "This could lead to greater cash flow pressure.",
+          "Điều này có thể dẫn đến áp lực dòng tiền lớn hơn.",
+          "Could/may."
+        ],
+        [
+          "Could we test + N before + V-ing?",
+          "Đề xuất kiểm tra.",
+          "Could we test a downside scenario before making a decision?",
+          "Chúng ta có thể kiểm tra kịch bản bất lợi trước khi quyết định không?",
+          "Before V-ing."
+        ]
+      ],
+      "transcript": "During our review of the revised sales proposal, I would like to flag two issues that could have a material impact on project returns. The first relates to the proposed extension of the customer payment schedule. Although longer payment terms may make the product more attractive to buyers, they also mean that a larger proportion of the sales proceeds could be collected closer to handover.\n\nMy main concern is the resulting increase in funding requirements during construction. Under the existing forecast, the company relies partly on customer collections to fund development costs. If these receipts are delayed, the project may require additional shareholder funding or bank financing. We need to understand the size and duration of that funding gap before assessing the proposal.\n\nThe second concern relates to the proposed support for customers' bank interest costs. The current sales assumptions include a headline selling price, but the treatment of the proposed subsidy has not yet been fully clarified. I'm not sure whether the latest financial forecast includes the full cost of this support. I would therefore like to confirm both the amount per unit and the expected timing of the cash payments.\n\nI appreciate that the sales team is responding to a challenging market and that a more flexible policy may help improve absorption. My intention is not to reject the proposal based on these concerns alone. Rather, we need to assess whether the expected sales improvement is sufficient to compensate for the additional costs and the slower collection profile.\n\nCould we test a scenario in which absorption improves less than expected? That would help us understand the downside exposure if the market response is weaker than forecast. Once we have compared the scenarios, we can discuss whether the potential benefits justify the additional funding and whether any adjustments to the policy would improve the financial outcome.",
+      "questions": [
+        [
+          "What are the two concerns?",
+          "Longer collections and bank interest subsidy cost."
+        ],
+        [
+          "Why could funding rise?",
+          "Customer receipts may arrive later."
+        ],
+        [
+          "What funding sources might be needed?",
+          "Shareholder funding or bank financing."
+        ],
+        [
+          "What subsidy details require confirmation?",
+          "Amount per unit and timing."
+        ],
+        [
+          "Does the speaker reject the proposal?",
+          "No."
+        ],
+        [
+          "What downside scenario is suggested?",
+          "Less improvement in absorption than expected."
+        ]
+      ],
+      "vocab": [
+        [
+          "flag",
+          "nêu điểm cần lưu ý",
+          "I'd like to flag a concern.",
+          "flæɡ",
+          "flag a material issue",
+          "highlight",
+          "—",
+          "flag X as Y"
+        ],
+        [
+          "extension",
+          "việc kéo dài",
+          "The extension affects cash flow.",
+          "ɪkˈstenʃən",
+          "extension of payment terms",
+          "prolongation",
+          "shortening",
+          "extension of"
+        ],
+        [
+          "sales proceeds",
+          "tiền thu từ bán hàng",
+          "Sales proceeds arrive later.",
+          "seɪlz ˈproʊsiːdz",
+          "collect sales proceeds",
+          "sales receipts",
+          "—",
+          "proceeds from"
+        ],
+        [
+          "proportion",
+          "tỷ trọng",
+          "A larger proportion is collected later.",
+          "prəˈpɔːrʃən",
+          "a larger proportion of receipts",
+          "share",
+          "—",
+          "proportion of"
+        ],
+        [
+          "shareholder funding",
+          "vốn từ cổ đông",
+          "We may need shareholder funding.",
+          "ˈʃerhoʊldər ˈfʌndɪŋ",
+          "additional shareholder funding",
+          "shareholder financing",
+          "—",
+          "funding from"
+        ],
+        [
+          "bank financing",
+          "tài trợ vốn ngân hàng",
+          "Assess bank financing needs.",
+          "bæŋk ˈfaɪnænsɪŋ",
+          "arrange bank financing",
+          "bank borrowing",
+          "—",
+          "financing for"
+        ],
+        [
+          "interest subsidy",
+          "hỗ trợ lãi suất",
+          "Confirm the interest subsidy cost.",
+          "ˈɪntrəst ˈsʌbsədi",
+          "offer an interest subsidy",
+          "interest support",
+          "—",
+          "subsidy for"
+        ],
+        [
+          "headline price",
+          "giá công bố",
+          "The headline price is unchanged.",
+          "ˈhedlaɪn praɪs",
+          "headline selling price",
+          "advertised price",
+          "effective net price (đối chiếu)",
+          "price of"
+        ],
+        [
+          "treatment",
+          "cách xử lý, ghi nhận",
+          "Clarify the treatment of costs.",
+          "ˈtriːtmənt",
+          "accounting treatment",
+          "handling",
+          "—",
+          "treatment of"
+        ],
+        [
+          "fully account for",
+          "phản ánh đầy đủ",
+          "The model must account for the subsidy.",
+          "ˈfʊli əˈkaʊnt fər",
+          "account for all costs",
+          "include fully",
+          "omit",
+          "for + N"
+        ],
+        [
+          "absorption",
+          "hấp thụ bán hàng",
+          "Absorption may improve.",
+          "əbˈzɔːrpʃən",
+          "improve sales absorption",
+          "sales take-up",
+          "—",
+          "absorption of units"
+        ],
+        [
+          "compensate for",
+          "bù đắp",
+          "Sales may compensate for the costs.",
+          "ˈkɑːmpənseɪt fər",
+          "compensate for higher costs",
+          "offset",
+          "—",
+          "for + N"
+        ],
+        [
+          "downside exposure",
+          "mức độ chịu rủi ro bất lợi",
+          "Assess the downside exposure.",
+          "ˈdaʊnsaɪd ɪkˈspoʊʒər",
+          "assess downside exposure",
+          "downside risk",
+          "upside potential",
+          "exposure to"
+        ],
+        [
+          "justify",
+          "chứng minh hợp lý",
+          "The benefits must justify the costs.",
+          "ˈdʒʌstəfaɪ",
+          "justify extra funding",
+          "support with reasons",
+          "—",
+          "justify + N/V-ing"
+        ],
+        [
+          "market response",
+          "phản ứng thị trường",
+          "The market response remains uncertain.",
+          "ˈmɑːrkɪt rɪˈspɑːns",
+          "assess market response",
+          "buyer reaction",
+          "—",
+          "response to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Mối quan ngại chính của tôi là nhu cầu vốn tăng trong giai đoạn xây dựng.",
+          "My main concern is + N/that-clause",
+          "My main concern is the increase in funding requirements during construction.",
+          "I'm particularly concerned about the higher construction-period funding needs.",
+          "Concern about."
+        ],
+        [
+          "Tôi muốn lưu ý một vấn đề liên quan đến chi phí hỗ trợ lãi suất.",
+          "I'd like to flag + N",
+          "I'd like to flag an issue related to the interest subsidy cost.",
+          "I'd like to draw attention to a concern about the interest subsidy cost.",
+          "Flag, không đồng nghĩa khẳng định lỗi."
+        ],
+        [
+          "Tôi chưa chắc dự báo bán hàng phản ánh đầy đủ mức độ cạnh tranh.",
+          "I'm not sure whether + clause",
+          "I'm not sure whether the sales forecast fully reflects the level of competition.",
+          "It's unclear whether the forecast adequately accounts for competition.",
+          "Whether."
+        ],
+        [
+          "Điều này có thể dẫn đến áp lực dòng tiền lớn hơn.",
+          "This could lead to + N",
+          "This could lead to greater cash flow pressure.",
+          "This may put additional pressure on cash flow.",
+          "Could/may."
+        ],
+        [
+          "Chúng ta có thể kiểm tra kịch bản bất lợi trước khi quyết định không?",
+          "Could we test + N before + V-ing?",
+          "Could we test a downside scenario before making a decision?",
+          "I'd suggest assessing a downside case before deciding.",
+          "Before V-ing."
+        ],
+        [
+          "Tỷ trọng tiền thu gần thời điểm bàn giao có thể tăng.",
+          "",
+          "A larger proportion of receipts may be collected closer to handover.",
+          "More of the sales proceeds may arrive near handover.",
+          "Proportion of."
+        ],
+        [
+          "Dự án có thể cần thêm vốn cổ đông.",
+          "",
+          "The project may require additional shareholder funding.",
+          "Additional funding from shareholders may be needed.",
+          "May."
+        ],
+        [
+          "Chúng tôi cần xác nhận cả số tiền và thời điểm chi.",
+          "",
+          "We need to confirm both the amount and the timing of the payments.",
+          "We should verify how much will be paid and when.",
+          "Both."
+        ],
+        [
+          "Chi phí hỗ trợ lãi suất có được phản ánh đầy đủ trong mô hình không?",
+          "",
+          "Is the interest subsidy cost fully reflected in the model?",
+          "Does the model fully account for the interest subsidy cost?",
+          "Account for."
+        ],
+        [
+          "Tôi hiểu nhóm bán hàng đang phản ứng với thị trường khó khăn.",
+          "",
+          "I understand that Sales is responding to a challenging market.",
+          "I appreciate the sales team's efforts to respond to difficult market conditions.",
+          "Respond to."
+        ],
+        [
+          "Tôi không có ý bác bỏ đề xuất chỉ vì các quan ngại này.",
+          "",
+          "I don't intend to reject the proposal based on these concerns alone.",
+          "These concerns alone are not a reason to dismiss the proposal.",
+          "Intend to."
+        ],
+        [
+          "Doanh số tăng có đủ bù đắp chi phí phát sinh không?",
+          "",
+          "Will higher sales be sufficient to offset the additional costs?",
+          "Can the expected sales improvement compensate for the extra costs?",
+          "Offset."
+        ],
+        [
+          "Nếu phản ứng thị trường yếu hơn dự kiến, hiệu quả có thể giảm.",
+          "",
+          "If the market response is weaker than expected, returns may decline.",
+          "A weaker-than-expected market response could reduce returns.",
+          "If present."
+        ],
+        [
+          "Chúng ta cần đánh giá mức độ rủi ro trong kịch bản bất lợi.",
+          "",
+          "We need to assess the downside exposure.",
+          "We should evaluate the potential downside risk.",
+          "Downside."
+        ],
+        [
+          "Tôi muốn kiểm tra liệu lợi ích có đủ để chứng minh việc tăng vốn hay không.",
+          "",
+          "I'd like to assess whether the benefits justify the additional funding.",
+          "We need to determine whether the extra funding is justified by the expected benefits.",
+          "Whether."
+        ]
+      ],
+      "paragraph": [
+        "Tôi muốn nêu hai quan ngại chính. Thứ nhất, việc kéo dài lịch thu tiền có thể tăng nhu cầu vốn trong giai đoạn xây dựng. Thứ hai, tôi chưa chắc chi phí hỗ trợ lãi suất đã được phản ánh đầy đủ trong mô hình. Tôi hiểu mục tiêu cải thiện hấp thụ, nhưng chúng ta cần kiểm tra liệu doanh số tăng có bù được các chi phí này không. Tôi đề xuất kiểm tra thêm kịch bản bất lợi trước khi quyết định.",
+        "I'd like to flag two main concerns. First, extending the collection period may increase funding requirements during construction. Second, I'm not sure whether the interest subsidy cost has been fully reflected in the model. I understand the objective of improving absorption, but we need to assess whether higher sales can offset these costs. I suggest testing a downside scenario before making a decision.",
+        "Nêu concern → rationale → impact → action, tránh khẳng định quá mức."
+      ]
+    },
+    "100": {
+      "vi": "Làm rõ giả định và cơ sở tính toán",
+      "objectives": [
+        "Hỏi về nguồn, định nghĩa, phạm vi và thời điểm của giả định.",
+        "Xác nhận cách mô hình xử lý các khoản mục.",
+        "Phân biệt giả định, số liệu thực tế và phương án đề xuất."
+      ],
+      "warmup": "5 phút: tự nói mở đầu một cuộc họp theo chủ đề hôm nay. Sau khi học, thu âm và thực hành lại mà không đọc script.",
+      "structures": [
+        [
+          "What is the basis for + N?",
+          "Hỏi cơ sở giả định.",
+          "What is the basis for this selling price assumption?",
+          "Cơ sở của giả định giá bán này là gì?",
+          "Basis for."
+        ],
+        [
+          "Does this assumption reflect + N?",
+          "Xác nhận phạm vi.",
+          "Does this assumption reflect customer discounts?",
+          "Giả định này có phản ánh chiết khấu cho khách hàng không?",
+          "Reflect."
+        ],
+        [
+          "Could you clarify how X is calculated?",
+          "Hỏi cách tính.",
+          "Could you clarify how financing costs are calculated?",
+          "Bạn làm rõ cách tính chi phí tài trợ vốn được không?",
+          "Embedded question."
+        ],
+        [
+          "Are we assuming that + clause?",
+          "Xác nhận giả định.",
+          "Are we assuming that handover will take place in the fourth quarter?",
+          "Có phải chúng ta giả định bàn giao vào quý IV không?",
+          "Assume that."
+        ],
+        [
+          "If I understand correctly, X excludes Y.",
+          "Xác nhận cách hiểu.",
+          "If I understand correctly, this price excludes value-added tax.",
+          "Nếu tôi hiểu đúng, giá này chưa bao gồm thuế giá trị gia tăng.",
+          "Exclude vs include."
+        ]
+      ],
+      "transcript": "At today's feasibility study review, several questions were raised about the assumptions used in the latest sales forecast. The sales team had provided a revised average selling price, but the figure was not directly comparable with the price in the approved study. Before analyzing the difference, I wanted to understand how the two figures had been calculated.\n\nI first asked whether the proposed selling price represented the published price, the contract price after discounts, or the effective price after customer support. These definitions matter because a price increase at one level does not necessarily translate into an increase in net revenue. The sales team explained that the forecast used the contract price, while a separate budget covered certain customer incentives.\n\nI then asked about the basis for the proposed price escalation. Was it based on recent transactions, comparable developments, or an expectation that future infrastructure improvements would increase demand? The team explained that the initial increase reflected comparable transactions, while later increases depended on planned amenities and the development of subsequent phases.\n\nThe handover schedule also required clarification. The working model assumed that revenue would be recognized in the fourth quarter of the planned handover year. However, the project team had indicated that delivery might be spread across two quarters. We needed to confirm how the handover schedule should be reflected in the forecast and whether the associated construction payments had been adjusted accordingly.\n\nFinally, I asked how the model treated customer financing support. If the cost was included in the selling budget, we needed to avoid counting it again as a separate cost. We agreed to document each definition, source, and outstanding confirmation in the input register.\n\nA clear assumption is not just a number. It includes the basis for the number, the period to which it relates, and the scope of what it represents. Clarifying these details helps us compare scenarios consistently and reduces the risk of drawing misleading conclusions from figures that are not directly comparable.",
+      "questions": [
+        [
+          "Why were the two price figures not directly comparable?",
+          "Their definitions differed."
+        ],
+        [
+          "What price did the forecast use?",
+          "Contract price."
+        ],
+        [
+          "Where were some incentives covered?",
+          "A separate budget."
+        ],
+        [
+          "What supported initial price escalation?",
+          "Comparable transactions."
+        ],
+        [
+          "What was unclear about handover?",
+          "Delivery might span two quarters."
+        ],
+        [
+          "What cost-counting risk was identified?",
+          "Counting financing support twice."
+        ]
+      ],
+      "vocab": [
+        [
+          "basis",
+          "cơ sở",
+          "What is the basis for the price?",
+          "ˈbeɪsɪs",
+          "basis for an assumption",
+          "foundation",
+          "—",
+          "basis for"
+        ],
+        [
+          "published price",
+          "giá công bố",
+          "Confirm the published price.",
+          "ˈpʌblɪʃt praɪs",
+          "published selling price",
+          "list price",
+          "net price (đối chiếu)",
+          "price of"
+        ],
+        [
+          "contract price",
+          "giá theo hợp đồng",
+          "The contract price includes a discount.",
+          "ˈkɑːntrækt praɪs",
+          "contract price after discounts",
+          "agreed price",
+          "list price (đối chiếu)",
+          "price under contract"
+        ],
+        [
+          "effective price",
+          "giá thực tế sau điều chỉnh",
+          "Compare effective prices.",
+          "ɪˈfektɪv praɪs",
+          "effective net price",
+          "net effective price",
+          "headline price",
+          "price after support"
+        ],
+        [
+          "incentive",
+          "ưu đãi",
+          "The budget includes incentives.",
+          "ɪnˈsentɪv",
+          "customer incentive",
+          "benefit",
+          "disincentive",
+          "incentive for/to"
+        ],
+        [
+          "escalation",
+          "tăng theo thời gian",
+          "Explain the price escalation.",
+          "ˌeskəˈleɪʃən",
+          "price escalation",
+          "increase",
+          "decrease",
+          "escalation in/of"
+        ],
+        [
+          "comparable transaction",
+          "giao dịch so sánh",
+          "Use comparable transactions.",
+          "ˈkɑːmpərəbəl trænˈzækʃən",
+          "recent comparable transactions",
+          "comparable sale",
+          "—",
+          "comparable to"
+        ],
+        [
+          "amenity",
+          "tiện ích",
+          "Amenities may affect demand.",
+          "əˈmenəti",
+          "planned amenities",
+          "facility",
+          "—",
+          "amenities for"
+        ],
+        [
+          "subsequent phase",
+          "giai đoạn sau",
+          "The subsequent phase starts later.",
+          "ˈsʌbsəkwənt feɪz",
+          "launch subsequent phases",
+          "later phase",
+          "earlier phase",
+          "phase of"
+        ],
+        [
+          "recognize revenue",
+          "ghi nhận doanh thu",
+          "When is revenue recognized?",
+          "ˈrekəɡnaɪz ˈrevənuː",
+          "revenue recognition",
+          "record revenue",
+          "—",
+          "recognize + N"
+        ],
+        [
+          "spread across",
+          "phân bổ qua",
+          "Handover is spread across two quarters.",
+          "spred əˈkrɔːs",
+          "spread across two quarters",
+          "distributed over",
+          "concentrated in",
+          "across + N"
+        ],
+        [
+          "accordingly",
+          "tương ứng",
+          "Adjust costs accordingly.",
+          "əˈkɔːrdɪŋli",
+          "adjust accordingly",
+          "as appropriate",
+          "—",
+          "adverb"
+        ],
+        [
+          "double-count",
+          "tính trùng",
+          "Do not double-count the support.",
+          "ˌdʌbəl ˈkaʊnt",
+          "avoid double-counting costs",
+          "count twice",
+          "—",
+          "double-count + N"
+        ],
+        [
+          "document",
+          "ghi nhận bằng tài liệu",
+          "Document the source.",
+          "ˈdɑːkjəment",
+          "document the assumptions",
+          "record",
+          "—",
+          "document + N"
+        ],
+        [
+          "comparable",
+          "có thể so sánh",
+          "These prices are not directly comparable.",
+          "ˈkɑːmpərəbəl",
+          "directly comparable figures",
+          "similar enough to compare",
+          "incomparable",
+          "comparable with/to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Cơ sở của giả định giá bán này là gì?",
+          "What is the basis for + N?",
+          "What is the basis for this selling price assumption?",
+          "Could you explain how this selling price assumption was established?",
+          "Basis for."
+        ],
+        [
+          "Giả định này có phản ánh chiết khấu cho khách hàng không?",
+          "Does this assumption reflect + N?",
+          "Does this assumption reflect customer discounts?",
+          "Are customer discounts included in this assumption?",
+          "Reflect."
+        ],
+        [
+          "Bạn làm rõ cách tính chi phí tài trợ vốn được không?",
+          "Could you clarify how X is calculated?",
+          "Could you clarify how financing costs are calculated?",
+          "Could you walk us through the financing cost calculation?",
+          "Embedded question."
+        ],
+        [
+          "Có phải chúng ta giả định bàn giao vào quý IV không?",
+          "Are we assuming that + clause?",
+          "Are we assuming that handover will take place in the fourth quarter?",
+          "Is a fourth-quarter handover assumed in the model?",
+          "Assume that."
+        ],
+        [
+          "Nếu tôi hiểu đúng, giá này chưa bao gồm thuế giá trị gia tăng.",
+          "If I understand correctly, X excludes Y.",
+          "If I understand correctly, this price excludes value-added tax.",
+          "Am I right in understanding that VAT is excluded from this price?",
+          "Exclude vs include."
+        ],
+        [
+          "Giá tăng ở một cấp độ chưa chắc dẫn đến doanh thu thuần tăng.",
+          "",
+          "An increase at one price level does not necessarily translate into higher net revenue.",
+          "A higher headline price does not automatically mean higher net revenue.",
+          "Translate into."
+        ],
+        [
+          "Dự báo sử dụng giá hợp đồng sau chiết khấu.",
+          "",
+          "The forecast uses the contract price after discounts.",
+          "The price in the forecast is net of discounts at contract level.",
+          "Net of."
+        ],
+        [
+          "Một ngân sách riêng bao gồm các ưu đãi khách hàng.",
+          "",
+          "A separate budget covers the customer incentives.",
+          "Customer incentives are included in a separate budget.",
+          "Cover."
+        ],
+        [
+          "Cơ sở tăng giá là giao dịch gần đây hay kỳ vọng trong tương lai?",
+          "",
+          "Is the price escalation based on recent transactions or future expectations?",
+          "Does the escalation reflect observed transactions or expected future changes?",
+          "Based on."
+        ],
+        [
+          "Thời điểm ghi nhận doanh thu cần được xác nhận.",
+          "",
+          "The timing of revenue recognition needs to be confirmed.",
+          "We need confirmation of when revenue will be recognized.",
+          "Recognition."
+        ],
+        [
+          "Bàn giao có thể trải qua hai quý.",
+          "",
+          "Handover may be spread across two quarters.",
+          "Deliveries may take place over two quarters.",
+          "Spread across."
+        ],
+        [
+          "Chi phí xây dựng đã được điều chỉnh tương ứng chưa?",
+          "",
+          "Have construction costs been adjusted accordingly?",
+          "Have the related construction payments been updated to reflect the change?",
+          "Accordingly."
+        ],
+        [
+          "Chúng ta cần tránh tính trùng khoản hỗ trợ.",
+          "",
+          "We need to avoid double-counting the support.",
+          "We must ensure the support isn't counted twice.",
+          "Avoid V-ing."
+        ],
+        [
+          "Hãy ghi nhận nguồn dữ liệu và kỳ báo cáo cho mỗi giả định.",
+          "",
+          "Please document the data source and reporting period for each assumption.",
+          "Please record the source and applicable period of every assumption.",
+          "Applicable."
+        ],
+        [
+          "Hai số liệu chưa thể so sánh trực tiếp vì định nghĩa khác nhau.",
+          "",
+          "The two figures are not directly comparable because their definitions differ.",
+          "Differences in definitions prevent a like-for-like comparison.",
+          "Like-for-like."
+        ]
+      ],
+      "paragraph": [
+        "Trước khi so sánh giá, tôi muốn làm rõ cơ sở tính toán. Giá đề xuất là giá công bố, giá hợp đồng sau chiết khấu hay giá thực tế sau hỗ trợ khách hàng? Giả định tăng giá dựa trên giao dịch hiện tại hay kỳ vọng về hạ tầng? Chúng ta cũng cần xác nhận thời điểm bàn giao và cách ghi nhận doanh thu. Sau khi các định nghĩa được thống nhất, chúng tôi có thể so sánh hai phương án nhất quán.",
+        "Before comparing prices, I'd like to clarify the basis for the calculation. Is the proposed price the published price, the contract price after discounts, or the effective price after customer support? Is the price escalation based on current transactions or expectations about infrastructure? We also need to confirm the handover timing and revenue recognition treatment. Once the definitions are aligned, we can compare the two options consistently.",
+        "Hỏi source, definition, scope, timing và treatment; không tự suy diễn."
+      ]
+    },
+    "101": {
+      "vi": "Tóm tắt thảo luận và chốt hành động",
+      "objectives": [
+        "Tóm tắt quyết định, điều chưa thống nhất và hành động.",
+        "Phân biệt agreed, noted, requested và approved.",
+        "Chốt đầu mối và thời hạn bằng ngôn ngữ rõ ràng."
+      ],
+      "warmup": "5 phút: tự nói mở đầu một cuộc họp theo chủ đề hôm nay. Sau khi học, thu âm và thực hành lại mà không đọc script.",
+      "structures": [
+        [
+          "Just to recap, + clause",
+          "Tóm tắt nhanh.",
+          "Just to recap, we've agreed to use the contract price.",
+          "Tóm tắt lại, chúng ta đã thống nhất dùng giá hợp đồng.",
+          "Recap informal professional."
+        ],
+        [
+          "We've agreed on + N / agreed to + V",
+          "Nêu điểm thống nhất.",
+          "We've agreed on the scope of the analysis.",
+          "Chúng ta đã thống nhất phạm vi phân tích.",
+          "On noun; to V."
+        ],
+        [
+          "X remains open/pending.",
+          "Điểm chưa chốt.",
+          "The infrastructure cost assumption remains open.",
+          "Giả định chi phí hạ tầng vẫn chưa chốt.",
+          "Remains + adj."
+        ],
+        [
+          "A will be responsible for + V-ing by + date",
+          "Chốt việc, người, hạn.",
+          "Finance will be responsible for confirming funding requirements by Thursday.",
+          "Finance sẽ phụ trách xác nhận nhu cầu vốn trước thứ Năm.",
+          "By."
+        ],
+        [
+          "Please let me know if I've missed anything.",
+          "Mời xác nhận.",
+          "Please let me know if I've missed anything.",
+          "Vui lòng cho tôi biết nếu tôi bỏ sót nội dung nào.",
+          "Missed anything."
+        ]
+      ],
+      "transcript": "Before we close today's meeting, I'd like to summarize the main points and confirm the actions that we have agreed on. First, we have agreed to use the revised contract prices as the starting point for the next feasibility study update. The sales team will provide a separate breakdown of discounts and customer support so that the effective net prices can be calculated consistently.\n\nSecond, we have noted the proposed changes to the handover schedule. However, the timing of delivery for the later phases remains open. The project team will confirm the updated milestones by Wednesday and provide an explanation of the changes from the approved plan.\n\nThird, the finance team has raised concerns about the additional funding required under the longer payment schedule. We have agreed that the next round of analysis should include both a base case and a downside case. We have not approved the revised payment policy today. That decision will be considered after the financial impact has been assessed.\n\nOur team will consolidate the confirmed assumptions and run the scenarios once the outstanding information is available. We aim to circulate the preliminary results by Friday, subject to receiving the remaining inputs on time. Finance will review the funding profile, and Sales will validate the absorption assumptions used in each case.\n\nI will record these points in the meeting minutes and share a brief action list with the participants. Please review the summary and let me know if anything has been misunderstood or omitted. It is especially important to distinguish items that have been agreed from proposals that have only been noted or discussed.\n\nWe will arrange a follow-up meeting after the preliminary results have been reviewed internally. The purpose of that meeting will be to evaluate the revised options and determine whether a recommendation can be submitted for approval. Thank you for the constructive discussion today. I think we now have a much clearer understanding of the remaining issues and the work required to move forward.",
+      "questions": [
+        [
+          "Which price basis was agreed?",
+          "Revised contract prices."
+        ],
+        [
+          "What remains open?",
+          "Timing of later-phase delivery."
+        ],
+        [
+          "When will milestones be confirmed?",
+          "By Wednesday."
+        ],
+        [
+          "Was the revised payment policy approved?",
+          "No."
+        ],
+        [
+          "When are preliminary results targeted?",
+          "By Friday, subject to inputs."
+        ],
+        [
+          "Why distinguish agreed and noted items?",
+          "To accurately reflect the meeting outcome."
+        ]
+      ],
+      "vocab": [
+        [
+          "recap",
+          "tóm tắt lại",
+          "Let me recap the main points.",
+          "ˈriːkæp",
+          "brief recap",
+          "summary",
+          "—",
+          "recap of"
+        ],
+        [
+          "breakdown",
+          "bảng phân tách",
+          "Provide a breakdown of costs.",
+          "ˈbreɪkdaʊn",
+          "cost breakdown",
+          "itemized detail",
+          "total (đối chiếu)",
+          "breakdown of"
+        ],
+        [
+          "note",
+          "ghi nhận",
+          "We noted the proposal.",
+          "noʊt",
+          "note a proposal",
+          "acknowledge",
+          "—",
+          "note that"
+        ],
+        [
+          "remain open",
+          "chưa chốt",
+          "The timing remains open.",
+          "rɪˈmeɪn ˈoʊpən",
+          "issue remains open",
+          "remain unresolved",
+          "be closed",
+          "remain + adj"
+        ],
+        [
+          "milestone",
+          "mốc tiến độ",
+          "Confirm the handover milestones.",
+          "ˈmaɪlstoʊn",
+          "confirm key milestones",
+          "major stage",
+          "—",
+          "milestone in"
+        ],
+        [
+          "consolidate",
+          "tổng hợp",
+          "We'll consolidate the figures.",
+          "kənˈsɑːlədeɪt",
+          "consolidate inputs",
+          "combine",
+          "separate",
+          "consolidate + N"
+        ],
+        [
+          "subject to",
+          "với điều kiện",
+          "Timing is subject to approval.",
+          "ˈsʌbdʒekt tə",
+          "subject to confirmation",
+          "conditional on",
+          "unconditional",
+          "to + N/V-ing"
+        ],
+        [
+          "minutes",
+          "biên bản",
+          "I'll share the minutes.",
+          "ˈmɪnɪts",
+          "prepare meeting minutes",
+          "meeting record",
+          "—",
+          "minutes of"
+        ],
+        [
+          "omit",
+          "bỏ sót",
+          "Let me know if I omitted anything.",
+          "oʊˈmɪt",
+          "omit an item",
+          "leave out",
+          "include",
+          "omit + N"
+        ],
+        [
+          "misunderstand",
+          "hiểu nhầm",
+          "I may have misunderstood.",
+          "ˌmɪsʌndərˈstænd",
+          "misunderstand a decision",
+          "misinterpret",
+          "understand",
+          "misunderstand + N"
+        ],
+        [
+          "approval",
+          "phê duyệt",
+          "The proposal requires approval.",
+          "əˈpruːvəl",
+          "submit for approval",
+          "authorization",
+          "rejection",
+          "approval of/from"
+        ],
+        [
+          "action list",
+          "danh sách việc cần làm",
+          "We'll circulate the action list.",
+          "ˈækʃən lɪst",
+          "share an action list",
+          "task list",
+          "—",
+          "list of"
+        ],
+        [
+          "validate",
+          "xác minh",
+          "Validate the sales assumptions.",
+          "ˈvælədeɪt",
+          "validate assumptions",
+          "verify",
+          "invalidate",
+          "validate against"
+        ],
+        [
+          "constructive",
+          "mang tính xây dựng",
+          "Thank you for the constructive discussion.",
+          "kənˈstrʌktɪv",
+          "constructive discussion",
+          "productive",
+          "unconstructive",
+          "adj + N"
+        ],
+        [
+          "close out",
+          "xử lý để kết thúc",
+          "We need to close out the open items.",
+          "kloʊz aʊt",
+          "close out open items",
+          "resolve and complete",
+          "reopen",
+          "close X out"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tóm tắt lại, chúng ta đã thống nhất dùng giá hợp đồng.",
+          "Just to recap, + clause",
+          "Just to recap, we've agreed to use the contract price.",
+          "To summarize, we agreed to use the contract price.",
+          "Recap informal professional."
+        ],
+        [
+          "Chúng ta đã thống nhất phạm vi phân tích.",
+          "We've agreed on + N / agreed to + V",
+          "We've agreed on the scope of the analysis.",
+          "We've reached agreement on the scope of the analysis.",
+          "On noun; to V."
+        ],
+        [
+          "Giả định chi phí hạ tầng vẫn chưa chốt.",
+          "X remains open/pending.",
+          "The infrastructure cost assumption remains open.",
+          "Confirmation of the infrastructure costs is still pending.",
+          "Remains + adj."
+        ],
+        [
+          "Finance sẽ phụ trách xác nhận nhu cầu vốn trước thứ Năm.",
+          "A will be responsible for + V-ing by + date",
+          "Finance will be responsible for confirming funding requirements by Thursday.",
+          "Finance will confirm funding requirements by Thursday.",
+          "By."
+        ],
+        [
+          "Vui lòng cho tôi biết nếu tôi bỏ sót nội dung nào.",
+          "Please let me know if I've missed anything.",
+          "Please let me know if I've missed anything.",
+          "Please flag any points that I've overlooked.",
+          "Missed anything."
+        ],
+        [
+          "Nhóm bán hàng sẽ cung cấp bảng phân tách các khoản chiết khấu.",
+          "",
+          "Sales will provide a breakdown of discounts.",
+          "The sales team will share an itemized list of discounts.",
+          "Breakdown of."
+        ],
+        [
+          "Chúng ta đã ghi nhận đề xuất, nhưng chưa phê duyệt.",
+          "",
+          "We've noted the proposal, but we haven't approved it.",
+          "The proposal was noted but not approved.",
+          "Noted vs approved."
+        ],
+        [
+          "Nhóm dự án sẽ xác nhận các mốc cập nhật chậm nhất thứ Tư.",
+          "",
+          "The project team will confirm the updated milestones by Wednesday.",
+          "The project team is due to confirm the revised milestones by Wednesday.",
+          "By."
+        ],
+        [
+          "Chúng tôi sẽ tổng hợp các giả định đã được xác nhận.",
+          "",
+          "We'll consolidate the confirmed assumptions.",
+          "We'll bring the verified inputs together.",
+          "Consolidate."
+        ],
+        [
+          "Chúng tôi dự kiến gửi bản sơ bộ vào thứ Sáu, với điều kiện nhận đủ dữ liệu.",
+          "",
+          "We aim to circulate the preliminary version by Friday, subject to receiving all the data.",
+          "We're targeting Friday for the draft, provided that all inputs arrive.",
+          "Subject to V-ing."
+        ],
+        [
+          "Hãy kiểm tra biên bản và xác nhận các việc được giao.",
+          "",
+          "Please review the meeting minutes and confirm the assigned actions.",
+          "Please check the minutes and verify your action items.",
+          "Minutes."
+        ],
+        [
+          "Vui lòng cho biết nếu tôi hiểu nhầm bất kỳ quyết định nào.",
+          "",
+          "Please let me know if I've misunderstood any of the decisions.",
+          "Please correct me if I've misinterpreted any agreed points.",
+          "Misunderstand."
+        ],
+        [
+          "Nhóm sẽ sắp xếp buổi rà soát tiếp theo sau khi có kết quả.",
+          "",
+          "The team will arrange a follow-up review once the results are available.",
+          "We'll schedule another review when the results are ready.",
+          "Once."
+        ],
+        [
+          "Chúng ta cần xử lý các hạng mục còn mở trước khi trình phê duyệt.",
+          "",
+          "We need to close out the open items before submitting the proposal for approval.",
+          "The outstanding issues must be resolved before approval is sought.",
+          "Close out."
+        ],
+        [
+          "Cảm ơn mọi người vì buổi thảo luận mang tính xây dựng.",
+          "",
+          "Thank you all for the constructive discussion.",
+          "I appreciate everyone's constructive input today.",
+          "Thank for."
+        ]
+      ],
+      "paragraph": [
+        "Tóm tắt lại, chúng ta đã thống nhất sử dụng giá hợp đồng mới và kiểm tra hai kịch bản. Ngày bàn giao của giai đoạn sau vẫn chưa được xác nhận. Nhóm dự án sẽ cung cấp thông tin chậm nhất thứ Tư. Chúng tôi dự kiến gửi kết quả sơ bộ vào thứ Sáu, với điều kiện nhận đủ dữ liệu. Xin lưu ý rằng chính sách thanh toán chưa được phê duyệt hôm nay.",
+        "Just to recap, we've agreed to use the revised contract prices and test two scenarios. The handover dates for the later phases remain unconfirmed. The project team will provide the information by Wednesday. We aim to circulate preliminary results by Friday, subject to receiving all the inputs. Please note that the payment policy has not been approved today.",
+        "Chốt 4 nhóm: decisions, open items, owners, deadlines."
+      ]
+    },
     "121": {
       "vi": "Diễn đạt thận trọng – Hedging Language",
       "objectives": [
