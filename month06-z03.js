@@ -293,14 +293,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Mức thiếu hụt có thể được bù lại trong chừng mực các bàn giao chậm được hoàn thành.",
         "",
         "The shortfall may reverse to the extent that the delayed handovers are completed.",
-        "",
+        "The shortfall could be recovered if the outstanding handovers take place, and only to that extent.",
         "+ clause"
       ],
       [
         "Chi tiêu thấp hơn không nhất thiết phản ánh tiết kiệm chi phí thực sự.",
         "",
         "Lower expenditure is not necessarily indicative of a genuine cost saving.",
-        "",
+        "A reduction in expenditure does not necessarily represent an actual saving.",
         "indicative of + noun"
       ],
       [
@@ -642,14 +642,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Chúng tôi kiểm tra giá bán thấp hơn trong khi giữ nguyên các giả định khác.",
         "",
         "We test a lower selling price while holding the other assumptions constant.",
-        "",
+        "We assess the impact of a lower selling price, keeping all other assumptions unchanged.",
         "while + V-ing"
       ],
       [
         "Chúng ta cần xác định trong điều kiện nào chính sách mới sẽ tạo giá trị.",
         "",
         "We need to determine under which conditions the revised policy would create value.",
-        "",
+        "We need to identify the circumstances in which the revised policy would add value.",
         "embedded question; no inversion"
       ],
       [
@@ -991,14 +991,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Nếu điều chỉnh bị chậm, chúng ta sẽ cần đánh giá lại lợi thế chi phí.",
         "",
         "Should the amendment be delayed, we would need to reassess the cost advantage.",
-        "",
+        "If the amendment were delayed, the cost advantage would need to be reassessed.",
         "formal conditional inversion"
       ],
       [
         "Chỉ khi các dự toán có thể so sánh mới có thể rút ra kết luận đáng tin.",
         "",
         "Only once the estimates are comparable can we draw a reliable conclusion.",
-        "",
+        "We cannot draw a reliable conclusion until the estimates are comparable.",
         "đảo trợ động từ sau only once"
       ],
       [
@@ -1340,14 +1340,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Dự báo phản ánh các giả định cập nhật trong phạm vi chúng đã được xác minh.",
         "",
         "The forecast reflects the revised assumptions insofar as they have been validated.",
-        "",
+        "The forecast incorporates the revised assumptions to the extent that they have been verified.",
         "+ clause"
       ],
       [
         "Chúng ta có thể thảo luận phương án mà không hàm ý rằng nó đã được phê duyệt.",
         "",
         "We can discuss the alternative without implying that it has been approved.",
-        "",
+        "Discussion of the alternative does not imply its approval.",
         "without + V-ing"
       ],
       [
@@ -1689,14 +1689,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Điều chúng tôi đang xin là phê duyệt tiếp tục giai đoạn đánh giá kế tiếp.",
         "",
         "What we are seeking is approval to proceed with the next stage of evaluation.",
-        "",
+        "Our request is to approve the next stage of evaluation.",
         "what-clause + is"
       ],
       [
         "Chúng tôi đề xuất tiếp tục với điều kiện xác nhận tiến độ kỹ thuật.",
         "",
         "We recommend proceeding subject to confirmation of the technical schedule.",
-        "",
+        "We propose proceeding on condition that the technical schedule is confirmed.",
         "subject to + noun"
       ],
       [
@@ -1755,21 +1755,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Không xem gợi ý; chuẩn bị bản tóm tắt 60 giây.",
     "structures": [
       [
-        "Reformulate the message",
+        "S + be + number + percentage points below + benchmark",
         "Percentage points.",
         "The updated base-case IRR is three percentage points below the approved FS.",
         "IRR cơ sở cập nhật thấp hơn FS đã phê duyệt ba điểm phần trăm.",
         "The base-case IRR has declined by three percentage points versus the approved case."
       ],
       [
-        "Reformulate the message",
+        "A and B are key drivers",
         "Driver of variance.",
         "A later launch and higher costs are two key drivers.",
         "Mở bán muộn và chi phí tăng là hai nguyên nhân chính.",
         "Two major contributors are the delayed launch and higher costs."
       ],
       [
-        "Reformulate the message",
+        "S + could + V",
         "Could.",
         "Alternative phasing could reduce peak funding requirements.",
         "Phân kỳ khác có thể giảm nhu cầu vốn đỉnh.",
@@ -2038,14 +2038,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Mặc dù nhu cầu vốn đỉnh thấp hơn, tổng chi phí lãi vay có thể tăng.",
         "",
         "Notwithstanding the lower peak funding requirement, total interest expense may increase.",
-        "",
+        "Despite the lower peak funding need, total interest costs may rise.",
         "notwithstanding + noun"
       ],
       [
         "Điều cần đối chiếu là mô hình tài chính và trình tự xây dựng.",
         "",
         "What needs to be reconciled is the financial model and the construction sequence.",
-        "",
+        "The financial assumptions need to be aligned with the construction sequence.",
         "what-clause + is"
       ],
       [
