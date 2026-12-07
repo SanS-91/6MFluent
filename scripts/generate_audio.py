@@ -1,4 +1,4 @@
-"""Generate consistent Australian English neural audio for the curriculum.
+"""Generate consistent American English neural audio for the curriculum.
 Optional Azure Speech credentials use the official paid service.
 Without credentials, edge-tts uses an unofficial online endpoint and may be unavailable.
 No credentials are stored in generated files.
@@ -7,7 +7,7 @@ import asyncio, hashlib, json, os, re, pathlib, urllib.request, html
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/"audio"
 OUT.mkdir(exist_ok=True)
-VOICE="en-AU-NatashaNeural"
+VOICE="en-US-JennyNeural"
 data=json.loads((ROOT/"curriculum.js").read_text(encoding="utf-8").split("=",1)[1].strip().removesuffix(";"))
 texts=set()
 for lesson in data["lessons"].values():
@@ -20,7 +20,7 @@ for lesson in data["lessons"].values():
     texts.update(e[2] for e in lesson["exercises"])
     texts.update(e[3] for e in lesson["exercises"])
 texts=sorted(t for t in texts if t)
-manifest_path=OUT/"manifest.json"
+manifest_path=OUT/"manifest-en-US.json"
 try:
     old=json.loads(manifest_path.read_text(encoding="utf-8"))
 except (OSError,ValueError):
@@ -29,7 +29,7 @@ key=os.environ.get("AZURE_SPEECH_KEY","")
 region=os.environ.get("AZURE_SPEECH_REGION","")
 backend="azure" if key and region else "edge"
 def azure(t, path):
-    ssml=f'<speak version="1.0" xml:lang="en-AU"><voice name="{VOICE}"><prosody rate="-5%">{html.escape(t)}</prosody></voice></speak>'
+    ssml=f'<speak version="1.0" xml:lang="en-US"><voice name="{VOICE}"><prosody rate="-5%">{html.escape(t)}</prosody></voice></speak>'
     req=urllib.request.Request(f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1",data=ssml.encode(),headers={"Ocp-Apim-Subscription-Key":key,"Content-Type":"application/ssml+xml","X-Microsoft-OutputFormat":"audio-24khz-96kbitrate-mono-mp3","User-Agent":"6MFluent"})
     with urllib.request.urlopen(req,timeout=90) as r:
         path.write_bytes(r.read())
