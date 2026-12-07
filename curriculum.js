@@ -33153,6 +33153,1691 @@ window.FLUENT_DATA = {
         "Chốt 4 nhóm: decisions, open items, owners, deadlines."
       ]
     },
+    "103": {
+      "vi": "Trình bày và so sánh số liệu",
+      "objectives": [
+        "Đọc số tiền, tỷ lệ, phần trăm và đơn vị chính xác.",
+        "Phân biệt increased by và increased to; phần trăm và điểm phần trăm.",
+        "Nêu mốc so sánh và tóm tắt biểu đồ."
+      ],
+      "warmup": "5 phút: tự trình bày 3 số liệu và 1 nhận định về chủ đề hôm nay. Các số liệu trong bài là giả định minh họa, không phải dữ liệu dự án thực tế.",
+      "structures": [
+        [
+          "X stands at / amounts to + figure",
+          "Nêu mức giá trị.",
+          "Projected revenue amounts to 1.2 trillion dong.",
+          "Tổng doanh thu dự kiến là 1.200 tỷ đồng.",
+          "Billion = tỷ; trillion = nghìn tỷ."
+        ],
+        [
+          "X accounts for Y% of Z",
+          "Nêu tỷ trọng.",
+          "Low-rise products account for 60 percent of revenue.",
+          "Sản phẩm thấp tầng chiếm 60% doanh thu.",
+          "Account for."
+        ],
+        [
+          "increase by X / increase to Y",
+          "Phân biệt mức tăng và giá trị mới.",
+          "Revenue increased by 10 percent to 1.32 trillion dong.",
+          "Doanh thu tăng 10% lên 1.320 tỷ đồng.",
+          "By mức thay đổi; to mức cuối."
+        ],
+        [
+          "X is higher/lower than Y by Z",
+          "Nêu chênh lệch tuyệt đối.",
+          "The IRR is two percentage points higher than in the previous option.",
+          "IRR cao hơn phương án cũ 2 điểm phần trăm.",
+          "12% lên 14% = 2 pp, không phải 2%."
+        ],
+        [
+          "Compared with + reference, ...",
+          "Xác định mốc so sánh.",
+          "Compared with the approved budget, costs are 50 billion dong higher.",
+          "So với ngân sách đã duyệt, chi phí cao hơn 50 tỷ đồng.",
+          "So sánh cùng phạm vi."
+        ]
+      ],
+      "transcript": "Let me walk you through a simplified set of financial indicators for a hypothetical residential development. The approved feasibility study projected total revenue of 1.2 trillion dong and total costs of 960 billion dong. On this basis, the projected profit before tax was 240 billion dong, equivalent to a profit margin of 20 percent.\n\nUnder the revised scenario, projected revenue increases by 10 percent to 1.32 trillion dong. Total costs, however, increase to 1.08 trillion dong, which represents an increase of 120 billion dong, or 12.5 percent. As a result, projected profit before tax remains unchanged at 240 billion dong. The corresponding profit margin falls from 20 percent to approximately 18.2 percent. That is a decline of about 1.8 percentage points, not a decline of 1.8 percent relative to the original margin.\n\nThe product mix also changes. In the approved scenario, low-rise units accounted for 60 percent of total revenue. In the revised scenario, their contribution falls to 55 percent. Although the share is lower, the projected revenue from low-rise units rises slightly in absolute terms, from 720 billion to 726 billion dong. This illustrates why it is important to distinguish between a percentage share and an absolute amount.\n\nThe main message is that higher revenue does not necessarily imply higher profit or a stronger margin. We need to examine the relationship between revenue, costs, and the assumptions behind each indicator. Before interpreting the figures, we should also check whether the two scenarios use the same accounting definitions, project scope, and reporting period.\n\nWhen presenting these results, I would start with the overall conclusion, then use the numbers to support it. I would avoid reading every figure on the slide. The audience needs to understand what has changed, how much it has changed, and why the change matters. The detailed calculations can remain in the appendix for reference.",
+      "questions": [
+        [
+          "What was approved revenue?",
+          "1.2 trillion dong."
+        ],
+        [
+          "How much does revised revenue increase?",
+          "10 percent."
+        ],
+        [
+          "What is revised profit before tax?",
+          "240 billion dong."
+        ],
+        [
+          "How much does the margin decline?",
+          "About 1.8 percentage points."
+        ],
+        [
+          "Does low-rise revenue decline in absolute terms?",
+          "No, it rises from 720 to 726 billion dong."
+        ],
+        [
+          "Why check accounting definitions?",
+          "To ensure like-for-like comparison."
+        ]
+      ],
+      "vocab": [
+        [
+          "amount to",
+          "lên tới",
+          "Revenue amounts to 500 billion dong.",
+          "əˈmaʊnt tə",
+          "amount to 50 billion",
+          "total",
+          "—",
+          "to + figure"
+        ],
+        [
+          "stand at",
+          "ở mức",
+          "The margin stands at 20 percent.",
+          "stænd æt",
+          "stand at 12 percent",
+          "be at",
+          "—",
+          "at + figure"
+        ],
+        [
+          "account for",
+          "chiếm tỷ trọng",
+          "Low-rise units account for 60 percent.",
+          "əˈkaʊnt fər",
+          "account for 60 percent",
+          "represent",
+          "—",
+          "for + share"
+        ],
+        [
+          "percentage point",
+          "điểm phần trăm",
+          "The margin fell two percentage points.",
+          "pərˈsentɪdʒ pɔɪnt",
+          "a two-percentage-point increase",
+          "difference between rates",
+          "—",
+          "point change in rate"
+        ],
+        [
+          "absolute amount",
+          "giá trị tuyệt đối",
+          "Compare absolute amounts.",
+          "ˈæbsəluːt əˈmaʊnt",
+          "in absolute terms",
+          "nominal amount",
+          "relative amount",
+          "amount of"
+        ],
+        [
+          "relative change",
+          "thay đổi tương đối",
+          "The relative change is 10 percent.",
+          "ˈrelətɪv tʃeɪndʒ",
+          "relative change in cost",
+          "percentage change",
+          "absolute change",
+          "change in"
+        ],
+        [
+          "equivalent to",
+          "tương đương",
+          "This is equivalent to one fifth.",
+          "ɪˈkwɪvələnt tə",
+          "equivalent to 20 percent",
+          "equal to",
+          "different from",
+          "to + N"
+        ],
+        [
+          "exceed",
+          "vượt",
+          "Costs exceed the budget.",
+          "ɪkˈsiːd",
+          "exceed the budget",
+          "surpass",
+          "fall short of",
+          "exceed X by Y"
+        ],
+        [
+          "contribution",
+          "phần đóng góp",
+          "Its contribution has increased.",
+          "ˌkɑːntrəˈbjuːʃən",
+          "revenue contribution",
+          "share",
+          "—",
+          "contribution to"
+        ],
+        [
+          "corresponding",
+          "tương ứng",
+          "The corresponding margin is lower.",
+          "ˌkɔːrəˈspɑːndɪŋ",
+          "corresponding margin",
+          "associated",
+          "unrelated",
+          "corresponding + N"
+        ],
+        [
+          "approximately",
+          "xấp xỉ",
+          "It is approximately 18 percent.",
+          "əˈprɑːksəmətli",
+          "approximately 18 percent",
+          "roughly",
+          "exactly (đối chiếu)",
+          "adverb"
+        ],
+        [
+          "remain unchanged",
+          "không thay đổi",
+          "Profit remains unchanged.",
+          "rɪˈmeɪn ʌnˈtʃeɪndʒd",
+          "profit remains unchanged",
+          "stay the same",
+          "change",
+          "remain + adj"
+        ],
+        [
+          "profit before tax",
+          "lợi nhuận trước thuế",
+          "Pretax profit is stable.",
+          "ˈprɑːfɪt bɪˈfɔːr tæks",
+          "projected profit before tax",
+          "pretax profit",
+          "profit after tax",
+          "profit of"
+        ],
+        [
+          "like-for-like",
+          "cùng cơ sở so sánh",
+          "We need a like-for-like comparison.",
+          "ˌlaɪk fər ˈlaɪk",
+          "like-for-like comparison",
+          "comparable basis",
+          "—",
+          "adj + N"
+        ],
+        [
+          "indicator",
+          "chỉ số",
+          "The indicator has improved.",
+          "ˈɪndəkeɪtər",
+          "key financial indicator",
+          "metric",
+          "—",
+          "indicator of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tổng doanh thu dự kiến là 1.200 tỷ đồng.",
+          "X stands at / amounts to + figure",
+          "Projected revenue amounts to 1.2 trillion dong.",
+          "Projected revenue stands at 1.2 trillion dong.",
+          "Billion = tỷ; trillion = nghìn tỷ."
+        ],
+        [
+          "Sản phẩm thấp tầng chiếm 60% doanh thu.",
+          "X accounts for Y% of Z",
+          "Low-rise products account for 60 percent of revenue.",
+          "Sixty percent of revenue comes from low-rise products.",
+          "Account for."
+        ],
+        [
+          "Doanh thu tăng 10% lên 1.320 tỷ đồng.",
+          "increase by X / increase to Y",
+          "Revenue increased by 10 percent to 1.32 trillion dong.",
+          "Revenue rose 10 percent, reaching 1.32 trillion dong.",
+          "By mức thay đổi; to mức cuối."
+        ],
+        [
+          "IRR cao hơn phương án cũ 2 điểm phần trăm.",
+          "X is higher/lower than Y by Z",
+          "The IRR is two percentage points higher than in the previous option.",
+          "The IRR is up two percentage points from the previous option.",
+          "12% lên 14% = 2 pp, không phải 2%."
+        ],
+        [
+          "So với ngân sách đã duyệt, chi phí cao hơn 50 tỷ đồng.",
+          "Compared with + reference, ...",
+          "Compared with the approved budget, costs are 50 billion dong higher.",
+          "Costs exceed the approved budget by 50 billion dong.",
+          "So sánh cùng phạm vi."
+        ],
+        [
+          "Doanh thu tăng từ 1.200 lên 1.320 tỷ đồng.",
+          "",
+          "Revenue rose from 1.2 trillion to 1.32 trillion dong.",
+          "Revenue increased from 1.2 trillion dong to 1.32 trillion dong.",
+          "From/to."
+        ],
+        [
+          "Chi phí tăng 120 tỷ đồng, tương đương 12,5%.",
+          "",
+          "Costs increased by 120 billion dong, equivalent to 12.5 percent.",
+          "Costs rose 12.5 percent, or 120 billion dong.",
+          "By amount."
+        ],
+        [
+          "Lợi nhuận trước thuế giữ nguyên ở mức 240 tỷ đồng.",
+          "",
+          "Profit before tax remains unchanged at 240 billion dong.",
+          "Pretax profit stays at 240 billion dong.",
+          "At level."
+        ],
+        [
+          "Biên lợi nhuận giảm từ 20% xuống khoảng 18,2%.",
+          "",
+          "The profit margin fell from 20 percent to about 18.2 percent.",
+          "The margin declined to approximately 18.2 percent from 20 percent.",
+          "From/to."
+        ],
+        [
+          "Biên giảm khoảng 1,8 điểm phần trăm.",
+          "",
+          "The margin declined by approximately 1.8 percentage points.",
+          "The margin was about 1.8 percentage points lower.",
+          "Not percent."
+        ],
+        [
+          "Tỷ trọng doanh thu thấp tầng giảm còn 55%.",
+          "",
+          "The share of low-rise revenue fell to 55 percent.",
+          "Low-rise products now account for 55 percent of revenue.",
+          "Share vs amount."
+        ],
+        [
+          "Xét giá trị tuyệt đối, doanh thu thấp tầng tăng nhẹ.",
+          "",
+          "In absolute terms, low-rise revenue increased slightly.",
+          "The amount of revenue from low-rise units rose slightly.",
+          "Absolute terms."
+        ],
+        [
+          "Chi phí cao hơn dự toán 50 tỷ đồng.",
+          "",
+          "Costs exceed the estimate by 50 billion dong.",
+          "Costs are 50 billion dong above the estimate.",
+          "Exceed by."
+        ],
+        [
+          "Hai chỉ số được tính trên các cơ sở khác nhau.",
+          "",
+          "The two indicators are calculated on different bases.",
+          "The metrics use different calculation bases.",
+          "Bases plural."
+        ],
+        [
+          "Hãy xác định mốc so sánh trước khi trình bày chênh lệch.",
+          "",
+          "Identify the reference point before presenting the variance.",
+          "Make clear what the figures are being compared with.",
+          "Reference point."
+        ]
+      ],
+      "paragraph": [
+        "Doanh thu dự kiến tăng 10% lên 1.320 tỷ đồng, trong khi chi phí tăng 12,5%. Vì vậy, lợi nhuận trước thuế giữ nguyên ở mức 240 tỷ đồng. Biên lợi nhuận giảm khoảng 1,8 điểm phần trăm xuống 18,2%. Tỷ trọng doanh thu thấp tầng giảm nhưng giá trị tuyệt đối tăng nhẹ. Điều này cho thấy doanh thu tăng không nhất thiết cải thiện hiệu quả.",
+        "Projected revenue increases by 10 percent to 1.32 trillion dong, while costs rise by 12.5 percent. As a result, profit before tax remains unchanged at 240 billion dong. The profit margin falls by approximately 1.8 percentage points to 18.2 percent. The share of low-rise revenue declines, but its absolute amount increases slightly. This shows that higher revenue does not necessarily improve financial performance.",
+        "Luyện đọc số lớn, by/to, percent/percentage points và so sánh cùng cơ sở."
+      ]
+    },
+    "104": {
+      "vi": "Mô tả xu hướng và biến động",
+      "objectives": [
+        "Dùng động từ và danh từ mô tả xu hướng.",
+        "Phân biệt tốc độ tăng, mức tăng và biến động.",
+        "Nêu giai đoạn, điểm đỉnh, phục hồi và giới hạn suy luận."
+      ],
+      "warmup": "5 phút: tự trình bày 3 số liệu và 1 nhận định về chủ đề hôm nay. Các số liệu trong bài là giả định minh họa, không phải dữ liệu dự án thực tế.",
+      "structures": [
+        [
+          "X rose/fell steadily over + period",
+          "Mô tả xu hướng liên tục.",
+          "Sales rose steadily over the first three quarters.",
+          "Doanh số tăng đều trong ba quý đầu.",
+          "Steadily không nhất thiết tuyến tính."
+        ],
+        [
+          "X peaked at + number in + time",
+          "Nêu đỉnh.",
+          "Sales peaked at 120 units in the third quarter.",
+          "Doanh số đạt đỉnh 120 căn vào quý III.",
+          "At level; in period."
+        ],
+        [
+          "X leveled off at + figure",
+          "Ổn định sau biến động.",
+          "Selling prices leveled off at 60 million dong per square meter.",
+          "Giá bán ổn định ở mức 60 triệu đồng mỗi mét vuông.",
+          "Level off là chuyển sang ổn định."
+        ],
+        [
+          "X rebounded from + low point",
+          "Phục hồi từ đáy.",
+          "Sales rebounded from their second-quarter low.",
+          "Doanh số phục hồi từ mức thấp của quý II.",
+          "Rebound from."
+        ],
+        [
+          "The trend suggests that ..., but ...",
+          "Diễn giải có giới hạn.",
+          "The trend suggests that demand is improving, but more data is needed.",
+          "Xu hướng cho thấy nhu cầu đang cải thiện, nhưng cần thêm dữ liệu.",
+          "Suggests, không proves."
+        ]
+      ],
+      "transcript": "I'd like to describe the sales trend for a hypothetical project over the past six quarters. In the first quarter, the project recorded 80 sales. Sales then fell to 50 units in the second quarter, mainly following a period of weaker market activity. In the third quarter, the number recovered to 70 units. It rose further to 100 units in the fourth quarter and reached a peak of 120 units in the fifth quarter.\n\nIn the most recent quarter, sales declined slightly to 115 units. This is a decrease of five units, or approximately 4.2 percent, from the previous quarter. However, sales are still 130 percent higher than the low point of 50 units. The recent decline should therefore be considered in the context of the broader recovery rather than viewed in isolation.\n\nThere are several possible explanations for the recovery. The project introduced a revised payment schedule during the third quarter, and additional amenities opened toward the end of the fourth quarter. Both events may have contributed to stronger sales. Nevertheless, the figures alone do not establish how much of the improvement was caused by either factor. We would need to compare customer profiles, competing launches, pricing changes, and other market information before reaching a conclusion.\n\nThe average selling price followed a different pattern. It increased during the first four quarters and then leveled off. This suggests that the increase in sales was not accompanied by continued price growth in the most recent periods. It may reflect a deliberate decision to prioritize absorption, although we would need confirmation from the sales team.\n\nWhen describing trends, I try to distinguish between the direction of change, the rate of change, and possible explanations. A slight decline after a strong recovery does not necessarily indicate a reversal of the overall trend. Similarly, a strong quarter does not guarantee sustained demand. Our forecast should reflect what the data supports while remaining open to alternative explanations.",
+      "questions": [
+        [
+          "What was the lowest quarterly sales figure?",
+          "50 units."
+        ],
+        [
+          "When did sales peak?",
+          "Fifth quarter at 120 units."
+        ],
+        [
+          "How much did sales fall most recently?",
+          "Five units, about 4.2 percent."
+        ],
+        [
+          "What events may have contributed to recovery?",
+          "Revised payment terms and new amenities."
+        ],
+        [
+          "Did the data prove causation?",
+          "No."
+        ],
+        [
+          "What happened to prices after the fourth quarter?",
+          "They leveled off."
+        ]
+      ],
+      "vocab": [
+        [
+          "trend",
+          "xu hướng",
+          "The trend is upward.",
+          "trend",
+          "upward trend",
+          "direction",
+          "—",
+          "trend in"
+        ],
+        [
+          "steadily",
+          "đều đặn",
+          "Sales rose steadily.",
+          "ˈstedəli",
+          "rise steadily",
+          "gradually",
+          "erratically",
+          "adverb"
+        ],
+        [
+          "sharply",
+          "mạnh, đột ngột",
+          "Demand fell sharply.",
+          "ˈʃɑːrpli",
+          "fall sharply",
+          "steeply",
+          "slightly",
+          "adverb"
+        ],
+        [
+          "peak",
+          "đạt đỉnh",
+          "Sales peaked in Q5.",
+          "piːk",
+          "peak at 120 units",
+          "reach a high",
+          "bottom out",
+          "at + figure"
+        ],
+        [
+          "low point",
+          "điểm thấp nhất",
+          "Sales recovered from a low point.",
+          "loʊ pɔɪnt",
+          "reach a low point",
+          "trough",
+          "peak",
+          "low point of"
+        ],
+        [
+          "rebound",
+          "phục hồi",
+          "Sales rebounded in Q3.",
+          "rɪˈbaʊnd",
+          "rebound from a low",
+          "recover",
+          "decline",
+          "from + N"
+        ],
+        [
+          "level off",
+          "chững lại ổn định",
+          "Prices leveled off.",
+          "ˈlevəl ɔːf",
+          "prices level off",
+          "stabilize",
+          "accelerate",
+          "at + level"
+        ],
+        [
+          "fluctuation",
+          "dao động",
+          "Allow for fluctuations in sales.",
+          "ˌflʌktʃuˈeɪʃən",
+          "short-term fluctuations",
+          "variation",
+          "stability",
+          "fluctuation in"
+        ],
+        [
+          "quarter-on-quarter",
+          "so với quý liền trước",
+          "Sales fell quarter-on-quarter.",
+          "ˈkwɔːrtər ɑːn ˈkwɔːrtər",
+          "quarter-on-quarter growth",
+          "sequential growth",
+          "—",
+          "adj/adverb"
+        ],
+        [
+          "year-on-year",
+          "so với cùng kỳ năm trước",
+          "Revenue rose year-on-year.",
+          "ˈjɪr ɑːn ˈjɪr",
+          "year-on-year change",
+          "annual comparison",
+          "—",
+          "adj/adverb"
+        ],
+        [
+          "sustained",
+          "duy trì liên tục",
+          "We need sustained demand.",
+          "səˈsteɪnd",
+          "sustained recovery",
+          "lasting",
+          "temporary",
+          "adj + N"
+        ],
+        [
+          "reversal",
+          "đảo chiều",
+          "One quarter does not prove a reversal.",
+          "rɪˈvɜːrsəl",
+          "trend reversal",
+          "turnaround",
+          "continuation",
+          "reversal of"
+        ],
+        [
+          "causation",
+          "quan hệ nhân quả",
+          "Correlation does not prove causation.",
+          "kɔːˈzeɪʃən",
+          "establish causation",
+          "causal relationship",
+          "—",
+          "causation between"
+        ],
+        [
+          "broader context",
+          "bối cảnh rộng hơn",
+          "Look at the broader context.",
+          "ˈbrɔːdər ˈkɑːntekst",
+          "consider the broader context",
+          "overall picture",
+          "isolation",
+          "context of"
+        ],
+        [
+          "accompany",
+          "đi kèm",
+          "The recovery was accompanied by price growth.",
+          "əˈkʌmpəni",
+          "be accompanied by",
+          "occur alongside",
+          "—",
+          "by + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Doanh số tăng đều trong ba quý đầu.",
+          "X rose/fell steadily over + period",
+          "Sales rose steadily over the first three quarters.",
+          "Sales showed steady growth during the first three quarters.",
+          "Steadily không nhất thiết tuyến tính."
+        ],
+        [
+          "Doanh số đạt đỉnh 120 căn vào quý III.",
+          "X peaked at + number in + time",
+          "Sales peaked at 120 units in the third quarter.",
+          "Sales reached a peak of 120 units in Q3.",
+          "At level; in period."
+        ],
+        [
+          "Giá bán ổn định ở mức 60 triệu đồng mỗi mét vuông.",
+          "X leveled off at + figure",
+          "Selling prices leveled off at 60 million dong per square meter.",
+          "Selling prices stabilized at 60 million dong per square meter.",
+          "Level off là chuyển sang ổn định."
+        ],
+        [
+          "Doanh số phục hồi từ mức thấp của quý II.",
+          "X rebounded from + low point",
+          "Sales rebounded from their second-quarter low.",
+          "Sales recovered after reaching a low in Q2.",
+          "Rebound from."
+        ],
+        [
+          "Xu hướng cho thấy nhu cầu đang cải thiện, nhưng cần thêm dữ liệu.",
+          "The trend suggests that ..., but ...",
+          "The trend suggests that demand is improving, but more data is needed.",
+          "Demand appears to be recovering, although further evidence is required.",
+          "Suggests, không proves."
+        ],
+        [
+          "Doanh số giảm mạnh từ 80 xuống 50 căn.",
+          "",
+          "Sales fell sharply from 80 to 50 units.",
+          "Sales dropped from 80 units to 50 units.",
+          "From/to."
+        ],
+        [
+          "Sau đó doanh số phục hồi lên 70 căn.",
+          "",
+          "Sales then rebounded to 70 units.",
+          "Sales recovered to 70 units in the following period.",
+          "Rebounded to."
+        ],
+        [
+          "Doanh số đạt mức cao nhất 120 căn trong quý thứ năm.",
+          "",
+          "Sales reached a high of 120 units in the fifth quarter.",
+          "Sales peaked at 120 units in Q5.",
+          "High of."
+        ],
+        [
+          "Quý gần nhất ghi nhận mức giảm khoảng 4,2% so với quý trước.",
+          "",
+          "The latest quarter recorded a quarter-on-quarter decline of about 4.2 percent.",
+          "Sales fell approximately 4.2 percent from the preceding quarter.",
+          "QoQ."
+        ],
+        [
+          "Doanh số vẫn cao hơn 130% so với đáy.",
+          "",
+          "Sales are still 130 percent higher than at the low point.",
+          "Sales are still 130 percent above their lowest level.",
+          "Relative change."
+        ],
+        [
+          "Không nên xem xét biến động này một cách riêng lẻ.",
+          "",
+          "This fluctuation should not be viewed in isolation.",
+          "We should consider this movement in its broader context.",
+          "In isolation."
+        ],
+        [
+          "Các tiện ích mới có thể đã góp phần cải thiện doanh số.",
+          "",
+          "New amenities may have contributed to stronger sales.",
+          "The new amenities might have helped improve sales.",
+          "May have."
+        ],
+        [
+          "Dữ liệu hiện tại chưa chứng minh quan hệ nhân quả.",
+          "",
+          "The available data does not establish causation.",
+          "The figures alone do not prove a causal relationship.",
+          "Causation."
+        ],
+        [
+          "Giá bán không tiếp tục tăng trong hai quý gần đây.",
+          "",
+          "Selling prices did not continue rising in the last two quarters.",
+          "Selling price growth leveled off in the two most recent quarters.",
+          "Leveled off."
+        ],
+        [
+          "Một quý tốt không đảm bảo nhu cầu sẽ duy trì.",
+          "",
+          "One strong quarter does not guarantee sustained demand.",
+          "Strong sales in a single quarter may not be sustainable.",
+          "Sustained."
+        ]
+      ],
+      "paragraph": [
+        "Doanh số giảm mạnh trong quý II, sau đó phục hồi và đạt đỉnh 120 căn trong quý thứ năm. Quý gần nhất giảm nhẹ còn 115 căn. Tuy nhiên, mức này vẫn cao hơn đáng kể so với đáy. Giá bán đã chững lại, trong khi doanh số duy trì ở mức tương đối cao. Chúng tôi cần thêm bằng chứng trước khi kết luận về nguyên nhân phục hồi.",
+        "Sales fell sharply in the second quarter, then recovered and peaked at 120 units in the fifth quarter. Sales declined slightly to 115 units in the latest quarter. However, that is still substantially above the low point. Selling prices have leveled off, while sales remain relatively strong. We need further evidence before drawing conclusions about the drivers of the recovery.",
+        "Phân biệt direction, magnitude, time frame và causation."
+      ]
+    },
+    "105": {
+      "vi": "Trình bày hiệu quả tài chính dự án",
+      "objectives": [
+        "Trình bày doanh thu, lợi nhuận, biên lợi nhuận, IRR và NPV.",
+        "Giải thích hiệu quả thay đổi do dòng tiền và thời điểm.",
+        "Phân biệt lợi nhuận kế toán và hiệu quả đầu tư."
+      ],
+      "warmup": "5 phút: tự trình bày 3 số liệu và 1 nhận định về chủ đề hôm nay. Các số liệu trong bài là giả định minh họa, không phải dữ liệu dự án thực tế.",
+      "structures": [
+        [
+          "X is projected to generate + N",
+          "Nêu kết quả dự kiến.",
+          "The project is projected to generate 300 billion dong in profit before tax.",
+          "Dự án dự kiến tạo ra 300 tỷ đồng lợi nhuận trước thuế.",
+          "In profit."
+        ],
+        [
+          "IRR is expected to decline from X to Y",
+          "Mô tả IRR dự kiến.",
+          "The IRR is expected to decline from 15 percent to 12 percent.",
+          "IRR dự kiến giảm từ 15% xuống 12%.",
+          "Dùng projected, không khẳng định thực tế."
+        ],
+        [
+          "X is above/below the target by + figure",
+          "So với mục tiêu.",
+          "The IRR is two percentage points below the target.",
+          "IRR thấp hơn mục tiêu 2 điểm phần trăm.",
+          "Target vs result."
+        ],
+        [
+          "X is primarily driven by + N",
+          "Giải thích động lực.",
+          "The decline is primarily driven by slower cash collections.",
+          "Mức giảm chủ yếu do thu tiền chậm hơn.",
+          "Driven by."
+        ],
+        [
+          "Although X improves, Y deteriorates.",
+          "Nêu kết quả khác chiều.",
+          "Although profit increases, investment returns deteriorate.",
+          "Mặc dù lợi nhuận tăng, hiệu quả đầu tư giảm.",
+          "Although không thêm but."
+        ]
+      ],
+      "transcript": "Let me explain the financial performance of a hypothetical development under two scenarios. In the approved scenario, the project is projected to generate revenue of 1.5 trillion dong and profit before tax of 270 billion dong. This gives a projected pretax margin of 18 percent. The project-level internal rate of return is estimated at 15 percent, based on the timing of the modeled project cash flows.\n\nIn the revised scenario, revenue increases to 1.65 trillion dong, and projected profit before tax increases to 300 billion dong. The corresponding margin improves slightly to around 18.2 percent. At first glance, the revised scenario appears more attractive because it generates higher total profit.\n\nHowever, the projected project IRR declines from 15 percent to 12 percent. The main driver of this change is the timing of the cash flows. Under the revised development plan, the company incurs a significant proportion of construction costs earlier, while customer collections are spread over a longer period. The project therefore ties up capital for longer, even though its total accounting profit is higher.\n\nThe net present value also needs to be assessed using a consistent discount rate and cash flow basis. For illustration, if the revised scenario has a lower NPV at the agreed discount rate, that would indicate a lower present value of net project cash flows. We should not assume that an improvement in profit automatically leads to an improvement in every investment metric.\n\nBefore comparing the results, we also need to clarify whether the IRR is calculated at project level or shareholder level. The two calculations can use different cash flow definitions and may produce different results. We should compare the same type of IRR across both scenarios.\n\nThe conclusion is that the revised plan offers a modest improvement in projected profit but weaker returns in terms of cash flow timing. A decision should therefore consider both profitability and capital efficiency, as well as the commercial rationale for the proposed changes. The exact IRR and NPV must be calculated from the underlying cash flow schedules rather than inferred from total profit alone.",
+      "questions": [
+        [
+          "What is approved profit before tax?",
+          "270 billion dong."
+        ],
+        [
+          "What is revised profit before tax?",
+          "300 billion dong."
+        ],
+        [
+          "What happens to projected project IRR?",
+          "It declines from 15 to 12 percent."
+        ],
+        [
+          "Why does IRR decline?",
+          "Earlier costs and longer collections tie up capital."
+        ],
+        [
+          "What must remain consistent for NPV comparison?",
+          "Discount rate and cash flow basis."
+        ],
+        [
+          "Why distinguish project and shareholder IRR?",
+          "Their cash flow definitions may differ."
+        ]
+      ],
+      "vocab": [
+        [
+          "profitability",
+          "khả năng sinh lời",
+          "Review project profitability.",
+          "ˌprɑːfɪtəˈbɪləti",
+          "assess profitability",
+          "profit performance",
+          "unprofitability",
+          "profitability of"
+        ],
+        [
+          "profit margin",
+          "biên lợi nhuận",
+          "The margin improved.",
+          "ˈprɑːfɪt ˈmɑːrdʒɪn",
+          "pretax profit margin",
+          "profit-to-revenue ratio",
+          "—",
+          "margin on"
+        ],
+        [
+          "internal rate of return",
+          "tỷ suất hoàn vốn nội bộ",
+          "Calculate the project IRR.",
+          "ɪnˈtɜːrnəl reɪt əv rɪˈtɜːrn",
+          "project IRR",
+          "IRR",
+          "—",
+          "IRR on cash flows"
+        ],
+        [
+          "net present value",
+          "giá trị hiện tại ròng",
+          "Compare the NPV of both options.",
+          "net ˈprezənt ˈvæljuː",
+          "positive NPV",
+          "NPV",
+          "—",
+          "NPV of"
+        ],
+        [
+          "discount rate",
+          "tỷ lệ chiết khấu",
+          "Use a consistent discount rate.",
+          "ˈdɪskaʊnt reɪt",
+          "apply a discount rate",
+          "required discount rate",
+          "—",
+          "rate used for"
+        ],
+        [
+          "capital efficiency",
+          "hiệu quả sử dụng vốn",
+          "Capital efficiency matters.",
+          "ˈkæpətəl ɪˈfɪʃənsi",
+          "improve capital efficiency",
+          "efficient use of capital",
+          "capital inefficiency",
+          "efficiency of"
+        ],
+        [
+          "tie up capital",
+          "giam vốn",
+          "The plan ties up capital.",
+          "taɪ ʌp ˈkæpətəl",
+          "tie up capital for longer",
+          "commit capital",
+          "release capital",
+          "for + period"
+        ],
+        [
+          "accounting profit",
+          "lợi nhuận kế toán",
+          "Accounting profit is not cash flow.",
+          "əˈkaʊntɪŋ ˈprɑːfɪt",
+          "higher accounting profit",
+          "reported profit",
+          "cash flow (đối chiếu)",
+          "profit of"
+        ],
+        [
+          "at first glance",
+          "thoạt nhìn",
+          "At first glance, it looks better.",
+          "ət fɜːrst ɡlæns",
+          "at first glance",
+          "initially",
+          "on closer examination",
+          "fixed phrase"
+        ],
+        [
+          "project-level",
+          "cấp độ dự án",
+          "Use project-level cash flows.",
+          "ˈprɑːdʒekt ˌlevəl",
+          "project-level IRR",
+          "project basis",
+          "shareholder-level",
+          "adj + N"
+        ],
+        [
+          "shareholder-level",
+          "cấp độ cổ đông",
+          "Check shareholder-level returns.",
+          "ˈʃerhoʊldər ˌlevəl",
+          "shareholder-level return",
+          "equity-level",
+          "project-level",
+          "adj + N"
+        ],
+        [
+          "cash flow basis",
+          "cơ sở dòng tiền",
+          "Confirm the cash flow basis.",
+          "kæʃ floʊ ˈbeɪsɪs",
+          "consistent cash flow basis",
+          "cash flow definition",
+          "—",
+          "basis for"
+        ],
+        [
+          "modest",
+          "vừa phải",
+          "Profit shows a modest improvement.",
+          "ˈmɑːdɪst",
+          "modest improvement",
+          "limited",
+          "substantial",
+          "adj + N"
+        ],
+        [
+          "deteriorate",
+          "suy giảm",
+          "Investment returns deteriorate.",
+          "dɪˈtɪriəreɪt",
+          "returns deteriorate",
+          "worsen",
+          "improve",
+          "intransitive"
+        ],
+        [
+          "fall short of",
+          "thấp hơn, không đạt",
+          "IRR falls short of the target.",
+          "fɔːl ʃɔːrt əv",
+          "fall short of target",
+          "miss",
+          "exceed",
+          "of + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Dự án dự kiến tạo ra 300 tỷ đồng lợi nhuận trước thuế.",
+          "X is projected to generate + N",
+          "The project is projected to generate 300 billion dong in profit before tax.",
+          "Projected pretax profit is 300 billion dong.",
+          "In profit."
+        ],
+        [
+          "IRR dự kiến giảm từ 15% xuống 12%.",
+          "IRR is expected to decline from X to Y",
+          "The IRR is expected to decline from 15 percent to 12 percent.",
+          "Projected IRR is down from 15 percent to 12 percent.",
+          "Dùng projected, không khẳng định thực tế."
+        ],
+        [
+          "IRR thấp hơn mục tiêu 2 điểm phần trăm.",
+          "X is above/below the target by + figure",
+          "The IRR is two percentage points below the target.",
+          "The projected IRR falls short of the target by two percentage points.",
+          "Target vs result."
+        ],
+        [
+          "Mức giảm chủ yếu do thu tiền chậm hơn.",
+          "X is primarily driven by + N",
+          "The decline is primarily driven by slower cash collections.",
+          "Slower cash collections are the main driver of the decline.",
+          "Driven by."
+        ],
+        [
+          "Mặc dù lợi nhuận tăng, hiệu quả đầu tư giảm.",
+          "Although X improves, Y deteriorates.",
+          "Although profit increases, investment returns deteriorate.",
+          "Profit improves, but investment returns decline.",
+          "Although không thêm but."
+        ],
+        [
+          "Phương án mới có biên lợi nhuận cao hơn một chút.",
+          "",
+          "The revised scenario has a slightly higher profit margin.",
+          "The projected margin improves marginally under the revised scenario.",
+          "Slightly/marginally."
+        ],
+        [
+          "Thoạt nhìn, phương án có vẻ hấp dẫn hơn.",
+          "",
+          "At first glance, the option appears more attractive.",
+          "The option looks more attractive initially.",
+          "Appears."
+        ],
+        [
+          "Dự án phải chi một tỷ trọng lớn chi phí sớm hơn.",
+          "",
+          "The project incurs a large proportion of its costs earlier.",
+          "A substantial share of project costs is incurred earlier.",
+          "Incur costs."
+        ],
+        [
+          "Vốn bị giam trong dự án lâu hơn.",
+          "",
+          "Capital is tied up in the project for longer.",
+          "The project ties up capital for a longer period.",
+          "Tie up."
+        ],
+        [
+          "Tổng lợi nhuận cao hơn chưa chắc tạo ra IRR cao hơn.",
+          "",
+          "Higher total profit does not necessarily translate into a higher IRR.",
+          "An increase in profit does not automatically improve IRR.",
+          "Translate into."
+        ],
+        [
+          "Chúng ta cần áp dụng tỷ lệ chiết khấu nhất quán.",
+          "",
+          "We need to apply a consistent discount rate.",
+          "The same discount rate should be used for the comparison.",
+          "Apply."
+        ],
+        [
+          "IRR được tính ở cấp dự án hay cấp cổ đông?",
+          "",
+          "Is the IRR calculated at project level or shareholder level?",
+          "Does the IRR refer to project cash flows or shareholder cash flows?",
+          "At level."
+        ],
+        [
+          "Hiệu quả sử dụng vốn suy giảm do thời điểm thu tiền thay đổi.",
+          "",
+          "Capital efficiency deteriorates because collection timing changes.",
+          "Changes in the collection profile weaken capital efficiency.",
+          "Deteriorate."
+        ],
+        [
+          "Cần tính NPV từ lịch dòng tiền chi tiết.",
+          "",
+          "NPV needs to be calculated from the detailed cash flow schedule.",
+          "We should calculate NPV using the underlying cash flows.",
+          "From."
+        ],
+        [
+          "Tôi muốn đánh giá cả khả năng sinh lời và hiệu quả đầu tư.",
+          "",
+          "I'd like to assess both profitability and investment returns.",
+          "We need to evaluate profit performance alongside investment returns.",
+          "Both."
+        ]
+      ],
+      "paragraph": [
+        "So với FS đã phê duyệt, phương án mới tạo ra lợi nhuận dự kiến cao hơn. Tuy nhiên, IRR cấp dự án giảm từ 15% xuống 12%, chủ yếu do chi phí phát sinh sớm hơn và thu tiền chậm hơn. Điều này khiến vốn bị giam lâu hơn. Chúng ta cần so sánh NPV trên cùng cơ sở dòng tiền và tỷ lệ chiết khấu. Kết luận không nên chỉ dựa vào tổng lợi nhuận.",
+        "Compared with the approved feasibility study, the revised scenario generates higher projected profit. However, project-level IRR declines from 15 percent to 12 percent, primarily due to earlier costs and slower collections. This ties up capital for longer. We need to compare NPV using the same cash flow basis and discount rate. The conclusion should not be based on total profit alone.",
+        "IRR/NPV giả định minh họa; không suy ra từ PAT hoặc biên lợi nhuận."
+      ]
+    },
+    "106": {
+      "vi": "Ngân sách và phân tích chênh lệch chi phí",
+      "objectives": [
+        "So sánh budget, actual, committed cost và forecast at completion.",
+        "Giải thích chênh lệch do phạm vi, đơn giá, khối lượng, thời điểm.",
+        "Trình bày bridge và phân biệt tiết kiệm thật với dời chi phí."
+      ],
+      "warmup": "5 phút: tự trình bày 3 số liệu và 1 nhận định về chủ đề hôm nay. Các số liệu trong bài là giả định minh họa, không phải dữ liệu dự án thực tế.",
+      "structures": [
+        [
+          "X is over/under budget by + amount",
+          "Nêu vượt/thấp ngân sách.",
+          "Projected construction costs are 40 billion dong over budget.",
+          "Chi phí xây dựng dự kiến vượt ngân sách 40 tỷ đồng.",
+          "Over budget by."
+        ],
+        [
+          "The variance is attributable to + N",
+          "Nêu nguyên nhân có căn cứ.",
+          "The variance is attributable to the expanded scope of work.",
+          "Chênh lệch do phạm vi công việc mở rộng.",
+          "Attributable to."
+        ],
+        [
+          "X comprises A, B, and C",
+          "Phân tách chênh lệch.",
+          "The increase comprises 20 billion dong in scope-related costs and 20 billion in rate increases.",
+          "Mức tăng gồm 20 tỷ chi phí phạm vi và 20 tỷ tăng đơn giá.",
+          "Comprises, không comprises of."
+        ],
+        [
+          "X has been deferred rather than eliminated",
+          "Phân biệt dời và loại bỏ.",
+          "The cost has been deferred rather than eliminated.",
+          "Chi phí đã được dời sang năm sau chứ không bị loại bỏ.",
+          "Deferred ≠ saved."
+        ],
+        [
+          "We expect the final cost to be + figure",
+          "Nêu dự báo hoàn thành.",
+          "We expect the final cost to be 540 billion dong.",
+          "Chúng tôi dự kiến chi phí hoàn thành là 540 tỷ đồng.",
+          "Expect + O + to V."
+        ]
+      ],
+      "transcript": "Today's cost review focuses on the construction budget for a hypothetical project. The approved construction budget is 500 billion dong. To date, actual recorded costs amount to 180 billion dong, and the value of awarded contracts is 320 billion dong. These amounts should not simply be added together because recorded costs may already be included in the value of those contracts.\n\nThe latest forecast at completion is 540 billion dong, which is 40 billion dong, or 8 percent, above the approved budget. We have prepared a variance bridge to explain this change. The first driver is additional scope, including a revised infrastructure package, which increases the forecast by 25 billion dong. The second is an increase in contractor rates and material prices, contributing another 20 billion dong. These increases are partly offset by 5 billion dong in confirmed savings on other packages. The net impact is therefore 40 billion dong.\n\nActual spending this year is currently below the annual budget. However, most of that difference relates to a revised construction schedule. Several payments that were originally planned for this year are now expected next year. The expenditure has been deferred rather than eliminated, so it should not be described as a permanent cost saving.\n\nWe also need to distinguish between committed costs and the estimated cost of work that has not yet been contracted. The forecast at completion includes both the amounts expected under existing contracts and the estimated cost of remaining work, without double-counting actual expenditure already incurred. This allows us to assess the total expected cost of delivering the agreed scope.\n\nBefore seeking approval for a revised budget, we should verify the scope changes, the updated unit rates, and the estimates for unawarded packages. We should also assess whether contingency allowances are sufficient. The main takeaway is that a favorable spending variance in the current year can coexist with an unfavorable total budget variance. Timing and total cost need to be analyzed separately.",
+      "questions": [
+        [
+          "What is the approved construction budget?",
+          "500 billion dong."
+        ],
+        [
+          "What is the forecast at completion?",
+          "540 billion dong."
+        ],
+        [
+          "What is the total budget variance?",
+          "40 billion dong, or 8 percent over budget."
+        ],
+        [
+          "How is the increase explained?",
+          "25 billion scope plus 20 billion rates less 5 billion savings."
+        ],
+        [
+          "Why is annual spending below budget?",
+          "Payments have shifted to next year."
+        ],
+        [
+          "Why avoid adding actuals and awarded contracts directly?",
+          "Actuals may already be included in awarded contract values."
+        ]
+      ],
+      "vocab": [
+        [
+          "budget variance",
+          "chênh lệch ngân sách",
+          "The budget variance is 8 percent.",
+          "ˈbʌdʒɪt ˈveriəns",
+          "unfavorable budget variance",
+          "budget deviation",
+          "—",
+          "variance from"
+        ],
+        [
+          "actual cost",
+          "chi phí thực tế",
+          "Check actual costs.",
+          "ˈæktʃuəl kɔːst",
+          "record actual costs",
+          "incurred cost (tùy ngữ cảnh)",
+          "forecast cost",
+          "cost of"
+        ],
+        [
+          "committed cost",
+          "chi phí đã cam kết",
+          "Track committed costs.",
+          "kəˈmɪtɪd kɔːst",
+          "track committed costs",
+          "contracted commitment",
+          "uncommitted cost",
+          "cost under contract"
+        ],
+        [
+          "forecast at completion",
+          "dự báo chi phí khi hoàn thành",
+          "Update the forecast at completion.",
+          "ˈfɔːrkæst æt kəmˈpliːʃən",
+          "update forecast at completion",
+          "estimate at completion",
+          "—",
+          "forecast of total cost"
+        ],
+        [
+          "awarded contract",
+          "hợp đồng đã trao thầu",
+          "The package has been awarded.",
+          "əˈwɔːrdɪd ˈkɑːntrækt",
+          "value of awarded contracts",
+          "executed award (tùy ngữ cảnh)",
+          "unawarded package",
+          "contract for"
+        ],
+        [
+          "scope change",
+          "thay đổi phạm vi",
+          "Confirm the scope change.",
+          "skoʊp tʃeɪndʒ",
+          "scope-related cost increase",
+          "scope revision",
+          "—",
+          "change in scope"
+        ],
+        [
+          "unit rate",
+          "đơn giá",
+          "The unit rate has increased.",
+          "ˈjuːnɪt reɪt",
+          "updated unit rates",
+          "unit price",
+          "—",
+          "rate per unit"
+        ],
+        [
+          "quantity",
+          "khối lượng",
+          "Verify the quantities.",
+          "ˈkwɑːntəti",
+          "quantity variance",
+          "volume",
+          "—",
+          "quantity of"
+        ],
+        [
+          "offset",
+          "bù trừ",
+          "Savings offset higher rates.",
+          "ˈɔːfset",
+          "partly offset by savings",
+          "counterbalance",
+          "—",
+          "offset X with Y"
+        ],
+        [
+          "defer",
+          "dời sang kỳ sau",
+          "We deferred the payment.",
+          "dɪˈfɜːr",
+          "defer expenditure",
+          "postpone",
+          "bring forward",
+          "defer until"
+        ],
+        [
+          "eliminate",
+          "loại bỏ",
+          "Eliminate duplicate costs.",
+          "ɪˈlɪməneɪt",
+          "eliminate unnecessary costs",
+          "remove",
+          "retain",
+          "eliminate + N"
+        ],
+        [
+          "contingency",
+          "dự phòng",
+          "Check contingency for uncertainty.",
+          "kənˈtɪndʒənsi",
+          "contingency allowance",
+          "reserve",
+          "—",
+          "contingency for"
+        ],
+        [
+          "unawarded",
+          "chưa trao thầu",
+          "Estimate unawarded packages.",
+          "ˌʌnəˈwɔːrdɪd",
+          "unawarded packages",
+          "not yet awarded",
+          "awarded",
+          "adj + N"
+        ],
+        [
+          "favorable",
+          "thuận lợi",
+          "A lower cost can be favorable.",
+          "ˈfeɪvərəbəl",
+          "favorable cost variance",
+          "positive for performance",
+          "unfavorable",
+          "favorable for"
+        ],
+        [
+          "incur",
+          "phát sinh chi phí",
+          "We incurred extra costs.",
+          "ɪnˈkɜːr",
+          "incur additional costs",
+          "bear",
+          "avoid",
+          "incur + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chi phí xây dựng dự kiến vượt ngân sách 40 tỷ đồng.",
+          "X is over/under budget by + amount",
+          "Projected construction costs are 40 billion dong over budget.",
+          "The construction forecast exceeds the budget by 40 billion dong.",
+          "Over budget by."
+        ],
+        [
+          "Chênh lệch do phạm vi công việc mở rộng.",
+          "The variance is attributable to + N",
+          "The variance is attributable to the expanded scope of work.",
+          "The variance results from additional scope.",
+          "Attributable to."
+        ],
+        [
+          "Mức tăng gồm 20 tỷ chi phí phạm vi và 20 tỷ tăng đơn giá.",
+          "X comprises A, B, and C",
+          "The increase comprises 20 billion dong in scope-related costs and 20 billion in rate increases.",
+          "The increase consists of 20 billion for scope and 20 billion for higher rates.",
+          "Comprises, không comprises of."
+        ],
+        [
+          "Chi phí đã được dời sang năm sau chứ không bị loại bỏ.",
+          "X has been deferred rather than eliminated",
+          "The cost has been deferred rather than eliminated.",
+          "The expense has been rescheduled, not removed.",
+          "Deferred ≠ saved."
+        ],
+        [
+          "Chúng tôi dự kiến chi phí hoàn thành là 540 tỷ đồng.",
+          "We expect the final cost to be + figure",
+          "We expect the final cost to be 540 billion dong.",
+          "The forecast cost at completion is 540 billion dong.",
+          "Expect + O + to V."
+        ],
+        [
+          "Ngân sách xây dựng đã duyệt là 500 tỷ đồng.",
+          "",
+          "The approved construction budget is 500 billion dong.",
+          "The approved budget for construction amounts to 500 billion dong.",
+          "Approved budget."
+        ],
+        [
+          "Đến nay chi phí đã ghi nhận là 180 tỷ đồng.",
+          "",
+          "Recorded costs to date amount to 180 billion dong.",
+          "Actual costs recorded so far total 180 billion dong.",
+          "To date."
+        ],
+        [
+          "Giá trị hợp đồng đã trao thầu có thể bao gồm chi phí thực tế.",
+          "",
+          "The value of awarded contracts may include actual costs.",
+          "Actual expenditure may already be reflected in awarded contract values.",
+          "May include."
+        ],
+        [
+          "Dự báo chi phí hoàn thành cao hơn 8% so với ngân sách.",
+          "",
+          "The forecast at completion is 8 percent above budget.",
+          "Projected total costs at completion exceed budget by 8 percent.",
+          "Above vs exceed by."
+        ],
+        [
+          "Chi phí tăng 25 tỷ do thay đổi phạm vi.",
+          "",
+          "Costs increase by 25 billion dong due to scope changes.",
+          "Scope changes add 25 billion dong to the cost forecast.",
+          "Due to."
+        ],
+        [
+          "Khoản tiết kiệm 5 tỷ bù một phần chi phí tăng.",
+          "",
+          "Savings of 5 billion dong partly offset the cost increase.",
+          "The increase is partially offset by 5 billion dong in savings.",
+          "Offset."
+        ],
+        [
+          "Chi tiêu năm nay thấp hơn ngân sách chủ yếu do tiến độ thay đổi.",
+          "",
+          "Spending this year is below budget mainly due to schedule changes.",
+          "The favorable annual spending variance is primarily timing-related.",
+          "Timing-related."
+        ],
+        [
+          "Chúng tôi cần ước tính các gói chưa trao thầu.",
+          "",
+          "We need to estimate the cost of the unawarded packages.",
+          "The remaining unawarded work needs a cost estimate.",
+          "Unawarded."
+        ],
+        [
+          "Hãy kiểm tra dự phòng có đủ cho các rủi ro còn lại không.",
+          "",
+          "Check whether the contingency is sufficient for the remaining risks.",
+          "Verify the adequacy of the contingency allowance.",
+          "Sufficient for."
+        ],
+        [
+          "Chênh lệch thời điểm không nên được xem là tiết kiệm vĩnh viễn.",
+          "",
+          "Timing differences should not be treated as permanent savings.",
+          "Deferred spending should not be mistaken for a reduction in total cost.",
+          "Treat as."
+        ]
+      ],
+      "paragraph": [
+        "Dự báo chi phí xây dựng hoàn thành là 540 tỷ đồng, vượt ngân sách 40 tỷ đồng. Mức tăng gồm 25 tỷ thay đổi phạm vi và 20 tỷ tăng đơn giá, được bù một phần bởi 5 tỷ tiết kiệm. Chi tiêu năm nay thấp hơn kế hoạch do một số khoản thanh toán dời sang năm sau. Vì vậy, đây không phải tiết kiệm chi phí tổng thể. Chúng tôi cần đánh giá cả chênh lệch ngân sách và chênh lệch thời điểm.",
+        "The forecast construction cost at completion is 540 billion dong, 40 billion dong over budget. The increase comprises 25 billion in scope changes and 20 billion in higher rates, partly offset by 5 billion in savings. Spending this year is below plan because some payments have shifted to next year. This is therefore not an overall cost saving. We need to assess both total budget variances and timing differences.",
+        "Bridge 25 + 20 − 5 = 40; tránh cộng trùng actual/committed."
+      ]
+    },
+    "107": {
+      "vi": "Dòng tiền, nhu cầu vốn và dự báo",
+      "objectives": [
+        "Phân biệt cash inflows, outflows, net cash flow và cumulative cash flow.",
+        "Giải thích peak funding và funding gap.",
+        "Nêu giả định thu tiền, chi phí, tài trợ và cập nhật forecast."
+      ],
+      "warmup": "5 phút: tự trình bày 3 số liệu và 1 nhận định về chủ đề hôm nay. Các số liệu trong bài là giả định minh họa, không phải dữ liệu dự án thực tế.",
+      "structures": [
+        [
+          "Cash inflows/outflows are expected to + V",
+          "Nêu dự báo dòng tiền vào/ra.",
+          "Customer cash inflows are expected to increase in the second half of the year.",
+          "Dòng tiền thu từ khách hàng dự kiến tăng vào nửa cuối năm.",
+          "Inflow from."
+        ],
+        [
+          "X is expected to result in a funding gap of + amount",
+          "Nêu thiếu hụt vốn.",
+          "Delayed collections are expected to result in a funding gap of 80 billion dong.",
+          "Thu tiền chậm dự kiến tạo thiếu hụt vốn 80 tỷ đồng.",
+          "Gap of."
+        ],
+        [
+          "Peak funding occurs in + period",
+          "Nêu mốc nhu cầu vốn đỉnh.",
+          "Peak funding occurs in the third quarter.",
+          "Nhu cầu vốn đỉnh xảy ra vào quý III.",
+          "Peak funding tùy định nghĩa."
+        ],
+        [
+          "X will be funded through + source",
+          "Nêu nguồn vốn.",
+          "The shortfall will be funded through shareholder contributions and bank borrowing.",
+          "Khoản thiếu hụt sẽ được tài trợ bằng vốn cổ đông và vay ngân hàng.",
+          "Through/by."
+        ],
+        [
+          "The forecast assumes that + clause",
+          "Nêu giả định mô hình.",
+          "The forecast assumes that customers pay according to the contractual schedule.",
+          "Dự báo giả định khách hàng thanh toán đúng tiến độ hợp đồng.",
+          "Assumes that."
+        ]
+      ],
+      "transcript": "The cash flow forecast provides a different perspective on project performance from the profit and loss forecast. For this illustrative development, we expect customer receipts to increase during the second half of the year. However, significant construction payments are due before those receipts arrive, creating a temporary funding requirement.\n\nIn the first quarter, projected cash inflows are 60 billion dong and cash outflows are 100 billion dong, resulting in a negative net cash flow of 40 billion dong. In the second quarter, inflows are 90 billion and outflows are 150 billion, resulting in a further deficit of 60 billion. Assuming a zero opening cash balance and no financing flows, cumulative cash flow at the end of the second quarter is negative 100 billion dong.\n\nIn the third quarter, inflows are projected at 120 billion and outflows at 140 billion. Cumulative cash flow therefore reaches a negative 120 billion dong. In the fourth quarter, inflows rise to 200 billion while outflows fall to 110 billion, producing a positive net cash flow of 90 billion. The cumulative balance improves to negative 30 billion dong.\n\nBased on these simplified quarterly figures, the peak funding requirement before financing is 120 billion dong at the end of the third quarter. The actual intra-quarter requirement may be higher if major payments fall due before receipts are collected. We should therefore review the monthly or weekly cash flow schedule before finalizing funding arrangements.\n\nThe forecast assumes that customers make payments according to the agreed schedule. If part of the expected fourth-quarter receipts is delayed, the funding requirement may persist for longer. We need to test the sensitivity of cash flow to collection delays and construction payment timing.\n\nIt is also important to distinguish the project's funding requirement from the available sources of finance. Shareholder contributions and borrowing can cover the shortfall, but financing arrangements may have conditions, costs, and drawdown schedules. Our recommendation should address both the amount of funding required and the timing of its availability.",
+      "questions": [
+        [
+          "What are Q1 inflows and outflows?",
+          "60 and 100 billion dong."
+        ],
+        [
+          "What is cumulative cash flow at the end of Q2?",
+          "Negative 100 billion dong."
+        ],
+        [
+          "What is Q4 net cash flow?",
+          "Positive 90 billion dong."
+        ],
+        [
+          "What is peak funding before financing at quarter ends?",
+          "120 billion dong in Q3."
+        ],
+        [
+          "Why may intra-quarter funding be higher?",
+          "Payments can precede receipts within the quarter."
+        ],
+        [
+          "Which assumptions should be tested?",
+          "Collection delays and construction payment timing."
+        ]
+      ],
+      "vocab": [
+        [
+          "cash inflow",
+          "dòng tiền vào",
+          "Cash inflows rise in Q4.",
+          "kæʃ ˈɪnfloʊ",
+          "projected cash inflows",
+          "cash receipts",
+          "cash outflow",
+          "inflow from"
+        ],
+        [
+          "cash outflow",
+          "dòng tiền ra",
+          "Outflows are higher in Q2.",
+          "kæʃ ˈaʊtfloʊ",
+          "construction cash outflows",
+          "cash payments",
+          "cash inflow",
+          "outflow for"
+        ],
+        [
+          "net cash flow",
+          "dòng tiền thuần",
+          "Net cash flow is negative.",
+          "net kæʃ floʊ",
+          "negative net cash flow",
+          "inflows less outflows",
+          "—",
+          "cash flow for"
+        ],
+        [
+          "cumulative cash flow",
+          "dòng tiền lũy kế",
+          "Cumulative cash flow improves.",
+          "ˈkjuːmjələtɪv kæʃ floʊ",
+          "cumulative cash flow balance",
+          "accumulated net cash flow",
+          "period cash flow",
+          "as of + date"
+        ],
+        [
+          "opening balance",
+          "số dư đầu kỳ",
+          "Assume a zero opening balance.",
+          "ˈoʊpənɪŋ ˈbæləns",
+          "zero opening balance",
+          "starting balance",
+          "closing balance",
+          "balance at"
+        ],
+        [
+          "deficit",
+          "thâm hụt",
+          "The deficit is 60 billion.",
+          "ˈdefəsɪt",
+          "cash deficit",
+          "shortfall",
+          "surplus",
+          "deficit of"
+        ],
+        [
+          "surplus",
+          "thặng dư",
+          "There is a cash surplus.",
+          "ˈsɜːrpləs",
+          "cash surplus",
+          "excess",
+          "deficit",
+          "surplus of"
+        ],
+        [
+          "peak funding",
+          "nhu cầu vốn đỉnh",
+          "Peak funding reaches 120 billion.",
+          "piːk ˈfʌndɪŋ",
+          "peak funding requirement",
+          "maximum funding need",
+          "—",
+          "funding before financing"
+        ],
+        [
+          "intra-quarter",
+          "trong nội bộ quý",
+          "Check intra-quarter cash flow.",
+          "ˌɪntrə ˈkwɔːrtər",
+          "intra-quarter funding needs",
+          "within-quarter",
+          "quarter-end",
+          "adj + N"
+        ],
+        [
+          "fall due",
+          "đến hạn",
+          "Payments fall due in June.",
+          "fɔːl duː",
+          "payments fall due",
+          "become payable",
+          "not yet due",
+          "due on/by"
+        ],
+        [
+          "persist",
+          "kéo dài",
+          "The shortfall may persist.",
+          "pərˈsɪst",
+          "funding pressure persists",
+          "continue",
+          "subside",
+          "intransitive"
+        ],
+        [
+          "drawdown",
+          "giải ngân vốn vay",
+          "Confirm the drawdown schedule.",
+          "ˈdrɔːdaʊn",
+          "loan drawdown schedule",
+          "withdrawal of loan funds",
+          "repayment",
+          "drawdown of"
+        ],
+        [
+          "shareholder contribution",
+          "vốn góp cổ đông",
+          "Shareholder contributions cover part of the gap.",
+          "ˈʃerhoʊldər ˌkɑːntrəˈbjuːʃən",
+          "additional shareholder contributions",
+          "equity contribution",
+          "distribution (đối chiếu)",
+          "contribution from"
+        ],
+        [
+          "sensitivity",
+          "độ nhạy",
+          "Test sensitivity to delays.",
+          "ˌsensəˈtɪvəti",
+          "cash flow sensitivity",
+          "responsiveness",
+          "—",
+          "sensitivity to"
+        ],
+        [
+          "financing flow",
+          "dòng tiền tài trợ",
+          "Exclude financing flows from this measure.",
+          "ˈfaɪnænsɪŋ floʊ",
+          "exclude financing flows",
+          "funding cash movement",
+          "operating flow (đối chiếu)",
+          "flow from"
+        ]
+      ],
+      "exercises": [
+        [
+          "Dòng tiền thu từ khách hàng dự kiến tăng vào nửa cuối năm.",
+          "Cash inflows/outflows are expected to + V",
+          "Customer cash inflows are expected to increase in the second half of the year.",
+          "Customer receipts are forecast to rise in the second half.",
+          "Inflow from."
+        ],
+        [
+          "Thu tiền chậm dự kiến tạo thiếu hụt vốn 80 tỷ đồng.",
+          "X is expected to result in a funding gap of + amount",
+          "Delayed collections are expected to result in a funding gap of 80 billion dong.",
+          "Slower receipts could create an 80-billion-dong funding shortfall.",
+          "Gap of."
+        ],
+        [
+          "Nhu cầu vốn đỉnh xảy ra vào quý III.",
+          "Peak funding occurs in + period",
+          "Peak funding occurs in the third quarter.",
+          "The maximum funding requirement is reached in Q3.",
+          "Peak funding tùy định nghĩa."
+        ],
+        [
+          "Khoản thiếu hụt sẽ được tài trợ bằng vốn cổ đông và vay ngân hàng.",
+          "X will be funded through + source",
+          "The shortfall will be funded through shareholder contributions and bank borrowing.",
+          "Shareholder funding and bank financing will cover the shortfall.",
+          "Through/by."
+        ],
+        [
+          "Dự báo giả định khách hàng thanh toán đúng tiến độ hợp đồng.",
+          "The forecast assumes that + clause",
+          "The forecast assumes that customers pay according to the contractual schedule.",
+          "The forecast is based on timely payments under the contracts.",
+          "Assumes that."
+        ],
+        [
+          "Quý I có dòng tiền thuần âm 40 tỷ đồng.",
+          "",
+          "Net cash flow in Q1 is negative 40 billion dong.",
+          "Q1 records a net cash deficit of 40 billion dong.",
+          "Negative amount."
+        ],
+        [
+          "Quý II phát sinh thêm thâm hụt 60 tỷ đồng.",
+          "",
+          "The second quarter generates a further deficit of 60 billion dong.",
+          "There is an additional 60-billion-dong cash shortfall in Q2.",
+          "Further."
+        ],
+        [
+          "Giả định số dư đầu kỳ bằng không và không có dòng tiền tài trợ.",
+          "",
+          "We assume a zero opening balance and no financing flows.",
+          "The calculation excludes financing flows and starts from zero cash.",
+          "Assumptions."
+        ],
+        [
+          "Dòng tiền lũy kế cuối quý II âm 100 tỷ đồng.",
+          "",
+          "Cumulative cash flow at the end of Q2 is negative 100 billion dong.",
+          "The cumulative cash deficit reaches 100 billion dong by the end of Q2.",
+          "Cumulative."
+        ],
+        [
+          "Nhu cầu vốn đỉnh trước tài trợ là 120 tỷ đồng.",
+          "",
+          "Peak funding before financing is 120 billion dong.",
+          "The maximum pre-financing funding requirement is 120 billion dong.",
+          "Define basis."
+        ],
+        [
+          "Dòng tiền trong quý có thể biến động lớn hơn số dư cuối quý.",
+          "",
+          "Intra-quarter cash flow may fluctuate more than the quarter-end balances suggest.",
+          "Quarter-end figures may hide larger funding needs within the quarter.",
+          "May."
+        ],
+        [
+          "Một số khoản chi đến hạn trước khi nhận tiền khách hàng.",
+          "",
+          "Some payments fall due before customer receipts arrive.",
+          "Certain payments become payable before customers make their payments.",
+          "Fall due."
+        ],
+        [
+          "Khoản thiếu hụt có thể kéo dài nếu thu tiền chậm.",
+          "",
+          "The funding shortfall may persist if collections are delayed.",
+          "Delayed receipts could prolong the funding gap.",
+          "Persist."
+        ],
+        [
+          "Chúng tôi cần xác nhận lịch giải ngân vốn vay.",
+          "",
+          "We need to confirm the loan drawdown schedule.",
+          "We need confirmation of when loan funds can be drawn.",
+          "Drawdown."
+        ],
+        [
+          "Nguồn vốn sẵn có khác với nhu cầu vốn của dự án.",
+          "",
+          "Available financing is different from the project's funding requirement.",
+          "We must distinguish available funding from the amount the project needs.",
+          "Distinguish from."
+        ]
+      ],
+      "paragraph": [
+        "Dự án dự kiến có dòng tiền âm trong ba quý đầu do chi phí xây dựng đến hạn trước khi thu tiền khách hàng. Dòng tiền lũy kế đạt mức âm 120 tỷ đồng vào cuối quý III trước tài trợ. Quý IV có dòng tiền thuần dương 90 tỷ đồng. Tuy nhiên, nhu cầu vốn trong nội bộ quý có thể cao hơn số dư cuối quý. Chúng tôi cần kiểm tra lịch giải ngân và độ nhạy đối với việc thu tiền chậm.",
+        "The project is expected to have negative cash flow in the first three quarters because construction payments fall due before customer receipts. Cumulative cash flow reaches negative 120 billion dong at the end of Q3 before financing. Q4 generates positive net cash flow of 90 billion dong. However, intra-quarter funding needs may exceed what quarter-end balances suggest. We need to check the drawdown schedule and sensitivity to collection delays.",
+        "Tính net = inflow − outflow; cumulative theo kỳ; peak funding theo cơ sở rõ ràng."
+      ]
+    },
     "121": {
       "vi": "Diễn đạt thận trọng – Hedging Language",
       "objectives": [
