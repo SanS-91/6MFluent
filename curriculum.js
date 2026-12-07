@@ -43782,6 +43782,1691 @@ window.FLUENT_DATA = {
         "So sánh bản nominalized và bản dùng động từ; ưu tiên rõ nghĩa."
       ]
     },
+    "133": {
+      "vi": "Xây dựng lập luận có logic",
+      "objectives": [
+        "Xác định luận điểm, lý do, bằng chứng và kết luận.",
+        "Nối các ý bằng quan hệ logic rõ ràng.",
+        "Phân biệt lập luận với danh sách nhận định."
+      ],
+      "warmup": "5 phút: nêu một quan điểm và hai lý do; thử tự phản biện. Dịch từng câu trước khi xem đáp án, sau đó trình bày lại cả đoạn.",
+      "structures": [
+        [
+          "My central argument is that + clause",
+          "Nêu luận điểm.",
+          "My central argument is that flexibility can reduce implementation risk.",
+          "Luận điểm chính của tôi là tính linh hoạt có thể giảm rủi ro triển khai.",
+          "Central argument."
+        ],
+        [
+          "The main reason for this is that + clause",
+          "Giải thích lý do.",
+          "The main reason for this is that demand may change over time.",
+          "Lý do chính là nhu cầu có thể thay đổi theo thời gian.",
+          "Reason is that."
+        ],
+        [
+          "For instance, + clause",
+          "Đưa ví dụ cụ thể.",
+          "For instance, a smaller phase allows product adjustments after demand has been tested.",
+          "Ví dụ, một giai đoạn nhỏ hơn cho phép điều chỉnh sản phẩm sau khi thử nghiệm nhu cầu.",
+          "Ví dụ không tự động là bằng chứng tổng quát."
+        ],
+        [
+          "This matters because + clause",
+          "Liên hệ lý do với kết luận.",
+          "This matters because redesigning after construction begins can be costly.",
+          "Điều này quan trọng vì chi phí thay đổi thiết kế sau khi xây dựng có thể cao.",
+          "Giải thích relevance."
+        ],
+        [
+          "It follows that + clause",
+          "Nêu kết luận logic.",
+          "It follows that we should compare the flexibility of the options.",
+          "Do đó, chúng ta nên so sánh tính linh hoạt của các phương án.",
+          "Chỉ dùng khi kết luận thực sự theo từ tiền đề."
+        ]
+      ],
+      "transcript": "A well-structured argument does more than express a preference. It gives the listener a reason to accept a conclusion and explains how that reason relates to the decision. Consider a hypothetical discussion about whether a developer should launch all the homes in a new project at once or introduce them in smaller phases.\n\nMy central argument is that phased development may be preferable when market demand is uncertain. The main reason is that a smaller initial phase allows the developer to obtain information before committing resources to subsequent phases. If buyers respond differently from the original forecast, the company may have an opportunity to adjust the product mix or the timing of future launches.\n\nFor instance, suppose a development includes two types of homes aimed at different customer segments. Initial reservations may suggest that one type attracts more interest than the other. If the design and construction schedule allow changes, the developer could use this information when planning the next phase. This matters because adjustments made before construction begins may be less expensive than changes made after work is underway.\n\nHowever, the argument depends on several assumptions. Phased development may be less attractive if infrastructure must be built in one large package or if separating the construction work substantially increases unit costs. In those circumstances, the flexibility gained through phasing may not justify the additional expenditure. The developer would need to assess the cost of preserving flexibility rather than assume that smaller phases are always better.\n\nAn argument can become stronger when its limits are stated explicitly. Instead of asserting that phased development is universally superior, we can conclude that it deserves consideration when the value of obtaining additional market information outweighs the costs of dividing the project. This narrower claim is easier to support because it identifies the conditions that would make the approach useful.\n\nThe same structure can be applied to many other questions. Begin with a clear proposition, explain the mechanism through which the proposed action might achieve the desired outcome, and provide relevant evidence or a realistic example. Then examine any assumptions that could weaken the reasoning.\n\nFinally, draw a conclusion that is proportionate to the strength of the argument. If the evidence supports further investigation rather than immediate implementation, the recommendation should reflect that distinction. A coherent argument does not require an impressive collection of complex expressions. It requires an understandable chain of reasoning in which every major claim has a purpose and every conclusion is connected to the evidence that precedes it.",
+      "questions": [
+        [
+          "What is the central argument?",
+          "Phased development may be preferable under uncertain demand."
+        ],
+        [
+          "What mechanism supports the claim?",
+          "Information can be obtained before committing further resources."
+        ],
+        [
+          "What does the home-type example illustrate?",
+          "Demand feedback may inform later phases."
+        ],
+        [
+          "When might phasing be less attractive?",
+          "When infrastructure is indivisible or unit costs rise."
+        ],
+        [
+          "What narrower conclusion is supported?",
+          "Consider phasing when information value outweighs extra costs."
+        ],
+        [
+          "What components make an argument coherent?",
+          "Proposition, reasoning, evidence, assumptions and proportionate conclusion."
+        ]
+      ],
+      "vocab": [
+        [
+          "proposition",
+          "mệnh đề, luận điểm",
+          "The proposition needs a clear justification.",
+          "ˌprɑːpəˈzɪʃən",
+          "put forward a proposition",
+          "claim",
+          "—",
+          "proposition that"
+        ],
+        [
+          "premise",
+          "tiền đề",
+          "The argument rests on the premise that demand is uncertain.",
+          "ˈpremɪs",
+          "underlying premise",
+          "assumption",
+          "conclusion (đối chiếu)",
+          "premise that"
+        ],
+        [
+          "mechanism",
+          "cơ chế",
+          "We need to explain the mechanism through which costs could fall.",
+          "ˈmekənɪzəm",
+          "explain the mechanism",
+          "process",
+          "—",
+          "mechanism through which"
+        ],
+        [
+          "coherent",
+          "mạch lạc",
+          "The conclusion should form part of a coherent argument.",
+          "koʊˈhɪrənt",
+          "coherent argument",
+          "logical",
+          "incoherent",
+          "adj + N"
+        ],
+        [
+          "relevance",
+          "tính liên quan",
+          "The example has limited relevance to the decision.",
+          "ˈreləvəns",
+          "establish the relevance",
+          "applicability",
+          "irrelevance",
+          "relevance to"
+        ],
+        [
+          "preserve",
+          "duy trì",
+          "We should assess the cost of preserving flexibility.",
+          "prɪˈzɜːrv",
+          "preserve flexibility",
+          "retain",
+          "lose",
+          "preserve + N"
+        ],
+        [
+          "outweigh",
+          "lớn hơn về tầm quan trọng",
+          "The benefits must outweigh the additional costs.",
+          "ˌaʊtˈweɪ",
+          "benefits outweigh costs",
+          "exceed",
+          "be outweighed by",
+          "outweigh + N"
+        ],
+        [
+          "proportionate",
+          "tương xứng",
+          "The conclusion should be proportionate to the evidence.",
+          "prəˈpɔːrʃənət",
+          "proportionate conclusion",
+          "commensurate",
+          "disproportionate",
+          "proportionate to"
+        ],
+        [
+          "indivisible",
+          "không thể chia nhỏ",
+          "The infrastructure package may be indivisible.",
+          "ˌɪndɪˈvɪzəbəl",
+          "indivisible investment",
+          "inseparable",
+          "divisible",
+          "adj + N"
+        ],
+        [
+          "precede",
+          "đi trước",
+          "The supporting reasoning should precede the recommendation.",
+          "prɪˈsiːd",
+          "evidence that precedes a conclusion",
+          "come before",
+          "follow",
+          "precede + N"
+        ],
+        [
+          "assert",
+          "khẳng định",
+          "Do not assert more than the evidence supports.",
+          "əˈsɜːrt",
+          "assert a claim",
+          "state firmly",
+          "—",
+          "assert that"
+        ],
+        [
+          "superior",
+          "vượt trội",
+          "No option is universally superior.",
+          "suːˈpɪriər",
+          "superior option",
+          "better",
+          "inferior",
+          "superior to"
+        ],
+        [
+          "chain of reasoning",
+          "chuỗi lập luận",
+          "Check the chain of reasoning.",
+          "tʃeɪn əv ˈriːzənɪŋ",
+          "logical chain of reasoning",
+          "logical sequence",
+          "—",
+          "chain of"
+        ],
+        [
+          "narrow",
+          "thu hẹp",
+          "Narrow the claim to the relevant conditions.",
+          "ˈnæroʊ",
+          "narrow a claim",
+          "limit",
+          "broaden",
+          "narrow X to Y"
+        ],
+        [
+          "justify",
+          "chứng minh hợp lý",
+          "The evidence must justify the recommendation.",
+          "ˈdʒʌstəfaɪ",
+          "justify a recommendation",
+          "support",
+          "—",
+          "justify + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Luận điểm chính của tôi là tính linh hoạt có thể giảm rủi ro triển khai.",
+          "My central argument is that + clause",
+          "My central argument is that flexibility can reduce implementation risk.",
+          "I would argue that a flexible approach can reduce implementation risk.",
+          "Central argument."
+        ],
+        [
+          "Lý do chính là nhu cầu có thể thay đổi theo thời gian.",
+          "The main reason for this is that + clause",
+          "The main reason for this is that demand may change over time.",
+          "This is mainly because demand may evolve over time.",
+          "Reason is that."
+        ],
+        [
+          "Ví dụ, một giai đoạn nhỏ hơn cho phép điều chỉnh sản phẩm sau khi thử nghiệm nhu cầu.",
+          "For instance, + clause",
+          "For instance, a smaller phase allows product adjustments after demand has been tested.",
+          "For example, a smaller launch makes it possible to adjust the product after testing demand.",
+          "Ví dụ không tự động là bằng chứng tổng quát."
+        ],
+        [
+          "Điều này quan trọng vì chi phí thay đổi thiết kế sau khi xây dựng có thể cao.",
+          "This matters because + clause",
+          "This matters because redesigning after construction begins can be costly.",
+          "The point matters because late design changes may involve substantial costs.",
+          "Giải thích relevance."
+        ],
+        [
+          "Do đó, chúng ta nên so sánh tính linh hoạt của các phương án.",
+          "It follows that + clause",
+          "It follows that we should compare the flexibility of the options.",
+          "We should therefore consider how flexible each option is.",
+          "Chỉ dùng khi kết luận thực sự theo từ tiền đề."
+        ],
+        [
+          "Luận điểm cần cơ sở lý giải rõ ràng.",
+          "",
+          "The proposition needs a clear justification.",
+          "The claim must be supported by clear reasoning.",
+          "proposition that"
+        ],
+        [
+          "Lập luận dựa trên tiền đề rằng nhu cầu chưa chắc chắn.",
+          "",
+          "The argument rests on the premise that demand is uncertain.",
+          "The reasoning assumes that demand is uncertain.",
+          "premise that"
+        ],
+        [
+          "Chúng ta cần giải thích cơ chế giúp chi phí có thể giảm.",
+          "",
+          "We need to explain the mechanism through which costs could fall.",
+          "We should explain how the proposed change could lower costs.",
+          "mechanism through which"
+        ],
+        [
+          "Kết luận cần là một phần của lập luận mạch lạc.",
+          "",
+          "The conclusion should form part of a coherent argument.",
+          "The conclusion should follow logically from the reasoning.",
+          "adj + N"
+        ],
+        [
+          "Ví dụ ít liên quan đến quyết định.",
+          "",
+          "The example has limited relevance to the decision.",
+          "The example is not particularly relevant to the decision.",
+          "relevance to"
+        ],
+        [
+          "Chúng ta nên đánh giá chi phí để duy trì tính linh hoạt.",
+          "",
+          "We should assess the cost of preserving flexibility.",
+          "We need to estimate what it costs to retain flexibility.",
+          "preserve + N"
+        ],
+        [
+          "Lợi ích phải lớn hơn chi phí bổ sung.",
+          "",
+          "The benefits must outweigh the additional costs.",
+          "The extra expenditure must be justified by greater benefits.",
+          "outweigh + N"
+        ],
+        [
+          "Kết luận phải tương xứng với bằng chứng.",
+          "",
+          "The conclusion should be proportionate to the evidence.",
+          "The strength of the conclusion should match the evidence.",
+          "proportionate to"
+        ],
+        [
+          "Gói hạ tầng có thể không chia nhỏ được.",
+          "",
+          "The infrastructure package may be indivisible.",
+          "The infrastructure may need to be delivered as a single package.",
+          "adj + N"
+        ],
+        [
+          "Lập luận hỗ trợ nên đi trước khuyến nghị.",
+          "",
+          "The supporting reasoning should precede the recommendation.",
+          "The recommendation should follow the supporting reasoning.",
+          "precede + N"
+        ]
+      ],
+      "paragraph": [
+        "Luận điểm chính của tôi là phát triển phân kỳ có thể phù hợp khi nhu cầu chưa chắc chắn. Lý do là giai đoạn đầu cung cấp thông tin trước khi cam kết thêm vốn. Ví dụ, phản ứng của khách hàng giúp điều chỉnh cơ cấu sản phẩm sau này. Tuy nhiên, lợi ích của tính linh hoạt phải lớn hơn chi phí bổ sung. Do đó, tôi đề xuất đánh giá cả chi phí phân kỳ và giá trị của thông tin thị trường trước khi chọn phương án.",
+        "My central argument is that phased development may be appropriate when demand is uncertain. The reason is that the initial phase provides information before further capital is committed. For instance, customer responses may inform later adjustments to the product mix. However, the benefits of flexibility must outweigh the additional costs. I therefore recommend assessing both the cost of phasing and the value of market information before choosing an option.",
+        "Luận điểm → cơ chế → ví dụ → giới hạn → kết luận."
+      ]
+    },
+    "134": {
+      "vi": "Bảo vệ quan điểm bằng bằng chứng",
+      "objectives": [
+        "Phân biệt bằng chứng trực tiếp, ví dụ và ý kiến.",
+        "Đánh giá độ liên quan, độ tin cậy và tính đại diện.",
+        "Dùng cụm dẫn chứng mà không phóng đại."
+      ],
+      "warmup": "5 phút: nêu một quan điểm và hai lý do; thử tự phản biện. Dịch từng câu trước khi xem đáp án, sau đó trình bày lại cả đoạn.",
+      "structures": [
+        [
+          "X is supported by + N",
+          "Nêu căn cứ.",
+          "This assumption is supported by verified transactions.",
+          "Giả định này được hỗ trợ bởi giao dịch đã xác minh.",
+          "Supported ≠ guaranteed."
+        ],
+        [
+          "The evidence indicates/suggests that + clause",
+          "Diễn giải bằng chứng.",
+          "The evidence suggests that buyers are sensitive to the initial payment.",
+          "Bằng chứng cho thấy người mua nhạy cảm với khoản thanh toán ban đầu.",
+          "Calibrate certainty."
+        ],
+        [
+          "A useful illustration of this is + N",
+          "Đưa minh họa.",
+          "A useful illustration of this is the response to a small initial launch.",
+          "Một minh họa hữu ích là phản ứng đối với đợt mở bán nhỏ.",
+          "Illustration không chứng minh mọi trường hợp."
+        ],
+        [
+          "To assess whether X, we need Y.",
+          "Nêu bằng chứng còn thiếu.",
+          "To assess whether demand is sustainable, we need data covering several periods.",
+          "Để đánh giá liệu nhu cầu có bền vững không, chúng tôi cần dữ liệu nhiều kỳ.",
+          "Whether."
+        ],
+        [
+          "Taken together, the findings suggest that + clause",
+          "Tổng hợp nhiều nguồn.",
+          "Taken together, the findings suggest that pricing needs a more cautious review.",
+          "Xét chung, các phát hiện cho thấy cần xem xét giá thận trọng hơn.",
+          "Không cộng cơ học nguồn phụ thuộc."
+        ]
+      ],
+      "transcript": "Suppose an analyst is asked to support a recommendation to revise the selling price of a residential development. The analyst has collected several kinds of market information: advertised prices, interviews with sales agents, completed transactions, and observations from recent launches. Each type of evidence can contribute to the assessment, but they do not all carry the same weight.\n\nAdvertised prices provide an indication of what sellers are asking. They can help identify the range of competing offers, especially when detailed transaction information is unavailable. However, they do not establish the price at which buyers actually agree to purchase. Sales agent interviews may help explain customer preferences, but individual agents may have different experiences and incentives.\n\nVerified transactions are more direct evidence of agreed prices. Even so, a transaction is useful as a benchmark only if it is sufficiently comparable. A sale involving a larger unit, a superior location, or a substantially different payment policy may not provide a reliable reference for the product being assessed. The analyst should identify these differences rather than treat every observation as equally relevant.\n\nThere is also the question of representativeness. A few transactions at an unusually high price may demonstrate that some buyers are willing to pay a premium, but they do not necessarily establish that a large number of units can be sold at that price. A representative assessment needs to consider the volume, timing, and characteristics of the available observations.\n\nImagine that several independent sources indicate that buyers are becoming more sensitive to total purchase prices. The analyst might explain that recent transaction data, customer feedback, and slower conversions from reservations to contracts are consistent with that interpretation. Taken together, these observations may provide a stronger basis for reviewing the pricing strategy than any one source alone. However, if the sources all rely on the same underlying information, they should not be treated as independent confirmation.\n\nWhen presenting the recommendation, it is important to distinguish the evidence itself from the conclusion drawn from it. The analyst might state that the available observations support testing a more conservative selling price assumption, rather than claiming they prove the exact price that should be adopted.\n\nThis approach is useful beyond market analysis. In discussions about education, technology, or social change, a persuasive opinion should identify what evidence supports it and what evidence would challenge it. A well-supported view can remain open to revision. Changing one's conclusion in response to better evidence is not a sign of weak reasoning; it is often a sign that the original argument was genuinely based on evidence rather than personal preference.",
+      "questions": [
+        [
+          "What sources were collected?",
+          "Asking prices, interviews, transactions and launch observations."
+        ],
+        [
+          "What do asking prices establish?",
+          "Seller expectations, not agreed prices."
+        ],
+        [
+          "What makes a transaction relevant?",
+          "Sufficient comparability."
+        ],
+        [
+          "Why may a few premium sales be unrepresentative?",
+          "They do not establish demand at scale."
+        ],
+        [
+          "When are sources not independent?",
+          "When they share underlying information."
+        ],
+        [
+          "What conclusion is justified by the example?",
+          "Test more conservative prices, not assert an exact correct price."
+        ]
+      ],
+      "vocab": [
+        [
+          "representative",
+          "có tính đại diện",
+          "The sample may not be representative of the target segment.",
+          "ˌreprɪˈzentətɪv",
+          "representative sample",
+          "typical",
+          "unrepresentative",
+          "representative of"
+        ],
+        [
+          "reliability",
+          "độ tin cậy",
+          "We need to assess the reliability of each source.",
+          "rɪˌlaɪəˈbɪləti",
+          "assess source reliability",
+          "dependability",
+          "unreliability",
+          "reliability of"
+        ],
+        [
+          "benchmark",
+          "mốc tham chiếu",
+          "The transaction provides a useful price benchmark.",
+          "ˈbentʃmɑːrk",
+          "establish a benchmark",
+          "reference point",
+          "—",
+          "benchmark for"
+        ],
+        [
+          "incentive",
+          "động cơ, ưu đãi",
+          "Different agents may have different commercial incentives.",
+          "ɪnˈsentɪv",
+          "commercial incentive",
+          "motivation",
+          "disincentive",
+          "incentive to"
+        ],
+        [
+          "independent",
+          "độc lập",
+          "The two sources are not independent of each other.",
+          "ˌɪndɪˈpendənt",
+          "independent confirmation",
+          "separate",
+          "dependent",
+          "independent of"
+        ],
+        [
+          "corroboration",
+          "sự củng cố bằng chứng",
+          "The claim requires independent corroboration.",
+          "kəˌrɑːbəˈreɪʃən",
+          "seek independent corroboration",
+          "confirmation",
+          "contradiction",
+          "corroboration of"
+        ],
+        [
+          "anecdotal",
+          "mang tính trường hợp cá biệt",
+          "Anecdotal evidence is useful but insufficient on its own.",
+          "ˌænɪkˈdoʊtəl",
+          "anecdotal evidence",
+          "individual accounts",
+          "systematic (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "systematic",
+          "có hệ thống",
+          "A systematic review would improve the assessment.",
+          "ˌsɪstəˈmætɪk",
+          "systematic assessment",
+          "methodical",
+          "unsystematic",
+          "adj + N"
+        ],
+        [
+          "challenge",
+          "thách thức, phản bác",
+          "New evidence may challenge our initial conclusion.",
+          "ˈtʃælɪndʒ",
+          "challenge a conclusion",
+          "question",
+          "support",
+          "challenge + N"
+        ],
+        [
+          "revise",
+          "điều chỉnh",
+          "We should revise our judgment if better evidence becomes available.",
+          "rɪˈvaɪz",
+          "revise a judgment",
+          "reconsider",
+          "retain",
+          "revise + N"
+        ],
+        [
+          "observation",
+          "quan sát",
+          "Record the observations separately.",
+          "ˌɑːbzərˈveɪʃən",
+          "record observations",
+          "finding",
+          "—",
+          "observation of"
+        ],
+        [
+          "volume",
+          "khối lượng",
+          "Check transaction volume.",
+          "ˈvɑːljəm",
+          "transaction volume",
+          "quantity",
+          "—",
+          "volume of"
+        ],
+        [
+          "conversion",
+          "chuyển đổi",
+          "The conversion rate has fallen.",
+          "kənˈvɜːrʒən",
+          "reservation conversion",
+          "transition",
+          "—",
+          "conversion from/to"
+        ],
+        [
+          "illustration",
+          "minh họa",
+          "This is an illustration, not definitive proof.",
+          "ˌɪləˈstreɪʃən",
+          "provide an illustration",
+          "example",
+          "—",
+          "illustration of"
+        ],
+        [
+          "persuasive",
+          "thuyết phục",
+          "Relevant evidence makes the argument persuasive.",
+          "pərˈsweɪsɪv",
+          "persuasive argument",
+          "convincing",
+          "unconvincing",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Giả định này được hỗ trợ bởi giao dịch đã xác minh.",
+          "X is supported by + N",
+          "This assumption is supported by verified transactions.",
+          "Verified transaction data provides support for this assumption.",
+          "Supported ≠ guaranteed."
+        ],
+        [
+          "Bằng chứng cho thấy người mua nhạy cảm với khoản thanh toán ban đầu.",
+          "The evidence indicates/suggests that + clause",
+          "The evidence suggests that buyers are sensitive to the initial payment.",
+          "Available findings indicate sensitivity to upfront payments.",
+          "Calibrate certainty."
+        ],
+        [
+          "Một minh họa hữu ích là phản ứng đối với đợt mở bán nhỏ.",
+          "A useful illustration of this is + N",
+          "A useful illustration of this is the response to a small initial launch.",
+          "The response to a limited launch illustrates this point.",
+          "Illustration không chứng minh mọi trường hợp."
+        ],
+        [
+          "Để đánh giá liệu nhu cầu có bền vững không, chúng tôi cần dữ liệu nhiều kỳ.",
+          "To assess whether X, we need Y.",
+          "To assess whether demand is sustainable, we need data covering several periods.",
+          "We need observations over several periods to assess the durability of demand.",
+          "Whether."
+        ],
+        [
+          "Xét chung, các phát hiện cho thấy cần xem xét giá thận trọng hơn.",
+          "Taken together, the findings suggest that + clause",
+          "Taken together, the findings suggest that pricing needs a more cautious review.",
+          "Collectively, the evidence points to a need for more conservative pricing assumptions.",
+          "Không cộng cơ học nguồn phụ thuộc."
+        ],
+        [
+          "Mẫu có thể không đại diện cho phân khúc mục tiêu.",
+          "",
+          "The sample may not be representative of the target segment.",
+          "The observations may not reflect the target customer segment.",
+          "representative of"
+        ],
+        [
+          "Chúng ta cần đánh giá độ tin cậy của từng nguồn.",
+          "",
+          "We need to assess the reliability of each source.",
+          "Each source should be checked for reliability.",
+          "reliability of"
+        ],
+        [
+          "Giao dịch cung cấp mốc giá tham chiếu hữu ích.",
+          "",
+          "The transaction provides a useful price benchmark.",
+          "The sale is a useful reference for pricing.",
+          "benchmark for"
+        ],
+        [
+          "Các môi giới có thể có động cơ thương mại khác nhau.",
+          "",
+          "Different agents may have different commercial incentives.",
+          "Agents may be motivated by different commercial interests.",
+          "incentive to"
+        ],
+        [
+          "Hai nguồn không độc lập với nhau.",
+          "",
+          "The two sources are not independent of each other.",
+          "Both sources rely on related information.",
+          "independent of"
+        ],
+        [
+          "Nhận định cần bằng chứng củng cố độc lập.",
+          "",
+          "The claim requires independent corroboration.",
+          "We need independent evidence to support the claim.",
+          "corroboration of"
+        ],
+        [
+          "Bằng chứng trường hợp cá biệt hữu ích nhưng tự nó chưa đủ.",
+          "",
+          "Anecdotal evidence is useful but insufficient on its own.",
+          "Individual accounts can help, but they cannot establish the conclusion alone.",
+          "adj + N"
+        ],
+        [
+          "Rà soát có hệ thống sẽ cải thiện đánh giá.",
+          "",
+          "A systematic review would improve the assessment.",
+          "A structured review would make the assessment stronger.",
+          "adj + N"
+        ],
+        [
+          "Bằng chứng mới có thể phản bác kết luận ban đầu.",
+          "",
+          "New evidence may challenge our initial conclusion.",
+          "The initial conclusion may need reconsidering in light of new evidence.",
+          "challenge + N"
+        ],
+        [
+          "Chúng ta nên điều chỉnh nhận định nếu có bằng chứng tốt hơn.",
+          "",
+          "We should revise our judgment if better evidence becomes available.",
+          "Our view should change when stronger evidence warrants it.",
+          "revise + N"
+        ]
+      ],
+      "paragraph": [
+        "Giả định giá cần được hỗ trợ bằng giao dịch có thể so sánh. Giá chào bán và phỏng vấn môi giới có giá trị tham khảo, nhưng không chứng minh giá giao dịch thực tế. Một vài giao dịch cao cũng chưa chắc đại diện cho toàn bộ phân khúc. Xét chung, bằng chứng hiện tại hỗ trợ việc kiểm tra kịch bản giá thận trọng hơn. Chúng tôi sẽ điều chỉnh kết luận nếu có dữ liệu đáng tin cậy hơn.",
+        "The pricing assumption needs to be supported by comparable transactions. Asking prices and agent interviews provide useful context, but they do not establish actual transaction prices. A few high-priced transactions may not represent the entire segment. Taken together, the available evidence supports testing a more conservative pricing scenario. We will revise our conclusion if more reliable data becomes available.",
+        "Phân biệt evidence, illustration, representativeness và independence."
+      ]
+    },
+    "135": {
+      "vi": "Phản biện và xử lý lập luận đối lập",
+      "objectives": [
+        "Trình bày quan điểm đối lập công bằng.",
+        "Phản biện tiền đề, bằng chứng hoặc kết luận cụ thể.",
+        "Dùng concession và rebuttal không công kích cá nhân."
+      ],
+      "warmup": "5 phút: nêu một quan điểm và hai lý do; thử tự phản biện. Dịch từng câu trước khi xem đáp án, sau đó trình bày lại cả đoạn.",
+      "structures": [
+        [
+          "An argument against X is that + clause",
+          "Nêu phản biện.",
+          "An argument against phasing is that infrastructure costs may increase.",
+          "Một lập luận chống phân kỳ là chi phí hạ tầng có thể tăng.",
+          "Nêu quan điểm thực chất."
+        ],
+        [
+          "Admittedly, X; nevertheless, Y.",
+          "Thừa nhận rồi phản biện.",
+          "Admittedly, A can start earlier; nevertheless, B may offer cost savings.",
+          "Thừa nhận A bắt đầu sớm hơn; tuy nhiên B có thể tiết kiệm chi phí.",
+          "Nevertheless không phủ nhận concession."
+        ],
+        [
+          "This argument overlooks + N",
+          "Chỉ yếu tố bỏ sót.",
+          "This argument overlooks the risk of delayed collections.",
+          "Lập luận này bỏ qua rủi ro thu tiền chậm.",
+          "Focus on claim."
+        ],
+        [
+          "Even if X, it does not follow that Y.",
+          "Tách tiền đề và kết luận.",
+          "Even if prices rise, it does not follow that IRR will necessarily improve.",
+          "Ngay cả khi giá tăng, không thể suy ra IRR chắc chắn tăng.",
+          "Even if giả định."
+        ],
+        [
+          "A stronger objection would be that + clause",
+          "Nêu phản biện mạnh hơn.",
+          "A stronger objection would be that demand may be insufficient to absorb the entire supply.",
+          "Phản biện mạnh hơn là nhu cầu chưa đủ để hấp thụ toàn bộ nguồn cung.",
+          "Would be để nêu lập luận."
+        ]
+      ],
+      "transcript": "When people disagree, they often spend more time defending their own position than understanding the opposing argument. A useful counterargument begins by identifying the strongest reasonable version of the view being challenged. This is especially important when the discussion concerns a complex decision with several legitimate objectives.\n\nConsider a hypothetical proposal to increase the selling price of a new residential phase. The sales team argues that the current price does not fully reflect the improvement in the surrounding amenities. The finance team is concerned that higher prices could slow absorption and delay cash receipts. The positions appear to conflict, but each focuses on a different aspect of commercial performance.\n\nA reasonable response would acknowledge that improved amenities may support a price premium. Nevertheless, the existence of better facilities does not establish how much extra buyers are willing to pay. The price increase needs to be assessed against evidence of purchasing power, competing products, and the likely effect on sales volume.\n\nThe finance team's objection also has limitations. Slower absorption is a plausible risk, but a price increase does not necessarily lead to lower revenue or weaker cash flow. If demand is sufficiently strong, the company may be able to sell a reasonable number of homes at the higher price. The relevant question is how sensitive demand is to changes in total purchase cost and payment conditions.\n\nA stronger discussion would compare the expected outcomes under several combinations of price and absorption. It could also identify the conditions under which a higher price would improve or weaken investment returns. This moves the debate away from broad statements such as \"the market will accept it\" or \"buyers will not pay that much\" and toward assumptions that can be investigated.\n\nCounterarguments are not limited to introducing opposing evidence. Sometimes the weakness lies in the reasoning itself. Even if a proposal increases total revenue, it does not follow that every financial indicator will improve. Earlier costs, slower collections, or higher incentives may offset the advantage. The conclusion needs to reflect the full chain of effects.\n\nThe best response to an objection may be to modify the original proposal rather than reject the objection entirely. For example, the team could test a price increase on a limited group of units before applying it more broadly. That would preserve the possibility of capturing a premium while obtaining information about customer behavior.\n\nA constructive rebuttal therefore does not simply aim to win an argument. It distinguishes valid objections from unsupported claims, recognizes uncertainties on both sides, and helps the participants refine the decision.",
+      "questions": [
+        [
+          "What should a useful counterargument begin with?",
+          "The strongest reasonable version of the opposing view."
+        ],
+        [
+          "What supports the proposed premium?",
+          "Improved amenities."
+        ],
+        [
+          "What is the finance team's concern?",
+          "Slower absorption and delayed receipts."
+        ],
+        [
+          "Why is that objection not conclusive?",
+          "Demand may still support higher prices."
+        ],
+        [
+          "What comparison could improve the discussion?",
+          "Combinations of price and absorption."
+        ],
+        [
+          "How could the proposal be modified?",
+          "Test a price increase on a limited group of units."
+        ]
+      ],
+      "vocab": [
+        [
+          "counterargument",
+          "lập luận đối lập",
+          "We should address the strongest counterargument.",
+          "ˈkaʊntərˌɑːrɡjəmənt",
+          "present a counterargument",
+          "objection",
+          "supporting argument",
+          "counterargument to"
+        ],
+        [
+          "rebuttal",
+          "lập luận bác bỏ",
+          "The rebuttal should focus on the reasoning.",
+          "rɪˈbʌtəl",
+          "constructive rebuttal",
+          "refutation",
+          "concession (đối chiếu)",
+          "rebuttal to"
+        ],
+        [
+          "concede",
+          "thừa nhận một điểm",
+          "I concede that the proposal has some advantages.",
+          "kənˈsiːd",
+          "concede a point",
+          "acknowledge",
+          "deny",
+          "concede that"
+        ],
+        [
+          "objection",
+          "ý kiến phản đối",
+          "The objection relates to collection timing.",
+          "əbˈdʒekʃən",
+          "raise an objection",
+          "concern",
+          "endorsement",
+          "objection to"
+        ],
+        [
+          "overlook",
+          "bỏ sót",
+          "The argument overlooks the impact of financing costs.",
+          "ˌoʊvərˈlʊk",
+          "overlook a factor",
+          "miss",
+          "consider",
+          "overlook + N"
+        ],
+        [
+          "refute",
+          "bác bỏ bằng căn cứ",
+          "The available evidence does not refute the claim.",
+          "rɪˈfjuːt",
+          "refute a claim",
+          "disprove",
+          "substantiate",
+          "refute + N"
+        ],
+        [
+          "validity",
+          "tính có căn cứ, hợp logic",
+          "We need to assess the validity of the underlying assumption.",
+          "vəˈlɪdəti",
+          "assess the validity",
+          "soundness",
+          "invalidity",
+          "validity of"
+        ],
+        [
+          "offset",
+          "bù trừ",
+          "Higher incentives could offset the price premium.",
+          "ˈɔːfset",
+          "offset the advantage",
+          "counterbalance",
+          "reinforce",
+          "offset + N"
+        ],
+        [
+          "refine",
+          "tinh chỉnh",
+          "The objection helped us refine the proposal.",
+          "rɪˈfaɪn",
+          "refine a proposal",
+          "improve",
+          "—",
+          "refine + N"
+        ],
+        [
+          "constructive",
+          "mang tính xây dựng",
+          "Constructive disagreement can improve decisions.",
+          "kənˈstrʌktɪv",
+          "constructive disagreement",
+          "productive",
+          "destructive",
+          "adj + N"
+        ],
+        [
+          "conflicting",
+          "xung đột",
+          "The teams have conflicting objectives.",
+          "kənˈflɪktɪŋ",
+          "conflicting objectives",
+          "competing",
+          "aligned",
+          "conflict with"
+        ],
+        [
+          "plausible",
+          "hợp lý",
+          "Slower sales are a plausible risk.",
+          "ˈplɔːzəbəl",
+          "plausible risk",
+          "credible",
+          "implausible",
+          "adj + N"
+        ],
+        [
+          "sensitivity",
+          "độ nhạy",
+          "Assess demand sensitivity to price.",
+          "ˌsensəˈtɪvəti",
+          "demand sensitivity",
+          "responsiveness",
+          "—",
+          "sensitivity to"
+        ],
+        [
+          "modify",
+          "sửa đổi",
+          "We can modify the proposal.",
+          "ˈmɑːdəfaɪ",
+          "modify the proposal",
+          "adjust",
+          "retain unchanged",
+          "modify + N"
+        ],
+        [
+          "unsupported",
+          "thiếu căn cứ",
+          "Avoid unsupported assertions.",
+          "ˌʌnsəˈpɔːrtɪd",
+          "unsupported assertion",
+          "unsubstantiated",
+          "supported",
+          "unsupported by"
+        ]
+      ],
+      "exercises": [
+        [
+          "Một lập luận chống phân kỳ là chi phí hạ tầng có thể tăng.",
+          "An argument against X is that + clause",
+          "An argument against phasing is that infrastructure costs may increase.",
+          "One objection to phased development is the possibility of higher infrastructure costs.",
+          "Nêu quan điểm thực chất."
+        ],
+        [
+          "Thừa nhận A bắt đầu sớm hơn; tuy nhiên B có thể tiết kiệm chi phí.",
+          "Admittedly, X; nevertheless, Y.",
+          "Admittedly, A can start earlier; nevertheless, B may offer cost savings.",
+          "A has an earlier start advantage, but B may be less costly.",
+          "Nevertheless không phủ nhận concession."
+        ],
+        [
+          "Lập luận này bỏ qua rủi ro thu tiền chậm.",
+          "This argument overlooks + N",
+          "This argument overlooks the risk of delayed collections.",
+          "The reasoning does not fully account for collection delays.",
+          "Focus on claim."
+        ],
+        [
+          "Ngay cả khi giá tăng, không thể suy ra IRR chắc chắn tăng.",
+          "Even if X, it does not follow that Y.",
+          "Even if prices rise, it does not follow that IRR will necessarily improve.",
+          "Higher prices alone do not guarantee a higher IRR.",
+          "Even if giả định."
+        ],
+        [
+          "Phản biện mạnh hơn là nhu cầu chưa đủ để hấp thụ toàn bộ nguồn cung.",
+          "A stronger objection would be that + clause",
+          "A stronger objection would be that demand may be insufficient to absorb the entire supply.",
+          "A more substantial concern is whether demand can absorb all the units.",
+          "Would be để nêu lập luận."
+        ],
+        [
+          "Chúng ta nên xử lý lập luận đối lập mạnh nhất.",
+          "",
+          "We should address the strongest counterargument.",
+          "We need to respond to the most substantial objection.",
+          "counterargument to"
+        ],
+        [
+          "Phản biện nên tập trung vào lập luận.",
+          "",
+          "The rebuttal should focus on the reasoning.",
+          "The response should address the logic of the claim.",
+          "rebuttal to"
+        ],
+        [
+          "Tôi thừa nhận đề xuất có một số lợi thế.",
+          "",
+          "I concede that the proposal has some advantages.",
+          "I acknowledge that the proposal offers certain benefits.",
+          "concede that"
+        ],
+        [
+          "Ý kiến phản đối liên quan đến thời điểm thu tiền.",
+          "",
+          "The objection relates to collection timing.",
+          "The concern is about when cash will be collected.",
+          "objection to"
+        ],
+        [
+          "Lập luận bỏ sót tác động của chi phí tài trợ.",
+          "",
+          "The argument overlooks the impact of financing costs.",
+          "The reasoning fails to account for financing costs.",
+          "overlook + N"
+        ],
+        [
+          "Bằng chứng hiện có chưa bác bỏ được nhận định.",
+          "",
+          "The available evidence does not refute the claim.",
+          "The claim has not been disproved by the available evidence.",
+          "refute + N"
+        ],
+        [
+          "Chúng ta cần đánh giá tính có căn cứ của giả định nền tảng.",
+          "",
+          "We need to assess the validity of the underlying assumption.",
+          "The underlying assumption needs to be examined.",
+          "validity of"
+        ],
+        [
+          "Ưu đãi cao hơn có thể bù trừ lợi thế giá cao.",
+          "",
+          "Higher incentives could offset the price premium.",
+          "Additional incentives could reduce the benefit of higher prices.",
+          "offset + N"
+        ],
+        [
+          "Ý kiến phản đối giúp chúng tôi tinh chỉnh đề xuất.",
+          "",
+          "The objection helped us refine the proposal.",
+          "The concern allowed us to improve the proposed approach.",
+          "refine + N"
+        ],
+        [
+          "Bất đồng mang tính xây dựng có thể cải thiện quyết định.",
+          "",
+          "Constructive disagreement can improve decisions.",
+          "Productive debate can lead to better decisions.",
+          "adj + N"
+        ]
+      ],
+      "paragraph": [
+        "Tôi thừa nhận tiện ích tốt hơn có thể hỗ trợ giá cao hơn. Tuy nhiên, lập luận này chưa xét đầy đủ sức mua và tác động đến tốc độ bán. Ngay cả khi doanh thu tăng, không thể suy ra IRR chắc chắn cải thiện. Mặt khác, bán chậm cũng chỉ là một rủi ro cần kiểm tra. Tôi đề xuất so sánh nhiều tổ hợp giá và hấp thụ thay vì bác bỏ hoàn toàn phương án.",
+        "I concede that better amenities may support a price premium. Nevertheless, the argument does not fully account for purchasing power and the impact on sales pace. Even if revenue increases, it does not follow that IRR will necessarily improve. On the other hand, slower sales are a risk that needs to be tested. I suggest comparing several combinations of price and absorption rather than rejecting the option outright.",
+        "Nêu phản biện mạnh nhất, ghi nhận phần hợp lý và kiểm tra kết luận."
+      ]
+    },
+    "136": {
+      "vi": "Thừa nhận giới hạn của dữ liệu và phân tích",
+      "objectives": [
+        "Nêu giới hạn cụ thể thay vì disclaimer chung chung.",
+        "Phân biệt giới hạn dữ liệu, phương pháp và phạm vi.",
+        "Giải thích ảnh hưởng đến cách sử dụng kết quả."
+      ],
+      "warmup": "5 phút: nêu một quan điểm và hai lý do; thử tự phản biện. Dịch từng câu trước khi xem đáp án, sau đó trình bày lại cả đoạn.",
+      "structures": [
+        [
+          "A key limitation of X is that + clause",
+          "Nêu giới hạn.",
+          "A key limitation of the analysis is that the data covers only one quarter.",
+          "Giới hạn chính là dữ liệu chỉ bao gồm một quý.",
+          "Limitation of."
+        ],
+        [
+          "The findings should be interpreted in light of + N",
+          "Diễn giải theo bối cảnh.",
+          "The findings should be interpreted in light of the small sample size.",
+          "Kết quả nên được diễn giải có xét đến kích thước mẫu nhỏ.",
+          "In light of."
+        ],
+        [
+          "X does not capture + N",
+          "Nêu điều chưa phản ánh.",
+          "The model does not capture intra-quarter cash flow fluctuations.",
+          "Mô hình chưa phản ánh biến động dòng tiền trong quý.",
+          "Capture khác explain."
+        ],
+        [
+          "Although X provides insight into Y, it cannot establish Z.",
+          "Phân biệt giá trị và giới hạn.",
+          "Although the analysis provides insight into sensitivity, it cannot establish probabilities.",
+          "Dù phân tích cho thấy độ nhạy, nó không xác định xác suất.",
+          "Although không but."
+        ],
+        [
+          "Further work is required to + V",
+          "Bước cần thiết.",
+          "Further work is required to validate the long-term impact.",
+          "Cần thêm phân tích để xác minh tác động dài hạn.",
+          "Nêu mục đích cụ thể."
+        ]
+      ],
+      "transcript": "A preliminary financial assessment can be useful even when it does not contain all the information needed for a final decision. The challenge is to explain its limitations in a way that helps the reader understand how the results may be used.\n\nImagine that a team has prepared a forecast using quarterly cash flow data. The forecast shows a maximum cumulative deficit of 120 billion dong at the end of the third quarter. This figure provides a useful indication of the scale of funding required at quarter ends. However, the model does not capture cash flow fluctuations within each quarter. A construction payment may be due several weeks before a significant customer receipt, creating a larger temporary deficit. The limitation is therefore relevant to the timing and amount of financing arrangements.\n\nA second limitation concerns the sales assumptions. The market study includes a small number of recent transactions, most of which involve units in a particular size range. The observations may help establish a reference price for those units, but they should not automatically be generalized to the entire product mix. More data from other unit types would be required to validate the broader assumption.\n\nThe assessment also includes sensitivity tests in which construction costs and selling prices are changed separately. These tests show how selected model outputs respond to individual changes. They do not capture every possible interaction between assumptions, and they do not establish the probability of each outcome. A combined downside scenario may therefore provide additional insight, although it would still be based on assumptions rather than a prediction of actual events.\n\nWhen reporting these limitations, it is not enough to write that the results are subject to uncertainty. The reader needs to know which aspects are uncertain, why they matter, and what additional work could address them. A specific limitation is more useful than a general warning because it helps decision-makers identify the appropriate next step.\n\nIt is equally important not to dismiss the entire analysis simply because it has limitations. A quarterly forecast can support an initial discussion about funding, even if a monthly schedule is required before financing is arranged. A small transaction sample may provide useful preliminary evidence, even if it cannot support a confident conclusion about the entire market.\n\nAn effective conclusion would therefore state that the assessment provides a provisional basis for comparing the options, while identifying the information required before implementation approval. This communicates the value of the work without overstating what has been established. Acknowledging limitations is part of rigorous analysis, not an admission that the analysis has no value.",
+      "questions": [
+        [
+          "What does the quarterly forecast show?",
+          "A maximum quarter-end cumulative deficit of 120 billion dong."
+        ],
+        [
+          "What might it miss?",
+          "Larger funding needs within a quarter."
+        ],
+        [
+          "Why is the transaction sample limited?",
+          "It mainly covers a particular unit size."
+        ],
+        [
+          "What do sensitivity tests not establish?",
+          "All interactions or probabilities."
+        ],
+        [
+          "Why should limitations be specific?",
+          "To guide interpretation and next steps."
+        ],
+        [
+          "Can limited analysis still be useful?",
+          "Yes, for appropriate preliminary decisions."
+        ]
+      ],
+      "vocab": [
+        [
+          "limitation",
+          "giới hạn",
+          "A key limitation is the frequency of the data.",
+          "ˌlɪmɪˈteɪʃən",
+          "acknowledge limitations",
+          "constraint",
+          "—",
+          "limitation of"
+        ],
+        [
+          "scope",
+          "phạm vi",
+          "The conclusion should reflect the scope of the assessment.",
+          "skoʊp",
+          "limited scope",
+          "coverage",
+          "—",
+          "scope of"
+        ],
+        [
+          "generalize",
+          "khái quát hóa",
+          "We cannot generalize the results to every unit type.",
+          "ˈdʒenərəlaɪz",
+          "generalize findings",
+          "extrapolate (gần nghĩa)",
+          "—",
+          "generalize from/to"
+        ],
+        [
+          "granularity",
+          "mức độ chi tiết",
+          "Greater granularity is needed for the funding forecast.",
+          "ˌɡrænjəˈlærəti",
+          "data granularity",
+          "level of detail",
+          "—",
+          "granularity of"
+        ],
+        [
+          "provisional",
+          "tạm thời, sơ bộ",
+          "The figures provide a provisional basis for comparison.",
+          "prəˈvɪʒənəl",
+          "provisional basis",
+          "preliminary",
+          "final",
+          "adj + N"
+        ],
+        [
+          "extrapolate",
+          "ngoại suy",
+          "It would be risky to extrapolate from such a small sample.",
+          "ɪkˈstræpəleɪt",
+          "extrapolate from limited data",
+          "project beyond observations",
+          "—",
+          "from/to"
+        ],
+        [
+          "interaction",
+          "tương tác",
+          "The test does not capture interactions between variables.",
+          "ˌɪntərˈækʃən",
+          "interaction between variables",
+          "interplay",
+          "—",
+          "interaction between"
+        ],
+        [
+          "rigorous",
+          "chặt chẽ",
+          "A rigorous assessment identifies its own limitations.",
+          "ˈrɪɡərəs",
+          "rigorous assessment",
+          "thorough",
+          "superficial",
+          "adj + N"
+        ],
+        [
+          "caveat",
+          "điểm lưu ý giới hạn",
+          "There is an important caveat regarding the funding figures.",
+          "ˈkæviæt",
+          "important caveat",
+          "qualification",
+          "—",
+          "caveat about"
+        ],
+        [
+          "applicability",
+          "khả năng áp dụng",
+          "The applicability of the results to later phases remains uncertain.",
+          "əˌplɪkəˈbɪləti",
+          "assess applicability",
+          "relevance",
+          "inapplicability",
+          "applicability to"
+        ],
+        [
+          "frequency",
+          "tần suất",
+          "Check the frequency of observations.",
+          "ˈfriːkwənsi",
+          "data frequency",
+          "regularity",
+          "—",
+          "frequency of"
+        ],
+        [
+          "bias",
+          "thiên lệch",
+          "The sample may contain selection bias.",
+          "ˈbaɪəs",
+          "selection bias",
+          "distortion",
+          "impartiality",
+          "bias in"
+        ],
+        [
+          "adequacy",
+          "mức độ đầy đủ",
+          "Assess the adequacy of the data.",
+          "ˈædɪkwəsi",
+          "assess data adequacy",
+          "sufficiency",
+          "inadequacy",
+          "adequacy of"
+        ],
+        [
+          "qualify",
+          "nêu điều kiện giới hạn",
+          "Qualify the finding appropriately.",
+          "ˈkwɑːləfaɪ",
+          "qualify a finding",
+          "add a caveat",
+          "overstate",
+          "qualify with"
+        ],
+        [
+          "preliminary",
+          "sơ bộ",
+          "The assessment is preliminary.",
+          "prɪˈlɪməneri",
+          "preliminary assessment",
+          "initial",
+          "final",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Giới hạn chính là dữ liệu chỉ bao gồm một quý.",
+          "A key limitation of X is that + clause",
+          "A key limitation of the analysis is that the data covers only one quarter.",
+          "The analysis is limited by the fact that it covers a single quarter.",
+          "Limitation of."
+        ],
+        [
+          "Kết quả nên được diễn giải có xét đến kích thước mẫu nhỏ.",
+          "The findings should be interpreted in light of + N",
+          "The findings should be interpreted in light of the small sample size.",
+          "The small sample should be taken into account when interpreting the findings.",
+          "In light of."
+        ],
+        [
+          "Mô hình chưa phản ánh biến động dòng tiền trong quý.",
+          "X does not capture + N",
+          "The model does not capture intra-quarter cash flow fluctuations.",
+          "The model excludes fluctuations within each quarter.",
+          "Capture khác explain."
+        ],
+        [
+          "Dù phân tích cho thấy độ nhạy, nó không xác định xác suất.",
+          "Although X provides insight into Y, it cannot establish Z.",
+          "Although the analysis provides insight into sensitivity, it cannot establish probabilities.",
+          "The analysis is useful for sensitivity testing but does not estimate likelihood.",
+          "Although không but."
+        ],
+        [
+          "Cần thêm phân tích để xác minh tác động dài hạn.",
+          "Further work is required to + V",
+          "Further work is required to validate the long-term impact.",
+          "We need additional analysis to confirm the longer-term effects.",
+          "Nêu mục đích cụ thể."
+        ],
+        [
+          "Giới hạn chính là tần suất dữ liệu.",
+          "",
+          "A key limitation is the frequency of the data.",
+          "The data frequency is a major limitation.",
+          "limitation of"
+        ],
+        [
+          "Kết luận phải phản ánh phạm vi đánh giá.",
+          "",
+          "The conclusion should reflect the scope of the assessment.",
+          "The conclusion must not extend beyond the assessment's coverage.",
+          "scope of"
+        ],
+        [
+          "Chúng ta không thể khái quát kết quả cho mọi loại căn.",
+          "",
+          "We cannot generalize the results to every unit type.",
+          "The findings may not apply to all product types.",
+          "generalize from/to"
+        ],
+        [
+          "Dự báo vốn cần mức độ chi tiết cao hơn.",
+          "",
+          "Greater granularity is needed for the funding forecast.",
+          "The funding forecast requires more detailed data.",
+          "granularity of"
+        ],
+        [
+          "Số liệu cung cấp cơ sở sơ bộ để so sánh.",
+          "",
+          "The figures provide a provisional basis for comparison.",
+          "The figures can support an initial comparison.",
+          "adj + N"
+        ],
+        [
+          "Ngoại suy từ mẫu nhỏ như vậy sẽ rủi ro.",
+          "",
+          "It would be risky to extrapolate from such a small sample.",
+          "A sample this small cannot safely support broad projections.",
+          "from/to"
+        ],
+        [
+          "Kiểm tra không phản ánh tương tác giữa các biến.",
+          "",
+          "The test does not capture interactions between variables.",
+          "The test excludes the combined effects of changing variables.",
+          "interaction between"
+        ],
+        [
+          "Đánh giá chặt chẽ xác định các giới hạn của chính nó.",
+          "",
+          "A rigorous assessment identifies its own limitations.",
+          "A thorough analysis makes its limitations explicit.",
+          "adj + N"
+        ],
+        [
+          "Có một lưu ý quan trọng về số liệu vốn.",
+          "",
+          "There is an important caveat regarding the funding figures.",
+          "The funding figures need an important qualification.",
+          "caveat about"
+        ],
+        [
+          "Khả năng áp dụng kết quả cho giai đoạn sau vẫn chưa rõ.",
+          "",
+          "The applicability of the results to later phases remains uncertain.",
+          "It is unclear whether the results apply to subsequent phases.",
+          "applicability to"
+        ]
+      ],
+      "paragraph": [
+        "Một giới hạn chính của dự báo là dữ liệu dòng tiền chỉ theo quý. Vì vậy, nhu cầu vốn trong quý có thể cao hơn số liệu cuối kỳ. Mẫu giao dịch cũng chưa đại diện cho toàn bộ cơ cấu sản phẩm. Dù phân tích độ nhạy hữu ích, nó không xác định xác suất của các kết quả. Chúng tôi có thể dùng đánh giá này để so sánh sơ bộ, nhưng cần thêm dữ liệu trước khi xin phê duyệt triển khai.",
+        "A key limitation of the forecast is that cash flow data is available only quarterly. Funding needs within each quarter may therefore exceed the quarter-end figures. The transaction sample is also not representative of the entire product mix. Although sensitivity analysis is useful, it does not establish outcome probabilities. We can use this assessment for an initial comparison, but further data is required before seeking implementation approval.",
+        "Limitation → effect → appropriate use → further work."
+      ]
+    },
+    "137": {
+      "vi": "Cân nhắc đánh đổi và tiêu chí quyết định",
+      "objectives": [
+        "Đánh giá các lựa chọn theo nhiều tiêu chí.",
+        "Phân biệt opportunity cost, short-term benefit và long-term impact.",
+        "Nêu quyết định có điều kiện và giải thích ưu tiên."
+      ],
+      "warmup": "5 phút: nêu một quan điểm và hai lý do; thử tự phản biện. Dịch từng câu trước khi xem đáp án, sau đó trình bày lại cả đoạn.",
+      "structures": [
+        [
+          "X comes at the expense of Y.",
+          "Nêu lợi ích phải đánh đổi bằng việc mất một lợi ích khác.",
+          "Greater flexibility may come at the expense of cost efficiency.",
+          "Tính linh hoạt cao hơn có thể phải đánh đổi bằng hiệu quả chi phí.",
+          "At the expense of + lợi ích bị hy sinh; at a higher cost + chi phí tăng."
+        ],
+        [
+          "The question is whether X outweighs Y.",
+          "Cân nhắc lợi ích.",
+          "The question is whether the savings outweigh the risk of delay.",
+          "Câu hỏi là liệu tiết kiệm có lớn hơn rủi ro chậm tiến độ không.",
+          "Outweigh."
+        ],
+        [
+          "X may be preferable if priority is given to Y.",
+          "Khuyến nghị theo ưu tiên.",
+          "Option A may be preferable if priority is given to implementation timing.",
+          "A có thể phù hợp hơn nếu ưu tiên thời điểm triển khai.",
+          "Priority given to."
+        ],
+        [
+          "The opportunity cost of X is + N",
+          "Nêu chi phí cơ hội.",
+          "The opportunity cost of choosing A is the potential savings offered by B.",
+          "Chi phí cơ hội của việc chọn A là từ bỏ khoản tiết kiệm tiềm năng của B.",
+          "Alternative best forgone."
+        ],
+        [
+          "On balance, + clause",
+          "Kết luận sau cân nhắc.",
+          "On balance, I would favor further analysis over an immediate commitment.",
+          "Xét tổng thể, tôi ưu tiên phân tích thêm thay vì cam kết ngay.",
+          "On balance."
+        ]
+      ],
+      "transcript": "A decision between two development strategies is rarely a matter of identifying the option with the lowest cost. Each option may perform differently across several criteria, and improving one aspect of the project may require accepting a disadvantage elsewhere.\n\nConsider a hypothetical comparison between Option A and Option B. Option A can potentially proceed under the existing design and may allow construction to start sooner. Option B requires a design revision but could reduce the cost of construction and improve the layout of the residential units. The expected financial advantage of Option B therefore needs to be considered alongside the risk of a longer approval process.\n\nThe first trade-off concerns timing and cost. A lower construction budget is valuable, but a delay may postpone customer receipts and increase the period for which capital is committed. The question is not simply whether Option B costs less. It is whether the expected savings and commercial improvements outweigh the financial consequences of the additional time.\n\nThe second trade-off relates to flexibility and certainty. Option A offers a clearer route to implementation under the current assumptions. Option B creates an opportunity to improve the product, but its final cost and approval timing are less certain. Depending on the company's available resources and risk tolerance, greater certainty may itself have considerable value.\n\nThe opportunity cost of choosing Option A is the value of the best alternative that would be forgone, assuming Option B is that alternative. This may include potential cost savings or additional revenue. Conversely, choosing Option B may mean giving up the opportunity to start earlier. Neither opportunity cost can be evaluated properly without considering the conditions under which the alternative benefits would actually be realized.\n\nOne useful method is to define the criteria before comparing the options. Financial returns, peak funding requirements, timing, legal feasibility, and commercial flexibility may all be relevant. Some criteria may represent minimum requirements rather than factors that can be traded freely against each other. For example, a proposal that cannot be implemented lawfully should not become acceptable merely because its modeled returns are higher.\n\nOnce these conditions are established, the team can assess which trade-offs are acceptable and which require further mitigation. A decision may be deferred if the value of obtaining additional information exceeds the cost of waiting.\n\nOn balance, I would favor a conditional recommendation that reflects both the potential benefits and the unresolved risks. This is not an attempt to avoid making a decision. It is a way to make the decision appropriate to the evidence, the company's priorities, and the remaining uncertainty.",
+      "questions": [
+        [
+          "What distinguishes A and B?",
+          "A may start sooner; B may improve cost and layout."
+        ],
+        [
+          "What is the timing-cost trade-off?",
+          "Savings versus financial consequences of delay."
+        ],
+        [
+          "Why may certainty be valuable?",
+          "Resources and risk tolerance differ."
+        ],
+        [
+          "What is opportunity cost?",
+          "Value of the best forgone alternative."
+        ],
+        [
+          "Why are some criteria minimum requirements?",
+          "They cannot be compensated for by higher returns."
+        ],
+        [
+          "When might deferring a decision be rational?",
+          "When information value exceeds waiting cost."
+        ]
+      ],
+      "vocab": [
+        [
+          "trade-off",
+          "sự đánh đổi",
+          "We need to quantify the main trade-offs.",
+          "ˈtreɪd ɔːf",
+          "weigh trade-offs",
+          "compromise",
+          "—",
+          "between A and B"
+        ],
+        [
+          "opportunity cost",
+          "chi phí cơ hội",
+          "The opportunity cost of waiting may be substantial.",
+          "ˌɑːpərˈtuːnəti kɔːst",
+          "consider opportunity cost",
+          "value of best forgone alternative",
+          "—",
+          "cost of"
+        ],
+        [
+          "forgo",
+          "từ bỏ",
+          "Choosing A may mean forgoing potential savings.",
+          "fɔːrˈɡoʊ",
+          "forgo potential savings",
+          "give up",
+          "retain",
+          "forgo + N"
+        ],
+        [
+          "risk tolerance",
+          "mức chấp nhận rủi ro",
+          "The preferred option depends partly on risk tolerance.",
+          "rɪsk ˈtɑːlərəns",
+          "assess risk tolerance",
+          "risk appetite (gần nghĩa)",
+          "—",
+          "tolerance for"
+        ],
+        [
+          "realize",
+          "hiện thực hóa",
+          "The benefits may not be fully realized.",
+          "ˈriːəlaɪz",
+          "realize potential benefits",
+          "achieve",
+          "fail to achieve",
+          "realize + N"
+        ],
+        [
+          "criteria",
+          "các tiêu chí",
+          "The criteria should be defined before comparison.",
+          "kraɪˈtɪriə",
+          "define decision criteria",
+          "standards",
+          "—",
+          "criteria for"
+        ],
+        [
+          "threshold",
+          "ngưỡng",
+          "The option must satisfy the minimum threshold.",
+          "ˈθreʃhoʊld",
+          "minimum threshold",
+          "cutoff",
+          "—",
+          "threshold for"
+        ],
+        [
+          "compensate",
+          "bù đắp",
+          "Higher returns may not compensate for unacceptable risks.",
+          "ˈkɑːmpənseɪt",
+          "compensate for disadvantages",
+          "offset",
+          "—",
+          "compensate for"
+        ],
+        [
+          "defer",
+          "hoãn",
+          "We may defer the decision until the estimate is verified.",
+          "dɪˈfɜːr",
+          "defer a decision",
+          "postpone",
+          "bring forward",
+          "defer until"
+        ],
+        [
+          "on balance",
+          "xét tổng thể",
+          "On balance, further review appears preferable.",
+          "ɑːn ˈbæləns",
+          "on balance, favor",
+          "overall",
+          "—",
+          "sentence connector"
+        ],
+        [
+          "certainty",
+          "sự chắc chắn",
+          "Certainty has value.",
+          "ˈsɜːrtənti",
+          "greater certainty",
+          "confidence",
+          "uncertainty",
+          "certainty about"
+        ],
+        [
+          "lawfully",
+          "hợp pháp",
+          "The plan must be implemented lawfully.",
+          "ˈlɔːfəli",
+          "implement lawfully",
+          "legally",
+          "unlawfully",
+          "adverb"
+        ],
+        [
+          "comparative",
+          "mang tính so sánh",
+          "Prepare a comparative assessment.",
+          "kəmˈpærətɪv",
+          "comparative assessment",
+          "relative",
+          "absolute (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "mitigation",
+          "giảm thiểu",
+          "Further mitigation may be needed.",
+          "ˌmɪtəˈɡeɪʃən",
+          "risk mitigation",
+          "risk reduction",
+          "—",
+          "mitigation of"
+        ],
+        [
+          "prioritize",
+          "ưu tiên",
+          "We prioritize capital efficiency.",
+          "praɪˈɔːrətaɪz",
+          "prioritize timing",
+          "give priority to",
+          "deprioritize",
+          "prioritize + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tính linh hoạt cao hơn có thể phải đánh đổi bằng hiệu quả chi phí.",
+          "come at the expense of",
+          "Greater flexibility may come at the expense of cost efficiency.",
+          "Achieving greater flexibility may reduce cost efficiency.",
+          "At the expense of + lợi ích bị hy sinh."
+        ],
+        [
+          "Câu hỏi là liệu tiết kiệm có lớn hơn rủi ro chậm tiến độ không.",
+          "The question is whether X outweighs Y.",
+          "The question is whether the savings outweigh the risk of delay.",
+          "We need to determine whether the savings justify the timing risk.",
+          "Outweigh."
+        ],
+        [
+          "A có thể phù hợp hơn nếu ưu tiên thời điểm triển khai.",
+          "X may be preferable if priority is given to Y.",
+          "Option A may be preferable if priority is given to implementation timing.",
+          "A may be the better option if an earlier start is the priority.",
+          "Priority given to."
+        ],
+        [
+          "Chi phí cơ hội của việc chọn A là từ bỏ khoản tiết kiệm tiềm năng của B.",
+          "The opportunity cost of X is + N",
+          "The opportunity cost of choosing A is the potential savings offered by B.",
+          "Choosing A means giving up the potential savings under B.",
+          "Alternative best forgone."
+        ],
+        [
+          "Xét tổng thể, tôi ưu tiên phân tích thêm thay vì cam kết ngay.",
+          "On balance, + clause",
+          "On balance, I would favor further analysis over an immediate commitment.",
+          "Taking everything into account, I would prefer further assessment before committing.",
+          "On balance."
+        ],
+        [
+          "Chúng ta cần định lượng các đánh đổi chính.",
+          "",
+          "We need to quantify the main trade-offs.",
+          "The principal trade-offs should be quantified.",
+          "between A and B"
+        ],
+        [
+          "Chi phí cơ hội của việc chờ đợi có thể đáng kể.",
+          "",
+          "The opportunity cost of waiting may be substantial.",
+          "Waiting may mean giving up a valuable alternative.",
+          "cost of"
+        ],
+        [
+          "Chọn A có thể đồng nghĩa từ bỏ tiết kiệm tiềm năng.",
+          "",
+          "Choosing A may mean forgoing potential savings.",
+          "By choosing A, we may give up potential savings.",
+          "forgo + N"
+        ],
+        [
+          "Phương án ưu tiên phần nào phụ thuộc mức chấp nhận rủi ro.",
+          "",
+          "The preferred option depends partly on risk tolerance.",
+          "The choice partly depends on how much risk is acceptable.",
+          "tolerance for"
+        ],
+        [
+          "Lợi ích có thể không được hiện thực hóa đầy đủ.",
+          "",
+          "The benefits may not be fully realized.",
+          "The project may not achieve all the expected benefits.",
+          "realize + N"
+        ],
+        [
+          "Các tiêu chí nên được xác định trước khi so sánh.",
+          "",
+          "The criteria should be defined before comparison.",
+          "Set the decision criteria before assessing the options.",
+          "criteria for"
+        ],
+        [
+          "Phương án phải đáp ứng ngưỡng tối thiểu.",
+          "",
+          "The option must satisfy the minimum threshold.",
+          "The proposal has to meet the minimum requirement.",
+          "threshold for"
+        ],
+        [
+          "Hiệu quả cao hơn có thể không bù đắp được rủi ro không thể chấp nhận.",
+          "",
+          "Higher returns may not compensate for unacceptable risks.",
+          "An unacceptable risk cannot necessarily be offset by stronger returns.",
+          "compensate for"
+        ],
+        [
+          "Chúng tôi có thể hoãn quyết định đến khi dự toán được xác minh.",
+          "",
+          "We may defer the decision until the estimate is verified.",
+          "We may wait for cost confirmation before deciding.",
+          "defer until"
+        ],
+        [
+          "Xét tổng thể, rà soát thêm có vẻ phù hợp hơn.",
+          "",
+          "On balance, further review appears preferable.",
+          "Taking all factors into account, additional review seems preferable.",
+          "sentence connector"
+        ]
+      ],
+      "paragraph": [
+        "A có lợi thế về thời điểm triển khai, còn B có tiềm năng tiết kiệm chi phí và cải thiện sản phẩm. Câu hỏi là liệu lợi ích của B có lớn hơn tác động của việc chậm phê duyệt hay không. Chi phí cơ hội của A là từ bỏ giá trị tiềm năng của phương án thay thế tốt nhất. Tuy nhiên, một số tiêu chí tối thiểu không thể đánh đổi với hiệu quả tài chính cao hơn. Xét tổng thể, tôi đề xuất xác minh các rủi ro trước khi cam kết triển khai.",
+        "Option A has a timing advantage, whereas Option B offers potential cost savings and product improvements. The question is whether B's benefits outweigh the impact of a possible approval delay. The opportunity cost of choosing A is the value of the best alternative forgone. However, some minimum requirements cannot be traded against higher financial returns. On balance, I recommend validating the risks before committing to implementation.",
+        "Phân biệt trade-off, opportunity cost, minimum requirement và preference."
+      ]
+    },
     "151": {
       "vi": "Một ý – nhiều cách diễn đạt linh hoạt",
       "objectives": [
