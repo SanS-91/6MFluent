@@ -34838,6 +34838,1691 @@ window.FLUENT_DATA = {
         "Tính net = inflow − outflow; cumulative theo kỳ; peak funding theo cơ sở rõ ràng."
       ]
     },
+    "109": {
+      "vi": "Đánh giá cơ hội đầu tư",
+      "objectives": [
+        "Giới thiệu investment thesis và nguồn tạo giá trị.",
+        "Phân biệt giá trị tiềm năng với hiệu quả đã xác nhận.",
+        "Nêu điều kiện để tiếp tục thẩm định."
+      ],
+      "warmup": "5 phút: nêu quan điểm về một phương án đầu tư giả định bằng 3 câu tiếng Anh. Mọi tình huống và số liệu trong bài chỉ dùng để luyện ngôn ngữ.",
+      "structures": [
+        [
+          "The investment thesis is based on + N",
+          "Nêu luận điểm đầu tư.",
+          "The investment thesis is based on housing demand and potential improvements in connectivity.",
+          "Luận điểm đầu tư dựa trên nhu cầu nhà ở và khả năng cải thiện kết nối.",
+          "Based on."
+        ],
+        [
+          "X offers potential for + N/V-ing",
+          "Nêu tiềm năng.",
+          "The site offers potential for phased development.",
+          "Khu đất có tiềm năng phát triển theo giai đoạn.",
+          "Potential không bảo đảm."
+        ],
+        [
+          "The main source of value would be + N",
+          "Nêu nguồn giá trị.",
+          "The main source of value would be a better-aligned product mix.",
+          "Nguồn tạo giá trị chính sẽ là cơ cấu sản phẩm phù hợp hơn.",
+          "Would cho giả định."
+        ],
+        [
+          "We would need to verify + N before + V-ing",
+          "Nêu thẩm định.",
+          "We would need to verify the legal status before committing capital.",
+          "Chúng tôi cần xác minh tình trạng pháp lý trước khi cam kết vốn.",
+          "Commit capital."
+        ],
+        [
+          "Subject to + N, X could be + adj",
+          "Nêu điều kiện.",
+          "Subject to cost confirmation, this opportunity could be worth pursuing.",
+          "Với điều kiện chi phí được xác nhận, cơ hội này có thể đáng xem xét.",
+          "Subject to + N."
+        ]
+      ],
+      "transcript": "We have been asked to conduct an initial review of a hypothetical residential investment opportunity. The site is located near an established employment center and could benefit from a planned transport connection. The preliminary investment thesis is based on the potential demand for housing from people working in the surrounding area.\n\nThe site offers several possible advantages. Its size could support phased development, allowing the company to introduce products gradually rather than commit the entire construction budget at once. The location may also become more attractive if the proposed transport infrastructure is completed. However, the timing of that improvement is not yet certain.\n\nOur initial assessment indicates that the main source of value would be a product mix that meets the needs and purchasing power of the target customer segment. The business plan should not depend entirely on a large increase in land values or selling prices. We need to understand whether the development can generate acceptable returns under assumptions supported by current market evidence.\n\nSeveral issues require further due diligence. First, the legal status of the land and the applicable development conditions need to be verified. Second, the proposed acquisition price must be assessed against the project's potential cash flows. Third, we need to estimate the capital required before the first customer receipts become available.\n\nThere may also be opportunities to improve the economics through a different phasing strategy or a joint development arrangement. These options could reduce the initial capital commitment, but they may introduce additional coordination requirements and constraints on decision-making.\n\nAt this stage, I would describe the opportunity as promising but unconfirmed. Subject to satisfactory legal, technical, commercial, and financial due diligence, it may warrant further consideration. I recommend preparing a preliminary feasibility study and identifying the assumptions that have the greatest influence on the investment outcome. This would provide a more reliable basis for deciding whether to proceed with negotiations.",
+      "questions": [
+        [
+          "What supports the initial investment thesis?",
+          "Potential housing demand near employment and transport."
+        ],
+        [
+          "What advantage could phased development offer?",
+          "Lower initial capital commitment."
+        ],
+        [
+          "What is uncertain about infrastructure?",
+          "Its completion timing."
+        ],
+        [
+          "What is the main source of value?",
+          "A product mix aligned with target demand."
+        ],
+        [
+          "What three issues require due diligence?",
+          "Legal status, acquisition price, funding requirements."
+        ],
+        [
+          "What does the speaker recommend?",
+          "Preliminary feasibility study and key-assumption review."
+        ]
+      ],
+      "vocab": [
+        [
+          "investment thesis",
+          "luận điểm đầu tư",
+          "The thesis relies on housing demand.",
+          "ɪnˈvestmənt ˈθiːsɪs",
+          "develop an investment thesis",
+          "investment rationale",
+          "—",
+          "thesis based on"
+        ],
+        [
+          "investment opportunity",
+          "cơ hội đầu tư",
+          "We screened the opportunity.",
+          "ɪnˈvestmənt ˌɑːpərˈtuːnəti",
+          "screen investment opportunities",
+          "investment prospect",
+          "—",
+          "opportunity in"
+        ],
+        [
+          "connectivity",
+          "khả năng kết nối",
+          "Connectivity may improve.",
+          "ˌkɑːnekˈtɪvəti",
+          "improve transport connectivity",
+          "accessibility",
+          "isolation",
+          "connectivity between"
+        ],
+        [
+          "phased development",
+          "phát triển phân kỳ",
+          "Consider phased development.",
+          "feɪzd dɪˈveləpmənt",
+          "implement phased development",
+          "staged development",
+          "single-phase development",
+          "development in phases"
+        ],
+        [
+          "target segment",
+          "phân khúc mục tiêu",
+          "Define the target segment.",
+          "ˈtɑːrɡət ˈseɡmənt",
+          "identify the target segment",
+          "target market",
+          "—",
+          "segment of"
+        ],
+        [
+          "purchasing power",
+          "sức mua",
+          "Purchasing power varies.",
+          "ˈpɜːrtʃəsɪŋ ˈpaʊər",
+          "assess purchasing power",
+          "buying power",
+          "—",
+          "power of"
+        ],
+        [
+          "acquisition price",
+          "giá mua",
+          "The acquisition price matters.",
+          "ˌækwəˈzɪʃən praɪs",
+          "negotiate the acquisition price",
+          "purchase price",
+          "disposal price",
+          "price for"
+        ],
+        [
+          "due diligence",
+          "thẩm định",
+          "Conduct legal due diligence.",
+          "duː ˈdɪlɪdʒəns",
+          "conduct due diligence",
+          "detailed investigation",
+          "—",
+          "due diligence on"
+        ],
+        [
+          "legal status",
+          "tình trạng pháp lý",
+          "Verify the legal status.",
+          "ˈliːɡəl ˈsteɪtəs",
+          "verify legal status",
+          "legal standing",
+          "—",
+          "status of"
+        ],
+        [
+          "capital commitment",
+          "cam kết vốn",
+          "Limit initial capital commitments.",
+          "ˈkæpətəl kəˈmɪtmənt",
+          "initial capital commitment",
+          "committed investment",
+          "—",
+          "commitment to"
+        ],
+        [
+          "joint development",
+          "hợp tác phát triển",
+          "Explore joint development.",
+          "dʒɔɪnt dɪˈveləpmənt",
+          "joint development arrangement",
+          "development partnership",
+          "independent development",
+          "arrangement with"
+        ],
+        [
+          "warrant",
+          "đáng, cần",
+          "The opportunity warrants further review.",
+          "ˈwɔːrənt",
+          "warrant further analysis",
+          "justify",
+          "—",
+          "warrant + N"
+        ],
+        [
+          "commercial viability",
+          "tính khả thi thương mại",
+          "Assess commercial viability.",
+          "kəˈmɜːrʃəl ˌvaɪəˈbɪləti",
+          "assess commercial viability",
+          "business feasibility",
+          "commercial unviability",
+          "viability of"
+        ],
+        [
+          "value driver",
+          "yếu tố tạo giá trị",
+          "Product mix is a value driver.",
+          "ˈvæljuː ˈdraɪvər",
+          "identify value drivers",
+          "source of value",
+          "—",
+          "driver of"
+        ],
+        [
+          "screen",
+          "sàng lọc",
+          "We screen projects for viability.",
+          "skriːn",
+          "screen potential investments",
+          "filter",
+          "—",
+          "screen for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Luận điểm đầu tư dựa trên nhu cầu nhà ở và khả năng cải thiện kết nối.",
+          "The investment thesis is based on + N",
+          "The investment thesis is based on housing demand and potential improvements in connectivity.",
+          "The rationale for the investment rests on housing demand and better connectivity.",
+          "Based on."
+        ],
+        [
+          "Khu đất có tiềm năng phát triển theo giai đoạn.",
+          "X offers potential for + N/V-ing",
+          "The site offers potential for phased development.",
+          "The site could support development in phases.",
+          "Potential không bảo đảm."
+        ],
+        [
+          "Nguồn tạo giá trị chính sẽ là cơ cấu sản phẩm phù hợp hơn.",
+          "The main source of value would be + N",
+          "The main source of value would be a better-aligned product mix.",
+          "The main value driver would be a product mix that better matches demand.",
+          "Would cho giả định."
+        ],
+        [
+          "Chúng tôi cần xác minh tình trạng pháp lý trước khi cam kết vốn.",
+          "We would need to verify + N before + V-ing",
+          "We would need to verify the legal status before committing capital.",
+          "Legal due diligence is required before any capital commitment.",
+          "Commit capital."
+        ],
+        [
+          "Với điều kiện chi phí được xác nhận, cơ hội này có thể đáng xem xét.",
+          "Subject to + N, X could be + adj",
+          "Subject to cost confirmation, this opportunity could be worth pursuing.",
+          "The opportunity may merit further consideration if the costs are confirmed.",
+          "Subject to + N."
+        ],
+        [
+          "Khu đất nằm gần khu vực tập trung việc làm.",
+          "",
+          "The site is located near an established employment center.",
+          "The site is close to a major employment hub.",
+          "Located near."
+        ],
+        [
+          "Thời điểm hoàn thành hạ tầng vẫn chưa chắc chắn.",
+          "",
+          "The timing of infrastructure completion remains uncertain.",
+          "The infrastructure completion date is still uncertain.",
+          "Remains uncertain."
+        ],
+        [
+          "Chúng tôi không muốn dựa hoàn toàn vào kỳ vọng tăng giá đất.",
+          "",
+          "We don't want to rely entirely on expected land value appreciation.",
+          "The thesis should not depend solely on rising land values.",
+          "Rely on."
+        ],
+        [
+          "Cơ cấu sản phẩm cần phù hợp sức mua của khách hàng mục tiêu.",
+          "",
+          "The product mix needs to match the purchasing power of target customers.",
+          "The product offering should be aligned with customers' purchasing power.",
+          "Match."
+        ],
+        [
+          "Giá mua cần được đánh giá dựa trên dòng tiền tiềm năng.",
+          "",
+          "The acquisition price should be assessed against potential cash flows.",
+          "We need to evaluate the purchase price in light of projected cash flows.",
+          "Against."
+        ],
+        [
+          "Chúng tôi cần ước tính vốn trước khi bắt đầu thu tiền khách hàng.",
+          "",
+          "We need to estimate the capital required before customer collections begin.",
+          "We must assess upfront funding needs before customer receipts become available.",
+          "Required."
+        ],
+        [
+          "Hợp tác phát triển có thể giảm cam kết vốn ban đầu.",
+          "",
+          "Joint development could reduce the initial capital commitment.",
+          "A development partnership may lower the upfront capital requirement.",
+          "Could."
+        ],
+        [
+          "Phương án này cũng có thể phát sinh ràng buộc trong việc ra quyết định.",
+          "",
+          "This option could also introduce constraints on decision-making.",
+          "The arrangement may limit decision-making flexibility.",
+          "Constraints on."
+        ],
+        [
+          "Cơ hội có triển vọng nhưng chưa được xác nhận.",
+          "",
+          "The opportunity is promising but unconfirmed.",
+          "The investment looks promising, although its viability remains to be established.",
+          "Promising."
+        ],
+        [
+          "Chúng tôi đề xuất xác định các giả định ảnh hưởng nhiều nhất đến hiệu quả.",
+          "",
+          "We recommend identifying the assumptions with the greatest impact on returns.",
+          "We suggest prioritizing the key drivers of the investment outcome.",
+          "Recommend V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Cơ hội đầu tư này dựa trên tiềm năng nhu cầu nhà ở và kết nối hạ tầng. Phát triển phân kỳ có thể giúp giảm cam kết vốn ban đầu. Tuy nhiên, chúng tôi cần xác minh pháp lý, giá mua và sức mua của khách hàng. Kế hoạch không nên phụ thuộc hoàn toàn vào kỳ vọng tăng giá trong tương lai. Với điều kiện kết quả thẩm định phù hợp, cơ hội này đáng được phân tích thêm.",
+        "The investment opportunity is based on potential housing demand and infrastructure connectivity. Phased development could help reduce the initial capital commitment. However, we need to verify the legal status, acquisition price, and customer purchasing power. The plan should not rely entirely on future price appreciation. Subject to satisfactory due diligence, the opportunity warrants further analysis.",
+        "Thực hành nêu thesis → value driver → uncertainty → due diligence → next step."
+      ]
+    },
+    "110": {
+      "vi": "Nhận diện và đánh giá rủi ro",
+      "objectives": [
+        "Phân biệt risk, issue, likelihood và impact.",
+        "Nêu nguyên nhân, hậu quả và biện pháp giảm thiểu.",
+        "Trình bày rủi ro còn lại sau mitigation."
+      ],
+      "warmup": "5 phút: nêu quan điểm về một phương án đầu tư giả định bằng 3 câu tiếng Anh. Mọi tình huống và số liệu trong bài chỉ dùng để luyện ngôn ngữ.",
+      "structures": [
+        [
+          "There is a risk that + clause",
+          "Nêu khả năng xảy ra bất lợi.",
+          "There is a risk that the approval process will take longer than expected.",
+          "Có rủi ro tiến độ phê duyệt kéo dài hơn dự kiến.",
+          "Risk that."
+        ],
+        [
+          "X could adversely affect + N",
+          "Nêu tác động bất lợi.",
+          "A handover delay could adversely affect cash flow.",
+          "Chậm bàn giao có thể ảnh hưởng bất lợi đến dòng tiền.",
+          "Adversely + verb."
+        ],
+        [
+          "We assess X in terms of likelihood and impact.",
+          "Nêu tiêu chí.",
+          "We assess risks in terms of likelihood and impact.",
+          "Chúng tôi đánh giá rủi ro theo khả năng xảy ra và mức độ tác động.",
+          "Không gán xác suất khi chưa có dữ liệu."
+        ],
+        [
+          "To mitigate this risk, we propose + N/V-ing",
+          "Giảm thiểu.",
+          "To mitigate this risk, we propose implementing the project in phases.",
+          "Để giảm rủi ro, chúng tôi đề xuất triển khai theo giai đoạn.",
+          "Mitigate risk."
+        ],
+        [
+          "The residual risk remains + adj",
+          "Nêu rủi ro còn lại.",
+          "The residual risk remains significant despite the schedule adjustment.",
+          "Rủi ro còn lại vẫn đáng kể dù đã điều chỉnh tiến độ.",
+          "Residual risk."
+        ]
+      ],
+      "transcript": "The purpose of this risk assessment is to identify the uncertainties that could materially affect our proposed development plan. We have grouped the main risks into four categories: approval, construction, market demand, and funding. For each category, we want to understand the source of the risk, the possible consequences, and the actions available to reduce our exposure.\n\nThe first risk relates to the timing of regulatory approvals. The current schedule assumes that the required approvals will be obtained before the planned construction start. If the process takes longer, the launch and handover dates may also need to change. To mitigate this risk, the project team proposes monitoring the approval milestones more closely and establishing decision points before major capital commitments.\n\nThe second risk is construction cost escalation. Several packages have not yet been awarded, so their final prices remain uncertain. We recommend validating the latest estimates, reviewing the scope, and testing a higher-cost scenario. A contingency allowance may help absorb part of the additional expenditure, but it does not eliminate the underlying risk.\n\nThe third risk concerns market absorption. The proposed sales plan assumes that demand will improve after the introduction of revised products and payment terms. If the market response is weaker than expected, collections may fall below forecast and funding pressure may increase. The team should therefore consider a downside sales scenario and review the flexibility of the phasing plan.\n\nFinally, the project depends on the availability of funding at the required times. A confirmed funding source is not necessarily available for immediate drawdown. We need to check the relevant conditions and timing.\n\nOur next step is to prioritize these risks based on their potential impact and the evidence available regarding likelihood. Each material risk should have an owner, a proposed mitigation measure, and a monitoring indicator. We should also identify the residual exposure after mitigation rather than assume that every risk can be eliminated.",
+      "questions": [
+        [
+          "What are the four risk categories?",
+          "Approval, construction, market demand and funding."
+        ],
+        [
+          "How might approval risk be mitigated?",
+          "Monitor milestones and establish decision points."
+        ],
+        [
+          "Why are costs uncertain?",
+          "Some packages have not been awarded."
+        ],
+        [
+          "What can happen if absorption is weaker?",
+          "Lower collections and higher funding pressure."
+        ],
+        [
+          "Why is confirmed funding not enough?",
+          "Drawdown timing and conditions matter."
+        ],
+        [
+          "What should each material risk have?",
+          "Owner, mitigation measure and monitoring indicator."
+        ]
+      ],
+      "vocab": [
+        [
+          "risk exposure",
+          "mức độ chịu rủi ro",
+          "Assess exposure to cost inflation.",
+          "rɪsk ɪkˈspoʊʒər",
+          "reduce risk exposure",
+          "vulnerability",
+          "—",
+          "exposure to"
+        ],
+        [
+          "likelihood",
+          "khả năng xảy ra",
+          "The likelihood remains unclear.",
+          "ˈlaɪklihʊd",
+          "assess likelihood",
+          "probability",
+          "—",
+          "likelihood of"
+        ],
+        [
+          "impact",
+          "tác động",
+          "Assess the impact on returns.",
+          "ˈɪmpækt",
+          "material impact",
+          "effect",
+          "—",
+          "impact on"
+        ],
+        [
+          "mitigate",
+          "giảm thiểu",
+          "The measure mitigates risk.",
+          "ˈmɪtəɡeɪt",
+          "mitigate a risk",
+          "reduce",
+          "exacerbate",
+          "mitigate + N"
+        ],
+        [
+          "residual risk",
+          "rủi ro còn lại",
+          "Residual risk remains.",
+          "rɪˈzɪdʒuəl rɪsk",
+          "assess residual risk",
+          "remaining risk",
+          "—",
+          "after mitigation"
+        ],
+        [
+          "regulatory approval",
+          "phê duyệt pháp lý",
+          "The plan requires approval.",
+          "ˈreɡjələtɔːri əˈpruːvəl",
+          "obtain regulatory approval",
+          "official authorization",
+          "—",
+          "approval for"
+        ],
+        [
+          "decision point",
+          "mốc ra quyết định",
+          "Set a decision point.",
+          "dɪˈsɪʒən pɔɪnt",
+          "establish decision points",
+          "decision gate",
+          "—",
+          "point in"
+        ],
+        [
+          "cost escalation",
+          "gia tăng chi phí",
+          "Cost escalation is a risk.",
+          "kɔːst ˌeskəˈleɪʃən",
+          "construction cost escalation",
+          "cost increase",
+          "cost reduction",
+          "escalation in"
+        ],
+        [
+          "contingency allowance",
+          "khoản dự phòng",
+          "Review the contingency allowance.",
+          "kənˈtɪndʒənsi əˈlaʊəns",
+          "include a contingency allowance",
+          "contingency reserve",
+          "—",
+          "allowance for"
+        ],
+        [
+          "weaker-than-expected",
+          "yếu hơn dự kiến",
+          "Weaker-than-expected demand raises risk.",
+          "ˈwiːkər ðæn ɪkˈspektɪd",
+          "weaker-than-expected demand",
+          "below expectations",
+          "stronger-than-expected",
+          "adj + N"
+        ],
+        [
+          "adversely",
+          "theo hướng bất lợi",
+          "Delays could adversely affect returns.",
+          "ædˈvɜːrsli",
+          "adversely affect cash flow",
+          "negatively",
+          "favorably",
+          "adverb"
+        ],
+        [
+          "monitoring indicator",
+          "chỉ báo theo dõi",
+          "Define monitoring indicators.",
+          "ˈmɑːnətərɪŋ ˈɪndəkeɪtər",
+          "define a monitoring indicator",
+          "tracking metric",
+          "—",
+          "indicator for"
+        ],
+        [
+          "risk owner",
+          "đầu mối phụ trách rủi ro",
+          "Each risk needs an owner.",
+          "rɪsk ˈoʊnər",
+          "assign a risk owner",
+          "responsible party",
+          "—",
+          "owner of"
+        ],
+        [
+          "trigger",
+          "điều kiện kích hoạt",
+          "Set a trigger for review.",
+          "ˈtrɪɡər",
+          "define a trigger for action",
+          "activation condition",
+          "—",
+          "trigger for"
+        ],
+        [
+          "exacerbate",
+          "làm trầm trọng",
+          "Delays could exacerbate funding pressure.",
+          "ɪɡˈzæsərbeɪt",
+          "exacerbate funding pressure",
+          "worsen",
+          "alleviate",
+          "exacerbate + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Có rủi ro tiến độ phê duyệt kéo dài hơn dự kiến.",
+          "There is a risk that + clause",
+          "There is a risk that the approval process will take longer than expected.",
+          "Approval may take longer than anticipated.",
+          "Risk that."
+        ],
+        [
+          "Chậm bàn giao có thể ảnh hưởng bất lợi đến dòng tiền.",
+          "X could adversely affect + N",
+          "A handover delay could adversely affect cash flow.",
+          "Delayed handover could put pressure on cash flow.",
+          "Adversely + verb."
+        ],
+        [
+          "Chúng tôi đánh giá rủi ro theo khả năng xảy ra và mức độ tác động.",
+          "We assess X in terms of likelihood and impact.",
+          "We assess risks in terms of likelihood and impact.",
+          "We evaluate each risk based on its probability and potential impact.",
+          "Không gán xác suất khi chưa có dữ liệu."
+        ],
+        [
+          "Để giảm rủi ro, chúng tôi đề xuất triển khai theo giai đoạn.",
+          "To mitigate this risk, we propose + N/V-ing",
+          "To mitigate this risk, we propose implementing the project in phases.",
+          "We propose phased implementation to reduce this risk.",
+          "Mitigate risk."
+        ],
+        [
+          "Rủi ro còn lại vẫn đáng kể dù đã điều chỉnh tiến độ.",
+          "The residual risk remains + adj",
+          "The residual risk remains significant despite the schedule adjustment.",
+          "The schedule adjustment reduces the risk, but does not eliminate it.",
+          "Residual risk."
+        ],
+        [
+          "Chúng tôi phân loại rủi ro theo bốn nhóm.",
+          "",
+          "We've grouped the risks into four categories.",
+          "We've classified the risks into four main categories.",
+          "Group into."
+        ],
+        [
+          "Tiến độ hiện tại giả định phê duyệt đúng hạn.",
+          "",
+          "The current schedule assumes timely approval.",
+          "The plan is based on obtaining approvals on time.",
+          "Assume."
+        ],
+        [
+          "Chúng tôi cần theo dõi sát hơn các mốc phê duyệt.",
+          "",
+          "We need to monitor the approval milestones more closely.",
+          "Closer monitoring of approval milestones is needed.",
+          "Closely."
+        ],
+        [
+          "Các gói chưa trao thầu có thể phát sinh tăng chi phí.",
+          "",
+          "Unawarded packages may be subject to cost increases.",
+          "Costs for packages not yet awarded could rise.",
+          "May be subject to."
+        ],
+        [
+          "Dự phòng có thể hấp thụ một phần chi phí phát sinh.",
+          "",
+          "The contingency allowance may absorb part of the additional expenditure.",
+          "The contingency may cover some of the extra costs.",
+          "Absorb."
+        ],
+        [
+          "Rủi ro thị trường có thể làm trầm trọng áp lực vốn.",
+          "",
+          "Market risk could exacerbate funding pressure.",
+          "Weaker demand could increase pressure on funding.",
+          "Exacerbate."
+        ],
+        [
+          "Nguồn vốn đã được xác nhận chưa chắc giải ngân ngay được.",
+          "",
+          "Confirmed funding may not be available for immediate drawdown.",
+          "Funding commitments do not necessarily mean immediate availability.",
+          "Drawdown."
+        ],
+        [
+          "Mỗi rủi ro trọng yếu cần có một đầu mối phụ trách.",
+          "",
+          "Each material risk should have a designated owner.",
+          "A responsible party should be assigned to every material risk.",
+          "Designated."
+        ],
+        [
+          "Chúng tôi sẽ xác định điều kiện kích hoạt việc rà soát lại.",
+          "",
+          "We'll define the triggers for reassessment.",
+          "We'll specify when the risks should be reviewed again.",
+          "Trigger for."
+        ],
+        [
+          "Các biện pháp giảm thiểu không loại bỏ hoàn toàn rủi ro.",
+          "",
+          "The mitigation measures do not eliminate all risk.",
+          "Some exposure remains even after mitigation.",
+          "Residual."
+        ]
+      ],
+      "paragraph": [
+        "Rủi ro chính liên quan đến phê duyệt, chi phí xây dựng, hấp thụ và nguồn vốn. Chậm phê duyệt có thể ảnh hưởng đến ngày mở bán và bàn giao. Để giảm rủi ro, chúng tôi đề xuất theo dõi các mốc trọng yếu và kiểm tra kịch bản bất lợi. Mỗi rủi ro cần có đầu mối và chỉ báo theo dõi. Chúng tôi cũng cần đánh giá mức độ rủi ro còn lại sau khi áp dụng biện pháp giảm thiểu.",
+        "The main risks relate to approvals, construction costs, absorption, and funding. Approval delays could affect launch and handover dates. To mitigate these risks, we propose monitoring key milestones and testing downside scenarios. Each risk needs an owner and a monitoring indicator. We also need to assess the residual exposure after implementing mitigation measures.",
+        "Không biến risk thành issue đã xảy ra; phân biệt likelihood, impact, mitigation."
+      ]
+    },
+    "111": {
+      "vi": "Phân tích kịch bản và độ nhạy",
+      "objectives": [
+        "Trình bày base, upside và downside cases.",
+        "Phân biệt scenario analysis với sensitivity analysis.",
+        "Giải thích tác động giả định và ngưỡng quyết định."
+      ],
+      "warmup": "5 phút: nêu quan điểm về một phương án đầu tư giả định bằng 3 câu tiếng Anh. Mọi tình huống và số liệu trong bài chỉ dùng để luyện ngôn ngữ.",
+      "structures": [
+        [
+          "Under the base case, we assume + N/that",
+          "Nêu cơ sở.",
+          "Under the base case, we assume that selling prices remain unchanged.",
+          "Trong kịch bản cơ sở, chúng tôi giả định giá không đổi.",
+          "Under a case."
+        ],
+        [
+          "The downside case assumes + N",
+          "Mô tả bất lợi.",
+          "The downside case assumes a 20 percent lower sales pace.",
+          "Kịch bản bất lợi giả định tốc độ bán thấp hơn 20%.",
+          "Nêu rõ baseline."
+        ],
+        [
+          "Holding all other assumptions constant, ...",
+          "Độ nhạy một biến.",
+          "Holding all other assumptions constant, higher costs reduce IRR.",
+          "Giữ các giả định khác không đổi, chi phí tăng làm IRR giảm.",
+          "Ceteris paribus."
+        ],
+        [
+          "X is particularly sensitive to + N",
+          "Nêu biến nhạy.",
+          "Returns are particularly sensitive to collection timing.",
+          "Hiệu quả đặc biệt nhạy với thời điểm thu tiền.",
+          "Sensitive to."
+        ],
+        [
+          "X would need to reach Y for + N + to V",
+          "Nêu ngưỡng.",
+          "The selling price would need to reach the target level for the project to meet the IRR hurdle.",
+          "Giá cần đạt mức mục tiêu để dự án đáp ứng ngưỡng IRR.",
+          "Would need to."
+        ]
+      ],
+      "transcript": "We have prepared three illustrative scenarios to evaluate the financial impact of a revised development strategy. The base case uses assumptions that the team considers reasonable for planning purposes, while the upside and downside cases reflect alternative combinations of market and cost conditions. These are not predictions of three guaranteed outcomes.\n\nUnder the base case, the model assumes unchanged average selling prices, a gradual improvement in absorption, and construction costs in line with the latest estimate. For illustration, the resulting project-level IRR is 12 percent. The upside case assumes faster absorption and somewhat higher selling prices, while maintaining the same construction cost assumptions. The modeled IRR rises to 15 percent.\n\nThe downside case assumes a slower sales pace and higher construction costs. Under this combination, projected IRR declines to 8 percent. The funding requirement also increases because receipts arrive later while construction payments continue. The purpose of the downside case is to understand the project's exposure to a plausible adverse combination of assumptions.\n\nIn addition to the scenarios, we have conducted a sensitivity analysis. We change one input at a time while holding the other assumptions constant. This helps identify which variables have the greatest effect on a selected financial indicator. For example, we might increase construction costs by five percent and observe the impact on IRR, or extend the collection period by six months and assess the change in peak funding.\n\nA scenario analysis differs from a sensitivity analysis because several assumptions may change together in a scenario. Interactions between these assumptions can produce outcomes that are not obvious from a one-variable test. We should therefore use both approaches.\n\nThe next step is to compare the results with the applicable investment hurdle and funding constraints. We can also calculate the break-even selling price or the sales pace required to meet a specified target, provided that the other assumptions are clearly defined. These analyses help management understand not only the expected outcome but also the conditions under which the investment would remain acceptable.",
+      "questions": [
+        [
+          "What is the illustrative base-case IRR?",
+          "12 percent."
+        ],
+        [
+          "What does the upside case assume?",
+          "Faster absorption and higher prices."
+        ],
+        [
+          "What is the downside-case IRR?",
+          "8 percent."
+        ],
+        [
+          "Why does downside funding increase?",
+          "Receipts are later while costs continue."
+        ],
+        [
+          "How does one-variable sensitivity work?",
+          "Change one input, hold others constant."
+        ],
+        [
+          "What is the next step?",
+          "Compare results with hurdle and funding constraints."
+        ]
+      ],
+      "vocab": [
+        [
+          "base case",
+          "kịch bản cơ sở",
+          "The base case assumes stable prices.",
+          "beɪs keɪs",
+          "base-case assumptions",
+          "central case",
+          "—",
+          "under the base case"
+        ],
+        [
+          "upside case",
+          "kịch bản thuận lợi",
+          "The upside case assumes faster sales.",
+          "ˈʌpsaɪd keɪs",
+          "test an upside case",
+          "favorable scenario",
+          "downside case",
+          "under + case"
+        ],
+        [
+          "downside case",
+          "kịch bản bất lợi",
+          "Test a downside case.",
+          "ˈdaʊnsaɪd keɪs",
+          "model a downside case",
+          "adverse scenario",
+          "upside case",
+          "under + case"
+        ],
+        [
+          "scenario analysis",
+          "phân tích kịch bản",
+          "Scenario analysis tests combinations.",
+          "səˈnerioʊ əˈnæləsɪs",
+          "conduct scenario analysis",
+          "alternative-case analysis",
+          "—",
+          "analysis of"
+        ],
+        [
+          "sensitivity analysis",
+          "phân tích độ nhạy",
+          "Sensitivity analysis identifies drivers.",
+          "ˌsensəˈtɪvəti əˈnæləsɪs",
+          "perform sensitivity analysis",
+          "input sensitivity test",
+          "—",
+          "sensitivity to"
+        ],
+        [
+          "all else being equal",
+          "các yếu tố khác không đổi",
+          "All else being equal, costs rise.",
+          "ɔːl els ˈbiːɪŋ ˈiːkwəl",
+          "all else being equal",
+          "other things unchanged",
+          "—",
+          "fixed phrase"
+        ],
+        [
+          "plausible",
+          "hợp lý, có thể xảy ra",
+          "Use plausible assumptions.",
+          "ˈplɔːzəbəl",
+          "plausible adverse scenario",
+          "credible",
+          "implausible",
+          "adj + N"
+        ],
+        [
+          "adverse",
+          "bất lợi",
+          "Assess adverse conditions.",
+          "ædˈvɜːrs",
+          "adverse conditions",
+          "unfavorable",
+          "favorable",
+          "adverse to"
+        ],
+        [
+          "variable",
+          "biến số",
+          "Test each variable.",
+          "ˈveriəbəl",
+          "key input variable",
+          "factor",
+          "constant",
+          "variable in"
+        ],
+        [
+          "interaction",
+          "tương tác",
+          "Consider interactions between inputs.",
+          "ˌɪntərˈækʃən",
+          "interaction between assumptions",
+          "interplay",
+          "—",
+          "between"
+        ],
+        [
+          "investment hurdle",
+          "ngưỡng hiệu quả đầu tư",
+          "The case falls below the hurdle.",
+          "ɪnˈvestmənt ˈhɜːrdəl",
+          "meet the investment hurdle",
+          "minimum target return",
+          "—",
+          "hurdle for"
+        ],
+        [
+          "break-even price",
+          "giá hòa vốn",
+          "Calculate the break-even price.",
+          "ˈbreɪk ˌiːvən praɪs",
+          "calculate the break-even price",
+          "zero-profit price (tùy định nghĩa)",
+          "—",
+          "break-even under assumptions"
+        ],
+        [
+          "constraint",
+          "ràng buộc",
+          "Funding constraints matter.",
+          "kənˈstreɪnt",
+          "funding constraint",
+          "limitation",
+          "—",
+          "constraint on"
+        ],
+        [
+          "influence",
+          "ảnh hưởng",
+          "Timing influences returns.",
+          "ˈɪnfluəns",
+          "strong influence on returns",
+          "effect",
+          "—",
+          "influence on"
+        ],
+        [
+          "robustness",
+          "độ vững trước thay đổi",
+          "Assess the robustness of the plan.",
+          "roʊˈbʌstnəs",
+          "test robustness",
+          "resilience",
+          "fragility",
+          "robustness of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Trong kịch bản cơ sở, chúng tôi giả định giá không đổi.",
+          "Under the base case, we assume + N/that",
+          "Under the base case, we assume that selling prices remain unchanged.",
+          "The base case assumes unchanged selling prices.",
+          "Under a case."
+        ],
+        [
+          "Kịch bản bất lợi giả định tốc độ bán thấp hơn 20%.",
+          "The downside case assumes + N",
+          "The downside case assumes a 20 percent lower sales pace.",
+          "In the downside case, the sales pace is 20 percent below the base case.",
+          "Nêu rõ baseline."
+        ],
+        [
+          "Giữ các giả định khác không đổi, chi phí tăng làm IRR giảm.",
+          "Holding all other assumptions constant, ...",
+          "Holding all other assumptions constant, higher costs reduce IRR.",
+          "All else being equal, higher costs lower the IRR.",
+          "Ceteris paribus."
+        ],
+        [
+          "Hiệu quả đặc biệt nhạy với thời điểm thu tiền.",
+          "X is particularly sensitive to + N",
+          "Returns are particularly sensitive to collection timing.",
+          "Collection timing has a strong influence on returns.",
+          "Sensitive to."
+        ],
+        [
+          "Giá cần đạt mức mục tiêu để dự án đáp ứng ngưỡng IRR.",
+          "X would need to reach Y for + N + to V",
+          "The selling price would need to reach the target level for the project to meet the IRR hurdle.",
+          "Meeting the IRR hurdle would require the target selling price.",
+          "Would need to."
+        ],
+        [
+          "Kịch bản cơ sở không phải kết quả chắc chắn.",
+          "",
+          "The base case is not a guaranteed outcome.",
+          "The base case is a planning assumption, not a certainty.",
+          "Guaranteed."
+        ],
+        [
+          "Kịch bản thuận lợi giả định tốc độ bán nhanh hơn.",
+          "",
+          "The upside case assumes a faster sales pace.",
+          "The upside scenario is based on stronger absorption.",
+          "Assumes."
+        ],
+        [
+          "IRR minh họa tăng lên 15% trong kịch bản thuận lợi.",
+          "",
+          "The illustrative IRR rises to 15 percent under the upside case.",
+          "The upside case produces a modeled IRR of 15 percent.",
+          "Illustrative."
+        ],
+        [
+          "Chi phí cao hơn và doanh số thấp hơn có thể xảy ra đồng thời.",
+          "",
+          "Higher costs and lower sales may occur at the same time.",
+          "Cost escalation and slower sales can occur together.",
+          "Together."
+        ],
+        [
+          "Hãy thay đổi một đầu vào tại một thời điểm.",
+          "",
+          "Change one input at a time.",
+          "Vary one assumption at a time.",
+          "At a time."
+        ],
+        [
+          "Phân tích này giúp xác định biến có tác động lớn nhất.",
+          "",
+          "This analysis helps identify the variables with the greatest impact.",
+          "The analysis highlights the most influential inputs.",
+          "Influential."
+        ],
+        [
+          "Chúng tôi cần xét tương tác giữa các giả định.",
+          "",
+          "We need to consider interactions between the assumptions.",
+          "We should assess how the assumptions interact.",
+          "Interact."
+        ],
+        [
+          "Kịch bản bất lợi thấp hơn ngưỡng hiệu quả đầu tư.",
+          "",
+          "The downside case falls below the investment hurdle.",
+          "Projected returns under the downside case do not meet the hurdle.",
+          "Falls below."
+        ],
+        [
+          "Chúng tôi có thể tính giá hòa vốn dựa trên các giả định hiện tại.",
+          "",
+          "We can calculate the break-even price based on the current assumptions.",
+          "The break-even price can be derived using the current inputs.",
+          "Define break-even."
+        ],
+        [
+          "Chúng tôi muốn hiểu phương án vững đến đâu trước biến động thị trường.",
+          "",
+          "We want to understand how robust the plan is to market fluctuations.",
+          "We want to assess the plan's resilience under changing market conditions.",
+          "Robust to."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi đã xây dựng ba kịch bản để đánh giá phương án mới. IRR cấp dự án minh họa lần lượt là 12%, 15% và 8% trong các kịch bản cơ sở, thuận lợi và bất lợi. Phân tích độ nhạy thay đổi một biến tại một thời điểm, trong khi phân tích kịch bản có thể thay đổi nhiều giả định đồng thời. Chúng tôi cần so sánh kết quả với ngưỡng hiệu quả và giới hạn vốn. Điều quan trọng là xác định điều kiện để phương án vẫn chấp nhận được.",
+        "We've developed three scenarios to assess the revised option. The illustrative project-level IRRs are 12, 15, and 8 percent under the base, upside, and downside cases, respectively. Sensitivity analysis changes one variable at a time, whereas scenario analysis may change several assumptions together. We need to compare the results with the investment hurdle and funding constraints. The key is to identify the conditions under which the option remains acceptable.",
+        "Respectively; phân biệt scenario/sensitivity; các IRR là ví dụ giả định."
+      ]
+    },
+    "112": {
+      "vi": "Đánh giá thị trường và đối thủ cạnh tranh",
+      "objectives": [
+        "Mô tả nguồn cung, nhu cầu, hấp thụ và định vị.",
+        "So sánh giá và chính sách bán trên cùng cơ sở.",
+        "Phân biệt dữ kiện thị trường và nhận định."
+      ],
+      "warmup": "5 phút: nêu quan điểm về một phương án đầu tư giả định bằng 3 câu tiếng Anh. Mọi tình huống và số liệu trong bài chỉ dùng để luyện ngôn ngữ.",
+      "structures": [
+        [
+          "Market demand is supported by + N",
+          "Nêu yếu tố hỗ trợ nhu cầu.",
+          "Market demand is supported by employment growth in the area.",
+          "Nhu cầu được hỗ trợ bởi tăng trưởng việc làm trong khu vực.",
+          "Nêu bằng chứng nếu khẳng định."
+        ],
+        [
+          "X is positioned at + price/segment",
+          "Nêu định vị.",
+          "The project is positioned in the upper-mid-range segment.",
+          "Dự án được định vị trong phân khúc trung cao cấp.",
+          "In segment; at price point."
+        ],
+        [
+          "X is priced at a premium to + N",
+          "Nêu premium.",
+          "The project is priced at a premium to comparable developments.",
+          "Dự án có giá cao hơn các sản phẩm tương đương.",
+          "Premium to."
+        ],
+        [
+          "The available evidence suggests + clause",
+          "Nhận định có căn cứ giới hạn.",
+          "The available evidence suggests that buyers are sensitive to payment terms.",
+          "Dữ liệu hiện có cho thấy người mua nhạy cảm với lịch thanh toán.",
+          "Suggests."
+        ],
+        [
+          "We need to distinguish A from B.",
+          "Phân biệt chỉ tiêu.",
+          "We need to distinguish asking prices from actual transaction prices.",
+          "Chúng ta cần phân biệt giá rao và giá giao dịch thực tế.",
+          "Distinguish from."
+        ]
+      ],
+      "transcript": "The purpose of our market review is to assess whether the proposed sales assumptions are consistent with the competitive environment. We have selected a group of hypothetical comparable developments based on location, target customers, product type, and expected delivery period. A project in a different segment may provide useful context, but it should not necessarily be used as a direct price benchmark.\n\nOur review considers both current supply and the expected pipeline of future launches. Several developments may enter the market during the proposed sales period. This could increase competition, especially if the projects target customers with similar purchasing power. We should assess not only the number of available units but also the extent to which those units compete directly with our product offering.\n\nPricing requires careful comparison. Advertised asking prices may differ from contract prices after discounts and effective prices after customer support. We also need to check the area definition, unit size, and included facilities before comparing prices per square meter. A higher price per square meter does not necessarily imply a higher total purchase price if the unit sizes differ significantly.\n\nThe available information suggests that buyers may be particularly sensitive to the initial payment and the length of the collection schedule. However, customer inquiries and expressions of interest are not the same as signed sales contracts. We should avoid treating reservation data as confirmed absorption unless the definition and conversion status are clear.\n\nThe project may benefit from river views and planned transport improvements. Nevertheless, a price premium needs to be supported by features that customers value and are willing to pay for. Future amenities should be considered separately from facilities that are already operational.\n\nOur conclusion is that the proposed price and absorption assumptions warrant further validation. We recommend updating the comparable database, documenting the basis of each price observation, and testing the financial impact of a more competitive market environment. This will allow the feasibility study to reflect both the project's potential advantages and the uncertainties surrounding future demand.",
+      "questions": [
+        [
+          "How were comparables selected?",
+          "Location, customers, product and delivery period."
+        ],
+        [
+          "Why review future launch pipeline?",
+          "It may increase competition."
+        ],
+        [
+          "What price definitions must be distinguished?",
+          "Asking, contract and effective prices."
+        ],
+        [
+          "What should be checked when comparing price per square meter?",
+          "Area definition, unit size and inclusions."
+        ],
+        [
+          "Are inquiries equivalent to signed contracts?",
+          "No."
+        ],
+        [
+          "What does the speaker recommend?",
+          "Update comparables, document price basis and test competition."
+        ]
+      ],
+      "vocab": [
+        [
+          "supply pipeline",
+          "nguồn cung dự kiến",
+          "Assess the supply pipeline.",
+          "səˈplaɪ ˈpaɪplaɪn",
+          "upcoming supply pipeline",
+          "future supply",
+          "existing supply",
+          "pipeline of"
+        ],
+        [
+          "comparable development",
+          "dự án so sánh",
+          "Select appropriate comparables.",
+          "ˈkɑːmpərəbəl dɪˈveləpmənt",
+          "select comparable developments",
+          "comparable project",
+          "—",
+          "comparable to"
+        ],
+        [
+          "price benchmark",
+          "mốc tham chiếu giá",
+          "Use a relevant price benchmark.",
+          "praɪs ˈbentʃmɑːrk",
+          "establish a price benchmark",
+          "price reference",
+          "—",
+          "benchmark for"
+        ],
+        [
+          "competitive environment",
+          "môi trường cạnh tranh",
+          "Competition is increasing.",
+          "kəmˈpetətɪv ɪnˈvaɪrənmənt",
+          "assess the competitive environment",
+          "market competition",
+          "—",
+          "environment for"
+        ],
+        [
+          "market positioning",
+          "định vị thị trường",
+          "Clarify market positioning.",
+          "ˈmɑːrkɪt pəˈzɪʃənɪŋ",
+          "define market positioning",
+          "product positioning",
+          "—",
+          "positioning in"
+        ],
+        [
+          "asking price",
+          "giá chào bán",
+          "Check asking prices.",
+          "ˈæskɪŋ praɪs",
+          "advertised asking price",
+          "offer price",
+          "transaction price",
+          "price for"
+        ],
+        [
+          "transaction price",
+          "giá giao dịch",
+          "Verify transaction prices.",
+          "trænˈzækʃən praɪs",
+          "actual transaction price",
+          "completed-sale price",
+          "asking price",
+          "price of"
+        ],
+        [
+          "price premium",
+          "mức giá cao hơn tham chiếu",
+          "The premium needs support.",
+          "praɪs ˈpriːmiəm",
+          "justify a price premium",
+          "premium pricing",
+          "discount",
+          "premium over/to"
+        ],
+        [
+          "reservation",
+          "đặt chỗ",
+          "Reservations are not contracts.",
+          "ˌrezərˈveɪʃən",
+          "customer reservation",
+          "booking",
+          "cancellation",
+          "reservation for"
+        ],
+        [
+          "conversion rate",
+          "tỷ lệ chuyển đổi",
+          "Monitor conversion rates.",
+          "kənˈvɜːrʒən reɪt",
+          "reservation conversion rate",
+          "conversion percentage",
+          "—",
+          "rate of"
+        ],
+        [
+          "operational",
+          "đang vận hành",
+          "The clubhouse is operational.",
+          "ˌɑːpəˈreɪʃənəl",
+          "operational facilities",
+          "in operation",
+          "planned (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "price sensitivity",
+          "độ nhạy với giá",
+          "Assess price sensitivity.",
+          "praɪs ˌsensəˈtɪvəti",
+          "buyer price sensitivity",
+          "price responsiveness",
+          "—",
+          "sensitivity to"
+        ],
+        [
+          "purchasing power",
+          "sức mua",
+          "Purchasing power affects demand.",
+          "ˈpɜːrtʃəsɪŋ ˈpaʊər",
+          "customer purchasing power",
+          "buying power",
+          "—",
+          "power of"
+        ],
+        [
+          "market evidence",
+          "bằng chứng thị trường",
+          "We need market evidence.",
+          "ˈmɑːrkɪt ˈevədəns",
+          "support with market evidence",
+          "market data",
+          "—",
+          "evidence for"
+        ],
+        [
+          "value proposition",
+          "giá trị mang lại cho khách hàng",
+          "Clarify the value proposition.",
+          "ˈvæljuː ˌprɑːpəˈzɪʃən",
+          "define a value proposition",
+          "customer benefit proposition",
+          "—",
+          "proposition for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nhu cầu được hỗ trợ bởi tăng trưởng việc làm trong khu vực.",
+          "Market demand is supported by + N",
+          "Market demand is supported by employment growth in the area.",
+          "Local employment growth may support housing demand.",
+          "Nêu bằng chứng nếu khẳng định."
+        ],
+        [
+          "Dự án được định vị trong phân khúc trung cao cấp.",
+          "X is positioned at + price/segment",
+          "The project is positioned in the upper-mid-range segment.",
+          "The project targets the upper-mid-range market.",
+          "In segment; at price point."
+        ],
+        [
+          "Dự án có giá cao hơn các sản phẩm tương đương.",
+          "X is priced at a premium to + N",
+          "The project is priced at a premium to comparable developments.",
+          "The project commands a higher asking price than comparable developments.",
+          "Premium to."
+        ],
+        [
+          "Dữ liệu hiện có cho thấy người mua nhạy cảm với lịch thanh toán.",
+          "The available evidence suggests + clause",
+          "The available evidence suggests that buyers are sensitive to payment terms.",
+          "The evidence points to buyer sensitivity to payment terms.",
+          "Suggests."
+        ],
+        [
+          "Chúng ta cần phân biệt giá rao và giá giao dịch thực tế.",
+          "We need to distinguish A from B.",
+          "We need to distinguish asking prices from actual transaction prices.",
+          "Advertised prices should not be treated as completed transaction prices.",
+          "Distinguish from."
+        ],
+        [
+          "Chúng tôi chọn dự án so sánh dựa trên vị trí, sản phẩm và khách hàng mục tiêu.",
+          "",
+          "We select comparable developments based on location, product type, and target customers.",
+          "Our comparables are selected using location, product, and customer criteria.",
+          "Based on."
+        ],
+        [
+          "Nguồn cung mới có thể gia nhập thị trường trong thời gian mở bán.",
+          "",
+          "New supply may enter the market during the sales period.",
+          "Additional projects could launch while we are selling.",
+          "Enter market."
+        ],
+        [
+          "Không phải mọi sản phẩm lân cận đều cạnh tranh trực tiếp.",
+          "",
+          "Not all nearby products compete directly with ours.",
+          "Some nearby developments serve different customer segments.",
+          "Not all."
+        ],
+        [
+          "Hãy kiểm tra định nghĩa diện tích trước khi so sánh đơn giá.",
+          "",
+          "Check the area definition before comparing unit prices.",
+          "Verify the floor-area basis before comparing prices per square meter.",
+          "Area basis."
+        ],
+        [
+          "Căn nhỏ hơn có thể có giá mỗi mét vuông cao hơn nhưng tổng giá thấp hơn.",
+          "",
+          "A smaller unit may have a higher price per square meter but a lower total price.",
+          "Smaller units can cost more per square meter while remaining cheaper overall.",
+          "Per square meter."
+        ],
+        [
+          "Dữ liệu đặt chỗ không nên được xem là hợp đồng đã ký.",
+          "",
+          "Reservation data should not be treated as signed sales contracts.",
+          "Bookings are not equivalent to executed sales contracts.",
+          "Treat as."
+        ],
+        [
+          "Chúng tôi cần kiểm tra tỷ lệ chuyển đổi từ đặt chỗ sang hợp đồng.",
+          "",
+          "We need to check the conversion rate from reservations to contracts.",
+          "We should assess how many reservations become signed contracts.",
+          "From/to."
+        ],
+        [
+          "Tiện ích đã vận hành cần được phân biệt với tiện ích dự kiến.",
+          "",
+          "Operational amenities should be distinguished from planned amenities.",
+          "Separate existing facilities from future facilities.",
+          "Distinguish."
+        ],
+        [
+          "Khách hàng có sẵn sàng trả giá cao hơn cho tầm nhìn ra sông không?",
+          "",
+          "Are buyers willing to pay a premium for river views?",
+          "Would customers pay more for a river view?",
+          "Premium for."
+        ],
+        [
+          "Chúng tôi cần thêm bằng chứng để xác minh giá và tốc độ bán.",
+          "",
+          "We need further evidence to validate pricing and absorption.",
+          "Additional market data is required to support the sales assumptions.",
+          "Validate."
+        ]
+      ],
+      "paragraph": [
+        "Nguồn cung dự kiến có thể làm tăng cạnh tranh trong thời gian mở bán. Chúng tôi cần so sánh giá hợp đồng và giá thực tế sau hỗ trợ thay vì chỉ dùng giá chào bán. Dự án có lợi thế tiềm năng về tầm nhìn và kết nối, nhưng mức giá cao hơn cần có bằng chứng thị trường. Dữ liệu đặt chỗ cũng không đồng nghĩa với hợp đồng đã ký. Chúng tôi đề xuất cập nhật nhóm dự án so sánh và kiểm tra kịch bản cạnh tranh cao hơn.",
+        "Upcoming supply may increase competition during the sales period. We need to compare contract prices and effective prices after support rather than rely only on asking prices. The project may benefit from views and connectivity, but any price premium needs market evidence. Reservations are not equivalent to signed contracts. We recommend updating the comparable set and testing a more competitive market scenario.",
+        "So sánh đúng phân khúc, định nghĩa giá, diện tích, timing và trạng thái giao dịch."
+      ]
+    },
+    "113": {
+      "vi": "Đánh giá tính khả thi và lựa chọn phương án",
+      "objectives": [
+        "Kết hợp tiêu chí pháp lý, kỹ thuật, thương mại và tài chính.",
+        "Trình bày điều kiện phê duyệt và trade-offs.",
+        "Phân biệt khả thi có điều kiện và khuyến nghị triển khai."
+      ],
+      "warmup": "5 phút: nêu quan điểm về một phương án đầu tư giả định bằng 3 câu tiếng Anh. Mọi tình huống và số liệu trong bài chỉ dùng để luyện ngôn ngữ.",
+      "structures": [
+        [
+          "X appears feasible from a + perspective",
+          "Nêu góc độ.",
+          "The option appears feasible from a technical perspective.",
+          "Phương án có vẻ khả thi về mặt kỹ thuật.",
+          "Appears ≠ confirmed."
+        ],
+        [
+          "The feasibility of X depends on + N",
+          "Nêu điều kiện.",
+          "The feasibility of the option depends on planning approval.",
+          "Tính khả thi của phương án phụ thuộc vào phê duyệt quy hoạch.",
+          "Depends on."
+        ],
+        [
+          "While A offers X, B provides Y.",
+          "So sánh lợi ích.",
+          "While Option A offers lower costs, Option B provides greater flexibility.",
+          "Trong khi A giảm chi phí, B tăng tính linh hoạt.",
+          "While contrast."
+        ],
+        [
+          "X does not meet the minimum requirement for + N",
+          "Nêu không đạt.",
+          "The option does not meet the minimum return requirement.",
+          "Phương án không đáp ứng ngưỡng hiệu quả tối thiểu.",
+          "Không suy ra mọi tiêu chí đều thất bại."
+        ],
+        [
+          "We recommend proceeding with X, subject to Y.",
+          "Nêu đề xuất có điều kiện.",
+          "We recommend proceeding with further analysis of Option B, subject to legal confirmation.",
+          "Chúng tôi đề xuất tiếp tục phân tích phương án B với điều kiện xác nhận pháp lý.",
+          "Proceed with analysis khác proceed with investment."
+        ]
+      ],
+      "transcript": "We have completed an initial comparison of two hypothetical development options for a mixed-use site. Option A retains the current layout and can potentially proceed without a major redesign. Option B introduces a revised layout that reduces construction complexity and improves the proposed product offering, but it may require additional planning approval.\n\nFrom a technical perspective, both options appear feasible based on the preliminary design review. Option A has the advantage of an earlier potential start because it is closer to the existing approved design. Option B could achieve lower construction costs, although the estimate remains subject to detailed design and contractor confirmation.\n\nCommercially, Option B may offer a more attractive product mix and better use of the site's available space. The sales team expects that these changes could improve customer interest. Nevertheless, the proposed absorption and pricing assumptions need to be validated against comparable developments.\n\nThe financial comparison indicates that Option B has a stronger projected return under the current assumptions. For illustration, the modeled IRRs are 8 percent for Option A and 11 percent for Option B, against an illustrative investment hurdle of 12 percent. Neither option currently meets the target. Option B also carries a potential approval delay, which could weaken its expected financial advantage.\n\nWe therefore need to consider whether the potential benefits of Option B justify the additional approval requirements and time needed for redesign. A sensitivity analysis should examine the impact of a longer approval period, higher construction costs, and changes in selling prices. We should also determine whether adjustments to the product mix or implementation schedule could improve the results.\n\nOur recommendation is to continue evaluating Option B rather than commit to implementation at this stage. The next steps are to confirm the planning requirements, validate the cost estimate, and test the key commercial assumptions. If the revised assessment demonstrates acceptable returns and manageable risks, a formal investment recommendation can be prepared.\n\nA feasibility conclusion should make clear what is supported by evidence, what remains conditional, and which decisions are being requested. A preferred option is not automatically an approved option.",
+      "questions": [
+        [
+          "What is Option A's main advantage?",
+          "Potential earlier start under current layout."
+        ],
+        [
+          "What is Option B's potential benefit?",
+          "Lower complexity, better product offering and lower costs."
+        ],
+        [
+          "What might Option B require?",
+          "Additional planning approval."
+        ],
+        [
+          "What are the illustrative IRRs?",
+          "8 percent for A and 11 percent for B."
+        ],
+        [
+          "Do either meet the hurdle?",
+          "No, the hurdle is 12 percent."
+        ],
+        [
+          "What is the recommendation?",
+          "Further evaluation of B, not implementation approval."
+        ]
+      ],
+      "vocab": [
+        [
+          "technical feasibility",
+          "tính khả thi kỹ thuật",
+          "Review technical feasibility.",
+          "ˈteknɪkəl ˌfiːzəˈbɪləti",
+          "assess technical feasibility",
+          "technical viability",
+          "technical infeasibility",
+          "feasibility of"
+        ],
+        [
+          "planning approval",
+          "phê duyệt quy hoạch",
+          "The design may require planning approval.",
+          "ˈplænɪŋ əˈpruːvəl",
+          "obtain planning approval",
+          "planning consent",
+          "—",
+          "approval for"
+        ],
+        [
+          "layout",
+          "bố trí mặt bằng",
+          "Review the site layout.",
+          "ˈleɪaʊt",
+          "revise the layout",
+          "configuration",
+          "—",
+          "layout of"
+        ],
+        [
+          "redesign",
+          "thiết kế lại",
+          "The option requires redesign.",
+          "ˌriːdɪˈzaɪn",
+          "require a redesign",
+          "design revision",
+          "—",
+          "redesign of"
+        ],
+        [
+          "construction complexity",
+          "độ phức tạp xây dựng",
+          "Reduce construction complexity.",
+          "kənˈstrʌkʃən kəmˈpleksəti",
+          "reduce construction complexity",
+          "technical complexity",
+          "simplicity",
+          "complexity of"
+        ],
+        [
+          "product offering",
+          "sản phẩm cung cấp",
+          "Review the product offering.",
+          "ˈprɑːdʌkt ˈɔːfərɪŋ",
+          "improve the product offering",
+          "product range",
+          "—",
+          "offering for"
+        ],
+        [
+          "trade-off",
+          "sự đánh đổi",
+          "There is a timing-cost trade-off.",
+          "ˈtreɪd ɔːf",
+          "evaluate the trade-offs",
+          "compromise",
+          "—",
+          "between A and B"
+        ],
+        [
+          "minimum requirement",
+          "yêu cầu tối thiểu",
+          "The project misses the minimum requirement.",
+          "ˈmɪnəməm rɪˈkwaɪərmənt",
+          "meet minimum requirements",
+          "minimum threshold",
+          "—",
+          "requirement for"
+        ],
+        [
+          "preferred option",
+          "phương án ưu tiên",
+          "B is the preferred option.",
+          "prɪˈfɜːrd ˈɑːpʃən",
+          "identify the preferred option",
+          "favored alternative",
+          "—",
+          "option for"
+        ],
+        [
+          "conditional",
+          "có điều kiện",
+          "The recommendation is conditional.",
+          "kənˈdɪʃənəl",
+          "conditional recommendation",
+          "contingent",
+          "unconditional",
+          "conditional on"
+        ],
+        [
+          "commit",
+          "cam kết",
+          "Do not commit yet.",
+          "kəˈmɪt",
+          "commit to implementation",
+          "pledge",
+          "withdraw",
+          "commit to N/V-ing"
+        ],
+        [
+          "implementation",
+          "triển khai",
+          "Implementation needs approval.",
+          "ˌɪmpləmenˈteɪʃən",
+          "implementation plan",
+          "execution",
+          "—",
+          "implementation of"
+        ],
+        [
+          "manageable",
+          "có thể kiểm soát",
+          "Risks must be manageable.",
+          "ˈmænɪdʒəbəl",
+          "manageable risk",
+          "controllable",
+          "unmanageable",
+          "adj + N"
+        ],
+        [
+          "advance",
+          "đưa tiến lên bước sau",
+          "Advance B to detailed review.",
+          "ədˈvæns",
+          "advance an option for review",
+          "progress",
+          "halt",
+          "advance X to Y"
+        ],
+        [
+          "formal recommendation",
+          "khuyến nghị chính thức",
+          "Prepare a formal recommendation.",
+          "ˈfɔːrməl ˌrekəmenˈdeɪʃən",
+          "prepare a formal recommendation",
+          "official proposal",
+          "—",
+          "recommendation for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Phương án có vẻ khả thi về mặt kỹ thuật.",
+          "X appears feasible from a + perspective",
+          "The option appears feasible from a technical perspective.",
+          "The option seems technically feasible.",
+          "Appears ≠ confirmed."
+        ],
+        [
+          "Tính khả thi của phương án phụ thuộc vào phê duyệt quy hoạch.",
+          "The feasibility of X depends on + N",
+          "The feasibility of the option depends on planning approval.",
+          "Planning approval is a key condition for the option's feasibility.",
+          "Depends on."
+        ],
+        [
+          "Trong khi A giảm chi phí, B tăng tính linh hoạt.",
+          "While A offers X, B provides Y.",
+          "While Option A offers lower costs, Option B provides greater flexibility.",
+          "Option A is less costly, whereas Option B is more flexible.",
+          "While contrast."
+        ],
+        [
+          "Phương án không đáp ứng ngưỡng hiệu quả tối thiểu.",
+          "X does not meet the minimum requirement for + N",
+          "The option does not meet the minimum return requirement.",
+          "The option falls short of the investment hurdle.",
+          "Không suy ra mọi tiêu chí đều thất bại."
+        ],
+        [
+          "Chúng tôi đề xuất tiếp tục phân tích phương án B với điều kiện xác nhận pháp lý.",
+          "We recommend proceeding with X, subject to Y.",
+          "We recommend proceeding with further analysis of Option B, subject to legal confirmation.",
+          "We suggest advancing Option B for further review, pending legal confirmation.",
+          "Proceed with analysis khác proceed with investment."
+        ],
+        [
+          "Phương án A gần với thiết kế đã được phê duyệt hơn.",
+          "",
+          "Option A is closer to the approved design.",
+          "Option A is more closely aligned with the existing approved layout.",
+          "Closer to."
+        ],
+        [
+          "Phương án B có thể giảm độ phức tạp thi công.",
+          "",
+          "Option B could reduce construction complexity.",
+          "Option B may simplify construction.",
+          "Could."
+        ],
+        [
+          "Dự toán phụ thuộc vào thiết kế chi tiết và xác nhận của nhà thầu.",
+          "",
+          "The estimate is subject to detailed design and contractor confirmation.",
+          "The cost estimate remains conditional on detailed design and contractor input.",
+          "Subject to."
+        ],
+        [
+          "Cả hai phương án có vẻ khả thi về kỹ thuật.",
+          "",
+          "Both options appear technically feasible.",
+          "The preliminary technical review suggests both are feasible.",
+          "Appears."
+        ],
+        [
+          "Cả hai phương án đều chưa đạt ngưỡng IRR.",
+          "",
+          "Neither option currently meets the IRR hurdle.",
+          "Both options fall short of the target IRR.",
+          "Neither singular."
+        ],
+        [
+          "Chậm phê duyệt có thể làm giảm lợi thế tài chính của B.",
+          "",
+          "An approval delay could weaken Option B's financial advantage.",
+          "Delayed approval may erode the expected benefit of Option B.",
+          "Erode."
+        ],
+        [
+          "Chúng ta cần đánh giá sự đánh đổi giữa chi phí và thời gian.",
+          "",
+          "We need to assess the trade-off between cost and timing.",
+          "We should weigh cost advantages against timing risks.",
+          "Weigh against."
+        ],
+        [
+          "Chúng tôi chưa đề xuất cam kết triển khai.",
+          "",
+          "We are not recommending a commitment to implementation yet.",
+          "We are not seeking implementation approval at this stage.",
+          "Commitment to."
+        ],
+        [
+          "Nếu kết quả phù hợp, chúng tôi sẽ lập khuyến nghị đầu tư chính thức.",
+          "",
+          "If the results are acceptable, we'll prepare a formal investment recommendation.",
+          "Subject to satisfactory results, we'll prepare a formal recommendation.",
+          "If."
+        ],
+        [
+          "Phương án được ưu tiên không đồng nghĩa với phương án đã phê duyệt.",
+          "",
+          "A preferred option is not necessarily an approved option.",
+          "Identifying a preferred option does not constitute approval.",
+          "Constitute."
+        ]
+      ],
+      "paragraph": [
+        "Phương án A có thể triển khai sớm hơn, trong khi phương án B có tiềm năng giảm chi phí và cải thiện sản phẩm. Tuy nhiên, B có thể cần phê duyệt quy hoạch bổ sung. Cả hai phương án hiện chưa đạt ngưỡng hiệu quả đầu tư giả định. Chúng tôi đề xuất tiếp tục đánh giá B với điều kiện xác minh pháp lý, chi phí và giả định bán hàng. Việc triển khai chỉ nên được xem xét sau khi có đủ cơ sở và phê duyệt phù hợp.",
+        "Option A may proceed earlier, whereas Option B offers potential cost reductions and a better product offering. However, B may require additional planning approval. Neither option currently meets the illustrative investment hurdle. We recommend continuing to evaluate B, subject to verification of legal requirements, costs, and sales assumptions. Implementation should only be considered once there is sufficient evidence and appropriate approval.",
+        "Tách feasibility, preference, recommendation và approval."
+      ]
+    },
     "121": {
       "vi": "Diễn đạt thận trọng – Hedging Language",
       "objectives": [
