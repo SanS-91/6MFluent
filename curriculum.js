@@ -21468,6 +21468,390 @@ window.FLUENT_DATA = {
         "Đại từ trong cụm tách được: figure it out, put it off, pass it on."
       ]
     },
+    "66": {
+      "vi": "Ôn tập 09 – Chunks, collocations và phrasal verbs",
+      "objectives": [
+        "Nhớ và sử dụng cụm make/do, take/have, get/give/keep.",
+        "Chọn phrasal verbs phù hợp ngữ cảnh.",
+        "Diễn đạt lại một ý bằng hai cách."
+      ],
+      "warmup": "5 phút: tự nhớ các cụm từ đã học. Làm bài dịch không gợi ý trước; sau khi đối chiếu, đọc thành tiếng và viết lại các câu còn vướng.",
+      "structures": [
+        [
+          "make up one's mind",
+          "Quyết định sau khi cân nhắc.",
+          "I haven't made up my mind yet.",
+          "Tôi vẫn chưa quyết định.",
+          "Không dịch make a mind."
+        ],
+        [
+          "do research / do some work",
+          "Thực hiện hoạt động.",
+          "I did some research before the meeting.",
+          "Tôi nghiên cứu một chút trước cuộc họp.",
+          "Research không đếm được."
+        ],
+        [
+          "have a look at + N",
+          "Xem qua.",
+          "Could you have a look at this file?",
+          "Bạn xem qua file này được không?",
+          "At + N."
+        ],
+        [
+          "keep someone informed/updated",
+          "Duy trì thông tin cho người khác.",
+          "Please keep me informed of any changes.",
+          "Vui lòng cập nhật cho tôi mọi thay đổi.",
+          "Informed of/about."
+        ],
+        [
+          "go over / bring up + N",
+          "Rà lại hoặc nêu vấn đề.",
+          "Let's go over the main points.",
+          "Hãy rà lại các ý chính.",
+          "Bring it up; go over it."
+        ]
+      ],
+      "transcript": "Our team recently took on a new assignment that involved reviewing several project forecasts. At first, I had trouble keeping track of the different versions because each department had sent its figures separately. I decided to make a list of outstanding items and get in touch with the people responsible for them.\n\nOne colleague did me a favor by showing me a tracking file that her team had used successfully. I took a look at the template and made a few adjustments to suit our needs. We agreed to keep everyone informed of important changes and set up a short weekly discussion. During the first meeting, our manager brought up a discrepancy between the sales forecast and the funding plan. We went over the main assumptions but could not figure out the cause immediately.\n\nI offered to look into the discrepancy and follow up with the sales team. It turned out that several customers had requested longer payment periods. The information had not been passed on to finance, so the model still reflected the original collection schedule. We worked out a preliminary estimate and gave our manager an update. Rather than put off the whole review, we marked the uncertain figures and continued with the remaining tasks.\n\nBy the end of the week, we had made considerable progress. We still needed to sort out a few issues, but the team had a clearer understanding of what had changed. I was pleased that everyone had made an effort to share information promptly.\n\nThe experience also reminded me of a useful approach to learning English. When I come across an unfamiliar expression, I try to make a note of how it is used rather than memorize a translation alone. I take advantage of opportunities to use it, and I ask for feedback when I get stuck. In the long run, these small habits can make a real difference.",
+      "questions": [
+        [
+          "What was difficult at first?",
+          "Tracking different forecast versions."
+        ],
+        [
+          "How did the colleague help?",
+          "Shared a tracking template."
+        ],
+        [
+          "What issue did the manager bring up?",
+          "A discrepancy between sales and funding forecasts."
+        ],
+        [
+          "What caused the discrepancy?",
+          "Extended payment periods were not passed on to finance."
+        ],
+        [
+          "Why did the team prepare a preliminary estimate?",
+          "To continue the review while identifying uncertainty."
+        ],
+        [
+          "What progress was made?",
+          "The changes became clearer and most tasks advanced."
+        ],
+        [
+          "How does the speaker learn unfamiliar expressions?",
+          "Notes usage, practices and asks for feedback."
+        ]
+      ],
+      "vocab": [
+        [
+          "straightforward",
+          "đơn giản, dễ xử lý",
+          "The process is fairly straightforward.",
+          "ˌstreɪtˈfɔːrwərd",
+          "straightforward process; straightforward answer",
+          "simple; uncomplicated",
+          "complicated; ambiguous",
+          "straightforward to + V"
+        ],
+        [
+          "keep up with",
+          "theo kịp",
+          "I struggle to keep up with the changes.",
+          "kiːp ʌp wɪð",
+          "keep up with changes; keep up with colleagues",
+          "stay abreast of",
+          "fall behind",
+          "with + noun"
+        ],
+        [
+          "put pressure on oneself",
+          "tự gây áp lực",
+          "I put too much pressure on myself.",
+          "pʊt ˈpreʃər ɑːn wʌnˈself",
+          "put too much pressure on yourself",
+          "be hard on oneself",
+          "ease the pressure on oneself",
+          "pressure on someone; pressure to + V"
+        ],
+        [
+          "make a decision",
+          "đưa ra quyết định",
+          "We made a decision yesterday.",
+          "meɪk ə dɪˈsɪʒən",
+          "make an informed decision",
+          "decide",
+          "remain undecided",
+          "decision on/about"
+        ],
+        [
+          "do research",
+          "nghiên cứu",
+          "I did some research.",
+          "duː rɪˈsɜːrtʃ",
+          "do market research",
+          "conduct research",
+          "—",
+          "research into/on"
+        ],
+        [
+          "make a list",
+          "lập danh sách",
+          "Make a list of priorities.",
+          "meɪk ə lɪst",
+          "make a shopping list",
+          "draw up a list",
+          "—",
+          "list of"
+        ],
+        [
+          "have an opportunity",
+          "có cơ hội",
+          "I had an opportunity to speak.",
+          "hæv ən ˌɑːpərˈtuːnəti",
+          "have a good opportunity",
+          "get a chance",
+          "miss an opportunity",
+          "opportunity to V"
+        ],
+        [
+          "have doubts",
+          "có nghi ngờ",
+          "I have doubts about the forecast.",
+          "hæv daʊts",
+          "have serious doubts",
+          "be uncertain",
+          "have confidence",
+          "doubts about"
+        ],
+        [
+          "take turns",
+          "thay phiên",
+          "We took turns speaking.",
+          "teɪk tɜːrnz",
+          "take turns doing something",
+          "alternate",
+          "—",
+          "turns + V-ing"
+        ],
+        [
+          "get used to",
+          "dần quen với",
+          "I got used to the system.",
+          "ɡet ˈjuːst tə",
+          "get used to a routine",
+          "adjust to",
+          "—",
+          "to N/V-ing"
+        ],
+        [
+          "get better at",
+          "giỏi hơn về",
+          "I'm getting better at writing.",
+          "ɡet ˈbetər æt",
+          "get better at speaking",
+          "improve at",
+          "get worse at",
+          "at V-ing"
+        ],
+        [
+          "get in touch",
+          "liên hệ",
+          "I'll get in touch with her.",
+          "ɡet ɪn tʌtʃ",
+          "get in touch with a colleague",
+          "contact",
+          "lose touch",
+          "with"
+        ],
+        [
+          "bring up",
+          "nêu ra",
+          "She brought up a concern.",
+          "brɪŋ ʌp",
+          "bring up an issue",
+          "raise",
+          "—",
+          "bring it up"
+        ],
+        [
+          "figure out",
+          "tìm ra",
+          "We figured out the cause.",
+          "ˈfɪɡjər aʊt",
+          "figure out how",
+          "work out",
+          "—",
+          "figure it out"
+        ],
+        [
+          "look into",
+          "tìm hiểu",
+          "I'll look into the matter.",
+          "lʊk ˈɪntu",
+          "look into a complaint",
+          "investigate",
+          "ignore",
+          "into + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi gặp khó khăn khi theo dõi các phiên bản khác nhau.",
+          "",
+          "I had trouble keeping track of the different versions.",
+          "I struggled to keep track of the different versions.",
+          "Have trouble V-ing."
+        ],
+        [
+          "Tôi lập danh sách các hạng mục chưa hoàn thành.",
+          "",
+          "I made a list of outstanding items.",
+          "I drew up a list of unresolved items.",
+          "Make a list."
+        ],
+        [
+          "Bạn giúp tôi xem qua file này được không?",
+          "",
+          "Could you do me a favor and take a look at this file?",
+          "Could you help me review this file?",
+          "Do a favor; take a look."
+        ],
+        [
+          "Chúng tôi đã điều chỉnh mẫu cho phù hợp nhu cầu.",
+          "",
+          "We made a few adjustments to the template to suit our needs.",
+          "We adapted the template to fit our needs.",
+          "Adjustments to."
+        ],
+        [
+          "Vui lòng cập nhật cho chúng tôi mọi thay đổi quan trọng.",
+          "",
+          "Please keep us informed of any major changes.",
+          "Please keep us updated on important changes.",
+          "Keep O informed."
+        ],
+        [
+          "Quản lý nêu một vấn đề trong cuộc họp.",
+          "",
+          "The manager brought up an issue during the meeting.",
+          "The manager raised an issue in the meeting.",
+          "Bring up."
+        ],
+        [
+          "Tôi sẽ tìm hiểu vấn đề và liên hệ lại bộ phận bán hàng.",
+          "",
+          "I'll look into the issue and follow up with the sales team.",
+          "I'll investigate the issue and contact the sales team again.",
+          "Look into; follow up with."
+        ],
+        [
+          "Hóa ra thông tin chưa được chuyển cho nhóm tài chính.",
+          "",
+          "It turned out that the information hadn't been passed on to finance.",
+          "We found that finance hadn't received the information.",
+          "Turn out."
+        ],
+        [
+          "Chúng tôi đã đạt tiến bộ mà không trì hoãn toàn bộ việc rà soát.",
+          "",
+          "We made progress without putting off the entire review.",
+          "We moved forward without postponing the whole review.",
+          "Without V-ing."
+        ],
+        [
+          "Tôi sẽ ghi chú cụm từ này và thử sử dụng trong ngữ cảnh khác.",
+          "",
+          "I'll make a note of this expression and try using it in another context.",
+          "I'll write down the phrase and practice using it in a different situation.",
+          "Make a note of."
+        ],
+        [
+          "Thay vì học thuộc từng từ, tôi chú ý cách các từ kết hợp với nhau.",
+          "",
+          "Rather than memorizing individual words, I pay attention to how words are used together.",
+          "Instead of learning words in isolation, I focus on how they are combined.",
+          "In isolation là cụm tự nhiên."
+        ],
+        [
+          "Khi chúng tôi tính đến ưu tiên của mọi người, việc tìm giải pháp trở nên dễ dàng hơn.",
+          "",
+          "Once we took everyone's priorities into account, it became easier to find a solution.",
+          "It was easier to find a solution once we factored in everyone's priorities.",
+          "Once nêu thời điểm/điều kiện."
+        ],
+        [
+          "Chúng tôi chọn dựa trên nhu cầu thực tế.",
+          "",
+          "We made a choice based on our actual needs.",
+          "We chose based on what we actually needed.",
+          "Based on."
+        ],
+        [
+          "Thay vì quyết định vội, hãy nghiên cứu thêm.",
+          "",
+          "Rather than making a quick decision, do some more research.",
+          "Do more research instead of rushing into a decision.",
+          "Parallel chunks."
+        ],
+        [
+          "Tôi nghi ngờ liệu dự báo có thực tế hay không.",
+          "",
+          "I have doubts about whether the forecast is realistic.",
+          "I'm not sure the forecast is realistic.",
+          "Doubts about."
+        ],
+        [
+          "Tôi sẽ xem lại số liệu trước khi chịu trách nhiệm về kết luận.",
+          "",
+          "I'll take another look at the figures before taking responsibility for the conclusion.",
+          "I'll review the figures again before accepting responsibility for the conclusion.",
+          "Take another look."
+        ],
+        [
+          "Cô ấy cho tôi một mẹo để tiết kiệm thời gian.",
+          "",
+          "She gave me a tip for saving time.",
+          "She offered me some advice on saving time.",
+          "Tip for."
+        ],
+        [
+          "Khi nhận thông tin mới, hãy cập nhật cho nhóm.",
+          "",
+          "When you get new information, please keep the team updated.",
+          "Please inform the team whenever you receive new information.",
+          "Keep O updated."
+        ],
+        [
+          "Nếu vấn đề phát sinh, hãy thông báo cho tôi.",
+          "",
+          "If a problem comes up, please let me know.",
+          "Please inform me if an issue arises.",
+          "Come up."
+        ],
+        [
+          "Chúng ta cần tiếp tục theo dõi yêu cầu chưa hoàn tất.",
+          "",
+          "We need to follow up on the outstanding request.",
+          "We need to check the status of the unresolved request.",
+          "On issue."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi cần tìm ra nguyên nhân của sự chênh lệch. Tôi đã xem qua số liệu và liên hệ nhóm bán hàng. Hóa ra một số thay đổi chưa được chuyển cho nhóm tài chính. Chúng tôi tính ra bản dự toán sơ bộ và cập nhật cho quản lý. Về lâu dài, quy trình chia sẻ thông tin mới có thể tạo khác biệt lớn.",
+        "We need to figure out the cause of the discrepancy. I went over the figures and got in touch with the sales team. It turned out that some changes hadn't been passed on to finance. We worked out a preliminary estimate and gave our manager an update. In the long run, the new information-sharing process could make a big difference.",
+        "Tự kiểm tra make/do, take/have, get/give/keep và vị trí đại từ trong phrasal verbs."
+      ],
+      "review": true,
+      "sourceDays": [
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
     "67": {
       "vi": "Diễn đạt cảm xúc tự nhiên",
       "objectives": [
@@ -23036,6 +23420,390 @@ window.FLUENT_DATA = {
         "Tôi phân vân giữa việc đi mua sắm và ở nhà hoàn thành công việc. Tôi cân nhắc ưu nhược điểm của hai lựa chọn. Cuối cùng, điều quan trọng là tôi muốn cảm thấy thế nào vào cuối tuần. Tôi quyết định hoàn thành các việc chính trước rồi gặp bạn. Đó là phương án thỏa hiệp phù hợp với tôi.",
         "I was torn between going shopping and staying home to finish my tasks. I weighed the pros and cons of both options. In the end, it came down to how I wanted to feel by the end of the weekend. I decided to get the main tasks out of the way first and then meet a friend. It was a compromise that worked for me.",
         "Dùng chunks cân nhắc lựa chọn, không dịch cứng từng chữ."
+      ]
+    },
+    "72": {
+      "vi": "Ôn tập 10 – Cảm xúc, trải nghiệm và đời sống",
+      "objectives": [
+        "Diễn đạt cảm xúc tự nhiên và đúng sắc thái.",
+        "Kể trải nghiệm, thói quen và mối quan hệ.",
+        "Giải thích lựa chọn cá nhân và đánh đổi."
+      ],
+      "warmup": "5 phút: tự nhớ các cụm từ đã học. Làm bài dịch không gợi ý trước; sau khi đối chiếu, đọc thành tiếng và viết lại các câu còn vướng.",
+      "structures": [
+        [
+          "feel a bit overwhelmed",
+          "Cảm thấy hơi quá tải.",
+          "I feel a bit overwhelmed by everything I need to do.",
+          "Tôi thấy hơi quá tải vì mọi việc cần làm.",
+          "Overwhelmed by/with."
+        ],
+        [
+          "It took me a while to + V",
+          "Mất một thời gian để làm quen.",
+          "It took me a while to settle in.",
+          "Tôi mất một thời gian để hòa nhập.",
+          "Take + person + time + to V."
+        ],
+        [
+          "get into the habit of + V-ing",
+          "Hình thành thói quen.",
+          "I've gotten into the habit of planning my day.",
+          "Tôi đã hình thành thói quen lên kế hoạch mỗi ngày.",
+          "Gotten là V3 Mỹ."
+        ],
+        [
+          "see eye to eye on + N",
+          "Đồng quan điểm.",
+          "We don't always see eye to eye on everything.",
+          "Chúng tôi không phải lúc nào cũng đồng quan điểm về mọi việc.",
+          "On vấn đề; with người."
+        ],
+        [
+          "go with + option",
+          "Chọn phương án.",
+          "I think I'll go with the simpler option.",
+          "Tôi nghĩ sẽ chọn phương án đơn giản hơn.",
+          "Go with informal."
+        ]
+      ],
+      "transcript": "A few months ago, I decided to join a small weekend English-speaking group. I was torn between attending the sessions and using my weekends to relax at home. My work had been quite demanding, and I often felt overwhelmed by the number of things I wanted to do. However, I also knew that I had been putting off speaking practice because I was afraid of making mistakes.\n\nI signed up for a trial session and remember feeling nervous when I arrived. The other participants seemed much more confident than I was. One woman invited me to sit with her and asked a few friendly questions. We discovered that we had several interests in common, and I gradually began to feel more at ease.\n\nDuring the session, we took turns talking about personal experiences. I had difficulty expressing one idea, but instead of giving up, I tried using simpler words. To my surprise, the other participants understood what I meant. I was proud of myself for giving it a try. I ended up enjoying the session far more than I had expected.\n\nAfterward, I weighed the pros and cons of attending regularly. The sessions required some time, but they also gave me an opportunity to make friends and practice speaking in a relaxed environment. In the end, it came down to whether I could build a routine that was sustainable. I decided to attend twice a month and set aside shorter periods for individual practice at home.\n\nI have stayed in touch with a few people from the group. We do not always agree on the best way to learn, but we can talk things through and share useful ideas. I still occasionally fall back into my old habit of avoiding difficult conversations. However, I try not to be too hard on myself. Looking back, I'm glad I stepped out of my comfort zone, and I'm looking forward to the next session.",
+      "questions": [
+        [
+          "Why was the speaker torn about joining?",
+          "Wanted to relax but needed speaking practice."
+        ],
+        [
+          "Why had speaking been postponed?",
+          "Fear of mistakes."
+        ],
+        [
+          "Who helped the speaker feel comfortable?",
+          "A friendly participant."
+        ],
+        [
+          "What happened when the speaker used simpler words?",
+          "Others understood."
+        ],
+        [
+          "What routine did the speaker choose?",
+          "Twice-monthly sessions and shorter home practice."
+        ],
+        [
+          "How do group members handle different views?",
+          "Discuss and share ideas."
+        ],
+        [
+          "How does the speaker view the experience now?",
+          "Glad to have stepped out of the comfort zone."
+        ]
+      ],
+      "vocab": [
+        [
+          "overwhelmed",
+          "quá tải",
+          "I felt overwhelmed by my workload.",
+          "ˌoʊvərˈwelmd",
+          "feel overwhelmed by tasks",
+          "overloaded",
+          "at ease",
+          "by/with"
+        ],
+        [
+          "switch off",
+          "ngừng nghĩ về công việc",
+          "I find it hard to switch off.",
+          "swɪtʃ ɔːf",
+          "switch off after work",
+          "unwind",
+          "stay engaged",
+          "intransitive in this sense"
+        ],
+        [
+          "admit",
+          "thừa nhận",
+          "I admitted that I was tired.",
+          "ədˈmɪt",
+          "admit a mistake",
+          "acknowledge",
+          "deny",
+          "admit that/V-ing"
+        ],
+        [
+          "sign up for",
+          "đăng ký",
+          "I signed up for a class.",
+          "saɪn ʌp fər",
+          "sign up for a course",
+          "register for",
+          "withdraw from",
+          "for + N"
+        ],
+        [
+          "settle in",
+          "hòa nhập",
+          "It took time to settle in.",
+          "ˈsetəl ɪn",
+          "settle in at work",
+          "adjust",
+          "—",
+          "intransitive"
+        ],
+        [
+          "get the hang of",
+          "nắm được cách làm",
+          "I'm getting the hang of it.",
+          "ɡet ðə hæŋ əv",
+          "get the hang of cooking",
+          "learn how to",
+          "—",
+          "of + N/V-ing"
+        ],
+        [
+          "uninterrupted",
+          "không gián đoạn",
+          "I need uninterrupted time.",
+          "ˌʌnɪntəˈrʌptɪd",
+          "uninterrupted time",
+          "continuous",
+          "interrupted",
+          "uninterrupted + N"
+        ],
+        [
+          "get in the way of",
+          "cản trở",
+          "Stress gets in the way of learning.",
+          "ɡet ɪn ðə weɪ əv",
+          "get in the way of progress",
+          "interfere with",
+          "facilitate",
+          "of + N/V-ing"
+        ],
+        [
+          "cut down on",
+          "giảm bớt",
+          "I'm cutting down on phone use.",
+          "kʌt daʊn ɑːn",
+          "cut down on screen time",
+          "reduce",
+          "increase",
+          "on + N/V-ing"
+        ],
+        [
+          "maintain",
+          "duy trì",
+          "We maintain close relationships.",
+          "meɪnˈteɪn",
+          "maintain a relationship",
+          "sustain",
+          "neglect",
+          "maintain + N"
+        ],
+        [
+          "deliberately",
+          "có chủ đích",
+          "We deliberately set aside time.",
+          "dɪˈlɪbərətli",
+          "make time deliberately",
+          "intentionally",
+          "accidentally",
+          "adverb"
+        ],
+        [
+          "at the last minute",
+          "phút cuối",
+          "She canceled at the last minute.",
+          "ət ðə læst ˈmɪnət",
+          "cancel at the last minute",
+          "just before",
+          "in advance",
+          "fixed phrase"
+        ],
+        [
+          "torn between",
+          "phân vân giữa",
+          "I'm torn between two plans.",
+          "tɔːrn bɪˈtwiːn",
+          "torn between two options",
+          "undecided",
+          "decided",
+          "between A and B"
+        ],
+        [
+          "get out of the way",
+          "làm xong việc vướng bận",
+          "Let's get this task out of the way.",
+          "ɡet aʊt əv ðə weɪ",
+          "get tasks out of the way",
+          "finish off",
+          "put off",
+          "get O out of the way"
+        ],
+        [
+          "weigh",
+          "cân nhắc",
+          "Weigh the alternatives.",
+          "weɪ",
+          "weigh the pros and cons",
+          "consider",
+          "ignore",
+          "weigh + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi phân vân giữa việc nghỉ ngơi ở nhà và tham gia nhóm học.",
+          "",
+          "I was torn between relaxing at home and joining the study group.",
+          "I couldn't decide whether to stay home or join the group.",
+          "Between V-ing."
+        ],
+        [
+          "Gần đây tôi thấy hơi quá tải vì công việc.",
+          "",
+          "I've been feeling a bit overwhelmed by work lately.",
+          "Work has been making me feel rather overwhelmed recently.",
+          "Overwhelmed by."
+        ],
+        [
+          "Tôi nhớ mình đã rất lo lắng khi đến buổi đầu tiên.",
+          "",
+          "I remember feeling very nervous when I arrived at the first session.",
+          "I remember how nervous I felt at the first session.",
+          "Remember V-ing."
+        ],
+        [
+          "Chúng tôi có nhiều sở thích chung.",
+          "",
+          "We have a lot of interests in common.",
+          "We share several interests.",
+          "In common."
+        ],
+        [
+          "Tôi dần cảm thấy thoải mái hơn.",
+          "",
+          "I gradually began to feel more at ease.",
+          "I slowly became more comfortable.",
+          "At ease."
+        ],
+        [
+          "Tôi tự hào vì đã thử nói dù sợ mắc lỗi.",
+          "",
+          "I'm proud of myself for giving speaking a try despite my fear of making mistakes.",
+          "I'm proud that I tried speaking even though I was afraid of mistakes.",
+          "Proud of; despite."
+        ],
+        [
+          "Cuối cùng tôi lại thích buổi học hơn dự kiến.",
+          "",
+          "I ended up enjoying the session more than I'd expected.",
+          "The session turned out to be more enjoyable than I had expected.",
+          "End up V-ing."
+        ],
+        [
+          "Tôi dành riêng một ít thời gian luyện tập tại nhà.",
+          "",
+          "I set aside some time to practice at home.",
+          "I reserve some time for home practice.",
+          "Set aside."
+        ],
+        [
+          "Chúng tôi giữ liên lạc và thường chia sẻ ý tưởng.",
+          "",
+          "We stay in touch and often share ideas.",
+          "We keep in contact and exchange ideas regularly.",
+          "Stay in touch."
+        ],
+        [
+          "Tôi không muốn quay lại thói quen tránh nói tiếng Anh.",
+          "",
+          "I don't want to fall back into my old habit of avoiding speaking English.",
+          "I want to avoid returning to my old habit of staying silent in English.",
+          "Habit of."
+        ],
+        [
+          "Tôi sẽ thử xem sao thay vì lo về lỗi sai.",
+          "",
+          "I'll give it a try instead of worrying about mistakes.",
+          "I'll try it rather than worry about making mistakes.",
+          "Instead of V-ing."
+        ],
+        [
+          "Mặc dù ngày hôm qua rất mệt mỏi, tôi vẫn thấy hài lòng với tiến bộ của mình.",
+          "",
+          "Although yesterday was exhausting, I'm still pleased with my progress.",
+          "Despite a tiring day yesterday, I feel good about the progress I've made.",
+          "Exhausting vs exhausted."
+        ],
+        [
+          "Tôi vui vì đã tận dụng cơ hội đó.",
+          "",
+          "I'm glad I took that opportunity.",
+          "I'm happy I made the most of that chance.",
+          "Glad clause."
+        ],
+        [
+          "Trải nghiệm này đã thay đổi cách tôi nhìn nhận lỗi sai.",
+          "",
+          "This experience changed the way I view mistakes.",
+          "The experience changed my attitude toward mistakes.",
+          "Attitude toward."
+        ],
+        [
+          "Nếu bận, tôi chia buổi học thành những khoảng ngắn hơn.",
+          "",
+          "If I'm busy, I divide my study session into shorter blocks.",
+          "On busy days, I break my study session into smaller chunks.",
+          "Divide into."
+        ],
+        [
+          "Thay vì cố hoàn thành mọi việc, tôi chọn vài ưu tiên quan trọng.",
+          "",
+          "Rather than trying to finish everything, I choose a few key priorities.",
+          "I focus on a few priorities instead of trying to do it all.",
+          "Rather than V-ing."
+        ],
+        [
+          "Điều quan trọng là chúng tôi có thể thành thật mà không làm tổn thương nhau.",
+          "",
+          "What matters is that we can be honest without hurting each other.",
+          "It's important that we can speak honestly without being unkind.",
+          "Without V-ing."
+        ],
+        [
+          "Chúng tôi học cách lắng nghe quan điểm khác nhau thay vì cho rằng mình luôn đúng.",
+          "",
+          "We've learned to listen to different perspectives rather than assume we're always right.",
+          "We try to understand each other's views instead of insisting we're right.",
+          "Rather than."
+        ],
+        [
+          "Phương án này cho phép tôi tiết kiệm thời gian mà không bỏ lỡ cuộc hẹn.",
+          "",
+          "This option allows me to save time without missing the appointment.",
+          "This way, I can save time and still make the appointment.",
+          "Without V-ing."
+        ],
+        [
+          "Không phải quyết định nào cũng cần phân tích chi tiết.",
+          "",
+          "Not every decision requires detailed analysis.",
+          "Some decisions don't need a thorough analysis.",
+          "Not every."
+        ]
+      ],
+      "paragraph": [
+        "Tôi từng tránh những cuộc hội thoại khó vì sợ mắc lỗi. Một ngày tôi quyết định đăng ký một nhóm luyện nói. Ban đầu tôi thấy lo lắng, nhưng dần dần cảm thấy thoải mái hơn. Tôi đã kết bạn với những người có cùng sở thích và duy trì liên lạc. Nhìn lại, tôi vui vì đã bước ra khỏi vùng an toàn.",
+        "I used to avoid difficult conversations because I was afraid of making mistakes. One day, I decided to sign up for a speaking group. At first, I felt nervous, but gradually I became more at ease. I made friends with people who shared my interests and stayed in touch with them. Looking back, I'm glad I stepped out of my comfort zone.",
+        "Giữ trình tự kể chuyện và cụm cảm xúc; tự đọc lại để kiểm tra tính tự nhiên."
+      ],
+      "review": true,
+      "sourceDays": [
+        67,
+        68,
+        69,
+        70,
+        71
       ]
     },
     "73": {
@@ -24608,6 +25376,390 @@ window.FLUENT_DATA = {
         "Paraphrase giữ thời gian, mức độ chắc chắn và ý chính."
       ]
     },
+    "78": {
+      "vi": "Ôn tập 11 – Giao tiếp tự nhiên trong trao đổi",
+      "objectives": [
+        "Dùng câu hỏi làm rõ và xác nhận cách hiểu.",
+        "Nêu bất đồng tế nhị, nhấn mạnh điểm chính.",
+        "Paraphrase không thay đổi sự kiện và mức độ chắc chắn."
+      ],
+      "warmup": "5 phút: tự nhớ các cụm từ đã học. Làm bài dịch không gợi ý trước; sau khi đối chiếu, đọc thành tiếng và viết lại các câu còn vướng.",
+      "structures": [
+        [
+          "I was wondering if + clause",
+          "Mở lời yêu cầu tế nhị.",
+          "I was wondering if we could move the meeting.",
+          "Tôi muốn hỏi liệu chúng ta có thể dời cuộc họp không.",
+          "Was wondering làm mềm, không nhất thiết chỉ quá khứ."
+        ],
+        [
+          "I agree up to a point.",
+          "Đồng ý một phần.",
+          "I agree up to a point, but the risk remains.",
+          "Tôi đồng ý đến một mức độ, nhưng rủi ro vẫn còn.",
+          "Up to a point."
+        ],
+        [
+          "If I understand correctly, + clause",
+          "Xác nhận lại cách hiểu.",
+          "If I understand correctly, the price stays unchanged.",
+          "Nếu tôi hiểu đúng, giá không đổi.",
+          "Có thể thêm Is that right?"
+        ],
+        [
+          "It's worth noting that + clause",
+          "Nêu điểm đáng lưu ý.",
+          "It's worth noting that the figures are preliminary.",
+          "Đáng lưu ý là số liệu còn sơ bộ.",
+          "Worth noting, không worth to note."
+        ],
+        [
+          "Rather than saying X, say Y",
+          "Đổi cách diễn đạt theo ngữ cảnh.",
+          "Rather than saying the model is wrong, say it needs updating.",
+          "Thay vì nói mô hình sai, hãy nói nó cần cập nhật.",
+          "Hai vế song song."
+        ]
+      ],
+      "transcript": "During a meeting with an external partner, our team discussed a proposal to change the payment terms for a residential project. The partner believed that the change would improve sales, but the assumptions used in the forecast were not entirely clear to me. Rather than challenge the conclusion immediately, I asked what he meant by improved affordability.\n\nHe explained that customers would be allowed to make their payments over a longer period. I summarized his explanation by saying, \"If I understand correctly, the total selling price remains unchanged, but customers have more time to pay. Is that right?\" He confirmed that this was correct. I then asked him to elaborate on the expected impact on sales absorption.\n\nThe forecast assumed that absorption would improve substantially. I could see the reasoning behind that assumption, but I was not entirely convinced that the available information supported such a large increase. I said, \"I see your point, but I think it might be worth testing a more cautious scenario as well.\" This allowed us to discuss the uncertainty without dismissing the proposal.\n\nI also wanted to highlight the effect on funding requirements. To put it simply, the company might receive cash later even if total revenue increased. The key point was that the timing of cash receipts mattered as much as the amount of revenue. I explained that the result would depend on how much additional sales the new terms actually generated.\n\nBy the end of the meeting, we agreed that the proposal had potential, but we needed more evidence before deciding. We identified the main assumptions to confirm and arranged a follow-up discussion. The main takeaway was not that the proposal was good or bad. It was that the team had a clearer understanding of the conditions under which it could be beneficial. The conversation showed me that asking thoughtful questions, acknowledging different views, and rephrasing complex ideas can make a difficult discussion much more productive.",
+      "questions": [
+        [
+          "What term did the speaker ask about?",
+          "Improved affordability."
+        ],
+        [
+          "What stayed unchanged in the proposed terms?",
+          "Total selling price."
+        ],
+        [
+          "Which assumption was questioned?",
+          "Substantially higher absorption."
+        ],
+        [
+          "What alternative did the speaker suggest?",
+          "Testing a more cautious scenario."
+        ],
+        [
+          "Why might funding needs increase?",
+          "Cash may arrive later."
+        ],
+        [
+          "What did the team agree on?",
+          "The proposal needs more evidence and confirmed assumptions."
+        ],
+        [
+          "What communication techniques helped?",
+          "Clarification, acknowledgment and paraphrasing."
+        ]
+      ],
+      "vocab": [
+        [
+          "ambitious",
+          "tham vọng, khá cao",
+          "The target is ambitious.",
+          "æmˈbɪʃəs",
+          "ambitious target",
+          "challenging",
+          "modest",
+          "ambitious for"
+        ],
+        [
+          "dismiss",
+          "gạt bỏ",
+          "Don't dismiss her concerns.",
+          "dɪsˈmɪs",
+          "dismiss a concern",
+          "reject",
+          "consider",
+          "dismiss as"
+        ],
+        [
+          "flexibility",
+          "tính linh hoạt",
+          "Is there any flexibility in the dates?",
+          "ˌfleksəˈbɪləti",
+          "flexibility in the schedule",
+          "adaptability",
+          "rigidity",
+          "in + N"
+        ],
+        [
+          "point",
+          "ý, luận điểm",
+          "I see your point.",
+          "pɔɪnt",
+          "make a reasonable point",
+          "argument",
+          "—",
+          "point about"
+        ],
+        [
+          "position",
+          "lập trường",
+          "She explained her position.",
+          "pəˈzɪʃən",
+          "repeat a position",
+          "stance",
+          "—",
+          "position on"
+        ],
+        [
+          "convinced",
+          "được thuyết phục",
+          "I'm not convinced by the data.",
+          "kənˈvɪnst",
+          "not entirely convinced",
+          "persuaded",
+          "unconvinced",
+          "convinced that/of"
+        ],
+        [
+          "clarify",
+          "làm rõ",
+          "Could you clarify this point?",
+          "ˈklerəfaɪ",
+          "clarify a point",
+          "explain",
+          "confuse",
+          "clarify that"
+        ],
+        [
+          "elaborate",
+          "giải thích thêm",
+          "Please elaborate on that.",
+          "ɪˈlæbəreɪt",
+          "elaborate on an assumption",
+          "expand on",
+          "—",
+          "on + N"
+        ],
+        [
+          "refer to",
+          "đề cập đến, chỉ",
+          "What does this refer to?",
+          "rɪˈfɜːr tə",
+          "refer to a specific item",
+          "mean",
+          "—",
+          "to + N"
+        ],
+        [
+          "highlight",
+          "nhấn mạnh",
+          "I'd like to highlight this point.",
+          "ˈhaɪlaɪt",
+          "highlight a key change",
+          "emphasize",
+          "downplay",
+          "highlight + N"
+        ],
+        [
+          "key point",
+          "điểm chính",
+          "The key point is timing.",
+          "kiː pɔɪnt",
+          "identify the key point",
+          "main message",
+          "minor detail",
+          "point about"
+        ],
+        [
+          "takeaway",
+          "thông điệp rút ra",
+          "What's the main takeaway?",
+          "ˈteɪkəweɪ",
+          "main takeaway",
+          "key lesson",
+          "—",
+          "takeaway from"
+        ],
+        [
+          "paraphrase",
+          "diễn đạt lại",
+          "Can you paraphrase this sentence?",
+          "ˈpærəfreɪz",
+          "paraphrase a statement",
+          "reword",
+          "quote verbatim",
+          "paraphrase + N"
+        ],
+        [
+          "deferred",
+          "được lùi lại",
+          "The plan includes deferred payments.",
+          "dɪˈfɜːrd",
+          "deferred payment",
+          "postponed",
+          "immediate",
+          "deferred + N"
+        ],
+        [
+          "technical wording",
+          "cách diễn đạt chuyên môn",
+          "Simplify technical wording.",
+          "ˈteknɪkəl ˈwɜːrdɪŋ",
+          "avoid technical wording",
+          "specialized language",
+          "plain language",
+          "wording of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bạn muốn nói gì khi đề cập khả năng chi trả tốt hơn?",
+          "",
+          "What do you mean by improved affordability?",
+          "Could you clarify what improved affordability means here?",
+          "Mean by."
+        ],
+        [
+          "Nếu tôi hiểu đúng, tổng giá bán không thay đổi.",
+          "",
+          "If I understand correctly, the total selling price remains unchanged.",
+          "Am I right in thinking that the total selling price stays the same?",
+          "Confirm."
+        ],
+        [
+          "Bạn giải thích thêm tác động dự kiến đến hấp thụ được không?",
+          "",
+          "Could you elaborate on the expected impact on absorption?",
+          "Could you explain in more detail how absorption might be affected?",
+          "Elaborate on."
+        ],
+        [
+          "Tôi hiểu lý do, nhưng chưa hoàn toàn bị thuyết phục.",
+          "",
+          "I see the reasoning, but I'm not entirely convinced.",
+          "I understand your point, though I'm not fully persuaded.",
+          "Polite disagreement."
+        ],
+        [
+          "Có lẽ nên kiểm tra một kịch bản thận trọng hơn.",
+          "",
+          "It might be worth testing a more cautious scenario.",
+          "We might want to consider a more conservative case.",
+          "Worth V-ing."
+        ],
+        [
+          "Tôi muốn nhấn mạnh tác động đến nhu cầu vốn.",
+          "",
+          "I'd like to highlight the impact on funding requirements.",
+          "I want to draw attention to the effect on funding needs.",
+          "Highlight."
+        ],
+        [
+          "Nói đơn giản, tiền có thể về muộn hơn.",
+          "",
+          "To put it simply, cash may arrive later.",
+          "In simple terms, we may receive the cash later.",
+          "May."
+        ],
+        [
+          "Điểm chính là thời điểm thu tiền cũng quan trọng như tổng doanh thu.",
+          "",
+          "The key point is that collection timing matters as much as total revenue.",
+          "The main issue is not just total revenue but also when cash is received.",
+          "As much as."
+        ],
+        [
+          "Tôi chưa chắc dữ liệu đủ mạnh để hỗ trợ giả định này.",
+          "",
+          "I'm not sure the data is strong enough to support this assumption.",
+          "I'm not entirely convinced that the available evidence supports this assumption.",
+          "Hedge."
+        ],
+        [
+          "Chúng ta có thể thống nhất các giả định cần xác nhận trước không?",
+          "",
+          "Can we agree on which assumptions need to be confirmed first?",
+          "Could we identify the assumptions that require confirmation before moving on?",
+          "Agree on."
+        ],
+        [
+          "Nếu thật sự gấp, chúng ta nên giải thích rõ điều đó.",
+          "",
+          "If it's genuinely urgent, we should make that clear.",
+          "If there is real urgency, we should explain it explicitly.",
+          "Genuinely."
+        ],
+        [
+          "Sự lịch sự và rõ ràng có thể đi đôi với nhau.",
+          "",
+          "Politeness and clarity can go hand in hand.",
+          "We can be polite while still being clear.",
+          "Go hand in hand."
+        ],
+        [
+          "Chúng tôi vẫn chưa thống nhất về ngày mở bán.",
+          "",
+          "We haven't agreed on the launch date yet.",
+          "We have yet to reach agreement on the launch date.",
+          "Agree on."
+        ],
+        [
+          "Hãy thống nhất thông tin cần bổ sung để tiếp tục.",
+          "",
+          "Let's agree on what information we need in order to move forward.",
+          "Let's identify the information required for the next step.",
+          "Move forward."
+        ],
+        [
+          "Bạn có thể giải thích sự khác biệt giữa hai thuật ngữ không?",
+          "",
+          "Could you explain the distinction between the two terms?",
+          "Could you clarify how these two terms differ?",
+          "Between."
+        ],
+        [
+          "Hỏi rõ ngay từ đầu có thể giúp tránh hiểu nhầm sau này.",
+          "",
+          "Clarifying things early can help avoid misunderstandings later.",
+          "A precise question now can prevent confusion later.",
+          "Avoid V-ing/N."
+        ],
+        [
+          "Tôi sẽ bắt đầu bằng kết luận thay vì chi tiết tính toán.",
+          "",
+          "I'll start with the conclusion rather than the detailed calculations.",
+          "I'll lead with the conclusion instead of the calculations.",
+          "Lead with."
+        ],
+        [
+          "Chi tiết hỗ trợ luôn sẵn sàng nếu có câu hỏi.",
+          "",
+          "The supporting details are available if anyone has questions.",
+          "We can refer to the supporting calculations if needed.",
+          "Supporting."
+        ],
+        [
+          "Doanh thu dự kiến cao hơn không có nghĩa là doanh thu thực tế đã tăng.",
+          "",
+          "Higher projected revenue does not mean actual revenue has increased.",
+          "An increase in the forecast is not an actual revenue increase.",
+          "Keep distinction."
+        ],
+        [
+          "Cách diễn đạt này dễ hiểu hơn nhưng vẫn giữ nguyên nội dung chính.",
+          "",
+          "This wording is easier to understand while preserving the main message.",
+          "This version is clearer without changing the core meaning.",
+          "While V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Tôi hiểu rằng lịch thanh toán linh hoạt có thể thu hút thêm người mua. Tuy nhiên, tôi chưa hoàn toàn tin rằng doanh số sẽ tăng đáng kể. Bạn có thể giải thích thêm cơ sở của dự báo không? Điểm chính là chúng ta cần tính đến thời điểm thu tiền. Có lẽ nên kiểm tra kịch bản thận trọng trước khi đưa ra quyết định.",
+        "I understand that flexible payment terms may attract more buyers. However, I'm not entirely convinced that sales will increase significantly. Could you elaborate on the basis for the forecast? The key point is that we need to take collection timing into account. It might be worth testing a cautious scenario before making a decision.",
+        "Giữ giọng lịch sự nhưng không mơ hồ về mối quan ngại."
+      ],
+      "review": true,
+      "sourceDays": [
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    },
     "79": {
       "vi": "Kể chuyện mạch lạc",
       "objectives": [
@@ -26178,6 +27330,390 @@ window.FLUENT_DATA = {
         "Khuyến nghị theo nhu cầu, có hành động và tiêu chí kiểm tra."
       ]
     },
+    "84": {
+      "vi": "Ôn tập 12 – Kể chuyện, giải thích và khuyến nghị",
+      "objectives": [
+        "Kể lại sự kiện với bối cảnh, diễn biến và kết quả.",
+        "Mô tả thay đổi và quy trình rõ ràng.",
+        "So sánh các lựa chọn và khuyến nghị theo nhu cầu."
+      ],
+      "warmup": "5 phút: tự nhớ các cụm từ đã học. Làm bài dịch không gợi ý trước; sau khi đối chiếu, đọc thành tiếng và viết lại các câu còn vướng.",
+      "structures": [
+        [
+          "It all started when + clause",
+          "Mở đầu câu chuyện.",
+          "It all started when I missed my train.",
+          "Mọi chuyện bắt đầu khi tôi lỡ chuyến tàu.",
+          "Dùng past simple."
+        ],
+        [
+          "There has been a shift from A to B",
+          "Chuyển dịch.",
+          "There has been a shift from cash to digital payments.",
+          "Có sự chuyển dịch từ tiền mặt sang thanh toán số.",
+          "From A to B."
+        ],
+        [
+          "Before moving on to + N, ...",
+          "Kiểm tra trước khi chuyển bước.",
+          "Before moving on to the next stage, check the totals.",
+          "Trước khi chuyển bước, kiểm tra tổng số.",
+          "To + N."
+        ],
+        [
+          "There is a trade-off between A and B",
+          "Đánh đổi giữa hai yếu tố.",
+          "There is a trade-off between cost and convenience.",
+          "Có sự đánh đổi giữa chi phí và sự thuận tiện.",
+          "Between A and B."
+        ],
+        [
+          "A good starting point would be + N/to V",
+          "Bước khởi đầu.",
+          "A good starting point would be to identify the main issue.",
+          "Bước đầu phù hợp là xác định vấn đề chính.",
+          "Would be to V."
+        ]
+      ],
+      "transcript": "When I moved to a new neighborhood two years ago, I assumed that I would need to drive everywhere. There were only a few shops nearby, and public transportation options were limited. At first, I found the location inconvenient, but the area has gradually become more developed. Several new residential buildings have been completed, and businesses have started to open in response to the growing population.\n\nRecently, a friend asked whether she should rent an apartment in my neighborhood or choose one closer to the city center. I suggested that we compare the options in terms of cost, commute, facilities, and daily routine. The central apartment had an edge in terms of accessibility, whereas the apartment near my home offered more space for a lower monthly rent. On the downside, traffic in my neighborhood had started to pick up during rush hour.\n\nWe decided to follow a simple process. The first step was to identify her main priorities. Once we understood what mattered most to her, we compared the total monthly costs rather than the rent alone. Before making a decision, we tested the commute from both apartments during the times she would normally travel to work.\n\nTo my surprise, the difference in commuting time was smaller than expected on the days she started work later. However, the journey was considerably longer during the busiest periods. We realized that the best choice would depend partly on whether she could adjust her work schedule.\n\nI recommended that she speak to her employer before signing a lease. If flexible working hours were available, the larger apartment might be better suited to her lifestyle. Otherwise, the central location could be more practical. There was no need to decide immediately without confirming that important condition.\n\nIn the end, the comparison helped her understand the trade-off rather than simply identify the cheaper apartment. It also reminded me that good recommendations should be based on a person's actual circumstances, not on a general assumption about what makes a location attractive.",
+      "questions": [
+        [
+          "How has the neighborhood changed?",
+          "More development, residents and businesses."
+        ],
+        [
+          "What apartment options were compared?",
+          "Local neighborhood and city center."
+        ],
+        [
+          "What was the main downside of the local area?",
+          "Heavier rush-hour traffic."
+        ],
+        [
+          "What was the first comparison step?",
+          "Identify priorities."
+        ],
+        [
+          "What surprised the speaker?",
+          "Smaller commute difference at later start times."
+        ],
+        [
+          "What did the speaker recommend confirming?",
+          "Flexible working hours."
+        ],
+        [
+          "Why was the comparison useful?",
+          "It clarified the trade-off and personal needs."
+        ]
+      ],
+      "vocab": [
+        [
+          "oversleep",
+          "ngủ quên",
+          "I overslept yesterday.",
+          "ˌoʊvərˈsliːp",
+          "oversleep on a workday",
+          "sleep too long",
+          "wake up on time",
+          "overslept (past)"
+        ],
+        [
+          "rush",
+          "vội vã",
+          "I rushed to the station.",
+          "rʌʃ",
+          "rush to the station",
+          "hurry",
+          "take one's time",
+          "rush to"
+        ],
+        [
+          "be supposed to",
+          "được dự kiến/phải",
+          "We're supposed to meet at nine.",
+          "bi səˈpoʊzd tə",
+          "be supposed to meet",
+          "be expected to",
+          "—",
+          "to V"
+        ],
+        [
+          "considerably",
+          "đáng kể",
+          "The area has changed considerably.",
+          "kənˈsɪdərəbli",
+          "change considerably",
+          "substantially",
+          "slightly",
+          "adverb"
+        ],
+        [
+          "shift",
+          "sự chuyển dịch",
+          "There has been a shift in demand.",
+          "ʃɪft",
+          "a shift in demand",
+          "transition",
+          "stability",
+          "from A to B"
+        ],
+        [
+          "noticeably",
+          "rõ rệt",
+          "Traffic is noticeably heavier.",
+          "ˈnoʊtɪsəbli",
+          "noticeably busier",
+          "visibly",
+          "imperceptibly",
+          "adverb"
+        ],
+        [
+          "scope",
+          "phạm vi",
+          "Define the scope first.",
+          "skoʊp",
+          "establish the scope",
+          "extent",
+          "—",
+          "scope of"
+        ],
+        [
+          "reporting period",
+          "kỳ báo cáo",
+          "Check the reporting period.",
+          "rɪˈpɔːrtɪŋ ˈpɪriəd",
+          "current reporting period",
+          "accounting period (tùy nghĩa)",
+          "—",
+          "during"
+        ],
+        [
+          "required input",
+          "đầu vào cần thiết",
+          "We collected the required inputs.",
+          "rɪˈkwaɪərd ˈɪnpʊt",
+          "collect required inputs",
+          "necessary data",
+          "output",
+          "input for"
+        ],
+        [
+          "advantage",
+          "lợi thế",
+          "Location is its main advantage.",
+          "ədˈvæntɪdʒ",
+          "main advantage",
+          "benefit",
+          "disadvantage",
+          "advantage of/over"
+        ],
+        [
+          "downside",
+          "mặt bất lợi",
+          "The downside is the commute.",
+          "ˈdaʊnsaɪd",
+          "on the downside",
+          "drawback",
+          "upside",
+          "downside of"
+        ],
+        [
+          "within budget",
+          "trong ngân sách",
+          "Both are within budget.",
+          "wɪˈðɪn ˈbʌdʒɪt",
+          "stay within budget",
+          "affordable",
+          "over budget",
+          "within + N"
+        ],
+        [
+          "formulate",
+          "hình thành, diễn đạt",
+          "I need time to formulate a response.",
+          "ˈfɔːrmjəleɪt",
+          "formulate a response",
+          "construct",
+          "—",
+          "formulate + N"
+        ],
+        [
+          "retrieve",
+          "truy xuất, nhớ lại",
+          "Practice retrieving phrases.",
+          "rɪˈtriːv",
+          "retrieve familiar expressions",
+          "recall",
+          "forget",
+          "retrieve from"
+        ],
+        [
+          "isolated",
+          "riêng lẻ",
+          "Avoid learning words in isolation.",
+          "ˈaɪsəleɪtɪd",
+          "isolated vocabulary",
+          "separate",
+          "connected",
+          "isolated from"
+        ]
+      ],
+      "exercises": [
+        [
+          "Khu vực này đã dần trở nên phát triển hơn.",
+          "",
+          "The area has gradually become more developed.",
+          "The neighborhood has developed steadily.",
+          "Gradually."
+        ],
+        [
+          "Lưu lượng giao thông đã bắt đầu tăng vào giờ cao điểm.",
+          "",
+          "Traffic has started to pick up during rush hour.",
+          "Rush-hour traffic has become heavier.",
+          "Pick up."
+        ],
+        [
+          "Ban đầu tôi thấy vị trí bất tiện, nhưng sau đó mọi thứ cải thiện.",
+          "",
+          "At first, I found the location inconvenient, but things improved over time.",
+          "The location initially seemed inconvenient, but it gradually became easier to live there.",
+          "At first."
+        ],
+        [
+          "Bước đầu tiên là xác định các ưu tiên chính.",
+          "",
+          "The first step is to identify the main priorities.",
+          "We should start by establishing the key priorities.",
+          "First step."
+        ],
+        [
+          "Căn ở trung tâm có lợi thế về khả năng tiếp cận.",
+          "",
+          "The central apartment has an edge in terms of accessibility.",
+          "The apartment downtown is more accessible.",
+          "Edge in terms of."
+        ],
+        [
+          "Mặt bất lợi là thời gian đi làm dài hơn.",
+          "",
+          "On the downside, the commute is longer.",
+          "The main drawback is the longer commute.",
+          "Downside."
+        ],
+        [
+          "Trước khi quyết định, chúng tôi thử cả hai tuyến đường.",
+          "",
+          "Before making a decision, we tested both routes.",
+          "We tried both routes before deciding.",
+          "Before V-ing."
+        ],
+        [
+          "Tôi bất ngờ vì sự chênh lệch nhỏ hơn dự kiến.",
+          "",
+          "To my surprise, the difference was smaller than expected.",
+          "I was surprised that the difference was smaller than I'd anticipated.",
+          "To my surprise."
+        ],
+        [
+          "Tôi đề xuất xác nhận giờ làm linh hoạt trước khi ký hợp đồng thuê.",
+          "",
+          "I'd recommend confirming flexible working hours before signing the lease.",
+          "I suggest checking whether flexible hours are available before signing.",
+          "Recommend V-ing."
+        ],
+        [
+          "Lựa chọn phù hợp nhất phụ thuộc vào thói quen thực tế.",
+          "",
+          "The most suitable option depends on the person's actual routine.",
+          "The best choice is the one that fits their daily life.",
+          "Depends on."
+        ],
+        [
+          "Cuối cùng mọi chuyện diễn ra ổn thỏa.",
+          "",
+          "Everything worked out in the end.",
+          "Things turned out fine eventually.",
+          "Work out."
+        ],
+        [
+          "Nhìn lại, tôi vui vì đã thay đổi kế hoạch.",
+          "",
+          "Looking back, I'm glad we changed our plans.",
+          "In hindsight, I'm happy we chose a different plan.",
+          "Looking back."
+        ],
+        [
+          "Chất lượng sống dài hạn phụ thuộc vào việc khu vực thích ứng như thế nào.",
+          "",
+          "Long-term quality of life depends on how the area adapts.",
+          "How the area responds to change will determine its long-term quality of life.",
+          "Depends on how."
+        ],
+        [
+          "Chúng ta cần phân biệt xu hướng dài hạn và biến động ngắn hạn.",
+          "",
+          "We need to distinguish long-term trends from short-term fluctuations.",
+          "We should separate lasting changes from temporary movements.",
+          "Distinguish from."
+        ],
+        [
+          "Quy trình không kết thúc khi slide hoàn thành.",
+          "",
+          "The process doesn't end when the slides are finished.",
+          "Completing the slides is not the final step of the process.",
+          "When."
+        ],
+        [
+          "Một quy trình rõ ràng giúp duy trì chất lượng nhất quán.",
+          "",
+          "A well-defined process helps maintain consistent quality.",
+          "A clear process makes it easier to maintain consistent quality.",
+          "Well-defined."
+        ],
+        [
+          "Lựa chọn tốt nhất phụ thuộc vào điều bạn coi trọng.",
+          "",
+          "The best choice depends on what you value.",
+          "The right option depends on your priorities.",
+          "Depends on."
+        ],
+        [
+          "Hãy so sánh chi phí, thời gian và chất lượng sống trước khi quyết định.",
+          "",
+          "Compare costs, time, and quality of life before deciding.",
+          "Consider the financial and lifestyle trade-offs before making a decision.",
+          "Parallel."
+        ],
+        [
+          "Chúng ta có thể xem xét tiến độ sau một tuần.",
+          "",
+          "We can review the progress after a week.",
+          "Let's check how things are going after one week.",
+          "Review."
+        ],
+        [
+          "Một khuyến nghị tốt cần chỉ rõ cách bắt đầu và kiểm tra hiệu quả.",
+          "",
+          "A good recommendation should explain how to start and how to check its effectiveness.",
+          "Useful advice includes a starting point and a way to measure progress.",
+          "Parallel how clauses."
+        ]
+      ],
+      "paragraph": [
+        "Khu vực này đã thay đổi đáng kể trong hai năm qua. Bước đầu tiên khi so sánh hai căn hộ là xác định ưu tiên của người thuê. Căn ở trung tâm thuận tiện hơn, trong khi căn xa hơn có diện tích lớn hơn. Có sự đánh đổi giữa thời gian đi làm và chất lượng không gian sống. Tôi đề xuất thử việc di chuyển thực tế trước khi quyết định.",
+        "The area has changed considerably over the past two years. The first step in comparing the two apartments is to identify the renter's priorities. The central apartment is more convenient, whereas the one farther away offers more space. There is a trade-off between commuting time and the quality of the living space. I'd recommend testing the actual commute before making a decision.",
+        "Nêu xu hướng, quy trình, tiêu chí so sánh và bước kiểm tra thực tế."
+      ],
+      "review": true,
+      "sourceDays": [
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
     "85": {
       "vi": "Văn phong trang trọng và thân mật",
       "objectives": [
@@ -27746,6 +29282,446 @@ window.FLUENT_DATA = {
         "Chúng tôi đang điều chỉnh dự báo bán hàng và theo dõi dòng tiền. Một số vấn đề về chi phí đang được xử lý nhưng chưa giải quyết xong. Nhóm bán hàng đề xuất hỗ trợ tài chính cho khách hàng, tuy nhiên hình thức cụ thể chưa được xác định. Chúng tôi sẽ liên hệ lại các bộ phận để làm rõ. Sau đó, chúng tôi sẽ đánh giá liệu phương án có phù hợp với mục tiêu tài chính không.",
         "We are revising the sales forecast and monitoring cash flow. Several cost issues are being addressed but have not yet been resolved. The sales team has proposed financial support for customers, although the specific form has not been determined. We will follow up with the departments for clarification. We will then assess whether the option aligns with our financial objectives.",
         "Chọn động từ theo đối tượng, phân biệt tiến trình/kết quả và không thêm giả định."
+      ]
+    },
+    "90": {
+      "vi": "Đánh giá tháng 03 – Diễn đạt tự nhiên và dịch theo ngữ cảnh",
+      "objectives": [
+        "Tự vận dụng chunks, collocations và phrasal verbs trong tình huống mới.",
+        "Chuyển đổi văn phong, viết cô đọng và sửa lỗi dịch sát tiếng Việt.",
+        "Dịch một đoạn có lập luận, giữ chính xác nghĩa và sắc thái."
+      ],
+      "warmup": "5 phút: tự nhớ các cụm từ đã học. Làm bài dịch không gợi ý trước; sau khi đối chiếu, đọc thành tiếng và viết lại các câu còn vướng.",
+      "structures": [
+        [
+          "Could you send me ...? / Please provide ...",
+          "Yêu cầu thông thường và yêu cầu trang trọng.",
+          "Could you send me the updated file?",
+          "Bạn gửi tôi file đã cập nhật được không?",
+          "Please provide dùng trong yêu cầu chính thức."
+        ],
+        [
+          "in order to → to",
+          "Rút gọn mục đích khi không cần nhấn mạnh.",
+          "We met to discuss the budget.",
+          "Chúng tôi họp để thảo luận ngân sách.",
+          "Không bỏ to chỉ mục đích."
+        ],
+        [
+          "As for + N, ...",
+          "Chuyển sang một khía cạnh khác.",
+          "As for the schedule, we'll discuss it tomorrow.",
+          "Còn về tiến độ, chúng ta sẽ thảo luận ngày mai.",
+          "As for + N."
+        ],
+        [
+          "I agree / It depends on",
+          "Dùng động từ thay vì be + động từ.",
+          "I agree with your recommendation.",
+          "Tôi đồng ý với khuyến nghị của bạn.",
+          "Không I am agree; depend on."
+        ],
+        [
+          "hỗ trợ → support / help / assist / subsidy",
+          "Phân biệt hành động và khoản tài chính.",
+          "The company offers an interest subsidy.",
+          "Công ty cung cấp khoản hỗ trợ lãi suất.",
+          "Subsidy dùng cho hỗ trợ tài chính cụ thể."
+        ]
+      ],
+      "transcript": "At the beginning of this month, I was asked to help prepare a short update for a meeting with an overseas partner. The original draft contained a great deal of technical information, but the main message was difficult to identify. Several sentences were much longer than necessary, and some expressions sounded as though they had been translated directly from another language.\n\nI decided to take a step back and figure out what the audience actually needed to know. The key point was that the revised sales forecast might improve total revenue, while the longer payment schedule could increase funding requirements. I wanted to preserve the uncertainty in the forecast rather than imply that the improvement had already occurred.\n\nI went over the draft with a colleague and asked for feedback on the wording. She suggested replacing several complicated noun phrases with direct verbs. She also pointed out that the phrase \"customer support\" was too vague because the proposal had not yet specified the exact form of assistance. We agreed to follow up with the sales team for clarification before making any assumptions about the cost.\n\nDuring the meeting, the partner asked whether the updated forecast justified approving the proposal immediately. I acknowledged the potential benefits but explained that I was not entirely convinced that the available evidence was sufficient. To put it simply, more sales would not necessarily mean better cash flow. That said, I did not want to dismiss the proposal. I suggested testing a cautious scenario and comparing the expected benefits with the additional costs.\n\nAs for the missing information, we agreed that the sales team would provide an update by Thursday. In the meantime, the finance team would prepare a preliminary comparison. With those constraints in mind, we decided to hold off on the final recommendation.\n\nLooking back, I think the discussion went well because we focused on communicating clearly rather than trying to sound impressive. We were able to express concerns politely, clarify the uncertainties, and agree on practical next steps. I have learned that natural English is not simply a collection of sophisticated expressions. It is the ability to choose wording that fits the situation, preserves the intended meaning, and helps other people understand what matters.",
+      "questions": [
+        [
+          "What problems did the original draft contain?",
+          "Excess detail, long sentences and literal translation."
+        ],
+        [
+          "What was the key financial message?",
+          "Potential higher revenue but greater funding needs."
+        ],
+        [
+          "Why was customer support too vague?",
+          "The form of assistance was unspecified."
+        ],
+        [
+          "What did the colleague suggest?",
+          "Use direct verbs and clarify the support."
+        ],
+        [
+          "What did the partner ask?",
+          "Whether the proposal could be approved immediately."
+        ],
+        [
+          "What concern did the speaker express?",
+          "More sales may not mean better cash flow."
+        ],
+        [
+          "What did the speaker recommend?",
+          "Test a cautious scenario and compare benefits and costs."
+        ],
+        [
+          "What was the deadline for sales information?",
+          "Thursday."
+        ],
+        [
+          "What would finance do in the meantime?",
+          "Prepare a preliminary comparison."
+        ],
+        [
+          "What does natural English mean to the speaker?",
+          "Context-appropriate, accurate and clear communication."
+        ]
+      ],
+      "vocab": [
+        [
+          "register",
+          "văn phong theo ngữ cảnh",
+          "Choose an appropriate register.",
+          "ˈredʒɪstər",
+          "formal register",
+          "style",
+          "—",
+          "register appropriate to"
+        ],
+        [
+          "recipient",
+          "người nhận",
+          "Consider the recipient.",
+          "rɪˈsɪpiənt",
+          "email recipient",
+          "receiver",
+          "sender",
+          "recipient of"
+        ],
+        [
+          "courteous",
+          "lịch sự",
+          "Keep the response courteous.",
+          "ˈkɜːrtiəs",
+          "courteous response",
+          "polite",
+          "rude",
+          "courteous to"
+        ],
+        [
+          "wordiness",
+          "sự rườm rà",
+          "Remove unnecessary wordiness.",
+          "ˈwɜːrdinəs",
+          "reduce wordiness",
+          "verbosity",
+          "concision",
+          "wordiness in"
+        ],
+        [
+          "concise",
+          "cô đọng",
+          "Keep it concise.",
+          "kənˈsaɪs",
+          "concise statement",
+          "brief",
+          "wordy",
+          "concise + N"
+        ],
+        [
+          "nominalization",
+          "danh từ hóa",
+          "Replace unnecessary nominalizations.",
+          "ˌnɑːmənələˈzeɪʃən",
+          "avoid excessive nominalization",
+          "noun formation",
+          "—",
+          "nominalization of"
+        ],
+        [
+          "transition",
+          "sự chuyển ý",
+          "Use smooth transitions.",
+          "trænˈzɪʃən",
+          "smooth transition",
+          "connection",
+          "—",
+          "transition from/to"
+        ],
+        [
+          "speaking of",
+          "nhắc đến",
+          "Speaking of sales, I have a question.",
+          "ˈspiːkɪŋ əv",
+          "speaking of schedules",
+          "on the subject of",
+          "—",
+          "of + N"
+        ],
+        [
+          "that said",
+          "dù vậy",
+          "That said, we need more data.",
+          "ðæt sed",
+          "that said, ...",
+          "nevertheless",
+          "—",
+          "discourse marker"
+        ],
+        [
+          "recurring",
+          "lặp lại",
+          "Track recurring mistakes.",
+          "rɪˈkɜːrɪŋ",
+          "recurring mistake",
+          "repeated",
+          "one-off",
+          "recurring + N"
+        ],
+        [
+          "equivalent",
+          "từ tương đương",
+          "Find a suitable equivalent.",
+          "ɪˈkwɪvələnt",
+          "English equivalent",
+          "counterpart",
+          "—",
+          "equivalent of/to"
+        ],
+        [
+          "preposition",
+          "giới từ",
+          "Check the preposition.",
+          "ˌprepəˈzɪʃən",
+          "incorrect preposition",
+          "—",
+          "—",
+          "preposition after"
+        ],
+        [
+          "context",
+          "ngữ cảnh",
+          "Choose words in context.",
+          "ˈkɑːntekst",
+          "in a specific context",
+          "setting",
+          "—",
+          "context of"
+        ],
+        [
+          "interchangeable",
+          "có thể thay thế nhau",
+          "These words aren't always interchangeable.",
+          "ˌɪntərˈtʃeɪndʒəbəl",
+          "not always interchangeable",
+          "substitutable",
+          "noninterchangeable",
+          "interchangeable with"
+        ],
+        [
+          "adjust",
+          "điều chỉnh",
+          "Adjust the setting.",
+          "əˈdʒʌst",
+          "adjust a setting",
+          "modify",
+          "—",
+          "adjust to/adjust X"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi muốn lùi lại để xác định thông điệp chính.",
+          "",
+          "I want to take a step back and identify the main message.",
+          "I'd like to look at the bigger picture and clarify the key point.",
+          "Chunk."
+        ],
+        [
+          "Chúng tôi cần tìm ra nguyên nhân của sự khác biệt.",
+          "",
+          "We need to figure out the reason for the discrepancy.",
+          "We need to identify what caused the difference.",
+          "Figure out."
+        ],
+        [
+          "Cô ấy góp ý hữu ích về cách diễn đạt.",
+          "",
+          "She gave me helpful feedback on the wording.",
+          "She provided useful comments on the phrasing.",
+          "Feedback uncountable."
+        ],
+        [
+          "Chúng tôi đã thảo luận về phương án mới.",
+          "",
+          "We discussed the new option.",
+          "We had a discussion about the new option.",
+          "No discuss about."
+        ],
+        [
+          "Bạn có thể giải thích cách tính khoản hỗ trợ cho tôi không?",
+          "",
+          "Could you explain the calculation of the support to me?",
+          "Could you clarify how the support is calculated?",
+          "Explain X to Y."
+        ],
+        [
+          "Tôi chưa hoàn toàn bị thuyết phục rằng dự báo là thực tế.",
+          "",
+          "I'm not entirely convinced that the forecast is realistic.",
+          "I'm not fully persuaded that the forecast is reasonable.",
+          "Hedge."
+        ],
+        [
+          "Nếu tôi hiểu đúng, giá vẫn giữ nguyên.",
+          "",
+          "If I understand correctly, the price remains unchanged.",
+          "Am I right in thinking that the price stays the same?",
+          "Confirm."
+        ],
+        [
+          "Nói đơn giản, tiền có thể về chậm hơn.",
+          "",
+          "To put it simply, cash may arrive later.",
+          "In simple terms, collections may be delayed.",
+          "Preserve may."
+        ],
+        [
+          "Đáng lưu ý là dữ liệu vẫn còn sơ bộ.",
+          "",
+          "It's worth noting that the data is still preliminary.",
+          "One important point is that the figures are not yet final.",
+          "Worth V-ing."
+        ],
+        [
+          "Tôi hiểu ý bạn, nhưng chúng ta cần đánh giá chi phí.",
+          "",
+          "I see your point, but we need to assess the costs.",
+          "I understand your reasoning, although costs still need to be assessed.",
+          "Polite disagreement."
+        ],
+        [
+          "Chúng tôi sẽ tìm hiểu vấn đề và phản hồi bạn vào thứ Sáu.",
+          "",
+          "We'll look into the issue and get back to you on Friday.",
+          "We will investigate the issue and provide an update on Friday.",
+          "Register."
+        ],
+        [
+          "Còn về dự toán xây dựng, chúng tôi đang chờ xác nhận.",
+          "",
+          "As for the construction estimate, we're waiting for confirmation.",
+          "Regarding the construction estimate, confirmation is still pending.",
+          "Transition."
+        ],
+        [
+          "Trong lúc chờ, chúng ta có thể chuẩn bị kịch bản sơ bộ.",
+          "",
+          "In the meantime, we can prepare a preliminary scenario.",
+          "While we wait, we can develop an initial scenario.",
+          "In the meantime."
+        ],
+        [
+          "Chúng tôi đang điều chỉnh dự báo nhưng chưa giải quyết xong vấn đề chi phí.",
+          "",
+          "We're revising the forecast, but the cost issue hasn't been resolved yet.",
+          "The forecast is being revised, while the cost issue remains outstanding.",
+          "Context."
+        ],
+        [
+          "Phương án đầu có lợi thế về chi phí, nhưng phương án thứ hai linh hoạt hơn.",
+          "",
+          "The first option has an edge in terms of cost, but the second is more flexible.",
+          "The first option is cheaper, whereas the second offers more flexibility.",
+          "Comparison."
+        ],
+        [
+          "Tôi đề xuất so sánh lợi ích dự kiến và chi phí phát sinh.",
+          "",
+          "I'd recommend comparing the expected benefits with the additional costs.",
+          "I suggest assessing the expected benefits against the extra costs.",
+          "Recommend V-ing."
+        ],
+        [
+          "Tôi thường tự gây quá nhiều áp lực khi nói tiếng Anh.",
+          "",
+          "I tend to put too much pressure on myself when speaking English.",
+          "I'm often too hard on myself when I speak English.",
+          "Chunk."
+        ],
+        [
+          "Tôi đang hình thành thói quen ghi chú cụm từ mới.",
+          "",
+          "I'm getting into the habit of making a note of new expressions.",
+          "I'm developing a habit of writing down new phrases.",
+          "Habit of."
+        ],
+        [
+          "Tôi tự hào vì đã bước ra khỏi vùng an toàn.",
+          "",
+          "I'm proud of myself for stepping out of my comfort zone.",
+          "I'm pleased that I challenged myself to try something unfamiliar.",
+          "Proud of."
+        ],
+        [
+          "Xét đến những hạn chế hiện tại, chúng tôi quyết định tạm hoãn khuyến nghị cuối cùng.",
+          "",
+          "With the current limitations in mind, we decided to hold off on the final recommendation.",
+          "Given the existing constraints, we decided to postpone the final recommendation.",
+          "Context and transition."
+        ],
+        [
+          "Đừng biến đề nghị thành nghĩa vụ bắt buộc.",
+          "",
+          "Don't turn a request into an obligation.",
+          "A request should not be rewritten as a mandatory requirement.",
+          "Preserve force."
+        ],
+        [
+          "Hãy giữ giọng điệu lịch sự nhưng rõ ràng về yêu cầu.",
+          "",
+          "Keep the tone courteous while making the request clear.",
+          "Be polite but explicit about what you need.",
+          "While V-ing."
+        ],
+        [
+          "Việc rút gọn không nên làm thay đổi nghĩa.",
+          "",
+          "Shortening the sentence should not change its meaning.",
+          "The shorter version must preserve the original meaning.",
+          "Preserve."
+        ],
+        [
+          "Hãy bắt đầu với thông điệp chính rồi bổ sung chi tiết nếu cần.",
+          "",
+          "Start with the main message and add details if needed.",
+          "Lead with the key point, then explain further if necessary.",
+          "Concise sequence."
+        ],
+        [
+          "Xét đến những hạn chế đó, chúng tôi đề xuất một phương án nhỏ hơn.",
+          "",
+          "With those constraints in mind, we suggest a smaller option.",
+          "Given those limitations, we recommend a smaller option.",
+          "With X in mind."
+        ]
+      ],
+      "paragraph": [
+        "Tôi muốn làm rõ thông điệp chính của đề xuất này. Nếu tôi hiểu đúng, lịch thanh toán linh hoạt có thể cải thiện doanh số nhưng cũng làm tăng nhu cầu vốn. Tôi hiểu lợi ích tiềm năng, tuy nhiên chưa hoàn toàn bị thuyết phục bởi dự báo hiện tại. Có lẽ nên kiểm tra thêm một kịch bản thận trọng và xác nhận hình thức hỗ trợ khách hàng. Trong lúc đó, chúng tôi có thể chuẩn bị bản so sánh sơ bộ. Xét đến các hạn chế hiện tại, tôi đề xuất chưa đưa ra khuyến nghị cuối cùng.",
+        "I'd like to clarify the main message of this proposal. If I understand correctly, flexible payment terms may improve sales but could also increase funding requirements. I see the potential benefits, but I'm not entirely convinced by the current forecast. It might be worth testing a more cautious scenario and confirming the form of customer support. In the meantime, we can prepare a preliminary comparison. With the current limitations in mind, I recommend holding off on a final recommendation.",
+        "Tự đánh giá theo thang 100: nghĩa 30, ngữ pháp 25, tự nhiên 20, từ vựng 15, liên kết 10. Viết lại đoạn theo văn nói cuộc họp và văn phong email; ghi 3 lỗi lặp lại."
+      ],
+      "review": true,
+      "sourceDays": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        61,
+        65,
+        69,
+        73,
+        74,
+        75,
+        77,
+        82,
+        83
       ]
     },
     "91": {
