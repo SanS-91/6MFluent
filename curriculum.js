@@ -4690,6 +4690,1491 @@ window.FLUENT_DATA = {
         "Dùng trật tự câu trần thuật trong câu hỏi gián tiếp."
       ]
     },
+    "19": {
+      "vi": "So sánh sự vật và lựa chọn",
+      "objectives": [
+        "Dùng so sánh hơn, nhất và bằng.",
+        "Dùng much, slightly để điều chỉnh mức độ.",
+        "So sánh các phương án theo nhiều tiêu chí."
+      ],
+      "warmup": "Ôn 5 phút: tự tạo 3 câu từ bài trước, sau đó mô tả tình huống hôm nay bằng 2 câu.",
+      "structures": [
+        [
+          "S + be + adj-er/more adj + than",
+          "So sánh hơn.",
+          "This option is cheaper than the first one.",
+          "Phương án này rẻ hơn phương án đầu.",
+          "Tính từ ngắn thêm -er."
+        ],
+        [
+          "S + be + the + adj-est/most adj",
+          "So sánh nhất.",
+          "This is the most convenient location.",
+          "Đây là vị trí thuận tiện nhất.",
+          "Dùng the."
+        ],
+        [
+          "S + be + as + adj + as",
+          "So sánh bằng.",
+          "The new office is as spacious as the old one.",
+          "Văn phòng mới rộng bằng văn phòng cũ.",
+          "As ... as."
+        ],
+        [
+          "much/slightly + comparative",
+          "Điều chỉnh độ chênh.",
+          "The second option is slightly more expensive.",
+          "Phương án hai đắt hơn một chút.",
+          "Không dùng very more."
+        ],
+        [
+          "S + V + better/worse + than",
+          "So sánh bất quy tắc.",
+          "The revised plan works better than the original.",
+          "Phương án điều chỉnh hiệu quả hơn phương án ban đầu.",
+          "Good/well → better."
+        ]
+      ],
+      "transcript": "I am comparing two apartments near my office. The first one is cheaper, but it is farther from the train station. The second apartment is slightly more expensive, although it is much more convenient for commuting. Both apartments have two bedrooms, but the first one has a larger living room. The second is not as spacious as the first, yet it has better natural light. I also compared the monthly service fees. The fees at the second apartment are higher because the building has more facilities. My friend thinks the first option is the best value for money. I agree that it is more affordable, but I spend a lot of time traveling to work. For me, a shorter commute may be more important than a larger living room. I need to consider the total cost, rather than just the rent, before making a decision.",
+      "questions": [
+        [
+          "Which apartment is cheaper?",
+          "The first."
+        ],
+        [
+          "Which one is closer to the train station?",
+          "The second."
+        ],
+        [
+          "Which has a larger living room?",
+          "The first."
+        ],
+        [
+          "Why are the second apartment's fees higher?",
+          "It has more facilities."
+        ],
+        [
+          "What matters to the speaker besides rent?",
+          "Commute and total cost."
+        ]
+      ],
+      "vocab": [
+        [
+          "affordable",
+          "vừa khả năng chi trả",
+          "This unit is affordable.",
+          "əˈfɔːrdəbəl",
+          "affordable housing",
+          "reasonably priced",
+          "unaffordable",
+          "affordable for"
+        ],
+        [
+          "commute",
+          "việc đi làm hàng ngày",
+          "My commute is short.",
+          "kəˈmjuːt",
+          "daily commute",
+          "journey to work",
+          "—",
+          "commute to/from"
+        ],
+        [
+          "natural light",
+          "ánh sáng tự nhiên",
+          "The room has natural light.",
+          "ˈnætʃərəl laɪt",
+          "good natural light",
+          "daylight",
+          "artificial light",
+          "light in a room"
+        ],
+        [
+          "service fee",
+          "phí dịch vụ",
+          "The service fee is higher.",
+          "ˈsɜːrvɪs fiː",
+          "monthly service fee",
+          "service charge",
+          "—",
+          "fee for"
+        ],
+        [
+          "spacious",
+          "rộng rãi",
+          "This room is spacious.",
+          "ˈspeɪʃəs",
+          "spacious apartment",
+          "roomy",
+          "cramped",
+          "spacious + noun"
+        ],
+        [
+          "slightly",
+          "hơi, một chút",
+          "Prices are slightly higher.",
+          "ˈslaɪtli",
+          "slightly higher",
+          "a little",
+          "significantly (đối lập)",
+          "slightly + comparative"
+        ],
+        [
+          "value for money",
+          "đáng tiền",
+          "It offers good value for money.",
+          "ˈvæljuː fər ˈmʌni",
+          "good value for money",
+          "cost-effectiveness",
+          "poor value for money",
+          "value for"
+        ],
+        [
+          "total cost",
+          "tổng chi phí",
+          "Check the total cost.",
+          "ˈtoʊtəl kɔːst",
+          "total monthly cost",
+          "overall cost",
+          "—",
+          "cost of"
+        ],
+        [
+          "farther",
+          "xa hơn",
+          "It is farther away.",
+          "ˈfɑːrðər",
+          "farther from home",
+          "further (distance)",
+          "closer",
+          "farther from"
+        ],
+        [
+          "consider",
+          "cân nhắc",
+          "Consider both options.",
+          "kənˈsɪdər",
+          "consider the costs",
+          "take into account",
+          "ignore",
+          "consider + noun/V-ing"
+        ]
+      ],
+      "exercises": [
+        [
+          "Phương án này rẻ hơn phương án đầu.",
+          "S + be + adj-er/more adj + than",
+          "This option is cheaper than the first one.",
+          "This option is cheaper than the first one.",
+          "Tính từ ngắn thêm -er."
+        ],
+        [
+          "Đây là vị trí thuận tiện nhất.",
+          "S + be + the + adj-est/most adj",
+          "This is the most convenient location.",
+          "This is the most convenient location.",
+          "Dùng the."
+        ],
+        [
+          "Văn phòng mới rộng bằng văn phòng cũ.",
+          "S + be + as + adj + as",
+          "The new office is as spacious as the old one.",
+          "The new office is as spacious as the old one.",
+          "As ... as."
+        ],
+        [
+          "Phương án hai đắt hơn một chút.",
+          "much/slightly + comparative",
+          "The second option is slightly more expensive.",
+          "The second option is slightly more expensive.",
+          "Không dùng very more."
+        ],
+        [
+          "Phương án điều chỉnh hiệu quả hơn phương án ban đầu.",
+          "S + V + better/worse + than",
+          "The revised plan works better than the original.",
+          "The revised plan works better than the original.",
+          "Good/well → better."
+        ],
+        [
+          "Căn hộ này rộng hơn căn kia.",
+          "comparative",
+          "This apartment is larger than the other one.",
+          "This apartment is more spacious than the other one.",
+          "Larger than."
+        ],
+        [
+          "Vị trí này thuận tiện hơn nhiều.",
+          "much more",
+          "This location is much more convenient.",
+          "This location is far more convenient.",
+          "Much + comparative."
+        ],
+        [
+          "Phương án này không rẻ bằng phương án đầu.",
+          "not as ... as",
+          "This option is not as cheap as the first one.",
+          "This option is more expensive than the first one.",
+          "Not as."
+        ],
+        [
+          "Đây là phương án tốt nhất cho ngân sách của tôi.",
+          "superlative",
+          "This is the best option for my budget.",
+          "This is the most suitable option for my budget.",
+          "Best."
+        ],
+        [
+          "Phí dịch vụ cao hơn một chút.",
+          "slightly",
+          "The service fee is slightly higher.",
+          "The service charge is a little higher.",
+          "Slightly."
+        ],
+        [
+          "Căn hộ thứ hai có ánh sáng tự nhiên tốt hơn.",
+          "better",
+          "The second apartment has better natural light.",
+          "The second unit gets more natural light.",
+          "Better."
+        ],
+        [
+          "Thời gian đi làm của tôi ngắn hơn trước.",
+          "commute",
+          "My commute is shorter than before.",
+          "It takes me less time to get to work now.",
+          "Shorter."
+        ],
+        [
+          "Giá thuê không quan trọng bằng tổng chi phí.",
+          "",
+          "Rent is not as important as the total cost.",
+          "The total cost matters more than the rent.",
+          "As ... as."
+        ],
+        [
+          "Căn hộ này cách nhà ga xa hơn.",
+          "",
+          "This apartment is farther from the train station.",
+          "This apartment is further away from the station.",
+          "Farther/further."
+        ],
+        [
+          "Chúng tôi cần một phương án vừa túi tiền hơn.",
+          "",
+          "We need a more affordable option.",
+          "We need an option that fits our budget better.",
+          "More affordable."
+        ],
+        [
+          "Cả hai căn hộ đều có hai phòng ngủ.",
+          "",
+          "Both apartments have two bedrooms.",
+          "Each apartment has two bedrooms.",
+          "Both + plural."
+        ],
+        [
+          "Tôi thích lựa chọn có thời gian đi làm ngắn nhất.",
+          "",
+          "I prefer the option with the shortest commute.",
+          "I prefer the option that takes the least time to get to work.",
+          "The shortest."
+        ]
+      ],
+      "paragraph": [
+        "Căn hộ đầu tiên rẻ hơn nhưng xa nhà ga hơn. Căn hộ thứ hai đắt hơn một chút và thuận tiện hơn nhiều. Nó không rộng bằng căn đầu tiên, nhưng có ánh sáng tự nhiên tốt hơn. Tôi cần cân nhắc cả phí dịch vụ và giá thuê. Đối với tôi, thời gian đi làm ngắn hơn quan trọng hơn phòng khách lớn.",
+        "The first apartment is cheaper but farther from the station. The second apartment is slightly more expensive and much more convenient. It is not as spacious as the first one, but it has better natural light. I need to consider both the service fee and the rent. For me, a shorter commute is more important than a large living room.",
+        "Dùng comparative, as...as và mức độ much/slightly."
+      ]
+    },
+    "20": {
+      "vi": "Số lượng và mức độ",
+      "objectives": [
+        "Phân biệt danh từ đếm được và không đếm được.",
+        "Dùng much, many, few, little, some, any.",
+        "Diễn đạt thiếu hụt và đủ nguồn lực."
+      ],
+      "warmup": "Ôn 5 phút: tự tạo 3 câu từ bài trước, sau đó mô tả tình huống hôm nay bằng 2 câu.",
+      "structures": [
+        [
+          "many/few/a few + plural noun",
+          "Danh từ đếm được số nhiều.",
+          "We have a few questions.",
+          "Chúng tôi có một vài câu hỏi.",
+          "A few = có một ít; few = ít đến mức thiếu."
+        ],
+        [
+          "much/little/a little + uncountable noun",
+          "Danh từ không đếm được.",
+          "We have little time left.",
+          "Chúng tôi còn rất ít thời gian.",
+          "Little nhấn mạnh thiếu."
+        ],
+        [
+          "some/any + noun",
+          "Số lượng không xác định.",
+          "Do you have any information?",
+          "Bạn có thông tin nào không?",
+          "Any thường trong câu hỏi/phủ định."
+        ],
+        [
+          "a lot of + noun",
+          "Dùng với cả hai loại danh từ.",
+          "We have a lot of work to do.",
+          "Chúng tôi có nhiều việc phải làm.",
+          "Work không đếm được."
+        ],
+        [
+          "enough + noun / adjective + enough",
+          "Đủ số lượng hoặc mức độ.",
+          "We have enough resources.",
+          "Chúng tôi có đủ nguồn lực.",
+          "Enough time; clear enough."
+        ]
+      ],
+      "transcript": "Our team is preparing a monthly report, but we do not have much time left. We have received a lot of information from different departments. Unfortunately, some of the data is incomplete. There are a few figures that we need to check, and we have several questions about the new payment schedule. We do not have enough people to review every detail today, so we need to focus on the most important items. One colleague has a little free time and can help with the cost analysis. Another colleague is checking whether there are any missing documents. We have made a lot of progress, but there is still some work to do. I think we have enough information to prepare a preliminary report, although we may need more evidence before making a final recommendation. A few well-chosen checks can make a big difference.",
+      "questions": [
+        [
+          "What is the team preparing?",
+          "A monthly report."
+        ],
+        [
+          "What problem does some data have?",
+          "It is incomplete."
+        ],
+        [
+          "Why must they prioritize important items?",
+          "They do not have enough people/time."
+        ],
+        [
+          "Who can help with cost analysis?",
+          "A colleague with a little free time."
+        ],
+        [
+          "What can the team prepare now?",
+          "A preliminary report."
+        ]
+      ],
+      "vocab": [
+        [
+          "incomplete",
+          "chưa đầy đủ",
+          "The data is incomplete.",
+          "ˌɪnkəmˈpliːt",
+          "incomplete information",
+          "unfinished",
+          "complete",
+          "incomplete + noun"
+        ],
+        [
+          "data",
+          "dữ liệu",
+          "We need more data.",
+          "ˈdeɪtə",
+          "collect data",
+          "information",
+          "—",
+          "data on/from"
+        ],
+        [
+          "resource",
+          "nguồn lực",
+          "We have limited resources.",
+          "ˈriːsɔːrs",
+          "allocate resources",
+          "asset",
+          "—",
+          "resources for"
+        ],
+        [
+          "missing",
+          "thiếu",
+          "Some documents are missing.",
+          "ˈmɪsɪŋ",
+          "missing information",
+          "absent",
+          "present",
+          "missing from"
+        ],
+        [
+          "preliminary",
+          "sơ bộ",
+          "Prepare a preliminary report.",
+          "prɪˈlɪməneri",
+          "preliminary findings",
+          "initial",
+          "final",
+          "preliminary + noun"
+        ],
+        [
+          "evidence",
+          "bằng chứng",
+          "We need more evidence.",
+          "ˈevədəns",
+          "strong evidence",
+          "proof (mạnh hơn)",
+          "—",
+          "evidence of/for"
+        ],
+        [
+          "detail",
+          "chi tiết",
+          "Review each detail.",
+          "ˈdiːteɪl",
+          "important details",
+          "particular",
+          "overview (đối chiếu)",
+          "detail about"
+        ],
+        [
+          "limited",
+          "hạn chế",
+          "Time is limited.",
+          "ˈlɪmətɪd",
+          "limited time",
+          "restricted",
+          "unlimited",
+          "limited to"
+        ],
+        [
+          "several",
+          "một vài",
+          "We have several options.",
+          "ˈsevərəl",
+          "several options",
+          "a number of",
+          "—",
+          "several + plural"
+        ],
+        [
+          "quantity",
+          "số lượng",
+          "Check the quantity.",
+          "ˈkwɑːntəti",
+          "large quantity",
+          "amount",
+          "—",
+          "quantity of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng tôi có một vài câu hỏi.",
+          "many/few/a few + plural noun",
+          "We have a few questions.",
+          "We have a few questions.",
+          "A few = có một ít; few = ít đến mức thiếu."
+        ],
+        [
+          "Chúng tôi còn rất ít thời gian.",
+          "much/little/a little + uncountable noun",
+          "We have little time left.",
+          "We have little time left.",
+          "Little nhấn mạnh thiếu."
+        ],
+        [
+          "Bạn có thông tin nào không?",
+          "some/any + noun",
+          "Do you have any information?",
+          "Do you have any information?",
+          "Any thường trong câu hỏi/phủ định."
+        ],
+        [
+          "Chúng tôi có nhiều việc phải làm.",
+          "a lot of + noun",
+          "We have a lot of work to do.",
+          "We have a lot of work to do.",
+          "Work không đếm được."
+        ],
+        [
+          "Chúng tôi có đủ nguồn lực.",
+          "enough + noun / adjective + enough",
+          "We have enough resources.",
+          "We have enough resources.",
+          "Enough time; clear enough."
+        ],
+        [
+          "Chúng tôi có một vài câu hỏi.",
+          "a few",
+          "We have a few questions.",
+          "We have several questions.",
+          "Questions đếm được."
+        ],
+        [
+          "Chúng tôi còn rất ít thời gian.",
+          "little",
+          "We have very little time left.",
+          "There is hardly any time left.",
+          "Time không đếm được."
+        ],
+        [
+          "Bạn có tài liệu nào không?",
+          "any",
+          "Do you have any documents?",
+          "Have you got any documents?",
+          "Any."
+        ],
+        [
+          "Có rất nhiều công việc phải làm.",
+          "a lot of",
+          "There is a lot of work to do.",
+          "We have a lot of work to do.",
+          "Work không đếm được."
+        ],
+        [
+          "Chúng tôi không có đủ người.",
+          "enough",
+          "We do not have enough people.",
+          "We are short of staff.",
+          "Enough + noun."
+        ],
+        [
+          "Tôi có một ít thời gian rảnh.",
+          "a little",
+          "I have a little free time.",
+          "I have some spare time.",
+          "A little = vẫn có."
+        ],
+        [
+          "Một số dữ liệu chưa đầy đủ.",
+          "some",
+          "Some of the data is incomplete.",
+          "Some data is missing.",
+          "Data có thể dùng số ít tập hợp."
+        ],
+        [
+          "Chúng ta cần thêm bằng chứng.",
+          "",
+          "We need more evidence.",
+          "We need additional evidence.",
+          "Không dùng evidences."
+        ],
+        [
+          "Có bao nhiêu tài liệu còn thiếu?",
+          "",
+          "How many documents are missing?",
+          "How many files are missing?",
+          "How many + countable."
+        ],
+        [
+          "Bạn còn bao nhiêu thời gian?",
+          "",
+          "How much time do you have left?",
+          "How much time is left?",
+          "How much + uncountable."
+        ],
+        [
+          "Thông tin này chưa đủ rõ.",
+          "",
+          "This information is not clear enough.",
+          "The information needs to be clearer.",
+          "Adj + enough."
+        ],
+        [
+          "Chúng tôi đã đạt được nhiều tiến bộ.",
+          "",
+          "We have made a lot of progress.",
+          "We have made considerable progress.",
+          "Progress không đếm được."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi không còn nhiều thời gian nhưng có rất nhiều dữ liệu. Một số thông tin chưa đầy đủ. Có vài câu hỏi cần làm rõ. Chúng tôi có đủ thông tin để chuẩn bị báo cáo sơ bộ. Tuy nhiên, chúng tôi cần thêm bằng chứng trước khi đưa ra khuyến nghị cuối cùng.",
+        "We do not have much time left, but we have a lot of data. Some of the information is incomplete. There are a few questions that need clarification. We have enough information to prepare a preliminary report. However, we need more evidence before making a final recommendation.",
+        "Kiểm tra danh từ không đếm được information, evidence, time."
+      ]
+    },
+    "21": {
+      "vi": "Thời gian và tần suất",
+      "objectives": [
+        "Dùng in, on, at với mốc thời gian.",
+        "Dùng by, until, during và for.",
+        "Diễn đạt tần suất và thời hạn."
+      ],
+      "warmup": "Ôn 5 phút: tự tạo 3 câu từ bài trước, sau đó mô tả tình huống hôm nay bằng 2 câu.",
+      "structures": [
+        [
+          "at + clock time / on + day / in + month",
+          "Mốc thời gian.",
+          "The meeting starts at nine on Monday.",
+          "Cuộc họp bắt đầu lúc 9 giờ thứ Hai.",
+          "At giờ, on ngày, in tháng."
+        ],
+        [
+          "by + deadline",
+          "Chậm nhất đến thời hạn.",
+          "Send the report by Friday.",
+          "Gửi báo cáo chậm nhất thứ Sáu.",
+          "By không phải kéo dài đến."
+        ],
+        [
+          "until + time",
+          "Hành động kéo dài đến mốc.",
+          "I will work until six.",
+          "Tôi sẽ làm việc đến 6 giờ.",
+          "Until nhấn mạnh kéo dài."
+        ],
+        [
+          "during + noun / for + duration",
+          "Trong một sự kiện hoặc trong một khoảng thời gian.",
+          "We spoke for an hour during the meeting.",
+          "Chúng tôi nói chuyện một giờ trong cuộc họp.",
+          "During + noun; for + duration."
+        ],
+        [
+          "once/twice/three times + period",
+          "Tần suất.",
+          "I exercise three times a week.",
+          "Tôi tập thể dục ba lần một tuần.",
+          "A week."
+        ]
+      ],
+      "transcript": "I have a regular work schedule, but this week several deadlines are close together. On Monday, I have a meeting at nine in the morning. I need to send the updated report by Wednesday afternoon. On Thursday, I will work until seven because our partner is visiting. During the visit, we will discuss the latest project figures and review the proposed schedule. We usually meet once a month, but this quarter we are meeting twice a month because the project is changing quickly. I try to spend about ninety minutes studying English every evening. If I have a particularly busy day, I study for thirty minutes during my lunch break and finish the rest at home. I find it easier to follow a schedule when I set clear deadlines and leave some time for unexpected tasks.",
+      "questions": [
+        [
+          "When is Monday's meeting?",
+          "At nine in the morning."
+        ],
+        [
+          "When is the report due?",
+          "By Wednesday afternoon."
+        ],
+        [
+          "How long will the speaker work Thursday?",
+          "Until seven."
+        ],
+        [
+          "How often do they usually meet?",
+          "Once a month."
+        ],
+        [
+          "What does the speaker do on busy days?",
+          "Studies for thirty minutes during lunch and finishes at home."
+        ]
+      ],
+      "vocab": [
+        [
+          "deadline",
+          "hạn chót",
+          "Meet the deadline.",
+          "ˈdedlaɪn",
+          "tight deadline",
+          "due date",
+          "—",
+          "deadline for"
+        ],
+        [
+          "due",
+          "đến hạn",
+          "The report is due Friday.",
+          "duː",
+          "payment due",
+          "scheduled",
+          "overdue (đối chiếu)",
+          "due on/by"
+        ],
+        [
+          "until",
+          "cho đến",
+          "Wait until Monday.",
+          "ənˈtɪl",
+          "work until six",
+          "up to (time)",
+          "—",
+          "until + time/clause"
+        ],
+        [
+          "during",
+          "trong suốt",
+          "During the meeting, I took notes.",
+          "ˈdʊrɪŋ",
+          "during the day",
+          "throughout (tùy nghĩa)",
+          "—",
+          "during + noun"
+        ],
+        [
+          "quarter",
+          "quý",
+          "This quarter is busy.",
+          "ˈkwɔːrtər",
+          "first quarter",
+          "three-month period",
+          "—",
+          "in a quarter"
+        ],
+        [
+          "unexpected",
+          "bất ngờ",
+          "We had unexpected tasks.",
+          "ˌʌnɪkˈspektɪd",
+          "unexpected delay",
+          "unforeseen",
+          "expected",
+          "unexpected + noun"
+        ],
+        [
+          "frequency",
+          "tần suất",
+          "Check the frequency.",
+          "ˈfriːkwənsi",
+          "high frequency",
+          "rate",
+          "—",
+          "frequency of"
+        ],
+        [
+          "regular",
+          "đều đặn",
+          "We have regular meetings.",
+          "ˈreɡjələr",
+          "regular schedule",
+          "routine",
+          "irregular",
+          "regular + noun"
+        ],
+        [
+          "break",
+          "giờ nghỉ",
+          "Take a lunch break.",
+          "breɪk",
+          "short break",
+          "pause",
+          "—",
+          "during a break"
+        ],
+        [
+          "ahead of schedule",
+          "sớm hơn kế hoạch",
+          "We finished ahead of schedule.",
+          "əˈhed əv ˈskedʒuːl",
+          "finish ahead of schedule",
+          "early",
+          "behind schedule",
+          "ahead of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Cuộc họp bắt đầu lúc 9 giờ thứ Hai.",
+          "at + clock time / on + day / in + month",
+          "The meeting starts at nine on Monday.",
+          "The meeting starts at nine on Monday.",
+          "At giờ, on ngày, in tháng."
+        ],
+        [
+          "Gửi báo cáo chậm nhất thứ Sáu.",
+          "by + deadline",
+          "Send the report by Friday.",
+          "Send the report by Friday.",
+          "By không phải kéo dài đến."
+        ],
+        [
+          "Tôi sẽ làm việc đến 6 giờ.",
+          "until + time",
+          "I will work until six.",
+          "I will work until six.",
+          "Until nhấn mạnh kéo dài."
+        ],
+        [
+          "Chúng tôi nói chuyện một giờ trong cuộc họp.",
+          "during + noun / for + duration",
+          "We spoke for an hour during the meeting.",
+          "We spoke for an hour during the meeting.",
+          "During + noun; for + duration."
+        ],
+        [
+          "Tôi tập thể dục ba lần một tuần.",
+          "once/twice/three times + period",
+          "I exercise three times a week.",
+          "I exercise three times a week.",
+          "A week."
+        ],
+        [
+          "Cuộc họp bắt đầu lúc 9 giờ sáng thứ Hai.",
+          "at/on",
+          "The meeting starts at nine on Monday morning.",
+          "The meeting begins at 9 a.m. on Monday.",
+          "At và on."
+        ],
+        [
+          "Tôi cần gửi báo cáo chậm nhất thứ Sáu.",
+          "by",
+          "I need to send the report by Friday.",
+          "I have to submit the report no later than Friday.",
+          "By."
+        ],
+        [
+          "Tôi sẽ làm việc đến 7 giờ tối.",
+          "until",
+          "I will work until seven in the evening.",
+          "I'll keep working until 7 p.m.",
+          "Until."
+        ],
+        [
+          "Chúng tôi thảo luận trong cuộc họp.",
+          "during",
+          "We discussed it during the meeting.",
+          "We talked about it in the meeting.",
+          "During + noun."
+        ],
+        [
+          "Tôi đã học trong hai giờ.",
+          "for",
+          "I studied for two hours.",
+          "I spent two hours studying.",
+          "For."
+        ],
+        [
+          "Chúng tôi họp hai lần một tháng.",
+          "twice",
+          "We meet twice a month.",
+          "We have two meetings a month.",
+          "Twice."
+        ],
+        [
+          "Tôi tập thể dục ba lần mỗi tuần.",
+          "three times",
+          "I exercise three times a week.",
+          "I work out three times a week.",
+          "A week."
+        ],
+        [
+          "Báo cáo đến hạn vào thứ Tư.",
+          "",
+          "The report is due on Wednesday.",
+          "The report is due Wednesday.",
+          "Due."
+        ],
+        [
+          "Tôi thường học vào giờ nghỉ trưa.",
+          "",
+          "I often study during my lunch break.",
+          "I usually study at lunchtime.",
+          "During."
+        ],
+        [
+          "Tháng này có nhiều cuộc họp bất ngờ.",
+          "",
+          "There are many unexpected meetings this month.",
+          "We have had a lot of unexpected meetings this month.",
+          "Không in trước this month."
+        ],
+        [
+          "Chúng tôi hoàn thành sớm hơn kế hoạch.",
+          "",
+          "We finished ahead of schedule.",
+          "We completed the work ahead of schedule.",
+          "Ahead of."
+        ],
+        [
+          "Tôi sẽ gọi cho bạn sau cuộc họp.",
+          "",
+          "I will call you after the meeting.",
+          "I'll give you a call after the meeting.",
+          "After."
+        ]
+      ],
+      "paragraph": [
+        "Tuần này tôi có một cuộc họp lúc 9 giờ sáng thứ Hai. Tôi phải gửi báo cáo chậm nhất thứ Tư. Thứ Năm tôi sẽ làm đến 7 giờ tối. Chúng tôi thường gặp đối tác một lần mỗi tháng, nhưng quý này gặp hai lần. Tôi vẫn cố gắng học tiếng Anh trong giờ nghỉ trưa hoặc sau giờ làm.",
+        "This week I have a meeting at nine on Monday morning. I have to send the report by Wednesday. On Thursday, I will work until seven in the evening. We usually meet the partner once a month, but this quarter we meet twice a month. I still try to study English during my lunch break or after work.",
+        "Phân biệt by, until, during; không thêm in trước this week."
+      ]
+    },
+    "22": {
+      "vi": "Vị trí, phương hướng và di chuyển",
+      "objectives": [
+        "Dùng in, on, at và giới từ chỉ vị trí.",
+        "Mô tả khoảng cách, đường đi và địa điểm.",
+        "Hỏi đường và đưa chỉ dẫn."
+      ],
+      "warmup": "Ôn 5 phút: tự tạo 3 câu từ bài trước, sau đó mô tả tình huống hôm nay bằng 2 câu.",
+      "structures": [
+        [
+          "There is/are + place + preposition",
+          "Giới thiệu vị trí.",
+          "There is a café next to the station.",
+          "Có một quán cà phê cạnh nhà ga.",
+          "Next to + noun."
+        ],
+        [
+          "S + be + between A and B",
+          "Nằm giữa hai địa điểm.",
+          "The office is between the bank and the library.",
+          "Văn phòng nằm giữa ngân hàng và thư viện.",
+          "Between A and B."
+        ],
+        [
+          "S + be + a distance/time + from",
+          "Khoảng cách.",
+          "The station is ten minutes from my home.",
+          "Nhà ga cách nhà tôi mười phút.",
+          "From + place."
+        ],
+        [
+          "It takes + O + time + to V",
+          "Thời gian di chuyển.",
+          "It takes me twenty minutes to get to work.",
+          "Tôi mất 20 phút đi làm.",
+          "Take + time + to V."
+        ],
+        [
+          "Go/turn + direction; walk past + noun",
+          "Chỉ đường.",
+          "Go straight and turn left at the corner.",
+          "Đi thẳng và rẽ trái ở góc đường.",
+          "Turn left/right."
+        ]
+      ],
+      "transcript": "Our new office is in a mixed-use building near the city center. The main entrance is on the ground floor, next to a small café. There is a parking area behind the building and a bus stop across the street. If you are coming from the train station, walk straight along the main road for about five minutes. Turn right at the first intersection and walk past the bank. The office is on your left, between the bank and a bookstore. It takes me about twenty minutes to get to work by bus, but it takes longer during rush hour. The neighborhood is quite convenient because there are several restaurants within walking distance. My favorite place for lunch is a small restaurant opposite the park. I sometimes walk there with my colleagues instead of taking a taxi.",
+      "questions": [
+        [
+          "Where is the main entrance?",
+          "On the ground floor next to a café."
+        ],
+        [
+          "Where is the parking area?",
+          "Behind the building."
+        ],
+        [
+          "Where should visitors turn right?",
+          "At the first intersection."
+        ],
+        [
+          "How long is the bus commute?",
+          "About twenty minutes."
+        ],
+        [
+          "Where is the favorite restaurant?",
+          "Opposite the park."
+        ]
+      ],
+      "vocab": [
+        [
+          "entrance",
+          "lối vào",
+          "Use the main entrance.",
+          "ˈentrəns",
+          "main entrance",
+          "entry",
+          "exit",
+          "entrance to"
+        ],
+        [
+          "ground floor",
+          "tầng trệt",
+          "The café is on the ground floor.",
+          "ɡraʊnd flɔːr",
+          "ground-floor lobby",
+          "first floor (US)",
+          "upper floor",
+          "on the ground floor"
+        ],
+        [
+          "intersection",
+          "ngã giao đường",
+          "Turn at the intersection.",
+          "ˌɪntərˈsekʃən",
+          "busy intersection",
+          "junction",
+          "—",
+          "at an intersection"
+        ],
+        [
+          "across from",
+          "đối diện",
+          "The bank is across from the park.",
+          "əˈkrɔːs frəm",
+          "across from the station",
+          "opposite",
+          "—",
+          "across from + noun"
+        ],
+        [
+          "behind",
+          "phía sau",
+          "Park behind the building.",
+          "bɪˈhaɪnd",
+          "behind the office",
+          "at the back of",
+          "in front of",
+          "behind + noun"
+        ],
+        [
+          "within walking distance",
+          "trong khoảng đi bộ",
+          "The café is within walking distance.",
+          "wɪˈðɪn ˈwɔːkɪŋ ˈdɪstəns",
+          "within walking distance of",
+          "a short walk from",
+          "far away",
+          "of + place"
+        ],
+        [
+          "rush hour",
+          "giờ cao điểm",
+          "Avoid rush hour.",
+          "rʌʃ aʊər",
+          "during rush hour",
+          "peak commuting time",
+          "off-peak hours",
+          "during"
+        ],
+        [
+          "along",
+          "dọc theo",
+          "Walk along the road.",
+          "əˈlɔːŋ",
+          "walk along the street",
+          "down (tùy hướng)",
+          "—",
+          "along + noun"
+        ],
+        [
+          "neighborhood",
+          "khu vực lân cận",
+          "I like this neighborhood.",
+          "ˈneɪbərhʊd",
+          "quiet neighborhood",
+          "area",
+          "—",
+          "in a neighborhood"
+        ],
+        [
+          "get to",
+          "đến",
+          "How do I get to the station?",
+          "ɡet tə",
+          "get to work",
+          "reach",
+          "leave",
+          "get to + place; get home"
+        ]
+      ],
+      "exercises": [
+        [
+          "Có một quán cà phê cạnh nhà ga.",
+          "There is/are + place + preposition",
+          "There is a café next to the station.",
+          "There is a café next to the station.",
+          "Next to + noun."
+        ],
+        [
+          "Văn phòng nằm giữa ngân hàng và thư viện.",
+          "S + be + between A and B",
+          "The office is between the bank and the library.",
+          "The office is between the bank and the library.",
+          "Between A and B."
+        ],
+        [
+          "Nhà ga cách nhà tôi mười phút.",
+          "S + be + a distance/time + from",
+          "The station is ten minutes from my home.",
+          "The station is ten minutes from my home.",
+          "From + place."
+        ],
+        [
+          "Tôi mất 20 phút đi làm.",
+          "It takes + O + time + to V",
+          "It takes me twenty minutes to get to work.",
+          "It takes me twenty minutes to get to work.",
+          "Take + time + to V."
+        ],
+        [
+          "Đi thẳng và rẽ trái ở góc đường.",
+          "Go/turn + direction; walk past + noun",
+          "Go straight and turn left at the corner.",
+          "Go straight and turn left at the corner.",
+          "Turn left/right."
+        ],
+        [
+          "Có một quán cà phê cạnh nhà ga.",
+          "next to",
+          "There is a café next to the station.",
+          "A café is located beside the station.",
+          "Next to."
+        ],
+        [
+          "Văn phòng nằm giữa ngân hàng và nhà sách.",
+          "between",
+          "The office is between the bank and the bookstore.",
+          "The office is located between the bank and the bookstore.",
+          "Between A and B."
+        ],
+        [
+          "Nhà ga cách nhà tôi 10 phút đi bộ.",
+          "distance",
+          "The station is a ten-minute walk from my home.",
+          "It takes ten minutes to walk to the station from my home.",
+          "Ten-minute không s."
+        ],
+        [
+          "Tôi mất 20 phút đi làm bằng xe buýt.",
+          "it takes",
+          "It takes me twenty minutes to get to work by bus.",
+          "My bus commute takes twenty minutes.",
+          "By bus."
+        ],
+        [
+          "Đi thẳng và rẽ phải ở ngã tư.",
+          "directions",
+          "Go straight and turn right at the intersection.",
+          "Walk straight ahead and turn right at the crossroads.",
+          "At."
+        ],
+        [
+          "Bãi đỗ xe nằm phía sau tòa nhà.",
+          "behind",
+          "The parking area is behind the building.",
+          "The parking lot is at the back of the building.",
+          "Behind."
+        ],
+        [
+          "Trạm xe buýt ở bên kia đường.",
+          "across",
+          "The bus stop is across the street.",
+          "The bus stop is on the other side of the street.",
+          "Across."
+        ],
+        [
+          "Nhà hàng nằm trong khoảng đi bộ từ văn phòng.",
+          "",
+          "The restaurant is within walking distance of the office.",
+          "The restaurant is a short walk from the office.",
+          "Of."
+        ],
+        [
+          "Bạn có thể chỉ tôi đường đến nhà ga không?",
+          "",
+          "Could you tell me how to get to the station?",
+          "Could you give me directions to the station?",
+          "How to."
+        ],
+        [
+          "Văn phòng ở tầng trệt.",
+          "",
+          "The office is on the ground floor.",
+          "The office is on the first floor (US).",
+          "On + floor."
+        ],
+        [
+          "Tôi mất nhiều thời gian hơn vào giờ cao điểm.",
+          "",
+          "It takes me longer during rush hour.",
+          "My commute takes longer during rush hour.",
+          "During."
+        ],
+        [
+          "Khi bạn đi qua ngân hàng, văn phòng nằm bên trái.",
+          "",
+          "When you walk past the bank, the office is on your left.",
+          "Walk past the bank; the office is on your left.",
+          "Past."
+        ]
+      ],
+      "paragraph": [
+        "Văn phòng mới của chúng tôi nằm gần trung tâm thành phố. Lối vào nằm ở tầng trệt, cạnh một quán cà phê. Từ nhà ga, đi thẳng khoảng năm phút rồi rẽ phải ở ngã tư. Văn phòng nằm giữa ngân hàng và nhà sách. Có nhiều nhà hàng trong khoảng đi bộ từ văn phòng.",
+        "Our new office is near the city center. The entrance is on the ground floor, next to a café. From the station, go straight for about five minutes and then turn right at the intersection. The office is between the bank and the bookstore. There are several restaurants within walking distance of the office.",
+        "Dùng giới từ vị trí và câu chỉ dẫn ngắn."
+      ]
+    },
+    "23": {
+      "vi": "Động từ theo sau bởi V-ing và To-infinitive",
+      "objectives": [
+        "Phân biệt enjoy/avoid/finish + V-ing với plan/decide/hope + to V.",
+        "Dùng stop và remember theo ngữ cảnh.",
+        "Tạo câu nói về thói quen và quyết định."
+      ],
+      "warmup": "Ôn 5 phút: tự tạo 3 câu từ bài trước, sau đó mô tả tình huống hôm nay bằng 2 câu.",
+      "structures": [
+        [
+          "enjoy/avoid/finish + V-ing",
+          "Nhóm theo sau bởi V-ing.",
+          "I enjoy reading before bed.",
+          "Tôi thích đọc sách trước khi ngủ.",
+          "Không dùng enjoy to read."
+        ],
+        [
+          "plan/decide/hope + to V",
+          "Nhóm theo sau bởi to-infinitive.",
+          "We decided to review the plan again.",
+          "Chúng tôi quyết định rà soát lại kế hoạch.",
+          "Decide to."
+        ],
+        [
+          "keep/practice + V-ing",
+          "Duy trì hoặc luyện tập.",
+          "I keep practicing English.",
+          "Tôi tiếp tục luyện tiếng Anh.",
+          "Keep + V-ing."
+        ],
+        [
+          "stop + V-ing / stop to V",
+          "Dừng hoạt động / dừng để làm việc khác.",
+          "I stopped checking emails after dinner.",
+          "Tôi ngừng kiểm tra email sau bữa tối.",
+          "Stop to check = dừng để kiểm tra."
+        ],
+        [
+          "remember to V / remember V-ing",
+          "Nhớ phải làm / nhớ đã làm.",
+          "Remember to send the report.",
+          "Nhớ gửi báo cáo.",
+          "Remember sending = nhớ đã gửi."
+        ]
+      ],
+      "transcript": "I have decided to change the way I study English. In the past, I tried to memorize long lists of words, but I often forgot them after a few days. Now I enjoy learning expressions through short conversations. I practice translating a few sentences every day and avoid using a dictionary too quickly. When I finish writing, I compare my answer with the model and decide what I need to improve. I sometimes stop to listen to a sentence again before I write it down. I also remember to review the words I saved the previous day. Last week, I stopped checking my phone while studying, which helped me concentrate better. I hope to develop a routine that I can maintain for a long time. I know that progress will be slow at first, but I plan to keep practicing.",
+      "questions": [
+        [
+          "What did the speaker decide to change?",
+          "The way they study English."
+        ],
+        [
+          "What do they enjoy now?",
+          "Learning expressions through conversations."
+        ],
+        [
+          "What do they avoid doing too quickly?",
+          "Using a dictionary."
+        ],
+        [
+          "Why did they stop checking their phone?",
+          "To concentrate better."
+        ],
+        [
+          "What do they hope to develop?",
+          "A sustainable routine."
+        ]
+      ],
+      "vocab": [
+        [
+          "memorize",
+          "học thuộc",
+          "I memorize a phrase.",
+          "ˈmeməraɪz",
+          "memorize vocabulary",
+          "learn by heart",
+          "forget",
+          "memorize + noun"
+        ],
+        [
+          "dictionary",
+          "từ điển",
+          "Use a dictionary.",
+          "ˈdɪkʃəneri",
+          "look up a word in a dictionary",
+          "lexicon",
+          "—",
+          "in a dictionary"
+        ],
+        [
+          "compare",
+          "đối chiếu",
+          "Compare your answers.",
+          "kəmˈper",
+          "compare with a model",
+          "contrast",
+          "—",
+          "compare A with B"
+        ],
+        [
+          "concentrate",
+          "tập trung",
+          "I concentrate on the task.",
+          "ˈkɑːnsəntreɪt",
+          "concentrate on studying",
+          "focus",
+          "get distracted",
+          "on + noun/V-ing"
+        ],
+        [
+          "write down",
+          "viết lại, ghi xuống",
+          "Write down the sentence.",
+          "raɪt daʊn",
+          "write down notes",
+          "note down",
+          "—",
+          "write + pronoun + down"
+        ],
+        [
+          "develop",
+          "phát triển",
+          "Develop a routine.",
+          "dɪˈveləp",
+          "develop a skill",
+          "build",
+          "—",
+          "develop + noun"
+        ],
+        [
+          "routine",
+          "thói quen, lịch thường lệ",
+          "Follow a routine.",
+          "ruːˈtiːn",
+          "daily routine",
+          "habit",
+          "—",
+          "routine for"
+        ],
+        [
+          "previous",
+          "trước đó",
+          "Review the previous lesson.",
+          "ˈpriːviəs",
+          "previous day",
+          "prior",
+          "next",
+          "previous + noun"
+        ],
+        [
+          "finish",
+          "hoàn thành",
+          "I finished writing.",
+          "ˈfɪnɪʃ",
+          "finish a task",
+          "complete",
+          "start",
+          "finish + V-ing"
+        ],
+        [
+          "remember",
+          "nhớ",
+          "Remember to call.",
+          "rɪˈmembər",
+          "remember a detail",
+          "recall",
+          "forget",
+          "remember to V/V-ing"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi thích đọc sách trước khi ngủ.",
+          "enjoy/avoid/finish + V-ing",
+          "I enjoy reading before bed.",
+          "I enjoy reading before bed.",
+          "Không dùng enjoy to read."
+        ],
+        [
+          "Chúng tôi quyết định rà soát lại kế hoạch.",
+          "plan/decide/hope + to V",
+          "We decided to review the plan again.",
+          "We decided to review the plan again.",
+          "Decide to."
+        ],
+        [
+          "Tôi tiếp tục luyện tiếng Anh.",
+          "keep/practice + V-ing",
+          "I keep practicing English.",
+          "I keep practicing English.",
+          "Keep + V-ing."
+        ],
+        [
+          "Tôi ngừng kiểm tra email sau bữa tối.",
+          "stop + V-ing / stop to V",
+          "I stopped checking emails after dinner.",
+          "I stopped checking emails after dinner.",
+          "Stop to check = dừng để kiểm tra."
+        ],
+        [
+          "Nhớ gửi báo cáo.",
+          "remember to V / remember V-ing",
+          "Remember to send the report.",
+          "Remember to send the report.",
+          "Remember sending = nhớ đã gửi."
+        ],
+        [
+          "Tôi thích học qua bài nghe.",
+          "enjoy",
+          "I enjoy learning through listening.",
+          "I enjoy learning by listening.",
+          "Enjoy + V-ing."
+        ],
+        [
+          "Chúng tôi quyết định kiểm tra lại chi phí.",
+          "decide",
+          "We decided to check the costs again.",
+          "We decided to review the costs again.",
+          "Decide to."
+        ],
+        [
+          "Tôi tiếp tục luyện nói mỗi ngày.",
+          "keep",
+          "I keep practicing speaking every day.",
+          "I continue to practice speaking every day.",
+          "Keep + V-ing."
+        ],
+        [
+          "Tôi ngừng kiểm tra điện thoại khi học.",
+          "stop doing",
+          "I stopped checking my phone while studying.",
+          "I no longer check my phone while studying.",
+          "Stop doing."
+        ],
+        [
+          "Tôi dừng lại để nghe câu đó một lần nữa.",
+          "stop to do",
+          "I stopped to listen to the sentence again.",
+          "I paused to listen to the sentence again.",
+          "Stop to V."
+        ],
+        [
+          "Nhớ gửi tài liệu trước cuộc họp.",
+          "remember to",
+          "Remember to send the document before the meeting.",
+          "Don't forget to send the document before the meeting.",
+          "Việc chưa làm."
+        ],
+        [
+          "Tôi tránh dịch từng từ.",
+          "avoid",
+          "I avoid translating word for word.",
+          "I try not to translate word for word.",
+          "Avoid + V-ing."
+        ],
+        [
+          "Tôi đã hoàn thành việc viết báo cáo.",
+          "",
+          "I have finished writing the report.",
+          "I've completed the report.",
+          "Finish writing."
+        ],
+        [
+          "Tôi hy vọng cải thiện khả năng nghe.",
+          "",
+          "I hope to improve my listening skills.",
+          "I hope my listening skills will improve.",
+          "Hope to."
+        ],
+        [
+          "Tôi nhớ đã gửi email đó.",
+          "",
+          "I remember sending that email.",
+          "I recall sending that email.",
+          "Nhớ việc đã làm."
+        ],
+        [
+          "Tôi dự định duy trì thói quen này.",
+          "",
+          "I plan to maintain this habit.",
+          "I intend to keep this habit.",
+          "Plan to."
+        ],
+        [
+          "Tôi luyện dịch câu ngắn mỗi ngày.",
+          "",
+          "I practice translating short sentences every day.",
+          "I practice translating brief sentences daily.",
+          "Practice + V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Tôi quyết định thay đổi cách học tiếng Anh. Tôi thích học cụm từ qua các đoạn hội thoại ngắn. Tôi tránh tra từ điển quá sớm và luyện dịch mỗi ngày. Khi hoàn thành việc viết, tôi đối chiếu câu trả lời với đáp án. Tôi hy vọng duy trì thói quen này lâu dài.",
+        "I have decided to change the way I study English. I enjoy learning expressions through short conversations. I avoid using a dictionary too quickly and practice translating every day. When I finish writing, I compare my answer with the model answer. I hope to maintain this habit for a long time.",
+        "Kiểm tra mẫu động từ theo sau, đặc biệt enjoy/avoid/finish và decide/hope."
+      ]
+    },
     "31": {
       "vi": "Mệnh đề quan hệ – bổ sung thông tin trong câu",
       "objectives": [
