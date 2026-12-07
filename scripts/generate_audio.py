@@ -13,6 +13,8 @@ texts=set()
 for lesson in data["lessons"].values():
     t=lesson["transcript"]
     texts.add(t)
+    if lesson.get("paragraph"):
+        texts.add(lesson["paragraph"][1])
     texts.update(x.strip() for x in re.findall(r"[^.!?]+[.!?]+",t))
     texts.update(s[2] for s in lesson["structures"])
     texts.update(v[0] for v in lesson["vocab"])
