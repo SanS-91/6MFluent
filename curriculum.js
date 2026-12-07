@@ -42097,6 +42097,1691 @@ window.FLUENT_DATA = {
         "Phân biệt obligation, recommendation, permission, possibility, prohibition và conditional commitment."
       ]
     },
+    "127": {
+      "vi": "Câu điều kiện nâng cao và giả định trái thực tế",
+      "objectives": [
+        "Dùng mixed conditionals để liên hệ quá khứ và hiện tại.",
+        "Dùng provided that, unless, otherwise, but for và đảo ngữ điều kiện.",
+        "Diễn đạt giả định mà không làm thay đổi sự kiện thực tế."
+      ],
+      "warmup": "5 phút: diễn đạt một ý bằng câu đơn rồi thử viết lại với cấu trúc nâng cao. Chú ý ý nghĩa và văn phong, không dùng cấu trúc phức tạp chỉ để gây ấn tượng.",
+      "structures": [
+        [
+          "If + had V3, S would + V now",
+          "Điều kiện hỗn hợp quá khứ–hiện tại.",
+          "If we had confirmed the data earlier, we wouldn't have to revise the model now.",
+          "Nếu chúng tôi đã xác nhận dữ liệu sớm hơn, giờ không phải sửa mô hình.",
+          "Quá khứ giả định, kết quả hiện tại."
+        ],
+        [
+          "If + were, S would have + V3",
+          "Điều kiện hỗn hợp hiện tại–quá khứ.",
+          "If I were more proficient in English, I would have joined yesterday's discussion.",
+          "Nếu tôi giỏi tiếng Anh hơn, tôi đã tham gia thảo luận hôm qua.",
+          "Trạng thái hiện tại giải thích kết quả quá khứ."
+        ],
+        [
+          "Provided that + clause, ...",
+          "Điều kiện đủ được nêu rõ.",
+          "We can proceed with the analysis provided that we receive the data on time.",
+          "Chúng tôi có thể tiếp tục phân tích miễn là nhận dữ liệu đúng hạn.",
+          "Provided that ≠ chắc chắn điều kiện sẽ xảy ra."
+        ],
+        [
+          "But for + N, S would have + V3",
+          "Nếu không nhờ/vì điều gì.",
+          "But for her support, we would have missed the deadline.",
+          "Nếu không nhờ sự hỗ trợ của cô ấy, chúng tôi đã lỡ hạn.",
+          "But for trang trọng."
+        ],
+        [
+          "Had/Were/Should + S ...",
+          "Đảo ngữ điều kiện trang trọng.",
+          "Should any issues arise, please notify us immediately.",
+          "Nếu có vấn đề phát sinh, vui lòng thông báo ngay.",
+          "Should + S + V."
+        ]
+      ],
+      "transcript": "A project team recently conducted an internal review after discovering that its financial model contained inconsistent handover dates. The problem was eventually resolved, but the correction took several days and delayed the preparation of a management presentation. During the review, the team discussed not only what had happened but also what might have happened under different circumstances.\n\nIf the updated schedule had been circulated earlier, the team would not have spent so much time reconciling the figures. This is a statement about an alternative past, not a claim that the information actually arrived early. One analyst added that if the input register were easier to use, the departments would probably have identified the inconsistency before the presentation. This connects an ongoing feature of the system with a past event.\n\nThe team agreed that it could continue using the existing model provided that every major change was recorded and confirmed by the responsible department. This was a conditional decision, not unrestricted permission to change the assumptions. The manager also explained that unless the outstanding cost estimates were verified, the financial results would remain preliminary.\n\nAnother colleague pointed out that the situation could have been worse. But for the efforts of the analyst who checked the detailed schedule, the inconsistency might have remained unnoticed until the management meeting. In this case, the analyst's intervention actually occurred; the conditional describes what might have happened without it.\n\nThe revised procedure includes several decision points. Should a department identify a material change after the model has been reviewed, it must inform the model owner. Were the change to affect the investment recommendation, a further review would be required before submission. These inverted conditionals are suitable for formal instructions, although their ordinary if-clause equivalents would also be perfectly clear.\n\nConditionals are particularly useful when evaluating the financial implications of alternative plans. However, the grammatical form should reflect the time and status of the assumption. A realistic future possibility is different from a hypothetical current situation, and both are different from a past event that cannot be changed.\n\nWhen discussing lessons learned, counterfactual conditionals can help us explore improvements without claiming to know exactly what would have happened. Sometimes we should use might have rather than would have because the alternative outcome remains uncertain. This allows us to draw practical conclusions while recognizing the limits of hindsight. The aim is not to blame a person for an imagined outcome, but to identify process improvements that could reduce similar risks in the future.",
+      "questions": [
+        [
+          "What caused the delay?",
+          "Inconsistent handover dates in the model."
+        ],
+        [
+          "What does the first mixed conditional refer to?",
+          "Earlier circulation and the resulting time spent correcting the model."
+        ],
+        [
+          "What condition permits continued use of the model?",
+          "Major changes must be recorded and confirmed."
+        ],
+        [
+          "What happened because an analyst checked the schedule?",
+          "The inconsistency was detected."
+        ],
+        [
+          "When is further review required?",
+          "If a change affects the investment recommendation."
+        ],
+        [
+          "Why use might have rather than would have sometimes?",
+          "The counterfactual outcome is uncertain."
+        ]
+      ],
+      "vocab": [
+        [
+          "counterfactual",
+          "giả định trái thực tế",
+          "Counterfactual reasoning can reveal process weaknesses.",
+          "ˌkaʊntərˈfæktʃuəl",
+          "counterfactual reasoning",
+          "hypothetical alternative",
+          "factual",
+          "adj + N"
+        ],
+        [
+          "hindsight",
+          "nhìn lại sau sự kiện",
+          "With hindsight, we could have checked the schedule earlier.",
+          "ˈhaɪndsaɪt",
+          "with hindsight",
+          "retrospect",
+          "foresight",
+          "with/in hindsight"
+        ],
+        [
+          "intervention",
+          "sự can thiệp",
+          "Without her intervention, the error might have gone unnoticed.",
+          "ˌɪntərˈvenʃən",
+          "timely intervention",
+          "involvement",
+          "inaction",
+          "intervention by"
+        ],
+        [
+          "unrestricted",
+          "không hạn chế",
+          "The decision does not grant unrestricted permission.",
+          "ˌʌnrɪˈstrɪktɪd",
+          "unrestricted permission",
+          "unlimited",
+          "restricted",
+          "adj + N"
+        ],
+        [
+          "provided that",
+          "miễn là",
+          "We can proceed provided that the scope remains unchanged.",
+          "prəˈvaɪdɪd ðæt",
+          "proceed provided that",
+          "as long as",
+          "—",
+          "followed by clause"
+        ],
+        [
+          "unless",
+          "trừ khi",
+          "Unless the data is verified, the figures will remain preliminary.",
+          "ənˈles",
+          "unless otherwise agreed",
+          "except if",
+          "—",
+          "unless + clause"
+        ],
+        [
+          "otherwise",
+          "nếu không thì",
+          "Confirm the inputs today; otherwise, the review may be delayed.",
+          "ˈʌðərwaɪz",
+          "confirm the inputs; otherwise...",
+          "if not",
+          "—",
+          "sentence connector"
+        ],
+        [
+          "hypothetical",
+          "giả định",
+          "A hypothetical outcome is not an actual result.",
+          "ˌhaɪpəˈθetɪkəl",
+          "hypothetical situation",
+          "imagined",
+          "actual",
+          "adj + N"
+        ],
+        [
+          "contingent",
+          "phụ thuộc điều kiện",
+          "The submission is contingent on cost confirmation.",
+          "kənˈtɪndʒənt",
+          "contingent on approval",
+          "conditional",
+          "unconditional",
+          "on + N"
+        ],
+        [
+          "unnoticed",
+          "không được chú ý",
+          "The discrepancy could have gone unnoticed.",
+          "ˌʌnˈnoʊtɪst",
+          "go unnoticed",
+          "undetected",
+          "noticed",
+          "remain/go unnoticed"
+        ],
+        [
+          "reconcile",
+          "đối chiếu",
+          "Reconcile the two schedules.",
+          "ˈrekənsaɪl",
+          "reconcile conflicting figures",
+          "resolve discrepancies",
+          "—",
+          "A with B"
+        ],
+        [
+          "decision point",
+          "mốc ra quyết định",
+          "Establish a decision point before submission.",
+          "dɪˈsɪʒən pɔɪnt",
+          "establish decision points",
+          "decision gate",
+          "—",
+          "point in"
+        ],
+        [
+          "retroactively",
+          "có hiệu lực hồi tố",
+          "The rule cannot be applied retroactively without justification.",
+          "ˌretroʊˈæktɪvli",
+          "apply retroactively",
+          "with backward effect",
+          "prospectively",
+          "adverb"
+        ],
+        [
+          "arise",
+          "phát sinh",
+          "Issues may arise during review.",
+          "əˈraɪz",
+          "issues arise",
+          "occur",
+          "—",
+          "arise from"
+        ],
+        [
+          "alternative",
+          "phương án khác",
+          "Consider an alternative outcome.",
+          "ɔːlˈtɜːrnətɪv",
+          "alternative outcome",
+          "different possibility",
+          "—",
+          "alternative to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nếu chúng tôi đã xác nhận dữ liệu sớm hơn, giờ không phải sửa mô hình.",
+          "If + had V3, S would + V now",
+          "If we had confirmed the data earlier, we wouldn't have to revise the model now.",
+          "Had we confirmed the data earlier, the model wouldn't need revising now.",
+          "Quá khứ giả định, kết quả hiện tại."
+        ],
+        [
+          "Nếu tôi giỏi tiếng Anh hơn, tôi đã tham gia thảo luận hôm qua.",
+          "If + were, S would have + V3",
+          "If I were more proficient in English, I would have joined yesterday's discussion.",
+          "With stronger English skills, I would have taken part in yesterday's discussion.",
+          "Trạng thái hiện tại giải thích kết quả quá khứ."
+        ],
+        [
+          "Chúng tôi có thể tiếp tục phân tích miễn là nhận dữ liệu đúng hạn.",
+          "Provided that + clause, ...",
+          "We can proceed with the analysis provided that we receive the data on time.",
+          "We can continue the review as long as the data arrives on time.",
+          "Provided that ≠ chắc chắn điều kiện sẽ xảy ra."
+        ],
+        [
+          "Nếu không nhờ sự hỗ trợ của cô ấy, chúng tôi đã lỡ hạn.",
+          "But for + N, S would have + V3",
+          "But for her support, we would have missed the deadline.",
+          "Without her support, we would have missed the deadline.",
+          "But for trang trọng."
+        ],
+        [
+          "Nếu có vấn đề phát sinh, vui lòng thông báo ngay.",
+          "Had/Were/Should + S ...",
+          "Should any issues arise, please notify us immediately.",
+          "If any issues arise, please notify us immediately.",
+          "Should + S + V."
+        ],
+        [
+          "Suy luận trái thực tế có thể làm rõ điểm yếu quy trình.",
+          "",
+          "Counterfactual reasoning can reveal process weaknesses.",
+          "Considering alternative past events may reveal weaknesses in the process.",
+          "adj + N"
+        ],
+        [
+          "Nhìn lại, chúng tôi lẽ ra có thể kiểm tra tiến độ sớm hơn.",
+          "",
+          "With hindsight, we could have checked the schedule earlier.",
+          "In retrospect, an earlier schedule check might have helped.",
+          "with/in hindsight"
+        ],
+        [
+          "Nếu không có sự can thiệp của cô ấy, lỗi có thể đã không được phát hiện.",
+          "",
+          "Without her intervention, the error might have gone unnoticed.",
+          "Had she not intervened, the error might have remained undetected.",
+          "intervention by"
+        ],
+        [
+          "Quyết định không cấp quyền không hạn chế.",
+          "",
+          "The decision does not grant unrestricted permission.",
+          "The decision does not authorize every possible change.",
+          "adj + N"
+        ],
+        [
+          "Chúng tôi có thể tiếp tục miễn là phạm vi không đổi.",
+          "",
+          "We can proceed provided that the scope remains unchanged.",
+          "We can continue as long as the scope stays the same.",
+          "followed by clause"
+        ],
+        [
+          "Trừ khi dữ liệu được xác minh, số liệu vẫn sẽ là sơ bộ.",
+          "",
+          "Unless the data is verified, the figures will remain preliminary.",
+          "The figures will remain preliminary until the data is verified.",
+          "unless + clause"
+        ],
+        [
+          "Hãy xác nhận đầu vào hôm nay, nếu không buổi rà soát có thể bị chậm.",
+          "",
+          "Confirm the inputs today; otherwise, the review may be delayed.",
+          "If the inputs aren't confirmed today, the review may be delayed.",
+          "sentence connector"
+        ],
+        [
+          "Kết quả giả định không phải kết quả thực tế.",
+          "",
+          "A hypothetical outcome is not an actual result.",
+          "An imagined outcome should not be treated as a fact.",
+          "adj + N"
+        ],
+        [
+          "Việc trình hồ sơ phụ thuộc xác nhận chi phí.",
+          "",
+          "The submission is contingent on cost confirmation.",
+          "We can submit the report only after the costs are confirmed.",
+          "on + N"
+        ],
+        [
+          "Chênh lệch có thể đã không được phát hiện.",
+          "",
+          "The discrepancy could have gone unnoticed.",
+          "The difference might have escaped detection.",
+          "remain/go unnoticed"
+        ]
+      ],
+      "paragraph": [
+        "Nếu các đầu vào đã được xác nhận sớm hơn, giờ chúng tôi không cần sửa mô hình. Nếu không nhờ một chuyên viên kiểm tra chi tiết, lỗi có thể đã không được phát hiện. Nhóm có thể tiếp tục phân tích miễn là phạm vi không đổi. Nếu có thay đổi trọng yếu phát sinh, cần thông báo ngay. Nhìn lại, việc xác nhận dữ liệu sớm hơn có thể đã giảm nguy cơ chậm trễ.",
+        "If the inputs had been confirmed earlier, we would not need to revise the model now. But for one analyst's detailed review, the error might have gone unnoticed. The team can continue the analysis provided that the scope remains unchanged. Should any material changes arise, they must be communicated immediately. With hindsight, earlier data confirmation might have reduced the risk of delay.",
+        "Kiểm tra thời gian giả định, mức chắc chắn would/might, và đảo ngữ điều kiện."
+      ]
+    },
+    "128": {
+      "vi": "Đảo ngữ nhấn mạnh trong tiếng Anh",
+      "objectives": [
+        "Dùng đảo ngữ sau trạng từ phủ định hoặc giới hạn.",
+        "Phân biệt đảo trợ động từ với đảo toàn bộ động từ.",
+        "Chọn văn phong phù hợp, tránh lạm dụng."
+      ],
+      "warmup": "5 phút: diễn đạt một ý bằng câu đơn rồi thử viết lại với cấu trúc nâng cao. Chú ý ý nghĩa và văn phong, không dùng cấu trúc phức tạp chỉ để gây ấn tượng.",
+      "structures": [
+        [
+          "Not only + auxiliary + S + V, but S also + V",
+          "Nhấn hai lợi ích/tác động.",
+          "Not only does the option reduce costs, but it also increases flexibility.",
+          "Phương án không chỉ giảm chi phí mà còn tăng tính linh hoạt.",
+          "Đảo khi Not only đứng đầu mệnh đề."
+        ],
+        [
+          "Only after + N/clause + auxiliary + S + V",
+          "Nhấn điều kiện thời gian.",
+          "Only after reconciling the data did we discover the error.",
+          "Chỉ sau khi đối chiếu dữ liệu, chúng tôi mới phát hiện lỗi.",
+          "Đảo mệnh đề chính."
+        ],
+        [
+          "Rarely/Seldom + auxiliary + S + V",
+          "Nhấn tần suất thấp.",
+          "Rarely does a single metric capture overall project performance.",
+          "Hiếm khi một chỉ số phản ánh toàn bộ hiệu quả dự án.",
+          "Do/does + V nguyên mẫu."
+        ],
+        [
+          "Under no circumstances + auxiliary + S + V",
+          "Nhấn cấm nghiêm ngặt.",
+          "Under no circumstances should preliminary figures be treated as approved.",
+          "Trong mọi trường hợp không được xem số liệu sơ bộ là đã phê duyệt.",
+          "Dùng khi đúng mức độ mạnh."
+        ],
+        [
+          "Little did + S + V",
+          "Nhấn điều không biết trong quá khứ.",
+          "Little did we know how much the change would affect cash flow.",
+          "Lúc đó chúng tôi không hề biết thay đổi sẽ ảnh hưởng dòng tiền đến vậy.",
+          "Thường dùng kể chuyện."
+        ]
+      ],
+      "transcript": "When people learn advanced grammar, they sometimes assume that more complicated sentence structures always sound more professional. Inversion is a useful example of why this assumption is not necessarily correct. It can create emphasis and variation, but it is most effective when the emphasis serves a clear purpose.\n\nConsider a report that compares two proposed development strategies. The writer might state that the revised strategy not only reduces construction complexity but also improves the flexibility of the layout. This ordinary word order is natural and clear. If the writer wishes to draw particular attention to the combined benefits, the sentence could begin: \"Not only does the revised strategy reduce construction complexity, but it also improves layout flexibility.\" The meaning remains broadly the same, but the opening creates stronger emphasis.\n\nInversion can also highlight a condition or turning point. During a review, the team discovered that two figures had been calculated on different bases. Only after checking the underlying definitions did the analysts understand the discrepancy. Here, the inverted structure places emphasis on the importance of the verification step.\n\nIn formal instructions, restrictive expressions may be used to indicate a strong prohibition. For example, a company might state that under no circumstances should unverified results be circulated as an approved forecast. Such wording should be reserved for requirements that genuinely have that level of force. Using it for routine preferences would make communication unnecessarily rigid.\n\nThere are other expressions that commonly trigger inversion. Rarely does a single observation provide enough evidence to establish a long-term trend. Never before had the team encountered such a complex reconciliation problem. In each case, an auxiliary verb precedes the subject. If the original sentence has no auxiliary, a form of do may be needed.\n\nNot every fronted expression requires inversion. A sentence beginning with \"After the meeting\" or \"In most cases\" can retain ordinary subject-verb order. The relevant rule concerns particular negative or restrictive expressions, not every phrase placed at the beginning of a sentence.\n\nFor everyday professional communication, the simpler equivalent is often preferable. A short email does not need an inverted structure unless the writer has a reason to emphasize a contrast or restriction. In a longer presentation or an analytical essay, occasional inversion can add variety and help important points stand out.\n\nThe real skill is knowing when a structure improves the message. Advanced English is not measured by the number of complex constructions in a paragraph. It is demonstrated by the ability to choose between ordinary and marked word order while maintaining clarity, accuracy, and an appropriate tone.",
+      "questions": [
+        [
+          "What is the main purpose of inversion?",
+          "Emphasis and variation."
+        ],
+        [
+          "What does the not-only example emphasize?",
+          "Two benefits together."
+        ],
+        [
+          "What triggered discovery of the discrepancy?",
+          "Checking the underlying definitions."
+        ],
+        [
+          "When is under no circumstances appropriate?",
+          "For genuine strong prohibitions."
+        ],
+        [
+          "Do all fronted phrases trigger inversion?",
+          "No."
+        ],
+        [
+          "Why might ordinary word order be preferable?",
+          "It may be clearer and more natural."
+        ]
+      ],
+      "vocab": [
+        [
+          "inversion",
+          "đảo ngữ",
+          "Inversion can emphasize a restriction.",
+          "ɪnˈvɜːrʒən",
+          "subject-auxiliary inversion",
+          "inverted order",
+          "normal word order",
+          "inversion after"
+        ],
+        [
+          "auxiliary",
+          "trợ động từ",
+          "Only then did we recognize the issue.",
+          "ɔːɡˈzɪliəri",
+          "auxiliary verb",
+          "helping verb",
+          "main verb (đối chiếu)",
+          "before subject in inversion"
+        ],
+        [
+          "restrictive",
+          "giới hạn",
+          "Only under specific conditions can the plan proceed.",
+          "rɪˈstrɪktɪv",
+          "restrictive expression",
+          "limiting",
+          "permissive",
+          "adj + N"
+        ],
+        [
+          "rarely",
+          "hiếm khi",
+          "Rarely do we encounter such a discrepancy.",
+          "ˈrerli",
+          "rarely encounter",
+          "seldom",
+          "frequently",
+          "initial position triggers inversion"
+        ],
+        [
+          "seldom",
+          "hiếm khi",
+          "Seldom does one figure explain the entire change.",
+          "ˈseldəm",
+          "seldom occur",
+          "rarely",
+          "often",
+          "fronted seldom + auxiliary"
+        ],
+        [
+          "turning point",
+          "bước ngoặt",
+          "Only after the new review did the discussion reach a turning point.",
+          "ˈtɜːrnɪŋ pɔɪnt",
+          "mark a turning point",
+          "watershed",
+          "—",
+          "point in"
+        ],
+        [
+          "rigid",
+          "cứng nhắc",
+          "The wording sounds unnecessarily rigid.",
+          "ˈrɪdʒɪd",
+          "rigid requirement",
+          "inflexible",
+          "flexible",
+          "adj + N"
+        ],
+        [
+          "marked",
+          "có dấu hiệu nhấn đặc biệt",
+          "Marked word order should serve a purpose.",
+          "mɑːrkt",
+          "marked word order",
+          "emphatic order",
+          "unmarked",
+          "adj + N"
+        ],
+        [
+          "precede",
+          "đứng trước",
+          "The auxiliary precedes the subject in this construction.",
+          "prɪˈsiːd",
+          "precede the subject",
+          "come before",
+          "follow",
+          "precede + N"
+        ],
+        [
+          "stand out",
+          "nổi bật",
+          "Not only does this wording sound natural, but it also makes the main point stand out.",
+          "stænd aʊt",
+          "make a point stand out",
+          "be noticeable",
+          "blend in",
+          "stand out from"
+        ],
+        [
+          "prohibition",
+          "lệnh cấm",
+          "This clause expresses a prohibition.",
+          "ˌproʊəˈbɪʃən",
+          "strong prohibition",
+          "ban",
+          "permission",
+          "prohibition on"
+        ],
+        [
+          "fronted",
+          "được đưa lên đầu",
+          "A fronted negative phrase may require inversion.",
+          "ˈfrʌntɪd",
+          "fronted expression",
+          "initial expression",
+          "—",
+          "fronted negative phrase"
+        ],
+        [
+          "variation",
+          "sự đa dạng",
+          "Use variation in sentence structure.",
+          "ˌveriˈeɪʃən",
+          "sentence variation",
+          "variety",
+          "repetition",
+          "variation in"
+        ],
+        [
+          "emphatic",
+          "mang tính nhấn mạnh",
+          "The statement is emphatic.",
+          "ɪmˈfætɪk",
+          "emphatic statement",
+          "forceful",
+          "tentative",
+          "adj + N"
+        ],
+        [
+          "ordinary",
+          "thông thường",
+          "Ordinary word order is often clearer.",
+          "ˈɔːrdəneri",
+          "ordinary word order",
+          "normal",
+          "unusual",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Phương án không chỉ giảm chi phí mà còn tăng tính linh hoạt.",
+          "Not only + auxiliary + S + V, but S also + V",
+          "Not only does the option reduce costs, but it also increases flexibility.",
+          "The option reduces costs and also increases flexibility.",
+          "Đảo khi Not only đứng đầu mệnh đề."
+        ],
+        [
+          "Chỉ sau khi đối chiếu dữ liệu, chúng tôi mới phát hiện lỗi.",
+          "Only after + N/clause + auxiliary + S + V",
+          "Only after reconciling the data did we discover the error.",
+          "We discovered the error only after reconciling the data.",
+          "Đảo mệnh đề chính."
+        ],
+        [
+          "Hiếm khi một chỉ số phản ánh toàn bộ hiệu quả dự án.",
+          "Rarely/Seldom + auxiliary + S + V",
+          "Rarely does a single metric capture overall project performance.",
+          "A single metric rarely captures overall project performance.",
+          "Do/does + V nguyên mẫu."
+        ],
+        [
+          "Trong mọi trường hợp không được xem số liệu sơ bộ là đã phê duyệt.",
+          "Under no circumstances + auxiliary + S + V",
+          "Under no circumstances should preliminary figures be treated as approved.",
+          "Preliminary figures should never be treated as approved.",
+          "Dùng khi đúng mức độ mạnh."
+        ],
+        [
+          "Lúc đó chúng tôi không hề biết thay đổi sẽ ảnh hưởng dòng tiền đến vậy.",
+          "Little did + S + V",
+          "Little did we know how much the change would affect cash flow.",
+          "At the time, we had no idea how much the change would affect cash flow.",
+          "Thường dùng kể chuyện."
+        ],
+        [
+          "Đảo ngữ có thể nhấn mạnh một giới hạn.",
+          "",
+          "Inversion can emphasize a restriction.",
+          "Inverted word order can highlight a restriction.",
+          "inversion after"
+        ],
+        [
+          "Chỉ khi đó chúng tôi mới nhận ra vấn đề.",
+          "",
+          "Only then did we recognize the issue.",
+          "We recognized the issue only then.",
+          "before subject in inversion"
+        ],
+        [
+          "Chỉ trong điều kiện cụ thể kế hoạch mới có thể tiếp tục.",
+          "",
+          "Only under specific conditions can the plan proceed.",
+          "The plan can proceed only under specific conditions.",
+          "adj + N"
+        ],
+        [
+          "Hiếm khi chúng tôi gặp chênh lệch như vậy.",
+          "",
+          "Rarely do we encounter such a discrepancy.",
+          "We rarely encounter such a discrepancy.",
+          "initial position triggers inversion"
+        ],
+        [
+          "Hiếm khi một con số giải thích toàn bộ thay đổi.",
+          "",
+          "Seldom does one figure explain the entire change.",
+          "One figure seldom explains the entire change.",
+          "fronted seldom + auxiliary"
+        ],
+        [
+          "Chỉ sau lần rà soát mới cuộc thảo luận mới đến bước ngoặt.",
+          "",
+          "Only after the new review did the discussion reach a turning point.",
+          "The discussion reached a turning point only after the new review.",
+          "point in"
+        ],
+        [
+          "Cách diễn đạt nghe cứng nhắc không cần thiết.",
+          "",
+          "The wording sounds unnecessarily rigid.",
+          "The wording is more restrictive than necessary.",
+          "adj + N"
+        ],
+        [
+          "Trật tự từ nhấn mạnh cần phục vụ mục đích.",
+          "",
+          "Marked word order should serve a purpose.",
+          "Unusual word order should have a clear function.",
+          "adj + N"
+        ],
+        [
+          "Trợ động từ đứng trước chủ ngữ trong cấu trúc này.",
+          "",
+          "The auxiliary precedes the subject in this construction.",
+          "The helping verb comes before the subject in this pattern.",
+          "precede + N"
+        ],
+        [
+          "Cách diễn đạt này không chỉ tự nhiên mà còn làm nổi bật ý chính.",
+          "",
+          "Not only does this wording sound natural, but it also makes the main point stand out.",
+          "This wording sounds natural and emphasizes the key message.",
+          "stand out from"
+        ]
+      ],
+      "paragraph": [
+        "Phương án không chỉ giảm chi phí mà còn cải thiện tính linh hoạt. Chỉ sau khi kiểm tra các định nghĩa, chúng tôi mới hiểu chênh lệch. Hiếm khi một chỉ số có thể giải thích toàn bộ kết quả. Không được xem số liệu chưa xác minh là kết quả đã phê duyệt trong bất kỳ trường hợp nào. Tuy nhiên, trong email thông thường, trật tự câu đơn giản có thể phù hợp hơn.",
+        "Not only does the option reduce costs, but it also improves flexibility. Only after checking the definitions did we understand the discrepancy. Rarely can a single indicator explain the entire result. Under no circumstances should unverified figures be treated as approved results. However, in ordinary emails, simpler word order may be more appropriate.",
+        "Đảo trợ động từ sau biểu thức hạn định; không đảo tùy tiện."
+      ]
+    },
+    "129": {
+      "vi": "Câu chẻ và cấu trúc nhấn mạnh trọng tâm",
+      "objectives": [
+        "Dùng it-cleft và what-cleft để xác định trọng tâm.",
+        "Phân biệt nhấn chủ thể, đối tượng và lý do.",
+        "Chuyển đổi câu mà giữ nguyên nghĩa và thì."
+      ],
+      "warmup": "5 phút: diễn đạt một ý bằng câu đơn rồi thử viết lại với cấu trúc nâng cao. Chú ý ý nghĩa và văn phong, không dùng cấu trúc phức tạp chỉ để gây ấn tượng.",
+      "structures": [
+        [
+          "It is/was X that/who + clause",
+          "Nhấn thành phần X.",
+          "It is the timing of collections that reduces IRR.",
+          "Chính thời điểm thu tiền là yếu tố làm IRR giảm.",
+          "It-cleft; chia thì theo ngữ cảnh."
+        ],
+        [
+          "What + S + V + is/was + N/clause",
+          "Nhấn điều cần/quan tâm.",
+          "What we need is comparable data.",
+          "Điều chúng tôi cần là dữ liệu có thể so sánh.",
+          "What-cleft."
+        ],
+        [
+          "What matters is whether + clause",
+          "Nhấn điều cần xác định.",
+          "What matters is whether the option meets the investment hurdle.",
+          "Điều quan trọng là liệu phương án có đạt ngưỡng hiệu quả không.",
+          "Whether clause."
+        ],
+        [
+          "The reason why X is that Y.",
+          "Nhấn lý do.",
+          "The reason why we postponed the decision is that the costs were unconfirmed.",
+          "Lý do chúng tôi hoãn quyết định là chi phí chưa xác nhận.",
+          "Reason is that, tránh because khi viết trang trọng."
+        ],
+        [
+          "All we need to do is (to) + V",
+          "Nhấn hành động duy nhất.",
+          "All we need to do is confirm the definition.",
+          "Việc duy nhất cần làm là xác nhận định nghĩa.",
+          "Không dùng nếu còn việc khác."
+        ]
+      ],
+      "transcript": "Imagine that a team is presenting the results of a financial review. The audience has seen several changes in the model, including higher projected revenue, a revised construction budget, and a longer payment schedule. The presenter wants to make clear which change has the greatest effect on the investment return. Instead of repeating every indicator, she says, \"It is the timing of customer collections that has the greatest impact on the modeled IRR.\"\n\nThis is an example of an it-cleft sentence. The structure allows the speaker to highlight one part of the original message. She could also say that customer collection timing has the greatest impact, using ordinary word order. The cleft version is especially useful when correcting a misunderstanding or contrasting one explanation with another.\n\nA second type of structure begins with a what-clause. For example, if several participants are proposing different solutions to a problem, the presenter might say, \"What we need is a consistent definition of the selling price.\" The sentence directs attention to the actual requirement rather than to the disagreement surrounding it.\n\nCleft structures can help distinguish the essential issue from a secondary one. Suppose the team is comparing two designs, and one option offers a slightly lower cost. The manager may explain that what matters is whether the overall return meets the investment hurdle, not merely whether construction is cheaper. This does not imply that costs are unimportant. It clarifies the criterion on which the decision should ultimately be based.\n\nAnother useful pattern is to introduce an explanation with \"The reason we have not finalized the report is that several assumptions remain unconfirmed.\" The structure can be helpful when the audience has specifically asked why something has not happened. However, a direct because-clause is often more concise in routine writing.\n\nWhen rewriting a sentence as a cleft, we should pay attention to tense and meaning. \"It was the construction team that confirmed the estimate\" emphasizes the identity of the team without changing the past event. \"It is the construction team that confirms the estimate\" may instead describe a current responsibility. These are not always interchangeable.\n\nClefts are also useful in everyday life. When discussing a personal decision, someone might say, \"What I value most is having enough time for my family.\" The construction reveals the priority clearly.\n\nAs with inversion, the goal is not to use cleft sentences as frequently as possible. They are most effective when the audience needs a signal about where to direct its attention. A well-placed emphasis can improve the structure of an argument without making the rest of the message more complicated.",
+      "questions": [
+        [
+          "Why does the presenter use an it-cleft?",
+          "To highlight collection timing."
+        ],
+        [
+          "When is it-cleft particularly useful?",
+          "Correcting misunderstandings or contrasting explanations."
+        ],
+        [
+          "What does the what-clause emphasize in the price example?",
+          "The requirement for a consistent definition."
+        ],
+        [
+          "What matters in the design decision?",
+          "Whether overall return meets the hurdle."
+        ],
+        [
+          "Why check tense when rewriting clefts?",
+          "Past event and current responsibility differ."
+        ],
+        [
+          "What is the general purpose of clefts?",
+          "Direct attention to a specific priority."
+        ]
+      ],
+      "vocab": [
+        [
+          "cleft",
+          "câu chẻ",
+          "It was the cost estimate that changed.",
+          "kleft",
+          "it-cleft construction",
+          "focus construction",
+          "ordinary sentence (đối chiếu)",
+          "cleft with that/who"
+        ],
+        [
+          "focus",
+          "trọng tâm",
+          "What we need to focus on is funding.",
+          "ˈfoʊkəs",
+          "shift the focus",
+          "emphasis",
+          "distraction",
+          "focus on"
+        ],
+        [
+          "criterion",
+          "tiêu chí",
+          "What matters is whether the option meets the criterion.",
+          "kraɪˈtɪriən",
+          "decision criterion",
+          "standard",
+          "—",
+          "criterion for"
+        ],
+        [
+          "secondary",
+          "thứ yếu",
+          "It is the timing risk, not the secondary issues, that matters most.",
+          "ˈsekənderi",
+          "secondary consideration",
+          "subordinate",
+          "primary",
+          "adj + N"
+        ],
+        [
+          "direct attention",
+          "hướng sự chú ý",
+          "The opening sentence directs attention to the main finding.",
+          "dəˈrekt əˈtenʃən",
+          "direct attention to",
+          "draw attention to",
+          "divert attention",
+          "to + N"
+        ],
+        [
+          "misconception",
+          "quan niệm sai",
+          "What I want to correct is a misconception about the figures.",
+          "ˌmɪskənˈsepʃən",
+          "correct a misconception",
+          "misunderstanding",
+          "correct understanding",
+          "misconception about"
+        ],
+        [
+          "identity",
+          "danh tính, chủ thể",
+          "It was Finance that confirmed the actuals.",
+          "aɪˈdentəti",
+          "confirm the identity",
+          "who someone is",
+          "—",
+          "identity of"
+        ],
+        [
+          "priority",
+          "ưu tiên",
+          "What I value most is a realistic plan.",
+          "praɪˈɔːrəti",
+          "main priority",
+          "precedence",
+          "low priority",
+          "priority for"
+        ],
+        [
+          "essential",
+          "thiết yếu",
+          "All we need to do is verify the remaining input.",
+          "ɪˈsenʃəl",
+          "essential requirement",
+          "necessary",
+          "nonessential",
+          "essential for/to"
+        ],
+        [
+          "clarify",
+          "làm rõ",
+          "The reason we need another review is that the scope has changed.",
+          "ˈklerəfaɪ",
+          "clarify the key issue",
+          "explain",
+          "obscure",
+          "clarify that"
+        ],
+        [
+          "highlight",
+          "làm nổi bật",
+          "Highlight the main contrast.",
+          "ˈhaɪlaɪt",
+          "highlight a contrast",
+          "emphasize",
+          "downplay",
+          "highlight + N"
+        ],
+        [
+          "component",
+          "thành phần",
+          "Identify the focused component.",
+          "kəmˈpoʊnənt",
+          "sentence component",
+          "element",
+          "whole",
+          "component of"
+        ],
+        [
+          "ultimately",
+          "rốt cuộc",
+          "The decision ultimately depends on viability.",
+          "ˈʌltəmətli",
+          "ultimately depend on",
+          "in the end",
+          "initially",
+          "adverb"
+        ],
+        [
+          "equivalent",
+          "tương đương",
+          "Check that the meanings are equivalent.",
+          "ɪˈkwɪvələnt",
+          "equivalent sentence",
+          "counterpart",
+          "—",
+          "equivalent to"
+        ],
+        [
+          "signal",
+          "tín hiệu",
+          "A cleft can signal emphasis.",
+          "ˈsɪɡnəl",
+          "signal emphasis",
+          "indicate",
+          "—",
+          "signal that"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chính thời điểm thu tiền là yếu tố làm IRR giảm.",
+          "It is/was X that/who + clause",
+          "It is the timing of collections that reduces IRR.",
+          "Collection timing is the factor that reduces IRR.",
+          "It-cleft; chia thì theo ngữ cảnh."
+        ],
+        [
+          "Điều chúng tôi cần là dữ liệu có thể so sánh.",
+          "What + S + V + is/was + N/clause",
+          "What we need is comparable data.",
+          "We need data that can be compared consistently.",
+          "What-cleft."
+        ],
+        [
+          "Điều quan trọng là liệu phương án có đạt ngưỡng hiệu quả không.",
+          "What matters is whether + clause",
+          "What matters is whether the option meets the investment hurdle.",
+          "The key question is whether the option meets the hurdle.",
+          "Whether clause."
+        ],
+        [
+          "Lý do chúng tôi hoãn quyết định là chi phí chưa xác nhận.",
+          "The reason why X is that Y.",
+          "The reason why we postponed the decision is that the costs were unconfirmed.",
+          "We postponed the decision because the costs had not been confirmed.",
+          "Reason is that, tránh because khi viết trang trọng."
+        ],
+        [
+          "Việc duy nhất cần làm là xác nhận định nghĩa.",
+          "All we need to do is (to) + V",
+          "All we need to do is confirm the definition.",
+          "We just need to confirm the definition.",
+          "Không dùng nếu còn việc khác."
+        ],
+        [
+          "Chính dự toán chi phí đã thay đổi.",
+          "",
+          "It was the cost estimate that changed.",
+          "The item that changed was the cost estimate.",
+          "cleft with that/who"
+        ],
+        [
+          "Điều chúng ta cần tập trung là nguồn vốn.",
+          "",
+          "What we need to focus on is funding.",
+          "Funding is what we need to focus on.",
+          "focus on"
+        ],
+        [
+          "Điều quan trọng là phương án có đáp ứng tiêu chí không.",
+          "",
+          "What matters is whether the option meets the criterion.",
+          "The key question is whether the option meets the standard.",
+          "criterion for"
+        ],
+        [
+          "Chính rủi ro tiến độ, không phải các vấn đề thứ yếu, quan trọng nhất.",
+          "",
+          "It is the timing risk, not the secondary issues, that matters most.",
+          "The timing risk is more important than the secondary issues.",
+          "adj + N"
+        ],
+        [
+          "Câu mở đầu hướng sự chú ý vào phát hiện chính.",
+          "",
+          "The opening sentence directs attention to the main finding.",
+          "The opening sentence highlights the key finding.",
+          "to + N"
+        ],
+        [
+          "Điều tôi muốn sửa là một hiểu nhầm về số liệu.",
+          "",
+          "What I want to correct is a misconception about the figures.",
+          "I want to address a misunderstanding about the figures.",
+          "misconception about"
+        ],
+        [
+          "Chính Finance đã xác nhận số liệu thực tế.",
+          "",
+          "It was Finance that confirmed the actuals.",
+          "Finance was the department that confirmed the actuals.",
+          "identity of"
+        ],
+        [
+          "Điều tôi coi trọng nhất là kế hoạch thực tế.",
+          "",
+          "What I value most is a realistic plan.",
+          "A realistic plan is my top priority.",
+          "priority for"
+        ],
+        [
+          "Điều duy nhất chúng ta cần làm là xác minh đầu vào còn lại.",
+          "",
+          "All we need to do is verify the remaining input.",
+          "We just need to verify the remaining input.",
+          "essential for/to"
+        ],
+        [
+          "Lý do chúng tôi cần rà soát thêm là phạm vi đã thay đổi.",
+          "",
+          "The reason we need another review is that the scope has changed.",
+          "We need another review because the scope has changed.",
+          "clarify that"
+        ]
+      ],
+      "paragraph": [
+        "Chính thời điểm thu tiền là yếu tố có tác động lớn nhất đến IRR. Điều chúng tôi cần là cách định nghĩa giá bán nhất quán. Điều quan trọng là phương án có đáp ứng ngưỡng hiệu quả không, chứ không chỉ là chi phí thấp hơn. Lý do chúng tôi chưa hoàn thành báo cáo là một số giả định còn mở. Điều tôi muốn nhấn mạnh là cần xác minh chúng trước khi quyết định.",
+        "It is the timing of collections that has the greatest impact on IRR. What we need is a consistent definition of selling price. What matters is whether the option meets the investment hurdle, not merely whether it costs less. The reason we have not finalized the report is that several assumptions remain open. What I want to emphasize is the need to validate them before making a decision.",
+        "Giữ đúng đối tượng được nhấn, thì và phạm vi nghĩa."
+      ]
+    },
+    "130": {
+      "vi": "Mệnh đề phân từ và rút gọn câu",
+      "objectives": [
+        "Dùng V-ing, V3 và having + V3 để kết nối ý.",
+        "Phân biệt hành động đồng thời, nguyên nhân và hành động xảy ra trước.",
+        "Tránh dangling participles và chủ thể mơ hồ."
+      ],
+      "warmup": "5 phút: diễn đạt một ý bằng câu đơn rồi thử viết lại với cấu trúc nâng cao. Chú ý ý nghĩa và văn phong, không dùng cấu trúc phức tạp chỉ để gây ấn tượng.",
+      "structures": [
+        [
+          "V-ing + ..., S + V",
+          "Rút gọn khi chung chủ thể.",
+          "Noticing the discrepancy, the team checked the source data.",
+          "Nhận thấy chênh lệch, nhóm đã kiểm tra dữ liệu nguồn.",
+          "Chủ thể noticing là team."
+        ],
+        [
+          "Having + V3, S + V",
+          "Nhấn hành động hoàn tất trước.",
+          "Having completed the review, we circulated the results.",
+          "Sau khi hoàn thành rà soát, chúng tôi gửi kết quả.",
+          "Chung chủ thể."
+        ],
+        [
+          "V3 + ..., S + V",
+          "Mệnh đề bị động rút gọn.",
+          "Based on the current assumptions, the forecast remains preliminary.",
+          "Dựa trên giả định hiện tại, dự báo vẫn mang tính sơ bộ.",
+          "Based on bổ nghĩa forecast."
+        ],
+        [
+          "N + V-ing / V3",
+          "Rút gọn mệnh đề quan hệ.",
+          "Projects competing directly with our product should be reviewed.",
+          "Các dự án cạnh tranh trực tiếp với sản phẩm của chúng tôi cần được rà soát.",
+          "V-ing chủ động, V3 bị động."
+        ],
+        [
+          "S + V, resulting in + N",
+          "Nêu kết quả.",
+          "Collections arrive later, resulting in higher funding needs.",
+          "Thu tiền chậm hơn, dẫn đến nhu cầu vốn cao hơn.",
+          "Chỉ dùng khi có quan hệ kết quả hợp lý."
+        ]
+      ],
+      "transcript": "A financial analyst is preparing a concise written explanation of a model update. The original report contains several sentences describing actions that occurred in sequence. The analyst first reviewed the sales assumptions, then compared the cost estimates, and finally updated the funding forecast. Some of these sentences can be combined using participle clauses, provided that the resulting sentence remains clear.\n\nFor example, \"Having reviewed the sales assumptions, the analyst compared the revised cost estimates with the approved budget.\" The opening phrase indicates that the first action was completed before the second. Both actions are performed by the analyst. This makes the construction appropriate and avoids repeating the same subject.\n\nA present participle may also introduce the reason for an action. \"Recognizing the uncertainty surrounding the cost estimate, the team decided to prepare an additional scenario.\" The team recognized the uncertainty and made the decision. The sentence is more concise than two separate statements, but it does not obscure who performed the actions.\n\nPast participles can describe a passive relationship. A report might refer to \"the assumptions confirmed by the project team\" rather than \"the assumptions that were confirmed by the project team.\" Similarly, a forecast based on an outdated schedule may need to be revised. The participle phrase should clearly describe the appropriate noun.\n\nOne common error is the dangling participle. Consider the sentence, \"Having reviewed the cost estimates, the results were circulated.\" Grammatically, the opening phrase appears to describe the results, even though results cannot review estimates. The intended meaning can be restored by identifying the actual subject: \"Having reviewed the cost estimates, we circulated the results.\" Alternatively, a full subordinate clause can avoid the problem altogether.\n\nAnother consideration is whether the relationship between the two ideas is sufficiently clear. A participle clause beginning with \"using\" may describe a method, whereas one beginning with \"recognizing\" may suggest a reason. If the distinction matters, a full clause introduced by because, when, or although may be more accurate.\n\nResult clauses deserve similar care. Saying that an extended payment schedule delays receipts, resulting in higher funding needs, implies a relationship between the two changes. The analyst should use this construction only when the model or other evidence supports that relationship. Otherwise, a modal expression such as \"potentially increasing funding needs\" may be more suitable.\n\nParticiple clauses are valuable in reports because they reduce repetition and help connect information. Yet concision must never come at the expense of clear responsibility, accurate timing, or justified causation. When in doubt, a complete clause is usually the safer and more accessible choice.",
+      "questions": [
+        [
+          "What does having reviewed indicate?",
+          "A completed earlier action."
+        ],
+        [
+          "Who must perform both actions in the first example?",
+          "The analyst."
+        ],
+        [
+          "How can past participles shorten relative clauses?",
+          "They describe passive relationships."
+        ],
+        [
+          "Why is the results were circulated example wrong?",
+          "Results cannot review estimates."
+        ],
+        [
+          "When may a full clause be clearer?",
+          "When reason, time or contrast must be explicit."
+        ],
+        [
+          "What must support a result clause?",
+          "A justified causal relationship."
+        ]
+      ],
+      "vocab": [
+        [
+          "participle",
+          "phân từ",
+          "Having checked the figures, we updated the model.",
+          "ˈpɑːrtəsɪpəl",
+          "present participle",
+          "verb-derived form",
+          "—",
+          "participle clause"
+        ],
+        [
+          "dangling",
+          "treo, thiếu chủ thể phù hợp",
+          "The sentence contains a dangling participle.",
+          "ˈdæŋɡlɪŋ",
+          "dangling participle",
+          "misattached modifier",
+          "—",
+          "dangling modifier"
+        ],
+        [
+          "modifier",
+          "thành phần bổ nghĩa",
+          "The modifier should refer to the correct noun.",
+          "ˈmɑːdəfaɪər",
+          "misplaced modifier",
+          "qualifier",
+          "—",
+          "modifier of"
+        ],
+        [
+          "sequence",
+          "trình tự",
+          "Having confirmed the scope, the team requested estimates.",
+          "ˈsiːkwəns",
+          "sequence of actions",
+          "order",
+          "—",
+          "sequence of"
+        ],
+        [
+          "recognize",
+          "nhận thấy",
+          "Recognizing the uncertainty, we prepared a downside case.",
+          "ˈrekəɡnaɪz",
+          "recognize uncertainty",
+          "acknowledge",
+          "ignore",
+          "recognize that"
+        ],
+        [
+          "underlying",
+          "nền tảng",
+          "The forecast based on the underlying assumptions requires revision.",
+          "ˌʌndərˈlaɪɪŋ",
+          "underlying assumptions",
+          "fundamental",
+          "superficial",
+          "adj + N"
+        ],
+        [
+          "potentially",
+          "có khả năng",
+          "The delay may affect collections, potentially increasing funding needs.",
+          "pəˈtenʃəli",
+          "potentially increase costs",
+          "possibly",
+          "—",
+          "adverb"
+        ],
+        [
+          "derived",
+          "được suy ra, lấy từ",
+          "Figures derived from different sources may not be comparable.",
+          "dɪˈraɪvd",
+          "figures derived from data",
+          "obtained",
+          "—",
+          "derived from"
+        ],
+        [
+          "subordinate",
+          "phụ thuộc",
+          "A full subordinate clause may be clearer.",
+          "səˈbɔːrdənət",
+          "subordinate clause",
+          "dependent",
+          "independent",
+          "adj + N"
+        ],
+        [
+          "obscure",
+          "che khuất, làm khó hiểu",
+          "Concision should not obscure responsibility.",
+          "əbˈskjʊr",
+          "obscure responsibility",
+          "conceal",
+          "clarify",
+          "obscure + N"
+        ],
+        [
+          "simultaneous",
+          "đồng thời",
+          "The actions are simultaneous.",
+          "ˌsaɪməlˈteɪniəs",
+          "simultaneous actions",
+          "concurrent",
+          "sequential",
+          "adj + N"
+        ],
+        [
+          "passive",
+          "bị động",
+          "Use a past participle for this passive relationship.",
+          "ˈpæsɪv",
+          "passive relationship",
+          "—",
+          "active",
+          "adj + N"
+        ],
+        [
+          "explicit",
+          "tường minh",
+          "Make the relationship explicit.",
+          "ɪkˈsplɪsɪt",
+          "explicit conjunction",
+          "clear",
+          "implicit",
+          "explicit about"
+        ],
+        [
+          "concision",
+          "tính cô đọng",
+          "Concision can improve readability.",
+          "kənˈsɪʒən",
+          "improve concision",
+          "brevity",
+          "verbosity",
+          "concision in"
+        ],
+        [
+          "misplaced",
+          "đặt sai vị trí",
+          "Avoid misplaced modifiers.",
+          "ˌmɪsˈpleɪst",
+          "misplaced modifier",
+          "mispositioned",
+          "well-placed",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nhận thấy chênh lệch, nhóm đã kiểm tra dữ liệu nguồn.",
+          "V-ing + ..., S + V",
+          "Noticing the discrepancy, the team checked the source data.",
+          "When the team noticed the discrepancy, it checked the source data.",
+          "Chủ thể noticing là team."
+        ],
+        [
+          "Sau khi hoàn thành rà soát, chúng tôi gửi kết quả.",
+          "Having + V3, S + V",
+          "Having completed the review, we circulated the results.",
+          "After completing the review, we circulated the results.",
+          "Chung chủ thể."
+        ],
+        [
+          "Dựa trên giả định hiện tại, dự báo vẫn mang tính sơ bộ.",
+          "V3 + ..., S + V",
+          "Based on the current assumptions, the forecast remains preliminary.",
+          "The forecast, which is based on current assumptions, remains preliminary.",
+          "Based on bổ nghĩa forecast."
+        ],
+        [
+          "Các dự án cạnh tranh trực tiếp với sản phẩm của chúng tôi cần được rà soát.",
+          "N + V-ing / V3",
+          "Projects competing directly with our product should be reviewed.",
+          "Projects that compete directly with our product should be reviewed.",
+          "V-ing chủ động, V3 bị động."
+        ],
+        [
+          "Thu tiền chậm hơn, dẫn đến nhu cầu vốn cao hơn.",
+          "S + V, resulting in + N",
+          "Collections arrive later, resulting in higher funding needs.",
+          "Collections arrive later, which leads to higher funding needs.",
+          "Chỉ dùng khi có quan hệ kết quả hợp lý."
+        ],
+        [
+          "Sau khi kiểm tra số liệu, chúng tôi cập nhật mô hình.",
+          "",
+          "Having checked the figures, we updated the model.",
+          "After checking the figures, we updated the model.",
+          "participle clause"
+        ],
+        [
+          "Câu có phân từ thiếu chủ thể phù hợp.",
+          "",
+          "The sentence contains a dangling participle.",
+          "The opening modifier does not refer to the correct subject.",
+          "dangling modifier"
+        ],
+        [
+          "Thành phần bổ nghĩa phải chỉ đúng danh từ.",
+          "",
+          "The modifier should refer to the correct noun.",
+          "Make sure the modifying phrase describes the intended noun.",
+          "modifier of"
+        ],
+        [
+          "Sau khi xác nhận phạm vi, nhóm yêu cầu dự toán.",
+          "",
+          "Having confirmed the scope, the team requested estimates.",
+          "The team requested estimates after confirming the scope.",
+          "sequence of"
+        ],
+        [
+          "Nhận thấy sự không chắc chắn, chúng tôi chuẩn bị kịch bản bất lợi.",
+          "",
+          "Recognizing the uncertainty, we prepared a downside case.",
+          "Because we recognized the uncertainty, we prepared a downside scenario.",
+          "recognize that"
+        ],
+        [
+          "Dự báo dựa trên các giả định nền tảng cần sửa đổi.",
+          "",
+          "The forecast based on the underlying assumptions requires revision.",
+          "The forecast derived from those assumptions needs to be revised.",
+          "adj + N"
+        ],
+        [
+          "Chậm trễ có thể ảnh hưởng thu tiền, từ đó có khả năng làm tăng nhu cầu vốn.",
+          "",
+          "The delay may affect collections, potentially increasing funding needs.",
+          "A delay in collections could lead to higher funding requirements.",
+          "adverb"
+        ],
+        [
+          "Số liệu lấy từ các nguồn khác nhau có thể không so sánh được.",
+          "",
+          "Figures derived from different sources may not be comparable.",
+          "Data obtained from different sources may not be directly comparable.",
+          "derived from"
+        ],
+        [
+          "Mệnh đề phụ đầy đủ có thể rõ hơn.",
+          "",
+          "A full subordinate clause may be clearer.",
+          "An explicit dependent clause may be easier to understand.",
+          "adj + N"
+        ],
+        [
+          "Sự cô đọng không nên làm mơ hồ trách nhiệm.",
+          "",
+          "Concision should not obscure responsibility.",
+          "Shorter wording should still make responsibility clear.",
+          "obscure + N"
+        ]
+      ],
+      "paragraph": [
+        "Sau khi hoàn thành rà soát doanh thu, chúng tôi đối chiếu dự toán chi phí. Nhận thấy một số giả định chưa được xác minh, nhóm chuẩn bị kịch bản bổ sung. Các khoản mục được xác nhận bởi bộ phận xây dựng đã được đưa vào mô hình. Thời gian thu tiền kéo dài có thể làm tăng nhu cầu vốn. Trước khi gửi báo cáo, chúng tôi cần đảm bảo các câu rút gọn thể hiện đúng chủ thể và quan hệ giữa các ý.",
+        "Having completed the revenue review, we reconciled the cost estimate. Recognizing that several assumptions were unverified, the team prepared an additional scenario. The items confirmed by Construction were incorporated into the model. Extending the collection period could increase funding needs. Before circulating the report, we need to ensure that reduced clauses clearly express their subjects and the relationship between ideas.",
+        "Dùng having + V3, V-ing/V3 rút gọn; tránh dangling participles."
+      ]
+    },
+    "131": {
+      "vi": "Danh từ hóa và văn phong phân tích",
+      "objectives": [
+        "Chuyển động từ/tính từ thành danh từ khi phù hợp.",
+        "Dùng nominalisation để nối ý và tóm tắt quá trình.",
+        "Cân bằng văn phong trang trọng với sự rõ ràng về chủ thể."
+      ],
+      "warmup": "5 phút: diễn đạt một ý bằng câu đơn rồi thử viết lại với cấu trúc nâng cao. Chú ý ý nghĩa và văn phong, không dùng cấu trúc phức tạp chỉ để gây ấn tượng.",
+      "structures": [
+        [
+          "V → N: assess → assessment",
+          "Danh từ hóa hành động.",
+          "The assessment of the option will be completed by Friday.",
+          "Việc đánh giá phương án sẽ hoàn thành vào thứ Sáu.",
+          "Assessment of."
+        ],
+        [
+          "Adj → N: viable → viability",
+          "Danh từ hóa đặc tính.",
+          "The viability of the option depends on demand.",
+          "Tính khả thi của phương án phụ thuộc vào nhu cầu.",
+          "Viability of."
+        ],
+        [
+          "The + N + of X has led to Y.",
+          "Dùng danh từ hóa làm chủ ngữ.",
+          "The extension of the payment schedule has led to higher funding needs.",
+          "Việc kéo dài lịch thanh toán làm tăng nhu cầu vốn.",
+          "Giữ đúng quan hệ nguyên nhân."
+        ],
+        [
+          "Following + N, S + V",
+          "Tóm tắt bước trước.",
+          "Following confirmation of the estimate, the team will update the model.",
+          "Sau khi xác nhận dự toán, nhóm sẽ cập nhật mô hình.",
+          "Following + N."
+        ],
+        [
+          "There is a need for + N",
+          "Nêu nhu cầu chung.",
+          "There is a need for further assessment of the market assumptions.",
+          "Cần có thêm đánh giá về giả định thị trường.",
+          "Câu chủ động thường rõ hơn nếu biết người làm."
+        ]
+      ],
+      "transcript": "In analytical writing, nominalisation is the process of expressing an action, state, or quality as a noun. Instead of saying that the team assessed the proposal, a writer may refer to the assessment of the proposal. Instead of discussing whether a plan is viable, the writer may examine the viability of the plan.\n\nThis technique can help a report connect ideas across sentences. Consider the following sequence: the sales team extended the payment schedule, and the revised schedule delayed expected receipts. A writer might summarize the first action in the next sentence by referring to \"the extension of the payment schedule.\" The noun phrase allows the writer to treat an entire previous event as the topic of the following explanation.\n\nNominalisation is also useful when several actions need to be discussed as categories. A feasibility study may include cost validation, risk assessment, market analysis, and financial evaluation. These compact labels help organize the report and make headings easier to scan. They can be more convenient than repeating full clauses in every heading.\n\nHowever, nominalisation sometimes creates unnecessary distance between an action and the person responsible for it. A statement such as \"The implementation of the revision requires the completion of the verification of the assumptions\" is grammatically possible, but it is difficult to read. A more direct version is that the team needs to verify the assumptions before implementing the revision.\n\nThe problem becomes more serious when the wording conceals responsibility. If a report states that an adjustment was made, the reader may not know who authorized it or why. Referring to the adjustment as a noun does not solve that problem. In a decision-oriented document, it may be necessary to identify the department that made the change and the person who approved it.\n\nWriters should also be careful with noun phrases that contain several consecutive nouns. A phrase such as \"project financial model assumption validation procedure\" may be difficult to interpret because the relationships between the words are unclear. Introducing a preposition or converting the phrase into a clause can make the meaning more accessible.\n\nA useful editing method is to look for nominalisations and ask whether each one serves a function. Does it name an established process, summarize an earlier idea, or help organize a comparison? If so, it may be worth retaining. If it simply replaces a clear verb with a longer construction, the direct verb may be preferable.\n\nProfessional English involves moving flexibly between both forms. The objective is not to avoid nominalisation entirely or to use it everywhere, but to select the form that makes the analysis easier to understand.",
+      "questions": [
+        [
+          "What is nominalisation?",
+          "Expressing actions or qualities as nouns."
+        ],
+        [
+          "How does extension connect ideas?",
+          "It summarizes an earlier action."
+        ],
+        [
+          "Why are noun labels useful in reports?",
+          "They organize categories and headings."
+        ],
+        [
+          "What problem can excessive nominalisation create?",
+          "Wordiness and hidden responsibility."
+        ],
+        [
+          "Why can consecutive nouns be hard to read?",
+          "Relationships between nouns are unclear."
+        ],
+        [
+          "When should a nominalisation be retained?",
+          "When it names a process, summarizes an idea or aids organization."
+        ]
+      ],
+      "vocab": [
+        [
+          "nominalization",
+          "danh từ hóa",
+          "Nominalization can make report headings concise.",
+          "ˌnɑːmənələˈzeɪʃən",
+          "use nominalization",
+          "noun formation",
+          "—",
+          "nominalization of"
+        ],
+        [
+          "viability",
+          "tính khả thi",
+          "The viability of the project depends on demand.",
+          "ˌvaɪəˈbɪləti",
+          "assess commercial viability",
+          "feasibility",
+          "unviability",
+          "viability of"
+        ],
+        [
+          "validation",
+          "việc xác minh",
+          "The validation of the assumptions is not yet complete.",
+          "ˌvæləˈdeɪʃən",
+          "validation of assumptions",
+          "verification",
+          "invalidation",
+          "validation of"
+        ],
+        [
+          "extension",
+          "việc kéo dài",
+          "The extension of payment terms could increase funding needs.",
+          "ɪkˈstenʃən",
+          "extension of payment terms",
+          "prolongation",
+          "shortening",
+          "extension of"
+        ],
+        [
+          "implementation",
+          "việc triển khai",
+          "Implementation of the plan requires approval.",
+          "ˌɪmpləmenˈteɪʃən",
+          "implementation of a plan",
+          "execution",
+          "—",
+          "implementation of"
+        ],
+        [
+          "authorization",
+          "sự ủy quyền/phê duyệt",
+          "Authorization for the change is still pending.",
+          "ˌɔːθərəˈzeɪʃən",
+          "obtain authorization",
+          "approval",
+          "—",
+          "authorization for"
+        ],
+        [
+          "deterioration",
+          "sự suy giảm",
+          "The deterioration in returns is mainly timing-related.",
+          "dɪˌtɪriəˈreɪʃən",
+          "deterioration in returns",
+          "decline",
+          "improvement",
+          "in + N"
+        ],
+        [
+          "allocation",
+          "sự phân bổ",
+          "The allocation of resources should reflect priorities.",
+          "ˌæləˈkeɪʃən",
+          "allocation of resources",
+          "distribution",
+          "—",
+          "allocation of/to"
+        ],
+        [
+          "conceal",
+          "che khuất",
+          "Excessive nominalization can conceal responsibility.",
+          "kənˈsiːl",
+          "conceal responsibility",
+          "hide",
+          "reveal",
+          "conceal + N"
+        ],
+        [
+          "consecutive",
+          "liên tiếp",
+          "Several consecutive nouns can make a heading unclear.",
+          "kənˈsekjətɪv",
+          "consecutive nouns",
+          "successive",
+          "nonconsecutive",
+          "adj + N"
+        ],
+        [
+          "assessment",
+          "sự đánh giá",
+          "The assessment is complete.",
+          "əˈsesmənt",
+          "conduct an assessment",
+          "evaluation",
+          "—",
+          "assessment of"
+        ],
+        [
+          "retention",
+          "việc giữ lại",
+          "Retention of key conditions is important.",
+          "rɪˈtenʃən",
+          "retention of key details",
+          "preservation",
+          "removal",
+          "retention of"
+        ],
+        [
+          "reduction",
+          "sự giảm",
+          "A reduction in costs may improve margins.",
+          "rɪˈdʌkʃən",
+          "reduction in costs",
+          "decrease",
+          "increase",
+          "reduction in"
+        ],
+        [
+          "revision",
+          "sự điều chỉnh",
+          "A revision is required.",
+          "rɪˈvɪʒən",
+          "revision of the forecast",
+          "amendment",
+          "—",
+          "revision of/to"
+        ],
+        [
+          "accessibility",
+          "tính dễ tiếp cận",
+          "Clear wording improves accessibility.",
+          "əkˌsesəˈbɪləti",
+          "improve accessibility",
+          "ease of access",
+          "inaccessibility",
+          "accessibility of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Việc đánh giá phương án sẽ hoàn thành vào thứ Sáu.",
+          "V → N: assess → assessment",
+          "The assessment of the option will be completed by Friday.",
+          "We will finish assessing the option by Friday.",
+          "Assessment of."
+        ],
+        [
+          "Tính khả thi của phương án phụ thuộc vào nhu cầu.",
+          "Adj → N: viable → viability",
+          "The viability of the option depends on demand.",
+          "Whether the option is viable depends on demand.",
+          "Viability of."
+        ],
+        [
+          "Việc kéo dài lịch thanh toán làm tăng nhu cầu vốn.",
+          "The + N + of X has led to Y.",
+          "The extension of the payment schedule has led to higher funding needs.",
+          "Extending the payment schedule has increased funding needs.",
+          "Giữ đúng quan hệ nguyên nhân."
+        ],
+        [
+          "Sau khi xác nhận dự toán, nhóm sẽ cập nhật mô hình.",
+          "Following + N, S + V",
+          "Following confirmation of the estimate, the team will update the model.",
+          "Once the estimate is confirmed, the team will update the model.",
+          "Following + N."
+        ],
+        [
+          "Cần có thêm đánh giá về giả định thị trường.",
+          "There is a need for + N",
+          "There is a need for further assessment of the market assumptions.",
+          "We need to assess the market assumptions further.",
+          "Câu chủ động thường rõ hơn nếu biết người làm."
+        ],
+        [
+          "Danh từ hóa có thể làm tiêu đề báo cáo cô đọng.",
+          "",
+          "Nominalization can make report headings concise.",
+          "Turning actions into nouns can shorten report headings.",
+          "nominalization of"
+        ],
+        [
+          "Tính khả thi của dự án phụ thuộc vào nhu cầu.",
+          "",
+          "The viability of the project depends on demand.",
+          "Whether the project is viable depends on demand.",
+          "viability of"
+        ],
+        [
+          "Việc xác minh giả định chưa hoàn thành.",
+          "",
+          "The validation of the assumptions is not yet complete.",
+          "We have not yet finished validating the assumptions.",
+          "validation of"
+        ],
+        [
+          "Việc kéo dài điều khoản thanh toán có thể tăng nhu cầu vốn.",
+          "",
+          "The extension of payment terms could increase funding needs.",
+          "Extending payment terms could raise funding requirements.",
+          "extension of"
+        ],
+        [
+          "Việc triển khai kế hoạch cần phê duyệt.",
+          "",
+          "Implementation of the plan requires approval.",
+          "The plan cannot be implemented without approval.",
+          "implementation of"
+        ],
+        [
+          "Việc phê duyệt thay đổi vẫn đang chờ.",
+          "",
+          "Authorization for the change is still pending.",
+          "The change has not yet been authorized.",
+          "authorization for"
+        ],
+        [
+          "Sự suy giảm hiệu quả chủ yếu liên quan đến thời điểm.",
+          "",
+          "The deterioration in returns is mainly timing-related.",
+          "Returns have deteriorated mainly because of timing.",
+          "in + N"
+        ],
+        [
+          "Việc phân bổ nguồn lực cần phản ánh ưu tiên.",
+          "",
+          "The allocation of resources should reflect priorities.",
+          "We should allocate resources according to priorities.",
+          "allocation of/to"
+        ],
+        [
+          "Danh từ hóa quá mức có thể che khuất trách nhiệm.",
+          "",
+          "Excessive nominalization can conceal responsibility.",
+          "Too many noun phrases can make it unclear who is responsible.",
+          "conceal + N"
+        ],
+        [
+          "Nhiều danh từ liên tiếp có thể làm tiêu đề khó hiểu.",
+          "",
+          "Several consecutive nouns can make a heading unclear.",
+          "A long chain of nouns can obscure the heading's meaning.",
+          "adj + N"
+        ]
+      ],
+      "paragraph": [
+        "Việc kéo dài lịch thanh toán có thể làm tăng nhu cầu vốn. Sự suy giảm hiệu quả đầu tư chủ yếu liên quan đến thời điểm dòng tiền. Việc xác minh giả định thị trường chưa hoàn thành. Sau khi xác nhận chi phí, chúng tôi sẽ cập nhật mô hình. Trong báo cáo, danh từ hóa giúp tóm tắt các ý nhưng không nên che khuất trách nhiệm của từng bộ phận.",
+        "The extension of the payment schedule could increase funding requirements. The deterioration in investment returns is mainly related to cash flow timing. Validation of the market assumptions is not yet complete. Following confirmation of the costs, we will update the model. In reports, nominalization helps summarize ideas but should not conceal the responsibilities of individual departments.",
+        "So sánh bản nominalized và bản dùng động từ; ưu tiên rõ nghĩa."
+      ]
+    },
     "151": {
       "vi": "Một ý – nhiều cách diễn đạt linh hoạt",
       "objectives": [
