@@ -9963,6 +9963,1318 @@ window.FLUENT_DATA = {
         "Chọn dấu phẩy phù hợp; phân biệt thông tin xác định và bổ sung. Có thể rút gọn mệnh đề bị động."
       ]
     },
+    "32": {
+      "vi": "Mở rộng mô tả bằng cụm bổ nghĩa",
+      "objectives": [
+        "Dùng cụm giới từ bổ nghĩa cho danh từ.",
+        "Phân biệt V-ing và V3 trong cụm rút gọn.",
+        "Mở rộng câu mà vẫn giữ ý chính rõ ràng."
+      ],
+      "warmup": "Ôn 5 phút: nhớ lại 3 cấu trúc đã học; tự nói 2 câu liên quan đến chủ đề mới.",
+      "structures": [
+        [
+          "N + prepositional phrase",
+          "Cụm giới từ bổ nghĩa danh từ.",
+          "The apartment with a river view is more expensive.",
+          "Căn hộ có tầm nhìn ra sông đắt hơn.",
+          "With + danh từ, không cần động từ."
+        ],
+        [
+          "N + V-ing phrase",
+          "Rút gọn mệnh đề chủ động.",
+          "The people attending the meeting are our partners.",
+          "Những người đang tham dự cuộc họp là đối tác của chúng tôi.",
+          "Attending = who are attending."
+        ],
+        [
+          "N + V3 phrase",
+          "Rút gọn mệnh đề bị động.",
+          "The figures provided by the sales team need checking.",
+          "Số liệu do nhóm bán hàng cung cấp cần kiểm tra.",
+          "Provided = which were provided."
+        ],
+        [
+          "N + to-infinitive",
+          "Mô tả việc cần làm hoặc cơ hội.",
+          "We have several issues to discuss.",
+          "Chúng tôi có vài vấn đề cần thảo luận.",
+          "To discuss bổ nghĩa issues."
+        ],
+        [
+          "S + be + adjective + enough to V",
+          "Mô tả mức độ đủ.",
+          "The instructions are clear enough to follow.",
+          "Hướng dẫn đủ rõ để làm theo.",
+          "Enough sau tính từ."
+        ]
+      ],
+      "transcript": "Our company is reviewing a proposal for a residential project near a new train station. The site offers several advantages, including easy access to public transportation and a view of the river. However, the area surrounding the site is still being developed. The roads connecting the site to the main highway are relatively narrow, and the facilities available to residents are limited. The team responsible for market research has prepared a report comparing the project with several nearby developments. The information collected during recent site visits suggests that buyers are interested in the location but concerned about daily convenience. At the meeting, the managers reviewing the proposal asked us to explain the assumptions behind the selling price. They also wanted to understand the additional costs associated with improving the surrounding infrastructure. We have several issues to resolve before making a final recommendation. The revised proposal should include a realistic development schedule and a clear explanation of the facilities planned for the first phase. A well-prepared report will help the team focus on the main issues instead of spending too much time on minor details.",
+      "questions": [
+        [
+          "What are two advantages of the site?",
+          "Public transportation access and a river view."
+        ],
+        [
+          "What is a limitation of the surrounding area?",
+          "Narrow roads and limited facilities."
+        ],
+        [
+          "Who prepared the comparison report?",
+          "The market research team."
+        ],
+        [
+          "What concerns do buyers have?",
+          "Daily convenience."
+        ],
+        [
+          "What did the managers want explained?",
+          "Selling-price assumptions and infrastructure costs."
+        ],
+        [
+          "What should the revised proposal include?",
+          "A realistic schedule and an explanation of planned facilities."
+        ]
+      ],
+      "vocab": [
+        [
+          "surrounding",
+          "xung quanh",
+          "The surrounding area is developing.",
+          "səˈraʊndɪŋ",
+          "surrounding area; surrounding land",
+          "nearby",
+          "distant",
+          "surrounding + noun"
+        ],
+        [
+          "access",
+          "khả năng tiếp cận",
+          "The site has easy access to transit.",
+          "ˈækses",
+          "easy access; direct access",
+          "entry; availability",
+          "restricted access",
+          "access to"
+        ],
+        [
+          "public transportation",
+          "giao thông công cộng",
+          "Public transportation is convenient.",
+          "ˈpʌblɪk ˌtrænspərˈteɪʃən",
+          "use public transportation",
+          "public transit",
+          "private transport",
+          "by public transportation"
+        ],
+        [
+          "relatively",
+          "tương đối",
+          "The road is relatively narrow.",
+          "ˈrelətɪvli",
+          "relatively low; relatively high",
+          "comparatively",
+          "absolutely (đối chiếu)",
+          "trước tính từ"
+        ],
+        [
+          "narrow",
+          "hẹp",
+          "The road is narrow.",
+          "ˈnæroʊ",
+          "narrow road; narrow range",
+          "limited",
+          "wide",
+          "narrow + noun"
+        ],
+        [
+          "facility",
+          "tiện ích",
+          "Facilities are limited.",
+          "fəˈsɪləti",
+          "community facilities",
+          "amenity (tùy nghĩa)",
+          "—",
+          "facility for"
+        ],
+        [
+          "site visit",
+          "khảo sát thực địa",
+          "We conducted a site visit.",
+          "saɪt ˈvɪzɪt",
+          "conduct a site visit",
+          "field visit",
+          "—",
+          "visit to a site"
+        ],
+        [
+          "associated with",
+          "liên quan đến",
+          "Costs associated with repairs are high.",
+          "əˈsoʊsieɪtɪd wɪð",
+          "risks associated with",
+          "related to",
+          "unrelated to",
+          "with + noun"
+        ],
+        [
+          "infrastructure",
+          "hạ tầng",
+          "Infrastructure is improving.",
+          "ˈɪnfrəˌstrʌktʃər",
+          "transport infrastructure",
+          "public works (gần nghĩa)",
+          "—",
+          "infrastructure for"
+        ],
+        [
+          "resolve",
+          "giải quyết",
+          "We must resolve the issue.",
+          "rɪˈzɑːlv",
+          "resolve a dispute",
+          "settle",
+          "leave unresolved",
+          "resolve + noun"
+        ],
+        [
+          "realistic",
+          "thực tế",
+          "We need a realistic plan.",
+          "ˌriːəˈlɪstɪk",
+          "realistic schedule",
+          "practical",
+          "unrealistic",
+          "realistic about"
+        ],
+        [
+          "minor",
+          "nhỏ, thứ yếu",
+          "It is a minor detail.",
+          "ˈmaɪnər",
+          "minor issue",
+          "small",
+          "major",
+          "minor + noun"
+        ]
+      ],
+      "exercises": [
+        [
+          "Căn hộ có tầm nhìn ra sông đắt hơn.",
+          "with",
+          "The apartment with a river view is more expensive.",
+          "The river-view apartment costs more.",
+          "With + noun."
+        ],
+        [
+          "Những người tham dự cuộc họp là đối tác của chúng tôi.",
+          "V-ing",
+          "The people attending the meeting are our partners.",
+          "The people who are attending the meeting are our partners.",
+          "Rút gọn chủ động."
+        ],
+        [
+          "Báo cáo do bộ phận tài chính chuẩn bị đã sẵn sàng.",
+          "V3",
+          "The report prepared by the finance department is ready.",
+          "The report that the finance department prepared is ready.",
+          "Prepared = bị động."
+        ],
+        [
+          "Chúng ta có vài vấn đề cần thảo luận.",
+          "to V",
+          "We have several issues to discuss.",
+          "There are several issues we need to discuss.",
+          "To V bổ nghĩa issues."
+        ],
+        [
+          "Hướng dẫn đủ rõ để làm theo.",
+          "enough",
+          "The instructions are clear enough to follow.",
+          "The instructions are sufficiently clear to follow.",
+          "Enough sau adj."
+        ],
+        [
+          "Con đường nối dự án với nhà ga khá hẹp.",
+          "connecting",
+          "The road connecting the project to the station is quite narrow.",
+          "The road that connects the project to the station is quite narrow.",
+          "V-ing chủ động."
+        ],
+        [
+          "Thông tin thu thập từ khảo sát rất hữu ích.",
+          "collected",
+          "The information collected during the survey is very useful.",
+          "The information gathered during the survey is very helpful.",
+          "V3."
+        ],
+        [
+          "Những người chịu trách nhiệm về ngân sách đang họp.",
+          "responsible for",
+          "The people responsible for the budget are in a meeting.",
+          "The staff who manage the budget are meeting.",
+          "Adj phrase."
+        ],
+        [
+          "Các chi phí liên quan đến hạ tầng đang tăng.",
+          "associated with",
+          "Costs associated with infrastructure are rising.",
+          "Infrastructure-related costs are increasing.",
+          "Associated with."
+        ],
+        [
+          "Đây là vị trí có khả năng tiếp cận giao thông công cộng tốt.",
+          "access",
+          "This is a location with good access to public transportation.",
+          "The location offers good access to public transit.",
+          "Access to."
+        ],
+        [
+          "Những tiện ích dành cho cư dân còn hạn chế.",
+          "",
+          "The facilities available to residents are limited.",
+          "Residents have access to limited facilities.",
+          "Available to."
+        ],
+        [
+          "Dự án nằm gần nhà ga thu hút nhiều sự quan tâm.",
+          "",
+          "The project located near the station attracts considerable interest.",
+          "The project near the station attracts a lot of interest.",
+          "Located = V3."
+        ],
+        [
+          "Tôi cần một tài liệu để tham khảo trong cuộc họp.",
+          "",
+          "I need a document to refer to during the meeting.",
+          "I need a document for reference during the meeting.",
+          "Refer to."
+        ],
+        [
+          "Các giả định được sử dụng trong mô hình cần được cập nhật.",
+          "",
+          "The assumptions used in the model need to be updated.",
+          "We need to update the assumptions used in the model.",
+          "Used bị động."
+        ],
+        [
+          "Các vấn đề chưa được giải quyết có thể ảnh hưởng đến tiến độ.",
+          "",
+          "The unresolved issues may affect the schedule.",
+          "Issues that have not been resolved could affect the schedule.",
+          "Unresolved."
+        ],
+        [
+          "Chúng tôi cần một kế hoạch đủ thực tế để triển khai.",
+          "",
+          "We need a plan that is realistic enough to implement.",
+          "We need a sufficiently realistic plan to implement.",
+          "Enough."
+        ],
+        [
+          "Những khách hàng quan tâm đến vị trí này thường hỏi về tiện ích.",
+          "",
+          "Customers interested in this location often ask about facilities.",
+          "Customers who are interested in this location often ask about amenities.",
+          "Interested in."
+        ],
+        [
+          "Bản đề xuất được sửa đổi sau cuộc họp bao gồm thông tin mới.",
+          "",
+          "The proposal revised after the meeting includes new information.",
+          "The proposal that was revised after the meeting includes new information.",
+          "Giữ chủ ngữ chính rõ."
+        ]
+      ],
+      "paragraph": [
+        "Dự án nằm gần nhà ga có nhiều lợi thế. Các con đường nối dự án với đường chính còn khá hẹp. Số liệu thu thập từ các cuộc khảo sát cho thấy khách hàng quan tâm đến tiện ích xung quanh. Nhóm phụ trách nghiên cứu thị trường đang cập nhật báo cáo. Chúng tôi có một số vấn đề cần giải quyết trước khi trình đề xuất.",
+        "The project located near the station has several advantages. The roads connecting the project to the main road are still relatively narrow. Data collected during the surveys suggests that customers are interested in nearby facilities. The team responsible for market research is updating the report. We have several issues to resolve before presenting the proposal.",
+        "Phân biệt cụm chủ động V-ing, bị động V3 và to V."
+      ]
+    },
+    "33": {
+      "vi": "Mệnh đề danh từ",
+      "objectives": [
+        "Dùng that, whether và if để làm tân ngữ.",
+        "Dùng what, why và how làm mệnh đề danh từ.",
+        "Dùng mệnh đề danh từ làm chủ ngữ hoặc bổ ngữ."
+      ],
+      "warmup": "Ôn 5 phút: nhớ lại 3 cấu trúc đã học; tự nói 2 câu liên quan đến chủ đề mới.",
+      "structures": [
+        [
+          "S + think/believe/know + that + clause",
+          "Mệnh đề làm tân ngữ.",
+          "I believe that the plan is feasible.",
+          "Tôi tin rằng kế hoạch khả thi.",
+          "Có thể bỏ that trong văn nói."
+        ],
+        [
+          "S + wonder/know + whether/if + clause",
+          "Nêu điều chưa chắc.",
+          "We need to know whether the costs have changed.",
+          "Chúng tôi cần biết liệu chi phí đã thay đổi chưa.",
+          "Trật tự trần thuật."
+        ],
+        [
+          "S + V + what/how/why + S + V",
+          "Bổ sung nội dung hoặc cách thức.",
+          "She explained how the model works.",
+          "Cô ấy giải thích mô hình hoạt động như thế nào.",
+          "Không đảo trợ động từ."
+        ],
+        [
+          "What + S + V + be + ...",
+          "Mệnh đề làm chủ ngữ.",
+          "What we need is more reliable data.",
+          "Điều chúng ta cần là dữ liệu đáng tin cậy hơn.",
+          "What = the thing that."
+        ],
+        [
+          "The problem is that + clause",
+          "Mệnh đề làm bổ ngữ.",
+          "The problem is that we lack information.",
+          "Vấn đề là chúng tôi thiếu thông tin.",
+          "That không phải đại từ quan hệ."
+        ]
+      ],
+      "transcript": "Our team received a proposal to change the payment schedule for a residential development. The sales team believes that more flexible terms will attract additional buyers. However, we do not yet know whether the proposed schedule will improve the project's overall performance. What we need is a clearer understanding of how the timing of payments affects cash flow. At the beginning of the meeting, our manager asked us to explain why the original assumptions were no longer suitable. The sales team explained that recent customers had expressed concerns about the initial payment amount. The finance team then asked whether the company could cover the additional funding requirement. The problem is that the updated cost estimate is not available yet. We agreed that the next step would be to test several scenarios. What matters most is whether the increase in sales can offset the delay in cash collections. I also suggested that we clarify how the model treats financing costs. By the end of the discussion, everyone understood what information was still missing and what each department needed to provide. We did not reach a final decision, but we established a clear direction for the next review.",
+      "questions": [
+        [
+          "What does the sales team believe?",
+          "Flexible terms will attract additional buyers."
+        ],
+        [
+          "What is still uncertain?",
+          "Whether the schedule improves overall performance."
+        ],
+        [
+          "What concerns did customers express?",
+          "The initial payment amount."
+        ],
+        [
+          "What information is unavailable?",
+          "The updated cost estimate."
+        ],
+        [
+          "What is the next step?",
+          "Test several scenarios."
+        ],
+        [
+          "What matters most?",
+          "Whether higher sales offset delayed collections."
+        ]
+      ],
+      "vocab": [
+        [
+          "payment terms",
+          "điều khoản thanh toán",
+          "We reviewed the payment terms.",
+          "ˈpeɪmənt tɜːrmz",
+          "flexible payment terms",
+          "payment conditions",
+          "—",
+          "terms of payment"
+        ],
+        [
+          "overall",
+          "tổng thể",
+          "Overall performance improved.",
+          "ˌoʊvərˈɔːl",
+          "overall performance",
+          "general",
+          "specific (đối chiếu)",
+          "overall + noun"
+        ],
+        [
+          "timing",
+          "thời điểm",
+          "Timing affects cash flow.",
+          "ˈtaɪmɪŋ",
+          "timing of payments",
+          "schedule (gần nghĩa)",
+          "—",
+          "timing of"
+        ],
+        [
+          "cash flow",
+          "dòng tiền",
+          "Cash flow is under pressure.",
+          "kæʃ floʊ",
+          "cash flow forecast",
+          "cash movement",
+          "—",
+          "cash flow from"
+        ],
+        [
+          "suitable",
+          "phù hợp",
+          "The plan is suitable.",
+          "ˈsuːtəbəl",
+          "suitable option",
+          "appropriate",
+          "unsuitable",
+          "suitable for"
+        ],
+        [
+          "initial payment",
+          "khoản thanh toán ban đầu",
+          "The initial payment is high.",
+          "ɪˈnɪʃəl ˈpeɪmənt",
+          "reduce the initial payment",
+          "first installment",
+          "final payment",
+          "payment for"
+        ],
+        [
+          "cover",
+          "đáp ứng, trang trải",
+          "We must cover the costs.",
+          "ˈkʌvər",
+          "cover expenses",
+          "pay for",
+          "—",
+          "cover + noun"
+        ],
+        [
+          "requirement",
+          "yêu cầu, nhu cầu",
+          "The funding requirement increased.",
+          "rɪˈkwaɪərmənt",
+          "funding requirement",
+          "need",
+          "—",
+          "requirement for"
+        ],
+        [
+          "offset",
+          "bù đắp",
+          "Higher sales may offset costs.",
+          "ˈɔːfset",
+          "offset losses",
+          "counterbalance",
+          "—",
+          "offset X with Y"
+        ],
+        [
+          "treat",
+          "xử lý",
+          "How does the model treat costs?",
+          "triːt",
+          "treat costs as expenses",
+          "handle",
+          "—",
+          "treat A as B"
+        ],
+        [
+          "establish",
+          "thiết lập",
+          "We established a clear direction.",
+          "ɪˈstæblɪʃ",
+          "establish a process",
+          "set up",
+          "abolish",
+          "establish + noun"
+        ],
+        [
+          "direction",
+          "định hướng",
+          "We have a clear direction.",
+          "dəˈrekʃən",
+          "strategic direction",
+          "course",
+          "—",
+          "direction for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi tin rằng kế hoạch có thể khả thi.",
+          "that",
+          "I believe that the plan may be feasible.",
+          "I think the plan could be viable.",
+          "That optional."
+        ],
+        [
+          "Chúng tôi cần biết liệu chi phí đã thay đổi chưa.",
+          "whether",
+          "We need to know whether the costs have changed.",
+          "We need to find out if the costs have changed.",
+          "Không đảo."
+        ],
+        [
+          "Cô ấy giải thích cách mô hình hoạt động.",
+          "how",
+          "She explained how the model works.",
+          "She explained the way the model works.",
+          "How + S + V."
+        ],
+        [
+          "Điều chúng ta cần là thông tin mới nhất.",
+          "what",
+          "What we need is the latest information.",
+          "We need the most recent information.",
+          "What-clause."
+        ],
+        [
+          "Vấn đề là chúng ta chưa có đủ dữ liệu.",
+          "the problem is that",
+          "The problem is that we do not have enough data.",
+          "The issue is that we lack sufficient data.",
+          "That clause."
+        ],
+        [
+          "Tôi muốn hiểu tại sao lịch thanh toán thay đổi.",
+          "why",
+          "I want to understand why the payment schedule changed.",
+          "I would like to know why the payment schedule has changed.",
+          "Why + S + V."
+        ],
+        [
+          "Chúng tôi chưa biết liệu phương án mới có hiệu quả hơn không.",
+          "whether",
+          "We do not yet know whether the new option will be more effective.",
+          "We are not sure if the new option will work better.",
+          "Whether."
+        ],
+        [
+          "Tôi không chắc khách hàng cần gì.",
+          "what",
+          "I am not sure what customers need.",
+          "I am uncertain about what customers need.",
+          "Không đảo."
+        ],
+        [
+          "Điều quan trọng là chúng ta có thể hoàn thành đúng hạn hay không.",
+          "what matters",
+          "What matters is whether we can finish on time.",
+          "The key question is whether we can finish on time.",
+          "Whether bổ ngữ."
+        ],
+        [
+          "Nhóm bán hàng cho rằng nhu cầu đang cải thiện.",
+          "believe",
+          "The sales team believes that demand is improving.",
+          "The sales team thinks demand is getting stronger.",
+          "Team số ít."
+        ],
+        [
+          "Tôi không hiểu tại sao số liệu lại khác nhau.",
+          "",
+          "I do not understand why the figures are different.",
+          "I am not sure why the figures differ.",
+          "Why + clause."
+        ],
+        [
+          "Chúng ta cần đánh giá cách chi phí ảnh hưởng đến lợi nhuận.",
+          "",
+          "We need to assess how costs affect profits.",
+          "We need to evaluate the impact of costs on profits.",
+          "How."
+        ],
+        [
+          "Tôi đề xuất rằng chúng ta kiểm tra thêm một kịch bản.",
+          "",
+          "I suggest that we test one more scenario.",
+          "I suggest testing another scenario.",
+          "Suggest that + base verb."
+        ],
+        [
+          "Điều cô ấy nói rất hữu ích.",
+          "",
+          "What she said was very useful.",
+          "Her comments were very helpful.",
+          "What làm chủ ngữ."
+        ],
+        [
+          "Lý do là thời điểm thu tiền đã thay đổi.",
+          "",
+          "The reason is that the timing of cash collections has changed.",
+          "This is because the timing of cash collections has changed.",
+          "Is that."
+        ],
+        [
+          "Chúng tôi thống nhất rằng báo cáo cần cập nhật.",
+          "",
+          "We agreed that the report needed updating.",
+          "We agreed that the report needed to be updated.",
+          "Reported past."
+        ],
+        [
+          "Tôi muốn biết bộ phận nào chịu trách nhiệm về chi phí này.",
+          "",
+          "I would like to know which department is responsible for this cost.",
+          "I want to find out which team manages this cost.",
+          "Which department là chủ ngữ."
+        ],
+        [
+          "Chúng tôi vẫn chưa xác định liệu doanh thu tăng có bù đắp chi phí phát sinh hay không.",
+          "",
+          "We have not yet determined whether higher revenue will offset the additional costs.",
+          "It remains unclear whether the increase in revenue will cover the extra costs.",
+          "Whether + clause."
+        ]
+      ],
+      "paragraph": [
+        "Nhóm bán hàng tin rằng lịch thanh toán mới sẽ thu hút thêm khách hàng. Tuy nhiên, chúng tôi chưa biết liệu phương án có cải thiện dòng tiền hay không. Điều chúng tôi cần là hiểu cách thời điểm thanh toán ảnh hưởng đến nhu cầu vốn. Vấn đề là dự toán chi phí chưa được cập nhật. Chúng tôi thống nhất rằng cần kiểm tra thêm các kịch bản.",
+        "The sales team believes that the new payment schedule will attract more customers. However, we do not yet know whether the option will improve cash flow. What we need is to understand how the timing of payments affects funding requirements. The problem is that the cost estimate has not been updated. We agreed that we needed to test additional scenarios.",
+        "Trật tự chủ ngữ–động từ trong mọi mệnh đề danh từ."
+      ]
+    },
+    "34": {
+      "vi": "Câu hỏi gián tiếp",
+      "objectives": [
+        "Dùng Could you tell me, Do you know, I'd like to know.",
+        "Đặt đúng trật tự từ trong câu hỏi gián tiếp.",
+        "Phân biệt if/whether với từ hỏi wh-."
+      ],
+      "warmup": "Ôn 5 phút: nhớ lại 3 cấu trúc đã học; tự nói 2 câu liên quan đến chủ đề mới.",
+      "structures": [
+        [
+          "Could you tell me + wh + S + V?",
+          "Hỏi thông tin lịch sự.",
+          "Could you tell me when the report will be ready?",
+          "Bạn có thể cho tôi biết khi nào báo cáo sẵn sàng không?",
+          "Không đảo will."
+        ],
+        [
+          "Do you know + if/whether + S + V?",
+          "Hỏi có/không gián tiếp.",
+          "Do you know whether the meeting has been confirmed?",
+          "Bạn có biết cuộc họp đã được xác nhận chưa không?",
+          "Không dùng do trong mệnh đề."
+        ],
+        [
+          "I'd like to know + wh/if + clause",
+          "Nêu nhu cầu thông tin.",
+          "I'd like to know how the costs were calculated.",
+          "Tôi muốn biết chi phí được tính thế nào.",
+          "Không dấu hỏi nếu cả câu là trần thuật."
+        ],
+        [
+          "Could you explain + why/how + clause?",
+          "Yêu cầu giải thích.",
+          "Could you explain why the schedule changed?",
+          "Bạn có thể giải thích tại sao tiến độ thay đổi không?",
+          "Explain không cần me trực tiếp."
+        ],
+        [
+          "I wonder + if/whether + clause",
+          "Thể hiện thắc mắc mềm.",
+          "I wonder if we could reschedule the meeting.",
+          "Tôi tự hỏi liệu có thể dời cuộc họp không.",
+          "Could làm mềm yêu cầu."
+        ]
+      ],
+      "transcript": "This morning, I received a message from a partner asking about the latest feasibility study. She wanted to understand how we had calculated the projected cash flows and whether the updated sales assumptions had been included. Instead of sending a long list of figures, I suggested a short call. During the call, she asked, \"Could you explain why the projected return is lower than before?\" I explained that the new model reflected a longer collection period and slightly higher construction costs. She then asked whether we had tested an alternative payment schedule. I told her that we were working on one but still needed confirmation from the sales team. I also had a few questions for her. I asked, \"Could you tell me which assumptions your team is most concerned about?\" She mentioned the selling price and the handover date. I asked if she could share her team's comments before our next meeting. At the end of the call, we agreed to exchange updated information by Thursday. The conversation was productive because we asked clear, polite questions instead of making assumptions about each other's concerns.",
+      "questions": [
+        [
+          "What did the partner ask about?",
+          "Projected cash flows and updated sales assumptions."
+        ],
+        [
+          "Why was the projected return lower?",
+          "Longer collections and higher construction costs."
+        ],
+        [
+          "Was the alternative schedule finalized?",
+          "No, it still needed sales confirmation."
+        ],
+        [
+          "Which assumptions concerned the partner?",
+          "Selling price and handover date."
+        ],
+        [
+          "When will they exchange information?",
+          "By Thursday."
+        ],
+        [
+          "Why was the conversation productive?",
+          "They asked clear, polite questions."
+        ]
+      ],
+      "vocab": [
+        [
+          "feasibility study",
+          "nghiên cứu khả thi",
+          "We updated the feasibility study.",
+          "ˌfiːzəˈbɪləti ˈstʌdi",
+          "review a feasibility study",
+          "viability assessment",
+          "—",
+          "study of"
+        ],
+        [
+          "projected",
+          "dự kiến",
+          "Projected returns fell.",
+          "prəˈdʒektɪd",
+          "projected revenue",
+          "forecast",
+          "actual",
+          "projected + noun"
+        ],
+        [
+          "return",
+          "hiệu quả, lợi suất",
+          "The projected return is lower.",
+          "rɪˈtɜːrn",
+          "investment return",
+          "yield (tùy nghĩa)",
+          "loss (đối chiếu)",
+          "return on"
+        ],
+        [
+          "reflect",
+          "phản ánh",
+          "The model reflects higher costs.",
+          "rɪˈflekt",
+          "reflect changes",
+          "represent",
+          "—",
+          "reflect + noun"
+        ],
+        [
+          "collection period",
+          "kỳ thu tiền",
+          "The collection period is longer.",
+          "kəˈlekʃən ˈpɪriəd",
+          "extend the collection period",
+          "payment collection period",
+          "—",
+          "period for"
+        ],
+        [
+          "alternative",
+          "thay thế",
+          "We tested an alternative option.",
+          "ɔːlˈtɜːrnətɪv",
+          "alternative schedule",
+          "other option",
+          "—",
+          "alternative to"
+        ],
+        [
+          "confirmation",
+          "xác nhận",
+          "We need confirmation.",
+          "ˌkɑːnfərˈmeɪʃən",
+          "written confirmation",
+          "verification",
+          "—",
+          "confirmation of/that"
+        ],
+        [
+          "concerned about",
+          "lo ngại về",
+          "She is concerned about costs.",
+          "kənˈsɜːrnd əˈbaʊt",
+          "concerned about delays",
+          "worried about",
+          "unconcerned about",
+          "about + noun/V-ing"
+        ],
+        [
+          "handover",
+          "bàn giao",
+          "The handover date changed.",
+          "ˈhændˌoʊvər",
+          "handover schedule",
+          "delivery (tùy nghĩa)",
+          "—",
+          "handover of"
+        ],
+        [
+          "exchange",
+          "trao đổi",
+          "We exchanged information.",
+          "ɪksˈtʃeɪndʒ",
+          "exchange views",
+          "share",
+          "withhold (đối lập)",
+          "exchange X with Y"
+        ],
+        [
+          "productive",
+          "hiệu quả",
+          "The discussion was productive.",
+          "prəˈdʌktɪv",
+          "productive meeting",
+          "fruitful",
+          "unproductive",
+          "productive + noun"
+        ],
+        [
+          "clarification",
+          "làm rõ",
+          "We asked for clarification.",
+          "ˌklerəfəˈkeɪʃən",
+          "request clarification",
+          "explanation",
+          "confusion (đối chiếu)",
+          "clarification on/of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bạn có thể cho tôi biết khi nào báo cáo hoàn thành không?",
+          "could you tell me",
+          "Could you tell me when the report will be finished?",
+          "Do you know when the report will be ready?",
+          "Không đảo will."
+        ],
+        [
+          "Bạn có biết cuộc họp đã được xác nhận chưa không?",
+          "whether",
+          "Do you know whether the meeting has been confirmed?",
+          "Do you know if the meeting has been confirmed?",
+          "If/whether."
+        ],
+        [
+          "Tôi muốn biết số liệu được tính thế nào.",
+          "how",
+          "I'd like to know how the figures were calculated.",
+          "I would like to understand how you calculated the figures.",
+          "How + S + V."
+        ],
+        [
+          "Bạn có thể giải thích tại sao chi phí tăng không?",
+          "why",
+          "Could you explain why costs increased?",
+          "Could you tell me why costs have risen?",
+          "Không why did costs increase trong mệnh đề."
+        ],
+        [
+          "Tôi tự hỏi liệu có thể dời cuộc họp không.",
+          "wonder",
+          "I wonder if we could reschedule the meeting.",
+          "I was wondering whether we could move the meeting.",
+          "Lời đề xuất mềm."
+        ],
+        [
+          "Bạn có biết ai chuẩn bị báo cáo này không?",
+          "who",
+          "Do you know who prepared this report?",
+          "Could you tell me who wrote this report?",
+          "Who làm chủ ngữ."
+        ],
+        [
+          "Bạn có thể cho tôi biết bạn đã dùng giả định nào không?",
+          "which",
+          "Could you tell me which assumptions you used?",
+          "Could you explain which assumptions were used?",
+          "Which + noun."
+        ],
+        [
+          "Tôi muốn biết liệu dữ liệu đã được cập nhật chưa.",
+          "if",
+          "I'd like to know if the data has been updated.",
+          "I'd like to find out whether the data has been updated.",
+          "Trật tự trần thuật."
+        ],
+        [
+          "Bạn có thể giải thích chi phí này bao gồm những gì không?",
+          "what",
+          "Could you explain what this cost includes?",
+          "Could you tell me what is included in this cost?",
+          "What clause."
+        ],
+        [
+          "Tôi không chắc chúng ta cần bao nhiêu thời gian.",
+          "how much",
+          "I'm not sure how much time we need.",
+          "I don't know how much time we will need.",
+          "How much time."
+        ],
+        [
+          "Bạn có biết đối tác muốn gì không?",
+          "",
+          "Do you know what the partner wants?",
+          "Do you know what the partner is looking for?",
+          "Không what does."
+        ],
+        [
+          "Tôi muốn hỏi liệu chúng ta có thể thử phương án khác không.",
+          "",
+          "I'd like to ask whether we can try another option.",
+          "I wonder if we could test an alternative option.",
+          "Whether."
+        ],
+        [
+          "Bạn có thể cho tôi biết nhà ga cách đây bao xa không?",
+          "",
+          "Could you tell me how far the station is from here?",
+          "Do you know how far it is to the station?",
+          "How far + S + V."
+        ],
+        [
+          "Bạn có biết lịch bàn giao đã thay đổi vì sao không?",
+          "",
+          "Do you know why the handover schedule has changed?",
+          "Could you explain why the handover date changed?",
+          "Why."
+        ],
+        [
+          "Tôi muốn hiểu mối quan ngại chính của nhóm bạn là gì.",
+          "",
+          "I'd like to understand what your team's main concern is.",
+          "I'd like to know your team's main concern.",
+          "Be cuối mệnh đề."
+        ],
+        [
+          "Bạn có thể xác nhận liệu chi phí này đã nằm trong ngân sách chưa không?",
+          "",
+          "Could you confirm whether this cost is included in the budget?",
+          "Could you check if the budget already includes this cost?",
+          "Whether."
+        ],
+        [
+          "Tôi tự hỏi liệu chúng ta có đủ thời gian để rà soát lại không.",
+          "",
+          "I wonder whether we have enough time to review it again.",
+          "I'm wondering if we have enough time for another review.",
+          "Wonder."
+        ],
+        [
+          "Bạn có thể cho tôi biết khi nào nhóm bán hàng sẽ cung cấp số liệu mới và ai sẽ kiểm tra chúng không?",
+          "",
+          "Could you tell me when the sales team will provide the new figures and who will check them?",
+          "I'd like to know when the updated figures will be available and who will review them.",
+          "Hai mệnh đề gián tiếp."
+        ]
+      ],
+      "paragraph": [
+        "Tôi muốn biết liệu báo cáo đã bao gồm giả định bán hàng mới chưa. Bạn có thể giải thích tại sao hiệu quả dự kiến thấp hơn trước không? Bạn có biết khi nào số liệu chi phí sẽ sẵn sàng không? Tôi cũng muốn hiểu nhóm bạn đang lo ngại về giả định nào. Tôi tự hỏi liệu chúng ta có thể trao đổi thông tin trước thứ Năm không.",
+        "I'd like to know whether the report includes the new sales assumptions. Could you explain why the projected return is lower than before? Do you know when the cost figures will be available? I'd also like to understand which assumptions your team is concerned about. I wonder if we could exchange information before Thursday.",
+        "Không đảo trợ động từ trong câu hỏi gián tiếp; giữ giọng lịch sự."
+      ]
+    },
+    "35": {
+      "vi": "Mệnh đề thời gian",
+      "objectives": [
+        "Dùng when, while, before, after và once.",
+        "Dùng as soon as, until, by the time.",
+        "Chọn thì phù hợp trong mệnh đề thời gian tương lai."
+      ],
+      "warmup": "Ôn 5 phút: nhớ lại 3 cấu trúc đã học; tự nói 2 câu liên quan đến chủ đề mới.",
+      "structures": [
+        [
+          "When/While + clause, main clause",
+          "Nối thời điểm hoặc hành động đồng thời.",
+          "While I was reviewing the report, she was checking costs.",
+          "Trong lúc tôi rà soát báo cáo, cô ấy kiểm tra chi phí.",
+          "While thường cho hành động kéo dài."
+        ],
+        [
+          "Before/After + clause or V-ing",
+          "Nêu trình tự.",
+          "Before sending the report, I checked the figures.",
+          "Trước khi gửi báo cáo, tôi kiểm tra số liệu.",
+          "Cụm V-ing cùng chủ ngữ."
+        ],
+        [
+          "As soon as/Once + present, will + V",
+          "Hành động sau khi điều kiện thời gian xảy ra.",
+          "As soon as we receive the data, we will update the model.",
+          "Ngay khi nhận dữ liệu, chúng tôi sẽ cập nhật mô hình.",
+          "Không dùng will trong mệnh đề thời gian."
+        ],
+        [
+          "Until + clause",
+          "Hành động kéo dài đến mốc.",
+          "We will wait until the manager approves the plan.",
+          "Chúng tôi sẽ chờ đến khi quản lý duyệt kế hoạch.",
+          "Until + present cho tương lai."
+        ],
+        [
+          "By the time + past, past perfect",
+          "Sự việc hoàn thành trước mốc quá khứ.",
+          "By the time I arrived, the meeting had started.",
+          "Khi tôi đến, cuộc họp đã bắt đầu rồi.",
+          "Had + V3 cho sự kiện trước."
+        ]
+      ],
+      "transcript": "Our project team has a busy schedule this week because several departments are preparing for a management review. Before we update the financial model, we need to collect the latest information from sales and construction. While the sales team is checking the payment assumptions, the construction team is reviewing the cost estimate. Once both departments confirm their figures, we will run the updated scenarios. We cannot finalize the report until the manager approves the assumptions. Last month, we experienced a problem because we sent the report before the sales forecast was ready. By the time the revised forecast arrived, the partner had already reviewed the old figures. We had to explain the difference and prepare a new summary. This time, we plan to share a preliminary report only after all the key assumptions have been checked. As soon as the final version is ready, I will send it to the partner. During the review, we will explain how each change affects the project's financial performance. After the meeting, we will record the decisions so that every department knows what to do next.",
+      "questions": [
+        [
+          "What must happen before updating the model?",
+          "Collect the latest sales and construction information."
+        ],
+        [
+          "What are the two departments checking?",
+          "Payment assumptions and cost estimates."
+        ],
+        [
+          "When will the team run scenarios?",
+          "Once both departments confirm figures."
+        ],
+        [
+          "What happened last month?",
+          "The old report was reviewed before the revised forecast arrived."
+        ],
+        [
+          "When will the speaker send the final version?",
+          "As soon as it is ready."
+        ],
+        [
+          "What will they do after the meeting?",
+          "Record the decisions."
+        ]
+      ],
+      "vocab": [
+        [
+          "collect",
+          "thu thập",
+          "We collect information.",
+          "kəˈlekt",
+          "collect data",
+          "gather",
+          "distribute (đối lập)",
+          "collect from"
+        ],
+        [
+          "run a scenario",
+          "chạy kịch bản",
+          "We ran a new scenario.",
+          "rʌn ə səˈnerioʊ",
+          "run multiple scenarios",
+          "simulate a case",
+          "—",
+          "run + noun"
+        ],
+        [
+          "finalize",
+          "hoàn tất",
+          "We need to finalize the report.",
+          "ˈfaɪnəlaɪz",
+          "finalize the version",
+          "complete",
+          "—",
+          "finalize + noun"
+        ],
+        [
+          "approve",
+          "phê duyệt",
+          "The manager approved the plan.",
+          "əˈpruːv",
+          "approve assumptions",
+          "authorize",
+          "reject",
+          "approve + noun"
+        ],
+        [
+          "experience",
+          "trải qua",
+          "We experienced a problem.",
+          "ɪkˈspɪriəns",
+          "experience difficulties",
+          "encounter",
+          "—",
+          "experience + noun"
+        ],
+        [
+          "revised",
+          "đã điều chỉnh",
+          "Use the revised forecast.",
+          "rɪˈvaɪzd",
+          "revised estimate",
+          "updated",
+          "original",
+          "revised + noun"
+        ],
+        [
+          "once",
+          "một khi",
+          "Once the file is ready, send it.",
+          "wʌns",
+          "once approved",
+          "as soon as (tùy nghĩa)",
+          "—",
+          "once + clause"
+        ],
+        [
+          "as soon as",
+          "ngay khi",
+          "Call me as soon as you arrive.",
+          "æz suːn æz",
+          "as soon as possible",
+          "immediately after",
+          "—",
+          "as soon as + clause"
+        ],
+        [
+          "preliminary",
+          "sơ bộ",
+          "This is a preliminary report.",
+          "prɪˈlɪməneri",
+          "preliminary review",
+          "initial",
+          "final",
+          "preliminary + noun"
+        ],
+        [
+          "record",
+          "ghi nhận",
+          "Record the decisions.",
+          "rɪˈkɔːrd",
+          "record meeting minutes",
+          "document",
+          "erase (đối lập)",
+          "record + noun"
+        ],
+        [
+          "by the time",
+          "vào lúc, trước khi đến mốc",
+          "By the time I arrived, it had started.",
+          "baɪ ðə taɪm",
+          "by the time + clause",
+          "when (tùy nghĩa)",
+          "—",
+          "by the time + clause"
+        ],
+        [
+          "during",
+          "trong lúc",
+          "We spoke during the meeting.",
+          "ˈdʊrɪŋ",
+          "during the review",
+          "throughout (tùy nghĩa)",
+          "—",
+          "during + noun"
+        ]
+      ],
+      "exercises": [
+        [
+          "Trong khi tôi rà soát báo cáo, cô ấy kiểm tra chi phí.",
+          "while",
+          "While I was reviewing the report, she was checking costs.",
+          "I was reviewing the report while she was checking costs.",
+          "While + clause."
+        ],
+        [
+          "Trước khi gửi file, tôi kiểm tra phiên bản.",
+          "before",
+          "Before sending the file, I checked the version.",
+          "Before I sent the file, I checked the version.",
+          "Cùng chủ ngữ."
+        ],
+        [
+          "Ngay khi nhận dữ liệu, chúng tôi sẽ cập nhật mô hình.",
+          "as soon as",
+          "As soon as we receive the data, we will update the model.",
+          "We will update the model as soon as we get the data.",
+          "Present trong mệnh đề thời gian."
+        ],
+        [
+          "Chúng tôi sẽ chờ đến khi quản lý phê duyệt.",
+          "until",
+          "We will wait until the manager approves it.",
+          "We will wait for the manager's approval.",
+          "Until."
+        ],
+        [
+          "Khi tôi đến, cuộc họp đã bắt đầu rồi.",
+          "by the time",
+          "By the time I arrived, the meeting had started.",
+          "The meeting had already started when I arrived.",
+          "Past perfect."
+        ],
+        [
+          "Sau khi hoàn thành báo cáo, tôi sẽ gửi bản tóm tắt.",
+          "after",
+          "After I finish the report, I will send a summary.",
+          "After finishing the report, I will send a summary.",
+          "Không will trong after clause."
+        ],
+        [
+          "Một khi số liệu được xác nhận, chúng tôi sẽ chạy kịch bản.",
+          "once",
+          "Once the figures are confirmed, we will run the scenarios.",
+          "We will run the scenarios once the figures are verified.",
+          "Once + present."
+        ],
+        [
+          "Tôi sẽ gọi bạn khi đến văn phòng.",
+          "when",
+          "I will call you when I get to the office.",
+          "I'll call you when I arrive at the office.",
+          "When + present."
+        ],
+        [
+          "Trong cuộc họp, chúng tôi ghi lại các quyết định.",
+          "during",
+          "During the meeting, we recorded the decisions.",
+          "We took notes on the decisions during the meeting.",
+          "During + noun."
+        ],
+        [
+          "Khi đối tác nhận báo cáo mới, họ đã xem phiên bản cũ rồi.",
+          "by the time",
+          "By the time the partner received the new report, they had already reviewed the old version.",
+          "The partner had reviewed the old version before receiving the new report.",
+          "Thứ tự sự kiện."
+        ],
+        [
+          "Tôi sẽ không gửi báo cáo cho đến khi kiểm tra xong.",
+          "",
+          "I will not send the report until I finish checking it.",
+          "I will send the report only after I have checked it.",
+          "Until."
+        ],
+        [
+          "Trong khi nhóm bán hàng kiểm tra giả định, chúng tôi cập nhật chi phí.",
+          "",
+          "While the sales team is checking the assumptions, we are updating the costs.",
+          "We are updating the costs while sales reviews the assumptions.",
+          "Hai hoạt động đồng thời."
+        ],
+        [
+          "Sau khi cuộc họp kết thúc, chúng ta sẽ thống nhất các bước tiếp theo.",
+          "",
+          "After the meeting ends, we will agree on the next steps.",
+          "We will agree on the next steps once the meeting is over.",
+          "After."
+        ],
+        [
+          "Tôi đã chuẩn bị slide trước khi quản lý yêu cầu.",
+          "",
+          "I had prepared the slides before the manager asked for them.",
+          "I prepared the slides before the manager requested them.",
+          "Past perfect tùy nhấn mạnh."
+        ],
+        [
+          "Ngay khi bạn có phản hồi, vui lòng thông báo cho tôi.",
+          "",
+          "Please let me know as soon as you receive feedback.",
+          "Please inform me once you hear back.",
+          "As soon as."
+        ],
+        [
+          "Khi chúng tôi hoàn thành phân tích, đối tác đã rời văn phòng.",
+          "",
+          "By the time we finished the analysis, the partner had left the office.",
+          "The partner had already left when we finished the analysis.",
+          "Had left."
+        ],
+        [
+          "Trước khi quyết định, chúng ta cần xem xét mọi giả định quan trọng.",
+          "",
+          "Before making a decision, we need to review all the key assumptions.",
+          "We need to review all the key assumptions before we decide.",
+          "Before + V-ing."
+        ],
+        [
+          "Chúng tôi sẽ chia sẻ phiên bản cuối ngay khi các bộ phận xác nhận số liệu.",
+          "",
+          "We will share the final version as soon as the departments confirm the figures.",
+          "Once the departments have confirmed the figures, we will share the final version.",
+          "Present perfect trong once clause cũng đúng."
+        ]
+      ],
+      "paragraph": [
+        "Trước khi cập nhật mô hình, chúng tôi cần thu thập dữ liệu mới nhất. Trong khi nhóm bán hàng kiểm tra giả định, nhóm xây dựng đang rà soát dự toán. Một khi cả hai bộ phận xác nhận số liệu, chúng tôi sẽ chạy các kịch bản. Chúng tôi sẽ không hoàn tất báo cáo cho đến khi quản lý phê duyệt. Ngay khi phiên bản cuối sẵn sàng, tôi sẽ gửi cho đối tác.",
+        "Before updating the model, we need to collect the latest data. While the sales team is checking the assumptions, the construction team is reviewing the estimate. Once both departments confirm the figures, we will run the scenarios. We will not finalize the report until the manager approves it. As soon as the final version is ready, I will send it to the partner.",
+        "Không dùng will sau when/once/as soon as/until trong mệnh đề thời gian."
+      ]
+    },
     "61": {
       "vi": "Tư duy theo cụm từ – dịch tự nhiên",
       "objectives": [
