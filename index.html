@@ -21,6 +21,69 @@ body.dark{background:radial-gradient(ellipse at 0% 0%,#334653,transparent 52%),r
 section.panel{border-top:3px solid var(--theme-accent)}#objectives{border-top-color:#79aa9a}#structures{border-top-color:#8c91c3}#listening{border-top-color:#67a6ad}#translation{border-top-color:#d4a270}
 .vocab{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.word{padding:12px 13px;border-left:3px solid var(--theme-accent);min-width:0}.word .word-title{font-size:17px;color:var(--ink);overflow-wrap:anywhere}.ipa{font-family:"Segoe UI","Noto Sans",Arial,sans-serif;color:#547a96;font-size:14px;margin:3px 0 5px}.dark .ipa{color:#a6c9e5}.vocab-meaning{font-weight:650;color:var(--ink)}.word-example{padding:7px 9px;background:#f3f6fa;border-radius:6px;margin:7px 0!important;font-style:italic}.dark .word-example{background:#324452}.vocab-meta{display:grid;grid-template-columns:100px minmax(0,1fr);gap:4px 8px;font-size:12.5px;margin:8px 0;line-height:1.5}.vocab-meta dt{font-weight:700;color:var(--muted)}.vocab-meta dd{margin:0;overflow-wrap:anywhere}.word-actions{border-top:1px solid var(--line);padding-top:7px;display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}.word-actions button{font-size:12px;padding:5px 8px}.translation-summary{padding:10px 12px;background:var(--paper);border:1px solid var(--line);border-radius:9px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.translation-summary b{color:var(--green)}.translation-stage{margin:18px 0 6px;font-weight:750;color:var(--muted);font-size:13px;letter-spacing:.25px}.translation-item{padding:10px 0 14px;border-bottom:1px solid var(--line);scroll-margin-top:100px}.translation-item .prompt{display:flex;gap:8px;align-items:baseline;margin-bottom:7px}.qnum{min-width:26px;color:var(--theme-accent);font-weight:800;font-variant-numeric:tabular-nums}.prompt p{font-size:15px;font-weight:650;margin:0}.translation-item textarea{min-height:58px;display:block;margin-bottom:6px;padding:8px 10px}.translation-item .row button{padding:5px 9px;font-size:12px}.translation-item .answer{margin-top:8px}.translation-item .note{margin-top:7px}.translation-item[data-rating="2"] .qnum{color:var(--green)}.translation-item[data-rating="1"] .qnum{color:#a36b40}.translation-item .status{font-size:11px;color:var(--muted);margin-left:auto}.translation-item[hidden],.word[hidden],[hidden]{display:none!important}.word-search{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:8px 0;background:var(--paper);color:var(--ink)}.notebook-title{padding:18px;border-radius:12px;background:linear-gradient(115deg,var(--wash1),var(--wash2),var(--wash3));color:#253449}.paragraph-practice{margin-top:14px;border-left:3px solid var(--theme-accent);padding:12px;background:var(--paper);border-radius:8px}.paragraph-practice textarea{min-height:100px}
 @media(max-width:760px){.vocab{grid-template-columns:1fr}.vocab-meta{grid-template-columns:92px minmax(0,1fr)}.translation-item{scroll-margin-top:115px}.translation-summary{font-size:12px}.hero:after{opacity:.4;right:-90px}.lesson-title:after{opacity:.4}}
+
+/* V3.1 – compact reading system and semantic text colors */
+:root{
+ --font-body:14px;--font-small:12px;--font-label:11px;--font-heading:16px;--font-title:23px;
+ --ink:#29364a;--muted:#526477;--english:#24546d;--meaning:#596078;--structure:#624d92;
+ --collocation:#27665b;--synonym:#355f94;--antonym:#9b4e42;--usage:#805b27;--correct:#23634c;
+ --section-objective:#296a59;--section-structure:#655297;--section-listening:#246d77;--section-translation:#94602d;
+}
+body{font-size:var(--font-body);line-height:1.38}
+main{padding:10px 16px 64px;max-width:1260px}
+header{padding:6px max(12px,calc((100% - 1228px)/2));gap:6px}
+.brand{font-size:20px;letter-spacing:-.65px;line-height:1.15}.brand small{font-size:9px;letter-spacing:.65px;margin-top:2px}
+h1,h2,h3,p{margin:0 0 5px}h1,.hero h1{font-size:var(--font-title);line-height:1.2;letter-spacing:-.35px}h2{font-size:var(--font-heading);line-height:1.3}h3{font-size:14px;line-height:1.3}
+small,.muted{font-size:var(--font-small)}small{line-height:1.3}ul,ol{margin:5px 0 7px;padding-left:20px}li{margin:2px 0}
+button{padding:5px 9px;font-size:12px;line-height:1.3;border-radius:6px;min-height:28px}
+input,select,textarea{line-height:1.4;font-size:14px}textarea{padding:6px 8px;min-height:65px;border-radius:6px}
+.row{gap:5px}.panel{padding:11px 13px;margin:7px 0;border-radius:9px;box-shadow:none}
+.hero{padding:15px 18px;border-radius:11px}.hero small{font-size:11px;letter-spacing:.8px}.hero p{margin-bottom:7px}
+.stats,.months,.days,.samplegrid{gap:6px}.stats,.months{margin:7px 0}
+.stat{padding:8px 10px;border-radius:8px;box-shadow:none}.stat strong{font-size:21px;line-height:1.2;margin-top:2px}
+.month{min-height:73px;padding:8px 9px;border-radius:8px}.month b,.sample strong{font-size:13px;line-height:1.3;margin:2px 0}
+.month small,.sample small,.day small{font-size:11px}.sample{padding:8px 10px;min-height:62px}.day{min-height:65px;padding:6px 9px;gap:2px;border-radius:7px}.day b{font-size:13px;line-height:1.25}.day.pending{opacity:1}
+.toolbar{margin:6px 0;gap:5px}.toolbar input,.toolbar select,.word-search{padding:5px 8px;font-size:13px}.word-search{margin:5px 0}
+.progress{height:5px;margin:4px 0}.layout{grid-template-columns:170px minmax(0,1fr);gap:10px}.side{padding:8px;top:62px}.side a{padding:6px 5px;font-size:12px}
+.section-tabs{margin:5px 0 0;gap:4px}.section-tabs button,.section-nav button{font-size:12px}.section-nav{padding-top:6px;margin-top:8px;gap:5px}
+section{scroll-margin-top:75px}.item{padding:7px 0}.item>small:first-child{font-size:var(--font-label);font-weight:650;color:var(--muted)}.item .formula{margin:2px 0 4px}
+.formula{font-size:14px;font-weight:700;color:var(--structure)}.en{font-size:14px;line-height:1.4;color:var(--english)}.vi{color:var(--meaning);font-size:13px}
+.note{font-size:12px;line-height:1.4;padding:5px 7px;border-radius:5px;color:var(--usage)}
+#objectives h2{color:var(--section-objective)}#structures h2{color:var(--section-structure)}
+#listening h2,#listening h3{color:var(--section-listening)}#translation h2{color:var(--section-translation)}
+.side a:nth-of-type(1),.section-tabs button:nth-child(1){color:var(--section-objective)}
+.side a:nth-of-type(2),.section-tabs button:nth-child(2){color:var(--section-structure)}
+.side a:nth-of-type(3),.section-tabs button:nth-child(3){color:var(--section-listening)}
+.side a:nth-of-type(4),.section-tabs button:nth-child(4){color:var(--section-translation)}
+.trans{line-height:1.45;color:var(--english)}.listen{padding:8px 10px}.voice{margin-top:3px;font-size:11px}details{margin:4px 0}summary{font-size:12px;font-weight:650}
+.vocab{gap:6px;align-items:start}.word{padding:8px 10px;border-radius:7px;box-shadow:none}.word .word-title{font-size:14px;line-height:1.3;color:var(--english)}
+.ipa{font-size:12px;line-height:1.35;margin:2px 0;color:#52658e}.vocab-meaning{font-size:13px;color:var(--meaning);font-weight:650}
+.word p{margin:2px 0}.word-example{padding:4px 6px;margin:4px 0!important;font-size:13px;line-height:1.4;color:var(--english);font-style:normal}
+.vocab-meta{grid-template-columns:96px minmax(0,1fr);gap:2px 6px;margin:5px 0;line-height:1.36;font-size:12px}
+.vocab-meta dt{font-weight:650}.vocab-meta dt:nth-of-type(1),.vocab-meta dd:nth-of-type(1){color:var(--collocation)}
+.vocab-meta dt:nth-of-type(2),.vocab-meta dd:nth-of-type(2){color:var(--synonym)}
+.vocab-meta dt:nth-of-type(3),.vocab-meta dd:nth-of-type(3){color:var(--antonym)}
+.vocab-meta dt:nth-of-type(4),.vocab-meta dd:nth-of-type(4){color:var(--usage)}
+.word-actions{padding-top:4px;gap:4px}.word-actions button{padding:3px 7px;min-height:25px}
+.translation-summary{padding:6px 8px;margin:6px 0;gap:5px;border-radius:6px}.translation-stage{margin:10px 0 3px;color:var(--section-translation);font-size:12px;letter-spacing:0}
+.translation-item{padding:6px 0 8px;scroll-margin-top:80px}.translation-item .prompt{gap:5px;margin-bottom:4px}.qnum{min-width:23px;color:var(--section-translation);font-size:13px}
+.prompt p{font-size:14px;line-height:1.4;font-weight:600;color:var(--ink)}.translation-item textarea{min-height:44px;padding:5px 7px;margin-bottom:4px;line-height:1.4;font-size:14px}
+.translation-item .row button{padding:3px 7px;min-height:25px;font-size:12px}.translation-item .answer{margin-top:4px}.translation-item .note{margin-top:4px}
+.answer{padding:7px 9px;line-height:1.4;border-radius:6px}.answer .en,.answer .en b{color:var(--correct);font-size:14px}.answer>small{color:#3f6e5a;font-size:11px;font-weight:650}
+.answer p{margin-bottom:4px}.answer small+p:not(.en){color:var(--english)}.question{font-size:14px;line-height:1.45;padding:8px 10px}
+.paragraph-practice{margin-top:8px;padding:8px 10px;border-radius:7px}.paragraph-practice textarea{min-height:84px}.notebook-title{padding:12px 14px}
+.bottom-nav{padding:4px 10px;gap:6px}.bottom-nav button{font-size:12px;min-height:30px}footer{padding:10px 8px 52px;font-size:12px}
+.dark{--english:#b5d9ed;--meaning:#c1b9de;--structure:#c6b4f4;--collocation:#a1d6c2;--synonym:#a9c9f6;--antonym:#f2b6aa;--usage:#f0cf93;--correct:#23634c;--section-objective:#a1d6c2;--section-structure:#c6b4f4;--section-listening:#a0d9de;--section-translation:#eac494}
+.dark .formula{color:var(--structure)}.dark .ipa{color:#b4c4e6}.dark .note{color:#76521d}.dark .answer .en,.dark .answer .en b{color:#23634c}.dark .answer small+p:not(.en){color:#24546d}.dark .listen .trans{color:#24546d}.dark .listen .item{color:#263f36}.dark .question{color:#29364a}.dark .hero .primary{color:#fff}
+@media(max-width:760px){
+ main{padding:7px 8px 65px}header{padding:6px 8px}.brand{font-size:18px}.panel{padding:9px 10px;margin:6px 0}
+ .hero{padding:12px}.hero h1,h1{font-size:21px}.month{min-height:62px;padding:7px}.day{min-height:65px;padding:5px}.day b{font-size:12px}
+ .sample{padding:7px}.sample strong{font-size:12px}.vocab{gap:5px}.vocab-meta{grid-template-columns:91px minmax(0,1fr)}
+ .translation-item{scroll-margin-top:105px}.section-nav{gap:4px}.section-tabs{gap:4px}
+ input,select,textarea,.translation-item textarea{font-size:16px} /* prevent iOS input zoom; reading text remains compact */
+ button,.row button,.bottom-nav button{min-height:32px;padding:5px 7px}.bottom-nav{gap:4px;padding:4px 6px}
+}
+
 </style></head><body><header><div class="brand" id="home">6M<span style="color:#588d76">Fluent</span><small>ENGLISH THROUGH TRANSLATION</small></div><div class="row"><button id="road">Roadmap</button><button id="review">Review notebook</button><button id="theme" aria-label="Toggle dark mode">◐</button><button id="timer" class="timer">▶ 90:00</button></div></header><main id="app"></main><nav class="bottom-nav" id="bottomnav" aria-label="Quick navigation"></nav><footer>6M Fluent · Learn through listening, patterns and translation.</footer><script src="curriculum.js"></script><script>
 'use strict';
 const D=window.FLUENT_DATA, app=document.getElementById('app'), $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
