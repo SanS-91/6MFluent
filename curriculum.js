@@ -3205,6 +3205,1491 @@ window.FLUENT_DATA = {
         "Dùng present continuous cho lịch hẹn; going to/plan to cho dự định."
       ]
     },
+    "13": {
+      "vi": "Khả năng và tính khả thi",
+      "objectives": [
+        "Dùng can, could, be able to cho khả năng.",
+        "Phân biệt khả năng với suy đoán may/might.",
+        "Nêu tính khả thi có điều kiện."
+      ],
+      "warmup": "Trong 5 phút, tự đặt 3 câu với kiến thức đã học rồi nói 2 câu về chủ đề mới.",
+      "structures": [
+        [
+          "S + can + V",
+          "Khả năng hiện tại.",
+          "I can prepare a basic financial model.",
+          "Tôi có thể lập mô hình tài chính cơ bản.",
+          "Can + V không to."
+        ],
+        [
+          "S + could + V",
+          "Khả năng chung trong quá khứ hoặc khả năng có thể xảy ra.",
+          "I could swim when I was six.",
+          "Tôi đã biết bơi khi sáu tuổi.",
+          "Could không luôn chỉ quá khứ."
+        ],
+        [
+          "S + be able to + V",
+          "Khả năng ở nhiều thì.",
+          "We will be able to finish tomorrow.",
+          "Chúng tôi sẽ có thể hoàn thành ngày mai.",
+          "Không dùng will can."
+        ],
+        [
+          "S + may/might + V",
+          "Suy đoán chưa chắc chắn.",
+          "The meeting may take longer than expected.",
+          "Cuộc họp có thể kéo dài hơn dự kiến.",
+          "May không phải cam kết."
+        ],
+        [
+          "It is possible to + V / for O to V",
+          "Đánh giá khả thi.",
+          "It is possible to reduce costs.",
+          "Có thể giảm chi phí.",
+          "Possible to + V."
+        ]
+      ],
+      "transcript": "Our team is preparing a report for a meeting on Friday. We can complete most of the analysis today, but we may need additional information from the sales team. Last year, we could only compare two scenarios because the model was quite simple. Now we are able to test several different assumptions. This makes it easier to identify potential problems. One colleague believes that we might be able to reduce costs by changing the construction schedule. Another colleague thinks this may create a delay. We cannot make a final decision until we check the details. It is possible to improve the plan, but we need to understand the risks first. I can arrange a short discussion with the project team tomorrow. If everyone is available, we will be able to agree on the next steps.",
+      "questions": [
+        [
+          "When is the meeting?",
+          "Friday."
+        ],
+        [
+          "What information might be needed?",
+          "Additional information from sales."
+        ],
+        [
+          "What could the team do last year?",
+          "Compare only two scenarios."
+        ],
+        [
+          "How might costs be reduced?",
+          "By changing the construction schedule."
+        ],
+        [
+          "What must be checked before deciding?",
+          "The details and risks."
+        ]
+      ],
+      "vocab": [
+        [
+          "ability",
+          "khả năng",
+          "She has the ability to learn quickly.",
+          "əˈbɪləti",
+          "develop an ability",
+          "capability",
+          "inability",
+          "ability to + V"
+        ],
+        [
+          "additional",
+          "bổ sung",
+          "We need additional data.",
+          "əˈdɪʃənəl",
+          "additional information",
+          "extra",
+          "—",
+          "additional + noun"
+        ],
+        [
+          "compare",
+          "so sánh",
+          "Compare the two options.",
+          "kəmˈper",
+          "compare results",
+          "contrast (gần nghĩa)",
+          "—",
+          "compare A with/to B"
+        ],
+        [
+          "scenario",
+          "kịch bản",
+          "Test another scenario.",
+          "səˈnerioʊ",
+          "base scenario",
+          "case",
+          "—",
+          "under a scenario"
+        ],
+        [
+          "potential",
+          "tiềm năng, có thể",
+          "There are potential risks.",
+          "pəˈtenʃəl",
+          "potential problem",
+          "possible",
+          "actual (đối chiếu)",
+          "potential for"
+        ],
+        [
+          "delay",
+          "trì hoãn",
+          "A delay may occur.",
+          "dɪˈleɪ",
+          "cause a delay",
+          "postponement",
+          "acceleration",
+          "delay in"
+        ],
+        [
+          "feasible",
+          "khả thi",
+          "The plan is feasible.",
+          "ˈfiːzəbəl",
+          "feasible option",
+          "practicable",
+          "infeasible",
+          "feasible to + V"
+        ],
+        [
+          "available",
+          "có sẵn, rảnh",
+          "Are you available tomorrow?",
+          "əˈveɪləbəl",
+          "available information",
+          "accessible (tùy nghĩa)",
+          "unavailable",
+          "available for/to"
+        ],
+        [
+          "arrange",
+          "sắp xếp",
+          "I can arrange a meeting.",
+          "əˈreɪndʒ",
+          "arrange a discussion",
+          "organize",
+          "cancel (đối lập)",
+          "arrange for"
+        ],
+        [
+          "next steps",
+          "bước tiếp theo",
+          "Let's agree on the next steps.",
+          "nekst steps",
+          "decide next steps",
+          "follow-up actions",
+          "—",
+          "agree on"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi có thể lập mô hình tài chính cơ bản.",
+          "S + can + V",
+          "I can prepare a basic financial model.",
+          "I can prepare a basic financial model.",
+          "Can + V không to."
+        ],
+        [
+          "Tôi đã biết bơi khi sáu tuổi.",
+          "S + could + V",
+          "I could swim when I was six.",
+          "I could swim when I was six.",
+          "Could không luôn chỉ quá khứ."
+        ],
+        [
+          "Chúng tôi sẽ có thể hoàn thành ngày mai.",
+          "S + be able to + V",
+          "We will be able to finish tomorrow.",
+          "We will be able to finish tomorrow.",
+          "Không dùng will can."
+        ],
+        [
+          "Cuộc họp có thể kéo dài hơn dự kiến.",
+          "S + may/might + V",
+          "The meeting may take longer than expected.",
+          "The meeting may take longer than expected.",
+          "May không phải cam kết."
+        ],
+        [
+          "Có thể giảm chi phí.",
+          "It is possible to + V / for O to V",
+          "It is possible to reduce costs.",
+          "It is possible to reduce costs.",
+          "Possible to + V."
+        ],
+        [
+          "Bạn có thể giúp tôi kiểm tra số liệu không?",
+          "can",
+          "Can you help me check the figures?",
+          "Could you help me review the figures?",
+          "Can dùng yêu cầu."
+        ],
+        [
+          "Trước đây tôi chỉ có thể viết câu ngắn.",
+          "could",
+          "I could only write short sentences before.",
+          "I was only able to write short sentences before.",
+          "Khả năng chung quá khứ."
+        ],
+        [
+          "Chúng tôi sẽ có thể gửi báo cáo ngày mai.",
+          "be able to",
+          "We will be able to send the report tomorrow.",
+          "We'll be able to deliver the report tomorrow.",
+          "Will be able to."
+        ],
+        [
+          "Có thể chúng tôi cần thêm thông tin.",
+          "may",
+          "We may need additional information.",
+          "We might need more information.",
+          "May/might."
+        ],
+        [
+          "Phương án này có thể tạo ra sự chậm trễ.",
+          "might",
+          "This option might cause a delay.",
+          "This approach could lead to a delay.",
+          "Cause a delay."
+        ],
+        [
+          "Có thể hoàn thành công việc trong một tuần.",
+          "possible",
+          "It is possible to finish the work in a week.",
+          "The work can be completed in a week.",
+          "Possible to."
+        ],
+        [
+          "Chúng tôi có thể so sánh nhiều kịch bản hơn.",
+          "compare",
+          "We can compare more scenarios.",
+          "We are able to compare more scenarios.",
+          "More + plural."
+        ],
+        [
+          "Tôi không thể đưa ra quyết định hôm nay.",
+          "",
+          "I cannot make a decision today.",
+          "I'm unable to decide today.",
+          "Cannot + V."
+        ],
+        [
+          "Bạn có rảnh vào ngày mai không?",
+          "",
+          "Are you available tomorrow?",
+          "Will you be free tomorrow?",
+          "Available = rảnh."
+        ],
+        [
+          "Tôi có thể sắp xếp một cuộc họp ngắn.",
+          "",
+          "I can arrange a short meeting.",
+          "I can set up a brief meeting.",
+          "Arrange + noun."
+        ],
+        [
+          "Kế hoạch có thể khả thi nếu chi phí giảm.",
+          "",
+          "The plan may be feasible if costs fall.",
+          "The plan could work if costs decrease.",
+          "If + present."
+        ],
+        [
+          "Chúng ta có thể thống nhất các bước tiếp theo.",
+          "",
+          "We can agree on the next steps.",
+          "We should be able to agree on what to do next.",
+          "Agree on."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi có thể hoàn thành phần lớn phân tích hôm nay. Tuy nhiên, có thể cần thêm dữ liệu từ nhóm bán hàng. Phương án mới có thể giảm chi phí nhưng cũng có thể gây chậm trễ. Chúng tôi chưa thể đưa ra quyết định. Nếu mọi người có thời gian, chúng tôi sẽ có thể thảo luận vào ngày mai.",
+        "We can complete most of the analysis today. However, we may need additional data from the sales team. The new option could reduce costs but might also cause a delay. We cannot make a decision yet. If everyone is available, we will be able to discuss it tomorrow.",
+        "Phân biệt khả năng chắc chắn can và khả năng dự đoán may/could."
+      ]
+    },
+    "14": {
+      "vi": "Trách nhiệm, quy tắc và nghĩa vụ",
+      "objectives": [
+        "Dùng must, have to, need to.",
+        "Phân biệt must not và do not have to.",
+        "Trình bày yêu cầu, trách nhiệm và quy trình."
+      ],
+      "warmup": "Trong 5 phút, tự đặt 3 câu với kiến thức đã học rồi nói 2 câu về chủ đề mới.",
+      "structures": [
+        [
+          "S + must + V",
+          "Yêu cầu mạnh hoặc quy tắc.",
+          "All staff must follow the safety rules.",
+          "Mọi nhân viên phải tuân thủ quy tắc an toàn.",
+          "Must + V."
+        ],
+        [
+          "S + have/has to + V",
+          "Nghĩa vụ do hoàn cảnh/quy định.",
+          "I have to submit the report today.",
+          "Tôi phải nộp báo cáo hôm nay.",
+          "Has to với he/she."
+        ],
+        [
+          "S + need(s) to + V",
+          "Điều cần làm.",
+          "We need to check the assumptions.",
+          "Chúng ta cần kiểm tra các giả định.",
+          "Need to + V."
+        ],
+        [
+          "S + must not + V",
+          "Cấm thực hiện.",
+          "You must not share confidential files.",
+          "Bạn không được chia sẻ file mật.",
+          "Khác không cần."
+        ],
+        [
+          "S + do/does not have to + V",
+          "Không bắt buộc.",
+          "You do not have to attend the meeting.",
+          "Bạn không cần tham dự cuộc họp.",
+          "Có thể tham dự nếu muốn."
+        ]
+      ],
+      "transcript": "Our company has a few important rules for handling financial information. Every employee must keep confidential files secure. We have to store documents in the shared folder rather than on personal devices. Before we send a report to a partner, we need to check the figures carefully. The manager must approve the final version. Staff must not send confidential information to people outside the project team without permission. However, we do not have to attend every internal meeting. Some meetings are optional, and we can read the summary afterward. Last week, I had to update a report because one assumption was incorrect. I also needed to inform the finance team about the change. These rules may seem strict, but they help us avoid mistakes and make sure everyone works with reliable information.",
+      "questions": [
+        [
+          "What must employees keep secure?",
+          "Confidential files."
+        ],
+        [
+          "Where must documents be stored?",
+          "In the shared folder."
+        ],
+        [
+          "Who approves the final version?",
+          "The manager."
+        ],
+        [
+          "Are all internal meetings mandatory?",
+          "No."
+        ],
+        [
+          "Why did the speaker update a report?",
+          "An assumption was incorrect."
+        ]
+      ],
+      "vocab": [
+        [
+          "confidential",
+          "bảo mật",
+          "This file is confidential.",
+          "ˌkɑːnfəˈdenʃəl",
+          "confidential information",
+          "private",
+          "public",
+          "confidential to"
+        ],
+        [
+          "secure",
+          "an toàn",
+          "Keep the files secure.",
+          "sɪˈkjʊr",
+          "secure storage",
+          "protected",
+          "insecure",
+          "secure from"
+        ],
+        [
+          "store",
+          "lưu trữ",
+          "Store files online.",
+          "stɔːr",
+          "store documents",
+          "save",
+          "delete (đối lập)",
+          "store in/on"
+        ],
+        [
+          "device",
+          "thiết bị",
+          "Use a company device.",
+          "dɪˈvaɪs",
+          "personal device",
+          "equipment",
+          "—",
+          "on a device"
+        ],
+        [
+          "approve",
+          "phê duyệt",
+          "The manager approves the report.",
+          "əˈpruːv",
+          "approve a proposal",
+          "authorize",
+          "reject",
+          "approve + noun; approve of = tán thành"
+        ],
+        [
+          "permission",
+          "sự cho phép",
+          "Ask for permission.",
+          "pərˈmɪʃən",
+          "obtain permission",
+          "authorization",
+          "prohibition",
+          "permission to"
+        ],
+        [
+          "optional",
+          "không bắt buộc",
+          "Attendance is optional.",
+          "ˈɑːpʃənəl",
+          "optional meeting",
+          "voluntary",
+          "required",
+          "optional for"
+        ],
+        [
+          "mandatory",
+          "bắt buộc",
+          "Training is mandatory.",
+          "ˈmændətɔːri",
+          "mandatory requirement",
+          "required",
+          "optional",
+          "mandatory for"
+        ],
+        [
+          "inform",
+          "thông báo",
+          "Inform the team.",
+          "ɪnˈfɔːrm",
+          "inform staff",
+          "notify",
+          "—",
+          "inform someone about/of"
+        ],
+        [
+          "avoid",
+          "tránh",
+          "Avoid unnecessary errors.",
+          "əˈvɔɪd",
+          "avoid mistakes",
+          "prevent (gần nghĩa)",
+          "—",
+          "avoid + noun/V-ing"
+        ]
+      ],
+      "exercises": [
+        [
+          "Mọi nhân viên phải tuân thủ quy tắc an toàn.",
+          "S + must + V",
+          "All staff must follow the safety rules.",
+          "All staff must follow the safety rules.",
+          "Must + V."
+        ],
+        [
+          "Tôi phải nộp báo cáo hôm nay.",
+          "S + have/has to + V",
+          "I have to submit the report today.",
+          "I have to submit the report today.",
+          "Has to với he/she."
+        ],
+        [
+          "Chúng ta cần kiểm tra các giả định.",
+          "S + need(s) to + V",
+          "We need to check the assumptions.",
+          "We need to check the assumptions.",
+          "Need to + V."
+        ],
+        [
+          "Bạn không được chia sẻ file mật.",
+          "S + must not + V",
+          "You must not share confidential files.",
+          "You must not share confidential files.",
+          "Khác không cần."
+        ],
+        [
+          "Bạn không cần tham dự cuộc họp.",
+          "S + do/does not have to + V",
+          "You do not have to attend the meeting.",
+          "You do not have to attend the meeting.",
+          "Có thể tham dự nếu muốn."
+        ],
+        [
+          "Bạn phải nộp báo cáo trước thứ Sáu.",
+          "have to",
+          "You have to submit the report before Friday.",
+          "You must submit the report by Thursday.",
+          "Before Friday không bao gồm thứ Sáu."
+        ],
+        [
+          "Chúng ta cần kiểm tra số liệu.",
+          "need to",
+          "We need to check the figures.",
+          "We need to verify the numbers.",
+          "Need to."
+        ],
+        [
+          "Bạn không được chia sẻ tài liệu mật.",
+          "must not",
+          "You must not share confidential documents.",
+          "Sharing confidential documents is prohibited.",
+          "Must not = cấm."
+        ],
+        [
+          "Bạn không cần tham gia mọi cuộc họp.",
+          "don't have to",
+          "You don't have to attend every meeting.",
+          "Attendance at every meeting is not required.",
+          "Không bắt buộc."
+        ],
+        [
+          "Mọi nhân viên phải lưu file an toàn.",
+          "must",
+          "All employees must store files securely.",
+          "All staff are required to store files securely.",
+          "Securely."
+        ],
+        [
+          "Cô ấy phải xin phép trước khi gửi báo cáo.",
+          "has to",
+          "She has to get permission before sending the report.",
+          "She needs approval before sending the report.",
+          "Before + V-ing."
+        ],
+        [
+          "Khóa đào tạo này không bắt buộc.",
+          "optional",
+          "This training is optional.",
+          "You do not have to attend this training.",
+          "Optional."
+        ],
+        [
+          "Chúng tôi phải chỉnh báo cáo hôm qua.",
+          "had to",
+          "We had to revise the report yesterday.",
+          "We needed to update the report yesterday.",
+          "Had to quá khứ."
+        ],
+        [
+          "Bạn có phải làm việc cuối tuần không?",
+          "",
+          "Do you have to work on weekends?",
+          "Are you required to work on weekends?",
+          "Do + have to."
+        ],
+        [
+          "Quản lý phải phê duyệt bản cuối.",
+          "",
+          "The manager must approve the final version.",
+          "The final version requires the manager's approval.",
+          "Approve + noun."
+        ],
+        [
+          "Chúng ta cần thông báo cho nhóm về thay đổi.",
+          "",
+          "We need to inform the team about the change.",
+          "We need to notify the team of the change.",
+          "Inform about."
+        ],
+        [
+          "Những quy tắc này giúp tránh sai sót.",
+          "",
+          "These rules help us avoid mistakes.",
+          "These rules help prevent errors.",
+          "Avoid + noun."
+        ]
+      ],
+      "paragraph": [
+        "Mọi nhân viên phải bảo mật thông tin tài chính. Chúng ta cần kiểm tra số liệu trước khi gửi báo cáo. Quản lý phải phê duyệt phiên bản cuối. Không được chia sẻ tài liệu mật khi chưa được phép. Tuy nhiên, nhân viên không phải tham dự mọi cuộc họp nội bộ.",
+        "All employees must keep financial information confidential. We need to check the figures before sending a report. The manager must approve the final version. Staff must not share confidential documents without permission. However, employees do not have to attend every internal meeting.",
+        "Phân biệt must not và do not have to."
+      ]
+    },
+    "15": {
+      "vi": "Lời khuyên và đề xuất",
+      "objectives": [
+        "Dùng should, ought to và could.",
+        "Đề xuất bằng Let's, Why don't we, How about.",
+        "Diễn đạt khuyến nghị lịch sự."
+      ],
+      "warmup": "Trong 5 phút, tự đặt 3 câu với kiến thức đã học rồi nói 2 câu về chủ đề mới.",
+      "structures": [
+        [
+          "S + should + V",
+          "Lời khuyên.",
+          "You should take a short break.",
+          "Bạn nên nghỉ một chút.",
+          "Should + V."
+        ],
+        [
+          "S + could + V",
+          "Đưa ra lựa chọn nhẹ nhàng.",
+          "We could review the figures again.",
+          "Chúng ta có thể rà soát lại số liệu.",
+          "Không phải yêu cầu bắt buộc."
+        ],
+        [
+          "Let's + V",
+          "Đề xuất cùng thực hiện.",
+          "Let's discuss the options.",
+          "Hãy cùng thảo luận các lựa chọn.",
+          "Không thêm to."
+        ],
+        [
+          "Why don't we + V?",
+          "Đề xuất trực tiếp.",
+          "Why don't we ask the finance team?",
+          "Sao chúng ta không hỏi nhóm tài chính?",
+          "Đây là lời đề xuất, không hỏi nguyên nhân."
+        ],
+        [
+          "How about + N/V-ing?",
+          "Đề xuất phương án.",
+          "How about moving the meeting to Friday?",
+          "Hay là chuyển cuộc họp sang thứ Sáu?",
+          "About + V-ing."
+        ]
+      ],
+      "transcript": "My friend is preparing for an English presentation, but she feels nervous. She wants to memorize the entire script. I told her that she should focus on the main ideas rather than every single word. She could practice each section separately and record herself speaking. I also suggested that she listen to her recording and identify a few things to improve. At work, my team has a similar problem with a long report. There is too much information for a short meeting. I said, \"Let's prepare a one-page summary first.\" A colleague asked, \"Why don't we include a simple chart?\" Another suggested moving some details to an appendix. We agreed that these suggestions would make the presentation clearer. Sometimes the best advice is not to work harder, but to choose a simpler approach.",
+      "questions": [
+        [
+          "Why is the friend nervous?",
+          "She is preparing for a presentation."
+        ],
+        [
+          "What should she focus on?",
+          "Main ideas."
+        ],
+        [
+          "What could she record?",
+          "Herself speaking."
+        ],
+        [
+          "What summary did the speaker suggest?",
+          "A one-page summary."
+        ],
+        [
+          "Where could some details go?",
+          "An appendix."
+        ]
+      ],
+      "vocab": [
+        [
+          "advice",
+          "lời khuyên",
+          "She gave me advice.",
+          "ədˈvaɪs",
+          "give practical advice",
+          "guidance",
+          "—",
+          "advice on; không đếm được"
+        ],
+        [
+          "suggestion",
+          "đề xuất",
+          "That's a useful suggestion.",
+          "səˈdʒestʃən",
+          "make a suggestion",
+          "proposal",
+          "—",
+          "suggestion for"
+        ],
+        [
+          "memorize",
+          "học thuộc",
+          "Don't memorize every word.",
+          "ˈmeməraɪz",
+          "memorize a script",
+          "learn by heart",
+          "forget",
+          "memorize + noun"
+        ],
+        [
+          "focus on",
+          "tập trung vào",
+          "Focus on the main ideas.",
+          "ˈfoʊkəs ɑːn",
+          "focus on priorities",
+          "concentrate on",
+          "be distracted by",
+          "on + noun/V-ing"
+        ],
+        [
+          "separately",
+          "riêng biệt",
+          "Practice each part separately.",
+          "ˈsepərətli",
+          "review separately",
+          "individually",
+          "together",
+          "trạng từ"
+        ],
+        [
+          "record",
+          "ghi âm",
+          "Record your voice.",
+          "rɪˈkɔːrd",
+          "record yourself",
+          "capture",
+          "—",
+          "record + noun"
+        ],
+        [
+          "appendix",
+          "phụ lục",
+          "Put details in the appendix.",
+          "əˈpendɪks",
+          "include an appendix",
+          "supplement",
+          "—",
+          "in the appendix"
+        ],
+        [
+          "approach",
+          "cách tiếp cận",
+          "Try a simpler approach.",
+          "əˈproʊtʃ",
+          "practical approach",
+          "method",
+          "—",
+          "approach to + noun/V-ing"
+        ],
+        [
+          "recommend",
+          "khuyến nghị",
+          "I recommend practicing daily.",
+          "ˌrekəˈmend",
+          "recommend a solution",
+          "suggest",
+          "discourage",
+          "recommend + V-ing/that"
+        ],
+        [
+          "rather than",
+          "thay vì",
+          "Focus on ideas rather than words.",
+          "ˈræðər ðæn",
+          "rather than doing",
+          "instead of",
+          "—",
+          "song song hai thành phần"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bạn nên nghỉ một chút.",
+          "S + should + V",
+          "You should take a short break.",
+          "You should take a short break.",
+          "Should + V."
+        ],
+        [
+          "Chúng ta có thể rà soát lại số liệu.",
+          "S + could + V",
+          "We could review the figures again.",
+          "We could review the figures again.",
+          "Không phải yêu cầu bắt buộc."
+        ],
+        [
+          "Hãy cùng thảo luận các lựa chọn.",
+          "Let's + V",
+          "Let's discuss the options.",
+          "Let's discuss the options.",
+          "Không thêm to."
+        ],
+        [
+          "Sao chúng ta không hỏi nhóm tài chính?",
+          "Why don't we + V?",
+          "Why don't we ask the finance team?",
+          "Why don't we ask the finance team?",
+          "Đây là lời đề xuất, không hỏi nguyên nhân."
+        ],
+        [
+          "Hay là chuyển cuộc họp sang thứ Sáu?",
+          "How about + N/V-ing?",
+          "How about moving the meeting to Friday?",
+          "How about moving the meeting to Friday?",
+          "About + V-ing."
+        ],
+        [
+          "Bạn nên nghỉ ngơi một chút trước khi học.",
+          "should",
+          "You should take a short break before studying.",
+          "You ought to rest a little before you study.",
+          "Should + V."
+        ],
+        [
+          "Chúng ta có thể thử một phương án đơn giản hơn.",
+          "could",
+          "We could try a simpler approach.",
+          "We might try a simpler method.",
+          "Đề xuất mềm."
+        ],
+        [
+          "Hãy cùng xem lại các giả định.",
+          "let's",
+          "Let's review the assumptions.",
+          "Let's take another look at the assumptions.",
+          "Let's + V."
+        ],
+        [
+          "Sao chúng ta không hỏi bộ phận tài chính?",
+          "why don't",
+          "Why don't we ask the finance department?",
+          "Perhaps we could ask the finance team.",
+          "Đề xuất."
+        ],
+        [
+          "Hay là dời cuộc họp sang tuần sau?",
+          "how about",
+          "How about moving the meeting to next week?",
+          "What about rescheduling the meeting for next week?",
+          "How about + V-ing."
+        ],
+        [
+          "Bạn nên tập trung vào các ý chính.",
+          "focus on",
+          "You should focus on the main ideas.",
+          "You should concentrate on the key points.",
+          "On."
+        ],
+        [
+          "Tôi khuyên bạn nên ghi âm giọng nói của mình.",
+          "recommend",
+          "I recommend recording your voice.",
+          "I suggest that you record yourself speaking.",
+          "Recommend + V-ing."
+        ],
+        [
+          "Chúng ta có thể đưa chi tiết vào phụ lục.",
+          "appendix",
+          "We could put the details in the appendix.",
+          "We could include the details in an appendix.",
+          "In."
+        ],
+        [
+          "Tôi nghĩ bạn không nên học thuộc mọi từ.",
+          "",
+          "I don't think you should memorize every word.",
+          "I think it would be better not to memorize every word.",
+          "Don't think thường tự nhiên."
+        ],
+        [
+          "Đó là một đề xuất hữu ích.",
+          "",
+          "That is a useful suggestion.",
+          "That's a helpful idea.",
+          "A suggestion."
+        ],
+        [
+          "Bạn nên luyện từng phần riêng trước.",
+          "",
+          "You should practice each section separately first.",
+          "It may help to practice each part individually first.",
+          "Adverb."
+        ],
+        [
+          "Hãy làm bản tóm tắt ngắn thay vì trình bày mọi chi tiết.",
+          "",
+          "Let's prepare a short summary rather than present every detail.",
+          "Instead of presenting every detail, let's prepare a brief summary.",
+          "Song song."
+        ]
+      ],
+      "paragraph": [
+        "Tôi nghĩ bạn nên tập trung vào các ý chính. Bạn có thể luyện từng phần riêng và ghi âm giọng nói của mình. Sao chúng ta không chuẩn bị một bản tóm tắt ngắn? Hay là dùng biểu đồ để giải thích số liệu? Một cách tiếp cận đơn giản hơn có thể giúp phần trình bày rõ ràng hơn.",
+        "I think you should focus on the main ideas. You could practice each section separately and record yourself speaking. Why don't we prepare a short summary? How about using a chart to explain the figures? A simpler approach could make the presentation clearer.",
+        "Dùng nhiều mẫu đề xuất, không lặp should mọi câu."
+      ]
+    },
+    "16": {
+      "vi": "Mong muốn, sở thích và ưu tiên",
+      "objectives": [
+        "Dùng want, would like và would rather.",
+        "Phân biệt prefer A to B, prefer to V.",
+        "Diễn đạt mục tiêu và lựa chọn lịch sự."
+      ],
+      "warmup": "Trong 5 phút, tự đặt 3 câu với kiến thức đã học rồi nói 2 câu về chủ đề mới.",
+      "structures": [
+        [
+          "S + want(s) to + V",
+          "Mong muốn trực tiếp.",
+          "I want to improve my English.",
+          "Tôi muốn cải thiện tiếng Anh.",
+          "Want to."
+        ],
+        [
+          "S + would like + N/to V",
+          "Mong muốn lịch sự.",
+          "I would like to ask a question.",
+          "Tôi muốn hỏi một câu.",
+          "Would like không theo V-ing."
+        ],
+        [
+          "S + prefer + N/V-ing + to + N/V-ing",
+          "So sánh sở thích.",
+          "I prefer walking to driving.",
+          "Tôi thích đi bộ hơn lái xe.",
+          "To là giới từ."
+        ],
+        [
+          "S + would rather + V + than + V",
+          "Lựa chọn trong tình huống cụ thể.",
+          "I would rather study at home than go out.",
+          "Tôi thích học ở nhà hơn đi chơi.",
+          "Rather + V không to."
+        ],
+        [
+          "S + would prefer to + V",
+          "Ưu tiên lịch sự.",
+          "I would prefer to meet in the morning.",
+          "Tôi muốn gặp vào buổi sáng hơn.",
+          "Prefer to + V."
+        ]
+      ],
+      "transcript": "When I have free time, I prefer doing something useful to spending hours on my phone. I enjoy going to the gym, reading and cooking at home. However, I would rather spend time with friends on weekends than work all day. This year, I want to improve my English because I would like to communicate more confidently at work. I prefer listening to short conversations when I am tired, but I usually practice writing when I have more energy. My colleague likes learning in a classroom, while I would prefer to study at my own pace. We have different preferences, and that is perfectly fine. At work, I also prefer clear, concise reports to long documents. If I have a choice, I would rather discuss the main points first and review the details afterward.",
+      "questions": [
+        [
+          "What does the speaker prefer to phone use?",
+          "Doing something useful."
+        ],
+        [
+          "What does the speaker prefer on weekends?",
+          "Spending time with friends."
+        ],
+        [
+          "Why does the speaker want to improve English?",
+          "To communicate confidently at work."
+        ],
+        [
+          "How does the colleague like learning?",
+          "In a classroom."
+        ],
+        [
+          "What kind of reports does the speaker prefer?",
+          "Clear, concise reports."
+        ]
+      ],
+      "vocab": [
+        [
+          "preference",
+          "sở thích, ưu tiên",
+          "We have different preferences.",
+          "ˈprefərəns",
+          "personal preference",
+          "choice",
+          "—",
+          "preference for"
+        ],
+        [
+          "prefer",
+          "thích hơn",
+          "I prefer tea to coffee.",
+          "prɪˈfɜːr",
+          "prefer to study",
+          "favor",
+          "—",
+          "prefer A to B"
+        ],
+        [
+          "rather",
+          "thích hơn (trong would rather)",
+          "I'd rather stay home.",
+          "ˈræðər",
+          "would rather wait",
+          "prefer to",
+          "—",
+          "rather + V"
+        ],
+        [
+          "at one's own pace",
+          "theo tốc độ riêng",
+          "Learn at your own pace.",
+          "ət wʌnz oʊn peɪs",
+          "study at your own pace",
+          "at a comfortable speed",
+          "—",
+          "at + possessive + pace"
+        ],
+        [
+          "concise",
+          "cô đọng",
+          "Keep the report concise.",
+          "kənˈsaɪs",
+          "concise summary",
+          "brief",
+          "wordy",
+          "concise + noun"
+        ],
+        [
+          "choice",
+          "lựa chọn",
+          "We have a choice.",
+          "tʃɔɪs",
+          "make a choice",
+          "option",
+          "—",
+          "choice between"
+        ],
+        [
+          "afterward",
+          "sau đó",
+          "We can review it afterward.",
+          "ˈæftərwərd",
+          "discuss afterward",
+          "later",
+          "beforehand",
+          "trạng từ"
+        ],
+        [
+          "energy",
+          "năng lượng",
+          "I have more energy today.",
+          "ˈenərdʒi",
+          "have enough energy",
+          "vitality",
+          "fatigue (đối lập)",
+          "energy for"
+        ],
+        [
+          "useful",
+          "hữu ích",
+          "This is useful information.",
+          "ˈjuːsfəl",
+          "useful advice",
+          "helpful",
+          "useless",
+          "useful for/to"
+        ],
+        [
+          "confidently",
+          "tự tin",
+          "She speaks confidently.",
+          "ˈkɑːnfədəntli",
+          "communicate confidently",
+          "with confidence",
+          "hesitantly",
+          "trạng từ"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi muốn cải thiện tiếng Anh.",
+          "S + want(s) to + V",
+          "I want to improve my English.",
+          "I want to improve my English.",
+          "Want to."
+        ],
+        [
+          "Tôi muốn hỏi một câu.",
+          "S + would like + N/to V",
+          "I would like to ask a question.",
+          "I would like to ask a question.",
+          "Would like không theo V-ing."
+        ],
+        [
+          "Tôi thích đi bộ hơn lái xe.",
+          "S + prefer + N/V-ing + to + N/V-ing",
+          "I prefer walking to driving.",
+          "I prefer walking to driving.",
+          "To là giới từ."
+        ],
+        [
+          "Tôi thích học ở nhà hơn đi chơi.",
+          "S + would rather + V + than + V",
+          "I would rather study at home than go out.",
+          "I would rather study at home than go out.",
+          "Rather + V không to."
+        ],
+        [
+          "Tôi muốn gặp vào buổi sáng hơn.",
+          "S + would prefer to + V",
+          "I would prefer to meet in the morning.",
+          "I would prefer to meet in the morning.",
+          "Prefer to + V."
+        ],
+        [
+          "Tôi muốn học tiếng Anh mỗi ngày.",
+          "want to",
+          "I want to study English every day.",
+          "I'd like to learn English daily.",
+          "Want to."
+        ],
+        [
+          "Tôi muốn hỏi thêm một câu.",
+          "would like",
+          "I would like to ask another question.",
+          "I'd like to ask one more question.",
+          "Lịch sự."
+        ],
+        [
+          "Tôi thích nghe hơn đọc.",
+          "prefer A to B",
+          "I prefer listening to reading.",
+          "I like listening more than reading.",
+          "To + V-ing."
+        ],
+        [
+          "Tối nay tôi thích ở nhà hơn ra ngoài.",
+          "would rather",
+          "I would rather stay home than go out tonight.",
+          "I'd prefer to stay home tonight.",
+          "Rather + V."
+        ],
+        [
+          "Tôi muốn họp vào buổi sáng hơn.",
+          "would prefer",
+          "I would prefer to meet in the morning.",
+          "I'd rather meet in the morning.",
+          "Prefer to."
+        ],
+        [
+          "Tôi thích học theo tốc độ riêng.",
+          "own pace",
+          "I prefer studying at my own pace.",
+          "I prefer to study at my own pace.",
+          "Cả hai mẫu."
+        ],
+        [
+          "Chúng tôi thích báo cáo cô đọng hơn tài liệu dài.",
+          "concise",
+          "We prefer concise reports to lengthy documents.",
+          "We would rather read concise reports than long documents.",
+          "Prefer A to B."
+        ],
+        [
+          "Tôi muốn xem chi tiết sau.",
+          "",
+          "I'd like to review the details afterward.",
+          "I would like to look at the details later.",
+          "Afterward."
+        ],
+        [
+          "Bạn thích phương án nào hơn?",
+          "",
+          "Which option do you prefer?",
+          "Which option would you rather choose?",
+          "Which option."
+        ],
+        [
+          "Tôi không muốn dành cả ngày cho công việc.",
+          "",
+          "I don't want to spend the whole day working.",
+          "I'd rather not spend all day working.",
+          "Rather not."
+        ],
+        [
+          "Tôi muốn giao tiếp tự tin hơn.",
+          "",
+          "I would like to communicate more confidently.",
+          "I want to become more confident when communicating.",
+          "More + adverb."
+        ],
+        [
+          "Chúng ta có những ưu tiên khác nhau.",
+          "",
+          "We have different preferences.",
+          "We prefer different things.",
+          "Different + plural."
+        ]
+      ],
+      "paragraph": [
+        "Tôi muốn cải thiện tiếng Anh để giao tiếp tự tin hơn. Tôi thích luyện nghe khi mệt và luyện viết khi có nhiều năng lượng. Tôi thích học theo tốc độ riêng hơn học trong lớp. Cuối tuần tôi muốn dành thời gian cho gia đình hơn làm việc cả ngày. Trong công việc tôi thích các báo cáo rõ ràng và cô đọng.",
+        "I want to improve my English so that I can communicate more confidently. I prefer listening practice when I am tired and writing practice when I have more energy. I prefer studying at my own pace to learning in a classroom. On weekends, I would rather spend time with my family than work all day. At work, I prefer clear, concise reports.",
+        "Giữ cấu trúc song song khi so sánh hai lựa chọn."
+      ]
+    },
+    "17": {
+      "vi": "Câu hỏi và yêu cầu lịch sự",
+      "objectives": [
+        "Đặt câu hỏi Yes/No và Wh-questions.",
+        "Yêu cầu lịch sự bằng could/would.",
+        "Dùng would you mind và câu hỏi gián tiếp cơ bản."
+      ],
+      "warmup": "Trong 5 phút, tự đặt 3 câu với kiến thức đã học rồi nói 2 câu về chủ đề mới.",
+      "structures": [
+        [
+          "Do/Does/Did + S + V?",
+          "Câu hỏi với động từ thường.",
+          "Did you receive the report?",
+          "Bạn đã nhận báo cáo chưa?",
+          "Sau did dùng V."
+        ],
+        [
+          "Wh-word + auxiliary + S + V?",
+          "Hỏi thông tin.",
+          "When will the meeting start?",
+          "Khi nào cuộc họp bắt đầu?",
+          "Đảo trợ động từ."
+        ],
+        [
+          "Could you + V, please?",
+          "Yêu cầu lịch sự.",
+          "Could you send me the latest version, please?",
+          "Bạn có thể gửi tôi phiên bản mới nhất không?",
+          "Could mềm hơn can."
+        ],
+        [
+          "Would you mind + V-ing?",
+          "Yêu cầu lịch sự.",
+          "Would you mind checking the figures again?",
+          "Bạn có phiền kiểm tra lại số liệu không?",
+          "Mind + V-ing."
+        ],
+        [
+          "Could you tell me + wh-word + S + V?",
+          "Câu hỏi gián tiếp.",
+          "Could you tell me when the meeting starts?",
+          "Bạn có thể cho tôi biết khi nào cuộc họp bắt đầu không?",
+          "Không đảo trong mệnh đề gián tiếp."
+        ]
+      ],
+      "transcript": "I received an email from an overseas partner this morning. She wanted to know whether we had updated the sales forecast. I replied that we were still checking a few assumptions. Then she asked, \"Could you send me the latest version by Thursday?\" I said I would try. Before replying, I contacted our sales team. I asked, \"When will the updated figures be available?\" My colleague told me she needed one more day. I also asked whether the payment schedule had changed. She explained that the team was considering two options. I asked her to clarify which option was included in the current model. Later, I arranged a short call with the partner. During the call, I said, \"Would you mind explaining your main concern?\" She appreciated the opportunity to discuss it directly. Polite questions helped us clarify the situation without making the conversation uncomfortable.",
+      "questions": [
+        [
+          "What did the partner want to know?",
+          "Whether the sales forecast had been updated."
+        ],
+        [
+          "By when did she request the latest version?",
+          "Thursday."
+        ],
+        [
+          "How much more time did the sales colleague need?",
+          "One day."
+        ],
+        [
+          "How many payment options were considered?",
+          "Two."
+        ],
+        [
+          "What helped clarify the situation?",
+          "Polite questions and a short call."
+        ]
+      ],
+      "vocab": [
+        [
+          "request",
+          "yêu cầu",
+          "We received a request.",
+          "rɪˈkwest",
+          "make a request",
+          "ask for",
+          "—",
+          "request for; request that"
+        ],
+        [
+          "reply",
+          "trả lời",
+          "I replied to the email.",
+          "rɪˈplaɪ",
+          "reply promptly",
+          "respond",
+          "—",
+          "reply to"
+        ],
+        [
+          "clarify",
+          "làm rõ",
+          "Could you clarify this point?",
+          "ˈklerəfaɪ",
+          "clarify an assumption",
+          "explain",
+          "confuse",
+          "clarify + noun"
+        ],
+        [
+          "whether",
+          "liệu rằng",
+          "I asked whether it was ready.",
+          "ˈweðər",
+          "whether or not",
+          "if (câu hỏi gián tiếp)",
+          "—",
+          "whether + clause"
+        ],
+        [
+          "latest",
+          "mới nhất",
+          "Send the latest version.",
+          "ˈleɪtɪst",
+          "latest data",
+          "most recent",
+          "earliest",
+          "the latest + noun"
+        ],
+        [
+          "by Thursday",
+          "chậm nhất thứ Năm",
+          "Send it by Thursday.",
+          "baɪ ˈθɜːrzdeɪ",
+          "finish by Thursday",
+          "no later than Thursday",
+          "after Thursday",
+          "by + deadline"
+        ],
+        [
+          "mind",
+          "phiền",
+          "Would you mind waiting?",
+          "maɪnd",
+          "mind waiting",
+          "object to",
+          "—",
+          "mind + V-ing"
+        ],
+        [
+          "appreciate",
+          "trân trọng",
+          "I appreciate your help.",
+          "əˈpriːʃieɪt",
+          "appreciate your time",
+          "value",
+          "—",
+          "appreciate + noun/V-ing"
+        ],
+        [
+          "directly",
+          "trực tiếp",
+          "We discussed it directly.",
+          "dəˈrektli",
+          "contact directly",
+          "straight to",
+          "indirectly",
+          "trạng từ"
+        ],
+        [
+          "polite",
+          "lịch sự",
+          "Ask a polite question.",
+          "pəˈlaɪt",
+          "polite request",
+          "courteous",
+          "rude",
+          "polite to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bạn đã nhận báo cáo chưa?",
+          "Do/Does/Did + S + V?",
+          "Did you receive the report?",
+          "Did you receive the report?",
+          "Sau did dùng V."
+        ],
+        [
+          "Khi nào cuộc họp bắt đầu?",
+          "Wh-word + auxiliary + S + V?",
+          "When will the meeting start?",
+          "When will the meeting start?",
+          "Đảo trợ động từ."
+        ],
+        [
+          "Bạn có thể gửi tôi phiên bản mới nhất không?",
+          "Could you + V, please?",
+          "Could you send me the latest version, please?",
+          "Could you send me the latest version, please?",
+          "Could mềm hơn can."
+        ],
+        [
+          "Bạn có phiền kiểm tra lại số liệu không?",
+          "Would you mind + V-ing?",
+          "Would you mind checking the figures again?",
+          "Would you mind checking the figures again?",
+          "Mind + V-ing."
+        ],
+        [
+          "Bạn có thể cho tôi biết khi nào cuộc họp bắt đầu không?",
+          "Could you tell me + wh-word + S + V?",
+          "Could you tell me when the meeting starts?",
+          "Could you tell me when the meeting starts?",
+          "Không đảo trong mệnh đề gián tiếp."
+        ],
+        [
+          "Bạn đã nhận email chưa?",
+          "did",
+          "Did you receive the email?",
+          "Have you received the email yet?",
+          "Did + V; present perfect cũng được."
+        ],
+        [
+          "Khi nào cuộc họp kết thúc?",
+          "wh-question",
+          "When does the meeting end?",
+          "When will the meeting finish?",
+          "Trợ động từ phù hợp."
+        ],
+        [
+          "Bạn có thể gửi tài liệu cho tôi không?",
+          "could you",
+          "Could you send me the document?",
+          "Could you please send me the document?",
+          "Could + V."
+        ],
+        [
+          "Bạn có phiền giải thích điểm này không?",
+          "would you mind",
+          "Would you mind explaining this point?",
+          "Could you explain this point, please?",
+          "Mind + V-ing."
+        ],
+        [
+          "Bạn có thể cho tôi biết khi nào số liệu sẵn sàng không?",
+          "indirect question",
+          "Could you tell me when the figures will be available?",
+          "Do you know when the figures will be available?",
+          "Không đảo will."
+        ],
+        [
+          "Tôi muốn biết liệu kế hoạch đã thay đổi chưa.",
+          "whether",
+          "I'd like to know whether the plan has changed.",
+          "I'd like to know if the plan has changed.",
+          "Whether/if."
+        ],
+        [
+          "Vui lòng gửi phiên bản mới nhất chậm nhất thứ Năm.",
+          "by",
+          "Please send the latest version by Thursday.",
+          "Could you send me the latest version no later than Thursday?",
+          "By."
+        ],
+        [
+          "Tôi có thể hỏi thêm một câu không?",
+          "may/can",
+          "May I ask another question?",
+          "Can I ask one more question?",
+          "May lịch sự."
+        ],
+        [
+          "Bạn có thể làm rõ giả định này không?",
+          "",
+          "Could you clarify this assumption?",
+          "Could you explain this assumption in more detail?",
+          "Clarify."
+        ],
+        [
+          "Tại sao bạn lại chọn phương án này?",
+          "",
+          "Why did you choose this option?",
+          "What made you choose this option?",
+          "Did + choose."
+        ],
+        [
+          "Bạn có biết ai phụ trách ngân sách không?",
+          "",
+          "Do you know who is responsible for the budget?",
+          "Could you tell me who is in charge of the budget?",
+          "Who làm chủ ngữ."
+        ],
+        [
+          "Tôi rất trân trọng sự hỗ trợ của bạn.",
+          "",
+          "I really appreciate your help.",
+          "Thank you very much for your support.",
+          "Appreciate + noun."
+        ]
+      ],
+      "paragraph": [
+        "Bạn có thể gửi tôi phiên bản mới nhất chậm nhất thứ Năm không? Tôi muốn biết liệu lịch thanh toán đã thay đổi chưa. Bạn có thể cho tôi biết khi nào số liệu mới sẽ sẵn sàng không? Bạn có phiền giải thích mối quan ngại chính của mình không? Tôi rất trân trọng sự hỗ trợ của bạn.",
+        "Could you send me the latest version by Thursday? I'd like to know whether the payment schedule has changed. Could you tell me when the updated figures will be available? Would you mind explaining your main concern? I really appreciate your help.",
+        "Dùng trật tự câu trần thuật trong câu hỏi gián tiếp."
+      ]
+    },
     "31": {
       "vi": "Mệnh đề quan hệ – bổ sung thông tin trong câu",
       "objectives": [
