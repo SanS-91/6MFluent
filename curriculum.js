@@ -1560,6 +1560,903 @@ window.FLUENT_DATA = {
           "Once nêu thời điểm/điều kiện."
         ]
       ]
+    },
+    "91": {
+      "vi": "Giới thiệu bản thân trong môi trường chuyên nghiệp",
+      "objectives": [
+        "Trình bày kinh nghiệm, phạm vi trách nhiệm và chuyên môn bằng tiếng Anh.",
+        "Phân biệt hiện tại hoàn thành với quá khứ đơn khi nói về sự nghiệp.",
+        "Giới thiệu bản thân trong cuộc họp với đối tác, tránh cách nói dịch từng chữ."
+      ],
+      "warmup": "5 phút: giới thiệu bản thân trong 45 giây, ghi lại 3 ý chưa diễn đạt được.",
+      "structures": [
+        [
+          "I have over X years of experience in + field",
+          "Nêu tổng kinh nghiệm tích lũy.",
+          "I have over ten years of experience in finance and investment.",
+          "Tôi có hơn mười năm kinh nghiệm trong tài chính và đầu tư.",
+          "Experience không đếm được khi nói kinh nghiệm nói chung."
+        ],
+        [
+          "My background is in + field",
+          "Giới thiệu nền tảng chuyên môn.",
+          "My background is in financial analysis and real estate investment.",
+          "Nền tảng chuyên môn của tôi là phân tích tài chính và đầu tư bất động sản.",
+          "Không dùng background about."
+        ],
+        [
+          "I previously worked as + role / for + company",
+          "Nêu vai trò hoặc công ty trước đây.",
+          "I previously worked as an investment analyst.",
+          "Trước đây tôi làm chuyên viên phân tích đầu tư.",
+          "Dùng quá khứ đơn cho công việc đã kết thúc."
+        ],
+        [
+          "I am currently responsible for + noun/V-ing",
+          "Giới thiệu trách nhiệm hiện tại.",
+          "I am currently responsible for updating project feasibility studies.",
+          "Hiện tôi phụ trách cập nhật nghiên cứu khả thi dự án.",
+          "Sau for dùng V-ing."
+        ],
+        [
+          "My role involves + V-ing",
+          "Mô tả tính chất công việc.",
+          "My role involves evaluating proposals and coordinating with other teams.",
+          "Công việc của tôi bao gồm đánh giá đề xuất và phối hợp với các nhóm khác.",
+          "Involve + V-ing."
+        ],
+        [
+          "I work closely with + group + to V",
+          "Giới thiệu cách phối hợp và mục đích.",
+          "I work closely with the project team to assess financial impacts.",
+          "Tôi phối hợp chặt chẽ với nhóm dự án để đánh giá tác động tài chính.",
+          "Work closely with là cụm cố định."
+        ],
+        [
+          "What I particularly enjoy about my role is + noun/V-ing",
+          "Nhấn mạnh điều yêu thích trong công việc.",
+          "What I particularly enjoy about my role is turning complex data into practical recommendations.",
+          "Điều tôi đặc biệt thích là chuyển dữ liệu phức tạp thành khuyến nghị thiết thực.",
+          "What-clause làm chủ ngữ."
+        ]
+      ],
+      "transcript": "Good morning, everyone. Before we get into the details of today's discussion, I thought it might be useful to briefly introduce myself and explain how my team supports the project. My background is in finance and real estate investment, and I have spent most of my career working on financial models, investment proposals and project performance reviews. I started out as a research analyst, where I developed a strong foundation in financial statement analysis and market research. I then moved into property development, which gave me the opportunity to work more closely with project teams and understand the commercial decisions behind the numbers.\n\nIn my current role, I am responsible for maintaining and updating feasibility studies for several development projects. This involves reviewing key assumptions, such as selling prices, construction costs, sales absorption and payment schedules. I also work closely with colleagues in sales, finance and project management to make sure that our forecasts reflect the latest business plans. When there is a major change in the proposed development schedule or product mix, our team assesses the potential financial impact and prepares alternative scenarios for management to consider.\n\nOne important aspect of the role is communicating uncertainty. A financial model can help us understand the implications of a particular decision, but the results depend heavily on the assumptions we use. For that reason, I try to explain not only the projected returns but also the factors that could cause those returns to change. When presenting a recommendation, I usually distinguish between confirmed information, estimates and assumptions that still require validation.\n\nI particularly enjoy working with people from different professional backgrounds. For example, the sales team may focus on customer demand and payment affordability, while the construction team may be concerned about technical constraints and delivery schedules. My role is to bring these perspectives together and translate them into a consistent financial assessment. That does not mean that our team makes every decision. Rather, we provide a structured basis for discussion so that decision-makers can weigh the benefits and risks of each option.\n\nAs we work together on this project, I hope we can maintain an open dialogue and share information in a timely manner. If any of the assumptions change, please feel free to raise them with us as early as possible. This will allow us to update the analysis and identify potential issues before they become more difficult to resolve. I look forward to hearing your perspectives and working with everyone to develop a realistic and commercially viable plan.",
+      "questions": [
+        [
+          "What is the speaker's professional background?",
+          "Finance and real estate investment."
+        ],
+        [
+          "What was the speaker's first role?",
+          "Research analyst."
+        ],
+        [
+          "Which assumptions are reviewed?",
+          "Selling prices, construction costs, sales absorption and payment schedules."
+        ],
+        [
+          "When does the team assess alternative scenarios?",
+          "When there is a major change in the development schedule or product mix."
+        ],
+        [
+          "Why does the speaker explain uncertainty?",
+          "Financial model results depend on assumptions."
+        ],
+        [
+          "What distinction does the speaker make in recommendations?",
+          "Confirmed information, estimates and assumptions requiring validation."
+        ],
+        [
+          "How does the speaker describe the team's role in decision-making?",
+          "Providing a structured basis for discussion rather than making every decision."
+        ],
+        [
+          "What does the speaker ask stakeholders to do?",
+          "Share changes and raise assumptions early."
+        ]
+      ],
+      "vocab": [
+        [
+          "professional background",
+          "nền tảng chuyên môn",
+          "My professional background is in finance."
+        ],
+        [
+          "financial model",
+          "mô hình tài chính",
+          "We maintain a financial model."
+        ],
+        [
+          "feasibility study",
+          "nghiên cứu khả thi",
+          "The feasibility study needs updating."
+        ],
+        [
+          "sales absorption",
+          "khả năng hấp thụ sản phẩm",
+          "We revised the sales absorption forecast."
+        ],
+        [
+          "payment schedule",
+          "lịch thanh toán",
+          "The payment schedule affects cash flow."
+        ],
+        [
+          "product mix",
+          "cơ cấu sản phẩm",
+          "We proposed a different product mix."
+        ],
+        [
+          "commercial decision",
+          "quyết định kinh doanh",
+          "The model supports commercial decisions."
+        ],
+        [
+          "assess the impact",
+          "đánh giá tác động",
+          "We assess the financial impact."
+        ],
+        [
+          "alternative scenario",
+          "kịch bản thay thế",
+          "We prepared alternative scenarios."
+        ],
+        [
+          "projected return",
+          "hiệu quả đầu tư dự kiến",
+          "Projected returns depend on assumptions."
+        ],
+        [
+          "require validation",
+          "cần xác minh",
+          "These assumptions require validation."
+        ],
+        [
+          "technical constraint",
+          "ràng buộc kỹ thuật",
+          "There are several technical constraints."
+        ],
+        [
+          "structured basis",
+          "cơ sở có hệ thống",
+          "The analysis provides a structured basis."
+        ],
+        [
+          "weigh benefits and risks",
+          "cân nhắc lợi ích và rủi ro",
+          "We need to weigh the benefits and risks."
+        ],
+        [
+          "open dialogue",
+          "trao đổi cởi mở",
+          "We encourage an open dialogue."
+        ],
+        [
+          "in a timely manner",
+          "kịp thời",
+          "Please share information in a timely manner."
+        ],
+        [
+          "commercially viable",
+          "khả thi về mặt kinh doanh",
+          "We need a commercially viable plan."
+        ],
+        [
+          "resolve an issue",
+          "giải quyết vấn đề",
+          "We aim to resolve issues early."
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi có hơn mười năm kinh nghiệm trong lĩnh vực tài chính và đầu tư.",
+          "have ... years of experience",
+          "I have over ten years of experience in finance and investment.",
+          "I have more than a decade of experience in finance and investment.",
+          "Dùng of experience in."
+        ],
+        [
+          "Nền tảng chuyên môn của tôi là phân tích tài chính và bất động sản.",
+          "my background is in",
+          "My background is in financial analysis and real estate.",
+          "My professional background is in financial analysis and real estate.",
+          "In + lĩnh vực."
+        ],
+        [
+          "Trước đây tôi làm chuyên viên phân tích nghiên cứu tại một công ty chứng khoán.",
+          "previously worked as",
+          "I previously worked as a research analyst at a securities firm.",
+          "I used to work as a research analyst for a securities firm.",
+          "Quá khứ đơn hoặc used to."
+        ],
+        [
+          "Hiện tôi phụ trách cập nhật nghiên cứu khả thi của một số dự án.",
+          "responsible for",
+          "I am currently responsible for updating feasibility studies for several projects.",
+          "I currently oversee updates to feasibility studies for several projects.",
+          "Responsible for + updating."
+        ],
+        [
+          "Công việc của tôi bao gồm rà soát các giả định và đánh giá tác động tài chính.",
+          "my role involves",
+          "My role involves reviewing assumptions and assessing financial impacts.",
+          "My responsibilities include reviewing assumptions and assessing the financial impact.",
+          "Hai V-ing song song."
+        ],
+        [
+          "Tôi phối hợp chặt chẽ với các bộ phận khác để đảm bảo dự báo phản ánh kế hoạch mới nhất.",
+          "work closely with",
+          "I work closely with other departments to ensure that our forecasts reflect the latest plans.",
+          "I collaborate closely with other teams to keep our forecasts aligned with the latest plans.",
+          "Ensure that + mệnh đề."
+        ],
+        [
+          "Điều tôi thích nhất là chuyển số liệu phức tạp thành những khuyến nghị thiết thực.",
+          "what I enjoy",
+          "What I enjoy most is turning complex figures into practical recommendations.",
+          "I particularly enjoy translating complex data into actionable recommendations.",
+          "Actionable là có thể thực hiện."
+        ],
+        [
+          "Chúng tôi đánh giá các kịch bản thay thế khi tiến độ dự án thay đổi.",
+          "alternative scenarios",
+          "We assess alternative scenarios when the project schedule changes.",
+          "We evaluate other scenarios whenever the development schedule changes.",
+          "Whenever nhấn mạnh mỗi khi."
+        ],
+        [
+          "Các giả định này vẫn cần được xác minh trước khi trình ban lãnh đạo.",
+          "require validation",
+          "These assumptions still require validation before we present them to management.",
+          "These assumptions still need to be validated before being presented to management.",
+          "Chủ ngữ là assumptions."
+        ],
+        [
+          "Kết quả của mô hình phụ thuộc rất nhiều vào các giả định được sử dụng.",
+          "depend heavily on",
+          "The model results depend heavily on the assumptions used.",
+          "The model's results are highly dependent on the underlying assumptions.",
+          "Underlying = nền tảng."
+        ],
+        [
+          "Tôi cố gắng phân biệt thông tin đã xác nhận với các ước tính.",
+          "",
+          "I try to distinguish confirmed information from estimates.",
+          "I aim to make a clear distinction between confirmed information and estimates.",
+          "Distinguish A from B."
+        ],
+        [
+          "Vai trò của chúng tôi không phải là đưa ra mọi quyết định mà là cung cấp cơ sở cho việc thảo luận.",
+          "",
+          "Our role is not to make every decision but to provide a basis for discussion.",
+          "Rather than making every decision, we provide a structured basis for discussion.",
+          "Not A but B song song."
+        ],
+        [
+          "Nếu cơ cấu sản phẩm thay đổi, chúng tôi cần cập nhật dự báo dòng tiền.",
+          "",
+          "If the product mix changes, we will need to update the cash flow forecast.",
+          "Any change to the product mix would require an update to the cash flow forecast.",
+          "Hai cách diễn đạt điều kiện."
+        ],
+        [
+          "Tôi mong các bộ phận chia sẻ thông tin kịp thời để chúng ta có thể xử lý vấn đề từ sớm.",
+          "",
+          "I hope the departments will share information in a timely manner so that we can address issues early.",
+          "Timely information sharing will help us resolve issues at an early stage.",
+          "So that diễn đạt mục đích."
+        ],
+        [
+          "Tôi mong được nghe quan điểm của mọi người và cùng xây dựng một phương án khả thi về mặt kinh doanh.",
+          "",
+          "I look forward to hearing everyone's perspectives and working together to develop a commercially viable plan.",
+          "I look forward to exchanging views and developing a commercially viable plan together.",
+          "Look forward to + V-ing."
+        ],
+        [
+          "Trước khi đi vào chi tiết, tôi muốn giới thiệu ngắn gọn cách nhóm tôi hỗ trợ dự án.",
+          "",
+          "Before we get into the details, I'd like to briefly explain how my team supports the project.",
+          "Before discussing the details, I'd like to give a brief overview of how my team supports the project.",
+          "Give an overview of."
+        ]
+      ]
+    },
+    "121": {
+      "vi": "Diễn đạt thận trọng – Hedging Language",
+      "objectives": [
+        "Phân biệt khẳng định, suy đoán và nhận định có điều kiện.",
+        "Sử dụng hedging để nêu nhận định chuyên nghiệp mà không quá chắc chắn.",
+        "Đánh giá giới hạn bằng chứng, diễn đạt rủi ro và đề xuất cân nhắc."
+      ],
+      "warmup": "5 phút: chuyển câu This will increase sales thành ba mức độ chắc chắn khác nhau.",
+      "structures": [
+        [
+          "It appears/seems that + clause",
+          "Nêu nhận định dựa trên thông tin chưa hoàn chỉnh.",
+          "It appears that demand is improving.",
+          "Có vẻ nhu cầu đang cải thiện.",
+          "Không dùng appears to that."
+        ],
+        [
+          "The evidence suggests that + clause",
+          "Nêu kết luận có cơ sở nhưng không tuyệt đối.",
+          "The evidence suggests that buyers are becoming more selective.",
+          "Bằng chứng cho thấy người mua đang chọn lọc hơn.",
+          "Suggest không đồng nghĩa prove."
+        ],
+        [
+          "S + may/might/could + V",
+          "Nêu khả năng; may/might/could khác nhau theo ngữ cảnh.",
+          "The revised schedule could improve cash flow.",
+          "Lịch điều chỉnh có thể cải thiện dòng tiền.",
+          "Không cộng thêm to sau modal."
+        ],
+        [
+          "To some extent / broadly speaking",
+          "Giới hạn phạm vi khẳng định.",
+          "To some extent, the results reflect seasonal factors.",
+          "Ở một mức độ nào đó, kết quả phản ánh yếu tố mùa vụ.",
+          "Không lạm dụng cụm giảm nhẹ."
+        ],
+        [
+          "Subject to + noun / provided that + clause",
+          "Đặt điều kiện rõ ràng.",
+          "The proposal may be viable, subject to further validation.",
+          "Đề xuất có thể khả thi, tùy thuộc việc xác minh thêm.",
+          "Subject to + danh từ."
+        ],
+        [
+          "It would be premature to + V",
+          "Cảnh báo kết luận khi thiếu dữ liệu.",
+          "It would be premature to draw a firm conclusion.",
+          "Còn quá sớm để đưa ra kết luận chắc chắn.",
+          "Would be làm mềm nhận định."
+        ],
+        [
+          "There is a risk that + clause / cannot rule out + noun",
+          "Nêu rủi ro có thể xảy ra.",
+          "We cannot rule out a further decline in demand.",
+          "Chúng ta không thể loại trừ khả năng nhu cầu tiếp tục giảm.",
+          "Không đồng nghĩa chắc chắn sẽ giảm."
+        ]
+      ],
+      "transcript": "When presenting a financial assessment, the temptation is often to sound as confident as possible. A clear recommendation can be valuable, particularly when management needs to make a decision within a limited time frame. However, confidence should not be confused with certainty. In many situations, our conclusions are based on a combination of historical evidence, market observations and assumptions about future events. Each of these sources has limitations, and the way we communicate our findings should reflect those limitations.\n\nConsider a hypothetical residential development for which the sales team has proposed a more flexible payment schedule. The immediate argument in favour of the proposal is that lower initial payments may make the product more accessible to potential buyers. Recent enquiries appear to support this view, as some customers have expressed concerns about the amount of cash required at the beginning of the purchase process. Nevertheless, it would be premature to conclude that the new schedule will necessarily lead to stronger sales. Enquiries do not always translate into completed transactions, and customers may also be influenced by interest rates, competing projects and broader economic conditions.\n\nFrom a financial perspective, extending the payment schedule could improve sales performance, but it might also increase the amount of funding required during construction. The net effect would depend on the relationship between the speed of sales and the timing of cash collections. If the improvement in sales were substantial enough, the additional financing costs might be offset by higher revenue or faster inventory turnover. On the other hand, if the improvement were modest, the project could experience greater pressure on its cash flow without a corresponding increase in returns.\n\nThe preliminary model suggests that the proposal may remain viable under a reasonably optimistic set of assumptions. However, we should be cautious about treating the model's output as a prediction. It is better understood as an illustration of what could happen under specified conditions. In particular, the model assumes that construction costs remain broadly in line with the current budget and that the planned handover dates can be achieved. We cannot rule out the possibility of delays or further cost increases, both of which could materially affect the results.\n\nA more balanced recommendation would be to proceed with further evaluation rather than to endorse the proposal unconditionally. For instance, the team could test the sensitivity of the project's returns to different levels of sales absorption and collection delays. It may also be worth discussing the proposed payment terms with potential lenders to determine whether they would have any implications for financing arrangements. These additional steps would not eliminate uncertainty, but they could help us identify which assumptions matter most and establish a clearer basis for the decision.\n\nUltimately, cautious language is not an excuse for avoiding responsibility. A recommendation can still be decisive while acknowledging that the evidence is incomplete. The objective is to make the distinction between what we know, what we reasonably expect and what remains uncertain. By doing so, we can communicate both the potential benefits and the limitations of the proposal without overstating our confidence in either direction.",
+      "questions": [
+        [
+          "Why should confidence not be confused with certainty?",
+          "Conclusions are based on sources and assumptions with limitations."
+        ],
+        [
+          "What evidence supports a flexible payment schedule?",
+          "Some recent customer enquiries about high initial cash requirements."
+        ],
+        [
+          "Why is this evidence insufficient to guarantee sales?",
+          "Enquiries may not become transactions and other market factors matter."
+        ],
+        [
+          "What trade-off does the financial model need to assess?",
+          "Potential sales improvement versus delayed collections and funding costs."
+        ],
+        [
+          "What conditions could offset additional financing costs?",
+          "Substantial sales improvement, higher revenue or faster inventory turnover."
+        ],
+        [
+          "How should the preliminary model output be interpreted?",
+          "An illustration under specified conditions, not a prediction."
+        ],
+        [
+          "Which risks might materially affect the results?",
+          "Construction delays and cost increases."
+        ],
+        [
+          "What is the recommended next step?",
+          "Further evaluation, sensitivity testing and lender discussions."
+        ],
+        [
+          "What is the speaker's view of cautious language?",
+          "It supports responsible, clear decisions without overstating certainty."
+        ]
+      ],
+      "vocab": [
+        [
+          "overstate",
+          "phóng đại, nói quá mức",
+          "We should not overstate the benefits."
+        ],
+        [
+          "time frame",
+          "khung thời gian",
+          "Management has a limited time frame."
+        ],
+        [
+          "in favour of",
+          "ủng hộ",
+          "There is an argument in favour of the proposal."
+        ],
+        [
+          "accessible to",
+          "dễ tiếp cận đối với",
+          "The product may be more accessible to buyers."
+        ],
+        [
+          "translate into",
+          "chuyển thành kết quả",
+          "Enquiries may not translate into sales."
+        ],
+        [
+          "premature",
+          "quá sớm",
+          "It is premature to draw a conclusion."
+        ],
+        [
+          "net effect",
+          "tác động ròng",
+          "The net effect remains uncertain."
+        ],
+        [
+          "offset",
+          "bù đắp",
+          "Higher revenue may offset the cost increase."
+        ],
+        [
+          "inventory turnover",
+          "tốc độ quay vòng hàng tồn kho",
+          "Inventory turnover could improve."
+        ],
+        [
+          "corresponding increase",
+          "mức tăng tương ứng",
+          "There was no corresponding increase in returns."
+        ],
+        [
+          "preliminary",
+          "sơ bộ",
+          "The preliminary model suggests a benefit."
+        ],
+        [
+          "broadly in line with",
+          "nhìn chung phù hợp với",
+          "Costs are broadly in line with the budget."
+        ],
+        [
+          "rule out",
+          "loại trừ",
+          "We cannot rule out delays."
+        ],
+        [
+          "materially affect",
+          "ảnh hưởng trọng yếu",
+          "Costs may materially affect returns."
+        ],
+        [
+          "endorse unconditionally",
+          "ủng hộ vô điều kiện",
+          "We should not endorse the plan unconditionally."
+        ],
+        [
+          "test sensitivity",
+          "kiểm tra độ nhạy",
+          "We need to test sensitivity to pricing."
+        ],
+        [
+          "financing arrangement",
+          "thỏa thuận tài trợ vốn",
+          "Review the financing arrangements."
+        ],
+        [
+          "acknowledge limitations",
+          "thừa nhận giới hạn",
+          "We should acknowledge the limitations."
+        ]
+      ],
+      "exercises": [
+        [
+          "Có vẻ nhu cầu thị trường đang dần cải thiện.",
+          "it appears that",
+          "It appears that market demand is gradually improving.",
+          "Market demand appears to be improving gradually.",
+          "Appear to be + V-ing."
+        ],
+        [
+          "Dữ liệu sơ bộ cho thấy người mua đang trở nên thận trọng hơn.",
+          "evidence suggests",
+          "The preliminary data suggest that buyers are becoming more cautious.",
+          "The initial figures indicate that buyers may be becoming more cautious.",
+          "Suggest không phải prove."
+        ],
+        [
+          "Lịch thanh toán linh hoạt hơn có thể giúp sản phẩm dễ tiếp cận hơn đối với khách hàng.",
+          "may / accessible",
+          "A more flexible payment schedule may make the product more accessible to customers.",
+          "More flexible payment terms could improve affordability for buyers.",
+          "Affordability nhấn mạnh khả năng chi trả."
+        ],
+        [
+          "Còn quá sớm để kết luận rằng số lượng giao dịch sẽ tăng đáng kể.",
+          "premature",
+          "It would be premature to conclude that transaction volumes will increase significantly.",
+          "It is too early to say whether transaction volumes will rise substantially.",
+          "To conclude that + mệnh đề."
+        ],
+        [
+          "Đề xuất này có thể khả thi, với điều kiện các giả định chính được xác minh thêm.",
+          "subject to",
+          "The proposal may be viable, subject to further validation of the key assumptions.",
+          "The proposal could be viable, provided that the key assumptions are validated.",
+          "Subject to + noun."
+        ],
+        [
+          "Chúng ta không thể loại trừ khả năng chi phí xây dựng tiếp tục tăng.",
+          "rule out",
+          "We cannot rule out the possibility of further increases in construction costs.",
+          "Further construction cost increases cannot be ruled out.",
+          "Cannot rule out không phải dự đoán."
+        ],
+        [
+          "Ở một mức độ nào đó, kết quả phản ánh sự cải thiện trong điều kiện thị trường.",
+          "to some extent",
+          "To some extent, the results reflect an improvement in market conditions.",
+          "The results may partly reflect improving market conditions.",
+          "Partly diễn đạt giới hạn."
+        ],
+        [
+          "Số lượt hỏi mua chưa chắc chuyển thành giao dịch thực tế.",
+          "translate into",
+          "Customer enquiries may not translate into actual transactions.",
+          "Customer enquiries do not necessarily result in completed sales.",
+          "Not necessarily rất hữu ích."
+        ],
+        [
+          "Chi phí tài trợ vốn bổ sung có thể được bù đắp nếu tốc độ bán hàng cải thiện đủ lớn.",
+          "offset",
+          "Additional financing costs could be offset if sales velocity improves sufficiently.",
+          "A substantial improvement in sales could offset additional financing costs.",
+          "Could be offset: bị động."
+        ],
+        [
+          "Tác động ròng sẽ phụ thuộc vào tốc độ bán hàng và thời điểm thu tiền.",
+          "",
+          "The net effect would depend on sales velocity and the timing of cash collections.",
+          "The overall impact would depend on how quickly units sell and when cash is collected.",
+          "Would nêu tình huống giả định."
+        ],
+        [
+          "Kết quả mô hình nên được hiểu như một minh họa dựa trên các giả định cụ thể, không phải dự báo chắc chắn.",
+          "",
+          "The model output should be understood as an illustration based on specific assumptions rather than a definitive forecast.",
+          "The model illustrates what could happen under specified conditions; it does not predict the outcome with certainty.",
+          "Rather than nối hai đối tượng."
+        ],
+        [
+          "Có lẽ chúng ta nên kiểm tra độ nhạy của hiệu quả dự án đối với các mức hấp thụ khác nhau.",
+          "",
+          "It may be worth testing the sensitivity of project returns to different absorption rates.",
+          "We may wish to assess how project returns respond to different levels of sales absorption.",
+          "Worth + V-ing."
+        ],
+        [
+          "Tôi không cho rằng bằng chứng hiện tại đủ để ủng hộ đề xuất một cách vô điều kiện.",
+          "",
+          "I do not think the current evidence is sufficient to endorse the proposal unconditionally.",
+          "The evidence currently available may not justify unconditional endorsement of the proposal.",
+          "May not justify làm mềm nhận định."
+        ],
+        [
+          "Mặc dù phân tích thêm không thể loại bỏ mọi bất định, nó có thể giúp xác định những giả định trọng yếu nhất.",
+          "",
+          "Although further analysis cannot eliminate all uncertainty, it could help identify the most material assumptions.",
+          "Further analysis may not remove uncertainty entirely, but it could clarify which assumptions matter most.",
+          "Không dùng but sau although."
+        ],
+        [
+          "Một khuyến nghị vẫn có thể dứt khoát dù thừa nhận rằng bằng chứng chưa đầy đủ.",
+          "",
+          "A recommendation can still be decisive while acknowledging that the evidence is incomplete.",
+          "Acknowledging incomplete evidence does not prevent us from making a clear recommendation.",
+          "While + V-ing."
+        ]
+      ]
+    },
+    "151": {
+      "vi": "Một ý – nhiều cách diễn đạt linh hoạt",
+      "objectives": [
+        "Diễn đạt cùng ý với văn phong đời thường, công sở và trang trọng.",
+        "Tái cấu trúc câu theo mục đích giao tiếp mà không thay đổi ý nghĩa.",
+        "Luyện dịch giới hạn thời gian, nói lại không nhìn đáp án và tự đánh giá sắc thái."
+      ],
+      "warmup": "5 phút: nói 3 cách khác nhau để diễn đạt Tôi chưa chắc đây là lựa chọn tốt nhất. Ghi âm bằng thiết bị nếu có thể.",
+      "structures": [
+        [
+          "I am not sure whether ... / It is unclear whether ...",
+          "Cùng ý chưa chắc chắn; vế thứ hai khách quan hơn.",
+          "I am not sure whether this is the best option. / It is unclear whether this is the best option.",
+          "Tôi chưa chắc đây có phải lựa chọn tốt nhất.",
+          "Không đồng nghĩa phủ nhận."
+        ],
+        [
+          "We need to + V / It is worth + V-ing",
+          "Need nhấn mạnh nhu cầu; worth là đề xuất cân nhắc.",
+          "We need to review the assumptions. / It is worth reviewing the assumptions.",
+          "Chúng ta cần/nên cân nhắc rà soát giả định.",
+          "Không thay thế nếu mức độ bắt buộc quan trọng."
+        ],
+        [
+          "Although ... , ... / Despite + noun/V-ing, ...",
+          "Tái cấu trúc nhượng bộ.",
+          "Although demand has improved, risks remain. / Despite an improvement in demand, risks remain.",
+          "Mặc dù nhu cầu cải thiện, rủi ro vẫn còn.",
+          "Despite không đi với mệnh đề trực tiếp."
+        ],
+        [
+          "Given + noun, ... / In light of + noun, ...",
+          "Nêu bối cảnh làm cơ sở cho quyết định.",
+          "Given the uncertainty, we should proceed cautiously.",
+          "Xét đến sự bất định, nên tiến hành thận trọng.",
+          "In light of trang trọng hơn."
+        ],
+        [
+          "What matters is ... / The key consideration is ...",
+          "Nhấn mạnh yếu tố trọng tâm.",
+          "What matters is whether the plan is viable.",
+          "Điều quan trọng là liệu phương án có khả thi không.",
+          "What matters là mệnh đề danh từ."
+        ],
+        [
+          "Rather than + V-ing, ... / Instead of + V-ing, ...",
+          "Chuyển trọng tâm hoặc đối chiếu cách tiếp cận.",
+          "Rather than focusing solely on returns, we should consider risk.",
+          "Thay vì chỉ tập trung hiệu quả, nên xem xét rủi ro.",
+          "Solely = chỉ."
+        ],
+        [
+          "S + does not necessarily + V / It does not follow that ...",
+          "Phản bác suy luận thiếu cơ sở.",
+          "Higher prices do not necessarily mean higher profits.",
+          "Giá cao hơn không nhất thiết đồng nghĩa lợi nhuận cao hơn.",
+          "It does not follow that nhấn mạnh logic."
+        ]
+      ],
+      "transcript": "A colleague once told me that fluency was not about knowing the most sophisticated words. It was about being able to communicate the same idea in different ways, depending on who was listening and what the situation required. At first, I thought this sounded rather simple. After all, if you know how to express an idea correctly, why would you need several alternatives? Over time, particularly through meetings with people from different backgrounds, I began to understand what she meant.\n\nImagine you are discussing a proposed change to a project. In a conversation with a close colleague, you might say, \"I'm not sure this is going to work.\" In a formal meeting, you might instead say, \"I have some reservations about the feasibility of this approach.\" Both expressions communicate doubt, but the second makes it easier to open a professional discussion without sounding dismissive. If you are writing a report, you might choose an even more specific formulation: \"The viability of the proposed approach remains uncertain, given the current limitations of the available data.\" The idea is similar, but the wording reflects a different purpose and level of formality.\n\nBeing flexible also means recognising when a simpler sentence is more effective than a complicated one. In a presentation, for instance, people may have only a few seconds to understand your message. Saying that cash flow is likely to come under pressure if collections are delayed may be clearer than describing the potential adverse implications of a deterioration in the timing of cash inflows. The latter expression might be appropriate in a technical document, but it could make spoken communication unnecessarily difficult.\n\nThere is another important distinction between changing the way we express an idea and changing the idea itself. Consider the statement that a price increase could improve revenue. It would not be accurate to paraphrase this as a claim that a price increase will improve profitability. Revenue and profitability are different measures, and the original statement expresses possibility rather than certainty. A good paraphrase must preserve these distinctions. Otherwise, what appears to be a more fluent expression may actually be misleading.\n\nThe same principle applies when we respond to a disagreement. Suppose someone argues that a project should proceed because market conditions have improved. Rather than rejecting the argument outright, we could acknowledge the improvement while drawing attention to other relevant factors. We might say, \"I agree that the market outlook is more favourable, but I think we also need to consider the financing requirements.\" Alternatively, in a written assessment, we could state that despite improvements in market conditions, the additional funding requirements remain a key consideration. In both cases, we are adding nuance without ignoring the other person's perspective.\n\nOne way to develop this flexibility is to practise reformulating sentences deliberately. Start with an idea that you can express comfortably, then try to produce a shorter version, a more formal version and a version that would sound natural in conversation. Pay attention to what changes: the grammatical structure, the choice of verbs, the degree of certainty or the emphasis. If the meaning changes in a way you did not intend, revise the sentence again.\n\nEventually, this practice should make it easier to adapt your language in real time. You will not always need to search for the perfect expression, because you will have several reliable options available. More importantly, you will be able to select the expression that best serves your purpose. The goal is not to impress people with complicated language, but to communicate accurately, clearly and appropriately, even when the subject itself is complex.",
+      "questions": [
+        [
+          "How does the speaker define fluency?",
+          "Communicating the same idea in different ways according to audience and situation."
+        ],
+        [
+          "Why might 'I have some reservations' be appropriate in a meeting?",
+          "It expresses doubt without sounding dismissive."
+        ],
+        [
+          "When is simpler language particularly effective?",
+          "During spoken presentations where listeners have limited processing time."
+        ],
+        [
+          "Why is changing 'could improve revenue' to 'will improve profitability' inaccurate?",
+          "It changes both certainty and the financial measure."
+        ],
+        [
+          "How can someone respond constructively to disagreement?",
+          "Acknowledge the other point and introduce relevant additional factors."
+        ],
+        [
+          "What three versions should a learner practise producing?",
+          "Shorter, more formal and natural conversational versions."
+        ],
+        [
+          "What should a paraphrase preserve?",
+          "Meaning, certainty and important distinctions."
+        ],
+        [
+          "What is the ultimate communication goal?",
+          "Accurate, clear and appropriate communication, not complexity."
+        ],
+        [
+          "What does 'drawing attention to' mean in this context?",
+          "Highlighting something others should consider."
+        ]
+      ],
+      "vocab": [
+        [
+          "depending on",
+          "tùy thuộc vào",
+          "Choose your wording depending on the audience."
+        ],
+        [
+          "have reservations about",
+          "có băn khoăn về",
+          "I have reservations about the proposal."
+        ],
+        [
+          "dismissive",
+          "phủ nhận, xem nhẹ",
+          "Avoid sounding dismissive."
+        ],
+        [
+          "viability",
+          "tính khả thi",
+          "The viability remains uncertain."
+        ],
+        [
+          "formulation",
+          "cách diễn đạt",
+          "Choose a clearer formulation."
+        ],
+        [
+          "level of formality",
+          "mức độ trang trọng",
+          "Adjust the level of formality."
+        ],
+        [
+          "come under pressure",
+          "chịu áp lực",
+          "Cash flow may come under pressure."
+        ],
+        [
+          "adverse implications",
+          "hệ quả bất lợi",
+          "The change may have adverse implications."
+        ],
+        [
+          "deterioration",
+          "sự suy giảm",
+          "We observed a deterioration in cash flow."
+        ],
+        [
+          "paraphrase",
+          "diễn đạt lại",
+          "Paraphrase without changing meaning."
+        ],
+        [
+          "preserve a distinction",
+          "giữ sự phân biệt",
+          "Preserve the distinction between revenue and profit."
+        ],
+        [
+          "misleading",
+          "gây hiểu nhầm",
+          "That wording could be misleading."
+        ],
+        [
+          "reject outright",
+          "bác bỏ hoàn toàn",
+          "Do not reject the idea outright."
+        ],
+        [
+          "draw attention to",
+          "lưu ý, làm nổi bật",
+          "I'd like to draw attention to this issue."
+        ],
+        [
+          "add nuance",
+          "bổ sung sắc thái",
+          "This expression adds nuance."
+        ],
+        [
+          "reformulate",
+          "tái diễn đạt",
+          "Try to reformulate the sentence."
+        ],
+        [
+          "degree of certainty",
+          "mức độ chắc chắn",
+          "Maintain the same degree of certainty."
+        ],
+        [
+          "in real time",
+          "ngay trong lúc diễn ra",
+          "Adapt your language in real time."
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi không chắc phương án này sẽ hiệu quả.",
+          "2 cách: conversational / formal",
+          "I'm not sure this approach will work.",
+          "I have some reservations about the effectiveness of this approach.",
+          "Hai cách đều thể hiện nghi ngờ, không bác bỏ."
+        ],
+        [
+          "Chúng ta cần cân nhắc thêm các giả định này.",
+          "2 cách: direct / report",
+          "We need to give these assumptions further consideration.",
+          "These assumptions require further consideration.",
+          "Cả hai đều nhấn mạnh sự cần thiết."
+        ],
+        [
+          "Mặc dù điều kiện thị trường đã cải thiện, yêu cầu tài trợ vốn vẫn là vấn đề trọng yếu.",
+          "although / despite",
+          "Although market conditions have improved, funding requirements remain a key issue.",
+          "Despite improvements in market conditions, funding requirements remain a key consideration.",
+          "Giữ thì và mức độ quan trọng."
+        ],
+        [
+          "Xét đến giới hạn của dữ liệu hiện tại, tính khả thi của phương án vẫn chưa rõ.",
+          "given / in light of",
+          "Given the limitations of the current data, the viability of the option remains unclear.",
+          "In light of the limitations of the available data, it remains unclear whether the option is viable.",
+          "Hai cấu trúc có cùng hàm ý."
+        ],
+        [
+          "Điều quan trọng là liệu chúng ta có thể triển khai đúng tiến độ hay không.",
+          "what matters / key consideration",
+          "What matters is whether we can deliver on schedule.",
+          "The key consideration is whether we can meet the planned schedule.",
+          "Whether + mệnh đề."
+        ],
+        [
+          "Thay vì chỉ tập trung vào lợi nhuận dự kiến, chúng ta nên cân nhắc rủi ro.",
+          "rather than",
+          "Rather than focusing solely on projected profits, we should consider the risks.",
+          "We should consider the risks instead of focusing exclusively on projected profits.",
+          "Solely/exclusively."
+        ],
+        [
+          "Giá bán cao hơn không nhất thiết đồng nghĩa với lợi nhuận cao hơn.",
+          "not necessarily",
+          "Higher selling prices do not necessarily mean higher profits.",
+          "It does not follow that higher selling prices will result in higher profits.",
+          "Giữ mức độ chắc chắn."
+        ],
+        [
+          "Nếu việc thu tiền chậm lại, dòng tiền có thể chịu áp lực.",
+          "spoken / written",
+          "If collections are delayed, cash flow could come under pressure.",
+          "Delayed cash collections could place pressure on cash flow.",
+          "Giữ could trong cả hai câu."
+        ],
+        [
+          "Tôi đồng ý rằng triển vọng thị trường khả quan hơn, nhưng chúng ta vẫn cần xem xét chi phí tài trợ vốn.",
+          "",
+          "I agree that the market outlook is more favourable, but we still need to consider financing costs.",
+          "While the market outlook has improved, financing costs remain a relevant consideration.",
+          "Đáp án 2 phù hợp văn viết."
+        ],
+        [
+          "Diễn đạt phức tạp hơn không có nghĩa là giao tiếp hiệu quả hơn.",
+          "",
+          "More complex language does not necessarily lead to more effective communication.",
+          "Using more sophisticated wording does not guarantee clearer communication.",
+          "Không chuyển thành phủ định tuyệt đối."
+        ],
+        [
+          "Tôi muốn nhấn mạnh rằng số liệu này chỉ phản ánh kết quả trong một kịch bản cụ thể.",
+          "",
+          "I'd like to emphasise that these figures only reflect the results under a specific scenario.",
+          "It is important to note that these figures reflect outcomes under a specific scenario only.",
+          "Only giới hạn phạm vi."
+        ],
+        [
+          "Nếu cách diễn đạt mới làm thay đổi mức độ chắc chắn của câu gốc, chúng ta cần chỉnh lại.",
+          "",
+          "If the new wording changes the degree of certainty in the original sentence, we need to revise it.",
+          "Any reformulation that changes the original degree of certainty requires revision.",
+          "Giữ ý điều kiện."
+        ],
+        [
+          "Chúng ta có thể đưa ra khuyến nghị rõ ràng mà vẫn thừa nhận các giới hạn của phân tích.",
+          "",
+          "We can make a clear recommendation while acknowledging the limitations of the analysis.",
+          "Acknowledging the limitations of our analysis does not prevent us from making a clear recommendation.",
+          "While + V-ing."
+        ],
+        [
+          "Mục tiêu không phải gây ấn tượng bằng ngôn ngữ phức tạp mà là truyền đạt ý tưởng chính xác, rõ ràng và phù hợp.",
+          "",
+          "The goal is not to impress people with complex language but to communicate ideas accurately, clearly and appropriately.",
+          "Rather than trying to impress people with sophisticated language, we should aim to communicate accurately, clearly and appropriately.",
+          "Duy trì cấu trúc song song."
+        ],
+        [
+          "Hãy thử diễn đạt lại ý này theo cách ngắn hơn, trang trọng hơn và tự nhiên hơn trong hội thoại.",
+          "",
+          "Try to reformulate this idea in a shorter, more formal and more conversational way.",
+          "Try producing a concise version, a formal version and a natural spoken version of this idea.",
+          "Đáp án 2 làm rõ ba phiên bản."
+        ]
+      ]
     }
   }
 };
