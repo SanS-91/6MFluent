@@ -16125,6 +16125,1611 @@ window.FLUENT_DATA = {
         "Kiểm tra các thành phần song song về dạng từ và chức năng."
       ]
     },
+    "55": {
+      "vi": "Trình bày quan điểm có cơ sở",
+      "objectives": [
+        "Dùng mẫu câu nêu ý kiến cá nhân và góc nhìn chuyên môn.",
+        "Phân biệt ý kiến với dữ kiện.",
+        "Bổ sung lý do, bằng chứng và giới hạn cho nhận định."
+      ],
+      "warmup": "Ôn 5 phút: nêu một ý kiến về chủ đề hôm nay, sau đó thêm một lý do và một ví dụ.",
+      "structures": [
+        [
+          "In my view/opinion, + clause",
+          "Nêu quan điểm cá nhân.",
+          "In my view, the plan needs further review.",
+          "Theo tôi, kế hoạch cần rà soát thêm.",
+          "Không dùng according to me."
+        ],
+        [
+          "From a/an + adjective + perspective, + clause",
+          "Nêu góc nhìn cụ thể.",
+          "From a financial perspective, the option involves more risk.",
+          "Về mặt tài chính, phương án có nhiều rủi ro hơn.",
+          "Perspective on = góc nhìn về."
+        ],
+        [
+          "I believe/think that + clause",
+          "Diễn đạt nhận định.",
+          "I believe that the current assumptions are too optimistic.",
+          "Tôi cho rằng giả định hiện tại quá lạc quan.",
+          "Không lặp in my opinion I think."
+        ],
+        [
+          "It seems to me that + clause",
+          "Nêu ấn tượng chưa chắc chắn.",
+          "It seems to me that demand is improving.",
+          "Theo nhận định của tôi, có vẻ nhu cầu đang cải thiện.",
+          "Không khẳng định như sự thật."
+        ],
+        [
+          "One reason is that + clause",
+          "Đưa lý do hỗ trợ.",
+          "One reason is that the project needs more funding.",
+          "Một lý do là dự án cần thêm vốn.",
+          "Nêu lý do cụ thể."
+        ]
+      ],
+      "transcript": "During a recent project review, our team discussed whether to introduce a more flexible payment schedule. The sales manager argued that the change would make the product more accessible to customers. She pointed to several recent inquiries from buyers who were concerned about the initial deposit. In my view, these comments are worth considering, but they do not necessarily prove that the revised schedule will lead to more sales. From a financial perspective, the timing of cash collections is also important. A longer payment period could increase the amount of funding required during construction. I believe that we should assess the benefits and costs together rather than look at the sales forecast alone. One reason is that even a substantial increase in sales may not improve project returns if the additional financing costs are too high. It seems to me that the current assumptions are somewhat optimistic because the forecast does not fully reflect competing developments in the area. However, I do not want to reject the proposal without examining the evidence. I suggest testing a base case and a more cautious case. We could then discuss the conditions under which the change would be commercially viable. A useful opinion should be supported by reasons, but it should also remain open to new information. If the evidence changes, we may need to revise our view.",
+      "questions": [
+        [
+          "What proposal was discussed?",
+          "More flexible payment terms."
+        ],
+        [
+          "What evidence did sales cite?",
+          "Recent buyer inquiries about the deposit."
+        ],
+        [
+          "Why is the speaker cautious?",
+          "Inquiries do not necessarily become sales."
+        ],
+        [
+          "What financial concern is mentioned?",
+          "Higher funding during construction."
+        ],
+        [
+          "What cases does the speaker suggest?",
+          "A base case and a cautious case."
+        ],
+        [
+          "When might the speaker revise their view?",
+          "When evidence changes."
+        ]
+      ],
+      "vocab": [
+        [
+          "perspective",
+          "góc nhìn",
+          "Consider a financial perspective.",
+          "pərˈspektɪv",
+          "from a financial perspective",
+          "viewpoint",
+          "—",
+          "perspective on"
+        ],
+        [
+          "opinion",
+          "ý kiến",
+          "What is your opinion?",
+          "əˈpɪnjən",
+          "express an opinion",
+          "view",
+          "fact (đối chiếu)",
+          "opinion on/about"
+        ],
+        [
+          "argue",
+          "lập luận",
+          "She argued that costs would fall.",
+          "ˈɑːrɡjuː",
+          "argue in favor of",
+          "maintain",
+          "—",
+          "argue that/for/against"
+        ],
+        [
+          "inquiry",
+          "lượt hỏi mua, câu hỏi",
+          "We received several inquiries.",
+          "ɪnˈkwaɪri",
+          "customer inquiry",
+          "question",
+          "—",
+          "inquiry about"
+        ],
+        [
+          "deposit",
+          "tiền đặt cọc",
+          "Buyers pay a deposit.",
+          "dɪˈpɑːzɪt",
+          "initial deposit",
+          "down payment (tùy nghĩa)",
+          "—",
+          "deposit on"
+        ],
+        [
+          "optimistic",
+          "lạc quan",
+          "The forecast is optimistic.",
+          "ˌɑːptəˈmɪstɪk",
+          "optimistic assumption",
+          "hopeful",
+          "pessimistic",
+          "optimistic about"
+        ],
+        [
+          "substantial",
+          "đáng kể",
+          "Sales increased substantially.",
+          "səbˈstænʃəl",
+          "substantial increase",
+          "considerable",
+          "minor",
+          "substantial + noun"
+        ],
+        [
+          "base case",
+          "kịch bản cơ sở",
+          "Test the base case.",
+          "beɪs keɪs",
+          "base-case forecast",
+          "central scenario",
+          "—",
+          "under the base case"
+        ],
+        [
+          "cautious",
+          "thận trọng",
+          "We take a cautious view.",
+          "ˈkɔːʃəs",
+          "cautious estimate",
+          "prudent",
+          "reckless",
+          "cautious about"
+        ],
+        [
+          "support",
+          "ủng hộ, hỗ trợ",
+          "Evidence supports the view.",
+          "səˈpɔːrt",
+          "support a claim",
+          "back up",
+          "contradict",
+          "support + noun"
+        ],
+        [
+          "reject",
+          "bác bỏ",
+          "Do not reject it outright.",
+          "rɪˈdʒekt",
+          "reject a proposal",
+          "dismiss",
+          "accept",
+          "reject + noun"
+        ],
+        [
+          "revise",
+          "điều chỉnh",
+          "We may revise our view.",
+          "rɪˈvaɪz",
+          "revise a forecast",
+          "update",
+          "retain unchanged",
+          "revise + noun"
+        ]
+      ],
+      "exercises": [
+        [
+          "Theo tôi, kế hoạch cần được xem xét thêm.",
+          "in my view",
+          "In my view, the plan needs further review.",
+          "I think the plan requires further review.",
+          "Không according to me."
+        ],
+        [
+          "Về mặt tài chính, phương án có nhiều rủi ro hơn.",
+          "perspective",
+          "From a financial perspective, the option involves more risk.",
+          "Financially, the option carries more risk.",
+          "From a perspective."
+        ],
+        [
+          "Tôi cho rằng giả định hiện tại quá lạc quan.",
+          "believe that",
+          "I believe that the current assumptions are too optimistic.",
+          "I think the assumptions are overly optimistic.",
+          "Too vs very."
+        ],
+        [
+          "Theo nhận định của tôi, nhu cầu có vẻ đang cải thiện.",
+          "seems to me",
+          "It seems to me that demand is improving.",
+          "My impression is that demand is improving.",
+          "Hedged opinion."
+        ],
+        [
+          "Một lý do là dự án cần thêm vốn.",
+          "one reason",
+          "One reason is that the project requires additional funding.",
+          "This is partly because the project needs more funding.",
+          "Reason is that."
+        ],
+        [
+          "Tôi đồng ý rằng lịch thanh toán linh hoạt có thể thu hút người mua.",
+          "agree that",
+          "I agree that flexible payment terms may attract buyers.",
+          "I accept that flexible terms could appeal to buyers.",
+          "Modal."
+        ],
+        [
+          "Tôi không nghĩ lượt hỏi mua là bằng chứng đủ mạnh.",
+          "do not think",
+          "I do not think customer inquiries are strong enough evidence.",
+          "In my view, customer inquiries alone are insufficient evidence.",
+          "Evidence không đếm được."
+        ],
+        [
+          "Nhóm bán hàng lập luận rằng phương án mới dễ tiếp cận hơn.",
+          "argue that",
+          "The sales team argues that the new option is more accessible.",
+          "The sales team maintains that the new option improves accessibility.",
+          "Argue that."
+        ],
+        [
+          "Theo góc nhìn của khách hàng, khoản đặt cọc ban đầu rất quan trọng.",
+          "perspective",
+          "From a customer's perspective, the initial deposit is important.",
+          "For customers, the initial deposit matters a great deal.",
+          "Perspective."
+        ],
+        [
+          "Tôi muốn xem xét lợi ích và chi phí cùng nhau.",
+          "together",
+          "I would like to consider the benefits and costs together.",
+          "I would like to assess both benefits and costs.",
+          "Both."
+        ],
+        [
+          "Dự báo này có vẻ chưa phản ánh đầy đủ thị trường.",
+          "",
+          "The forecast seems not to fully reflect the market.",
+          "It appears that the forecast does not fully reflect market conditions.",
+          "Seem to."
+        ],
+        [
+          "Tôi không muốn bác bỏ đề xuất khi chưa xem xét bằng chứng.",
+          "",
+          "I do not want to reject the proposal before examining the evidence.",
+          "I would prefer to review the evidence before rejecting the proposal.",
+          "Before V-ing."
+        ],
+        [
+          "Chúng ta nên kiểm tra cả kịch bản cơ sở và kịch bản thận trọng.",
+          "",
+          "We should test both a base case and a cautious case.",
+          "I suggest assessing a base case alongside a more conservative scenario.",
+          "Both."
+        ],
+        [
+          "Dữ liệu hiện tại hỗ trợ nhận định này nhưng chưa chứng minh được nó.",
+          "",
+          "The current data supports this view but does not prove it.",
+          "The available evidence is consistent with this view but is not conclusive.",
+          "Support vs prove."
+        ],
+        [
+          "Tôi cho rằng cần đánh giá điều kiện để phương án khả thi.",
+          "",
+          "I believe we need to assess the conditions under which the option is viable.",
+          "In my view, we should identify what would make the option viable.",
+          "Under which."
+        ],
+        [
+          "Nếu có thông tin mới, tôi sẵn sàng điều chỉnh quan điểm.",
+          "",
+          "If new information becomes available, I am willing to revise my view.",
+          "I am open to changing my opinion in light of new information.",
+          "Conditional."
+        ],
+        [
+          "Một quan điểm hữu ích cần có lý do rõ ràng và thừa nhận giới hạn của bằng chứng.",
+          "",
+          "A useful opinion should be supported by clear reasons and acknowledge the limitations of the evidence.",
+          "A well-founded view requires clear reasoning and recognition of evidentiary limitations.",
+          "Parallel."
+        ]
+      ],
+      "paragraph": [
+        "Theo tôi, lịch thanh toán linh hoạt có thể giúp thu hút người mua. Tuy nhiên, về mặt tài chính, việc thu tiền chậm có thể làm tăng nhu cầu vốn. Tôi cho rằng chúng ta cần đánh giá cả lợi ích và chi phí. Một lý do là lượt hỏi mua chưa chắc chuyển thành giao dịch. Tôi đề xuất kiểm tra thêm một kịch bản thận trọng trước khi đưa ra quyết định.",
+        "In my view, flexible payment terms may help attract buyers. However, from a financial perspective, delayed collections could increase funding requirements. I believe we need to assess both benefits and costs. One reason is that customer inquiries do not necessarily translate into transactions. I suggest testing a more cautious scenario before making a decision.",
+        "Tách ý kiến, lý do, bằng chứng và đề xuất; giữ mức độ chắc chắn phù hợp."
+      ]
+    },
+    "56": {
+      "vi": "Giải thích quyết định và lý do lựa chọn",
+      "objectives": [
+        "Dùng decide to, choose to và opt for.",
+        "Giải thích yếu tố dẫn đến quyết định.",
+        "Phân biệt lựa chọn, lý do và mục tiêu."
+      ],
+      "warmup": "Ôn 5 phút: nêu một ý kiến về chủ đề hôm nay, sau đó thêm một lý do và một ví dụ.",
+      "structures": [
+        [
+          "We decided to + V because + clause",
+          "Nêu quyết định và lý do.",
+          "We decided to revise the schedule because costs had increased.",
+          "Chúng tôi quyết định điều chỉnh tiến độ vì chi phí đã tăng.",
+          "Decide to V."
+        ],
+        [
+          "We chose/opted for + N rather than + N",
+          "Nêu lựa chọn thay thế.",
+          "We opted for phased construction rather than a single package.",
+          "Chúng tôi chọn thi công theo giai đoạn thay vì một gói.",
+          "Opt for + N."
+        ],
+        [
+          "The main reason for + N + is/was that + clause",
+          "Nêu lý do trọng tâm.",
+          "The main reason for the change was that demand had weakened.",
+          "Lý do chính của thay đổi là nhu cầu đã suy yếu.",
+          "Reason for + N."
+        ],
+        [
+          "Given + N, S + V",
+          "Nêu bối cảnh căn cứ.",
+          "Given the limited funding, we chose a smaller initial package.",
+          "Xét đến nguồn vốn hạn chế, chúng tôi chọn gói ban đầu nhỏ hơn.",
+          "Given + N."
+        ],
+        [
+          "Our decision was based on + N",
+          "Nêu cơ sở quyết định.",
+          "Our decision was based on the financial results.",
+          "Quyết định của chúng tôi dựa trên kết quả tài chính.",
+          "Based on."
+        ]
+      ],
+      "transcript": "Last quarter, our team had to decide whether to proceed with a single construction package or divide the development into two phases. Initially, the single-package approach appeared attractive because the contractor could complete the work more efficiently. However, the updated financial model showed that this option would require a substantial amount of funding before sales collections began. Given the uncertainty surrounding market demand, management wanted to avoid committing too much capital at an early stage. We therefore opted for phased construction rather than a single package. The main reason for this decision was that the phased approach provided greater flexibility in the timing of investment. It would also allow us to respond to changes in customer preferences before launching the later phases. This did not mean that the second approach was cheaper in every respect. In fact, dividing the work into two packages could increase some construction and coordination costs. Our decision was based on a comparison of the overall financial impact, including both the cost difference and the timing of cash flows. We also considered the implications for the sales schedule and technical requirements. After reviewing the alternatives, management approved the phased approach subject to confirmation of the updated construction plan. We recorded the reasons for the decision so that the team could understand why the preferred option had been selected and when the decision might need to be reconsidered.",
+      "questions": [
+        [
+          "What decision was required?",
+          "Single construction package or two phases."
+        ],
+        [
+          "Why was the single package initially attractive?",
+          "Greater construction efficiency."
+        ],
+        [
+          "What did the updated model show?",
+          "High funding before collections."
+        ],
+        [
+          "Why did management prefer phasing?",
+          "Flexibility and less early capital commitment."
+        ],
+        [
+          "Does phasing reduce every cost?",
+          "No."
+        ],
+        [
+          "What was approval subject to?",
+          "Confirmation of the construction plan."
+        ]
+      ],
+      "vocab": [
+        [
+          "opt for",
+          "lựa chọn",
+          "We opted for a phased approach.",
+          "ɑːpt fər",
+          "opt for an option",
+          "choose",
+          "reject (đối lập)",
+          "for + noun"
+        ],
+        [
+          "commit",
+          "cam kết, bố trí",
+          "We committed capital.",
+          "kəˈmɪt",
+          "commit funds",
+          "allocate",
+          "withdraw (đối lập)",
+          "commit to"
+        ],
+        [
+          "capital",
+          "vốn",
+          "The project needs capital.",
+          "ˈkæpətəl",
+          "initial capital",
+          "funds",
+          "—",
+          "capital for"
+        ],
+        [
+          "in every respect",
+          "về mọi mặt",
+          "It is not better in every respect.",
+          "ɪn ˈevri rɪˈspekt",
+          "better in every respect",
+          "in all aspects",
+          "—",
+          "cụm trạng ngữ"
+        ],
+        [
+          "implication",
+          "hàm ý, tác động",
+          "Consider the implications.",
+          "ˌɪmpləˈkeɪʃən",
+          "financial implications",
+          "consequence",
+          "—",
+          "implication for"
+        ],
+        [
+          "subject to",
+          "tùy thuộc, với điều kiện",
+          "Approval is subject to confirmation.",
+          "ˈsʌbdʒekt tə",
+          "subject to approval",
+          "conditional on",
+          "unconditional",
+          "to + noun"
+        ],
+        [
+          "reconsider",
+          "cân nhắc lại",
+          "We may reconsider the decision.",
+          "ˌriːkənˈsɪdər",
+          "reconsider an option",
+          "review again",
+          "—",
+          "reconsider + noun"
+        ],
+        [
+          "initially",
+          "ban đầu",
+          "Initially, the option looked attractive.",
+          "ɪˈnɪʃəli",
+          "initially expected",
+          "at first",
+          "eventually",
+          "trạng từ"
+        ],
+        [
+          "overall impact",
+          "tác động tổng thể",
+          "Assess the overall impact.",
+          "ˌoʊvərˈɔːl ˈɪmpækt",
+          "overall financial impact",
+          "net effect (tùy nghĩa)",
+          "—",
+          "impact on"
+        ],
+        [
+          "preference",
+          "ưu tiên, sở thích",
+          "Customer preferences changed.",
+          "ˈprefərəns",
+          "buyer preference",
+          "choice",
+          "—",
+          "preference for"
+        ],
+        [
+          "constraint",
+          "ràng buộc",
+          "We face a funding constraint.",
+          "kənˈstreɪnt",
+          "technical constraint",
+          "limitation",
+          "freedom",
+          "constraint on"
+        ],
+        [
+          "rationale",
+          "cơ sở lý giải",
+          "Explain the rationale.",
+          "ˌræʃəˈnæl",
+          "decision rationale",
+          "reasoning",
+          "—",
+          "rationale for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng tôi quyết định điều chỉnh tiến độ vì chi phí đã tăng.",
+          "decide to",
+          "We decided to revise the schedule because costs had increased.",
+          "We chose to adjust the schedule due to higher costs.",
+          "Decide to."
+        ],
+        [
+          "Chúng tôi chọn thi công theo giai đoạn thay vì một gói.",
+          "opt for",
+          "We opted for phased construction rather than a single package.",
+          "We chose phased construction over a single package.",
+          "Opt for."
+        ],
+        [
+          "Lý do chính là nhu cầu đã suy yếu.",
+          "main reason",
+          "The main reason was that demand had weakened.",
+          "The decision was primarily driven by weaker demand.",
+          "Reason is that."
+        ],
+        [
+          "Xét đến nguồn vốn hạn chế, chúng tôi chọn gói nhỏ hơn.",
+          "given",
+          "Given the limited funding, we chose a smaller package.",
+          "Considering the funding constraints, we selected a smaller package.",
+          "Given + noun."
+        ],
+        [
+          "Quyết định dựa trên kết quả tài chính.",
+          "based on",
+          "The decision was based on the financial results.",
+          "We based our decision on the financial results.",
+          "Base A on B."
+        ],
+        [
+          "Ban đầu, phương án có vẻ hấp dẫn.",
+          "initially",
+          "Initially, the option appeared attractive.",
+          "At first, the approach seemed appealing.",
+          "Initially."
+        ],
+        [
+          "Chúng tôi muốn tránh cam kết quá nhiều vốn ngay từ đầu.",
+          "avoid",
+          "We wanted to avoid committing too much capital at an early stage.",
+          "We wanted to limit early capital commitments.",
+          "Avoid V-ing."
+        ],
+        [
+          "Phương án thứ hai không tốt hơn về mọi mặt.",
+          "in every respect",
+          "The second option is not better in every respect.",
+          "The second option does not offer advantages in all aspects.",
+          "Not in every respect."
+        ],
+        [
+          "Quản lý phê duyệt với điều kiện chi phí được xác nhận.",
+          "subject to",
+          "Management approved the option subject to cost confirmation.",
+          "Management granted approval conditional on confirmation of costs.",
+          "Subject to N."
+        ],
+        [
+          "Chúng tôi cũng cân nhắc tác động đến lịch bán hàng.",
+          "implications",
+          "We also considered the implications for the sales schedule.",
+          "We also assessed the impact on the sales schedule.",
+          "Implications for."
+        ],
+        [
+          "Tôi muốn giải thích cơ sở của quyết định này.",
+          "",
+          "I would like to explain the rationale for this decision.",
+          "I want to clarify the reasoning behind this decision.",
+          "Rationale for."
+        ],
+        [
+          "Chúng tôi chọn phương án này để tăng tính linh hoạt.",
+          "",
+          "We chose this option to increase flexibility.",
+          "We selected this approach in order to improve flexibility.",
+          "Purpose."
+        ],
+        [
+          "Chi phí thấp hơn không phải là lý do duy nhất.",
+          "",
+          "Lower costs were not the only reason.",
+          "The decision was not based solely on lower costs.",
+          "Solely."
+        ],
+        [
+          "Nếu điều kiện thị trường thay đổi, chúng tôi có thể cân nhắc lại.",
+          "",
+          "If market conditions change, we may reconsider the decision.",
+          "We may revisit the decision if market conditions change.",
+          "If present."
+        ],
+        [
+          "Quyết định phản ánh cả ràng buộc kỹ thuật và mục tiêu tài chính.",
+          "",
+          "The decision reflects both technical constraints and financial objectives.",
+          "Both technical limitations and financial goals informed the decision.",
+          "Both."
+        ],
+        [
+          "Chúng tôi ghi lại các lý do để nhóm hiểu phương án đã được lựa chọn như thế nào.",
+          "",
+          "We recorded the reasons so that the team could understand how the option had been selected.",
+          "We documented our reasoning to help the team understand the selection process.",
+          "So that."
+        ],
+        [
+          "Sau khi so sánh các phương án, chúng tôi chọn cách giảm nhu cầu vốn ban đầu, dù tổng chi phí có thể cao hơn.",
+          "",
+          "After comparing the options, we chose the approach that reduces initial funding needs, even though total costs may be higher.",
+          "Following the comparison, we selected the approach with lower initial capital requirements despite potentially higher total costs.",
+          "Concession."
+        ]
+      ],
+      "paragraph": [
+        "Ban đầu, chúng tôi cân nhắc thi công toàn bộ trong một gói. Tuy nhiên, xét đến nhu cầu vốn ban đầu, chúng tôi chọn phương án chia giai đoạn. Lý do chính là phương án này tạo ra tính linh hoạt cao hơn. Quyết định dựa trên tác động tài chính tổng thể, chứ không chỉ chi phí xây dựng. Quản lý đã phê duyệt với điều kiện tiến độ mới được xác nhận.",
+        "Initially, we considered construction under a single package. However, given the initial funding requirements, we opted for a phased approach. The main reason was that this option offered greater flexibility. The decision was based on the overall financial impact rather than construction costs alone. Management approved the option subject to confirmation of the revised schedule.",
+        "Tách quyết định, lý do, cơ sở và điều kiện phê duyệt."
+      ]
+    },
+    "57": {
+      "vi": "Mô tả vấn đề, phạm vi và tác động",
+      "objectives": [
+        "Xác định vấn đề chính bằng ngôn ngữ cụ thể.",
+        "Mô tả nguyên nhân, tác động và mức độ nghiêm trọng.",
+        "Phân biệt triệu chứng và nguyên nhân gốc."
+      ],
+      "warmup": "Ôn 5 phút: nêu một ý kiến về chủ đề hôm nay, sau đó thêm một lý do và một ví dụ.",
+      "structures": [
+        [
+          "The main issue is that + clause",
+          "Nêu vấn đề rõ ràng.",
+          "The main issue is that collections are behind schedule.",
+          "Vấn đề chính là việc thu tiền chậm tiến độ.",
+          "Nêu hiện trạng cụ thể."
+        ],
+        [
+          "We are facing + N",
+          "Mô tả thách thức.",
+          "We are facing a temporary funding shortage.",
+          "Chúng tôi đang đối mặt thiếu hụt vốn tạm thời.",
+          "Face + noun."
+        ],
+        [
+          "There is a gap between A and B",
+          "Mô tả chênh lệch.",
+          "There is a gap between projected and actual sales.",
+          "Có sự chênh lệch giữa doanh số dự kiến và thực tế.",
+          "Between A and B."
+        ],
+        [
+          "This may affect/lead to + N",
+          "Nêu hệ quả tiềm ẩn.",
+          "This may lead to additional financing costs.",
+          "Việc này có thể dẫn đến chi phí tài trợ vốn tăng.",
+          "May tránh khẳng định quá mức."
+        ],
+        [
+          "The underlying cause appears to be + N",
+          "Phân biệt nguyên nhân và biểu hiện.",
+          "The underlying cause appears to be inaccurate assumptions.",
+          "Nguyên nhân gốc có vẻ là các giả định không chính xác.",
+          "Appears to be nêu suy đoán."
+        ]
+      ],
+      "transcript": "Our monthly project review identified a gap between expected cash collections and actual receipts. The original forecast assumed that most customers would make their payments according to the standard schedule. However, several buyers have requested extensions, and some payments are now overdue. The main issue is that the project needs to make construction payments before receiving the expected cash from customers. We are therefore facing a temporary funding shortage. This may lead to additional borrowing costs if the situation continues. It would be easy to describe the problem simply as weak cash flow, but that does not explain why the difference has occurred. The underlying causes appear to include delays in customer payments and an overly optimistic collection forecast. We also need to check whether the sales contracts have been reflected accurately in the financial model. A small difference in the timing assumptions can have a material impact on the funding plan. Before proposing a solution, our team wants to understand the size of the funding gap, how long it may last, and which payments are most likely to be delayed. We will compare actual receipts with the original schedule and separate confirmed overdue amounts from payments that are not yet due. This will help us identify which part of the problem requires immediate attention and which part can be managed through a revised forecast.",
+      "questions": [
+        [
+          "What gap was identified?",
+          "Expected versus actual cash collections."
+        ],
+        [
+          "Why are some receipts late?",
+          "Buyers requested extensions and payments are overdue."
+        ],
+        [
+          "What is the main problem?",
+          "Construction payments precede expected customer receipts."
+        ],
+        [
+          "What could happen if it continues?",
+          "Additional borrowing costs."
+        ],
+        [
+          "What are possible underlying causes?",
+          "Payment delays and optimistic forecasts."
+        ],
+        [
+          "What will the team compare?",
+          "Actual receipts and the original schedule."
+        ]
+      ],
+      "vocab": [
+        [
+          "receipt",
+          "khoản thu",
+          "Actual receipts were lower.",
+          "rɪˈsiːt",
+          "cash receipts",
+          "collections",
+          "payment outflow (đối chiếu)",
+          "receipt of"
+        ],
+        [
+          "overdue",
+          "quá hạn",
+          "Some payments are overdue.",
+          "ˌoʊvərˈduː",
+          "overdue payment",
+          "past due",
+          "not yet due",
+          "overdue by"
+        ],
+        [
+          "shortage",
+          "thiếu hụt",
+          "We face a funding shortage.",
+          "ˈʃɔːrtɪdʒ",
+          "cash shortage",
+          "shortfall",
+          "surplus",
+          "shortage of"
+        ],
+        [
+          "borrowing cost",
+          "chi phí vay",
+          "Borrowing costs increased.",
+          "ˈbɑːroʊɪŋ kɔːst",
+          "additional borrowing costs",
+          "financing cost",
+          "—",
+          "cost of borrowing"
+        ],
+        [
+          "underlying",
+          "cơ bản, tiềm ẩn",
+          "Identify the underlying cause.",
+          "ˌʌndərˈlaɪɪŋ",
+          "underlying assumption",
+          "fundamental",
+          "superficial",
+          "underlying + noun"
+        ],
+        [
+          "material",
+          "trọng yếu",
+          "This has a material impact.",
+          "məˈtɪriəl",
+          "material impact",
+          "significant",
+          "immaterial",
+          "material to"
+        ],
+        [
+          "extension",
+          "gia hạn",
+          "Customers requested an extension.",
+          "ɪkˈstenʃən",
+          "payment extension",
+          "prolongation",
+          "—",
+          "extension of/for"
+        ],
+        [
+          "symptom",
+          "biểu hiện",
+          "This is a symptom of the problem.",
+          "ˈsɪmptəm",
+          "visible symptom",
+          "sign",
+          "root cause (đối chiếu)",
+          "symptom of"
+        ],
+        [
+          "root cause",
+          "nguyên nhân gốc",
+          "Find the root cause.",
+          "ruːt kɔːz",
+          "root-cause analysis",
+          "underlying cause",
+          "symptom (đối chiếu)",
+          "cause of"
+        ],
+        [
+          "severity",
+          "mức độ nghiêm trọng",
+          "Assess the severity.",
+          "səˈverəti",
+          "problem severity",
+          "seriousness",
+          "—",
+          "severity of"
+        ],
+        [
+          "immediate",
+          "ngay lập tức",
+          "This needs immediate attention.",
+          "ɪˈmiːdiət",
+          "immediate action",
+          "urgent",
+          "delayed",
+          "immediate + noun"
+        ],
+        [
+          "discrepancy",
+          "chênh lệch",
+          "We found a discrepancy.",
+          "dɪˈskrepənsi",
+          "discrepancy in data",
+          "difference",
+          "consistency",
+          "discrepancy between"
+        ]
+      ],
+      "exercises": [
+        [
+          "Vấn đề chính là thu tiền đang chậm tiến độ.",
+          "main issue",
+          "The main issue is that cash collections are behind schedule.",
+          "The key problem is delayed cash collections.",
+          "Main issue is that."
+        ],
+        [
+          "Chúng tôi đang đối mặt thiếu hụt vốn tạm thời.",
+          "facing",
+          "We are facing a temporary funding shortage.",
+          "We are experiencing a temporary funding gap.",
+          "Face + N."
+        ],
+        [
+          "Có chênh lệch giữa doanh số dự kiến và thực tế.",
+          "gap between",
+          "There is a gap between projected and actual sales.",
+          "Projected sales differ from actual sales.",
+          "Between."
+        ],
+        [
+          "Việc này có thể làm tăng chi phí vay.",
+          "may lead to",
+          "This may lead to additional borrowing costs.",
+          "This could increase borrowing costs.",
+          "May."
+        ],
+        [
+          "Nguyên nhân gốc có vẻ là giả định thiếu chính xác.",
+          "underlying cause",
+          "The underlying cause appears to be inaccurate assumptions.",
+          "Inaccurate assumptions appear to be the root cause.",
+          "Appears."
+        ],
+        [
+          "Một số khoản thanh toán đã quá hạn.",
+          "overdue",
+          "Several payments are overdue.",
+          "Some payments are past due.",
+          "Overdue."
+        ],
+        [
+          "Khách hàng yêu cầu gia hạn lịch thanh toán.",
+          "extension",
+          "Customers have requested extensions to the payment schedule.",
+          "Buyers have asked for more time to make payments.",
+          "Extension to."
+        ],
+        [
+          "Chúng tôi cần đánh giá mức độ nghiêm trọng của vấn đề.",
+          "severity",
+          "We need to assess the severity of the problem.",
+          "We need to determine how serious the issue is.",
+          "Severity of."
+        ],
+        [
+          "Sai khác nhỏ về thời điểm có thể ảnh hưởng trọng yếu đến nhu cầu vốn.",
+          "material impact",
+          "A small timing discrepancy may have a material impact on funding requirements.",
+          "A minor timing difference could significantly affect funding needs.",
+          "Impact on."
+        ],
+        [
+          "Chúng tôi chưa xác định vấn đề sẽ kéo dài bao lâu.",
+          "how long",
+          "We have not determined how long the problem will last.",
+          "It remains unclear how long the issue will continue.",
+          "Indirect."
+        ],
+        [
+          "Cần phân biệt biểu hiện của vấn đề và nguyên nhân gốc.",
+          "",
+          "We need to distinguish the symptoms from the root causes.",
+          "We should separate the visible signs from the underlying causes.",
+          "Distinguish from."
+        ],
+        [
+          "Nhóm chưa có đủ dữ liệu để xác định nguyên nhân chính.",
+          "",
+          "The team does not have enough data to identify the main cause.",
+          "The available data is insufficient to determine the primary cause.",
+          "Enough."
+        ],
+        [
+          "Tổng thu tiền thực tế thấp hơn dự báo.",
+          "",
+          "Actual cash collections are lower than projected.",
+          "Actual receipts fell short of the forecast.",
+          "Fall short of."
+        ],
+        [
+          "Không phải mọi khoản thanh toán chậm đều đã quá hạn.",
+          "",
+          "Not all delayed payments are overdue.",
+          "Some delayed payments are not yet past due.",
+          "Not all."
+        ],
+        [
+          "Chúng tôi cần kiểm tra liệu hợp đồng bán hàng đã được phản ánh chính xác chưa.",
+          "",
+          "We need to check whether sales contracts have been reflected accurately.",
+          "We need to verify that the model accurately reflects the sales contracts.",
+          "Whether."
+        ],
+        [
+          "Vấn đề này cần được xử lý ngay vì có thể ảnh hưởng tiến độ xây dựng.",
+          "",
+          "This issue needs immediate attention because it may affect the construction schedule.",
+          "We need to address this issue promptly, as it could delay construction.",
+          "Reason and possibility."
+        ],
+        [
+          "Trước khi đề xuất giải pháp, chúng tôi muốn hiểu quy mô, thời gian và nguyên nhân của thiếu hụt vốn.",
+          "",
+          "Before proposing a solution, we want to understand the size, duration, and causes of the funding shortage.",
+          "We want to assess the scale, expected duration, and underlying drivers of the funding gap before recommending action.",
+          "Parallel nouns."
+        ]
+      ],
+      "paragraph": [
+        "Có sự chênh lệch giữa thu tiền dự kiến và thực tế. Một số khách hàng yêu cầu gia hạn và các khoản thanh toán khác đã quá hạn. Vấn đề chính là dự án phải thanh toán chi phí xây dựng trước khi nhận đủ tiền. Việc này có thể làm tăng chi phí vay. Chúng tôi cần xác định nguyên nhân gốc và đánh giá thời gian thiếu hụt vốn trước khi đề xuất giải pháp.",
+        "There is a gap between projected and actual cash collections. Some buyers have requested extensions, and other payments are overdue. The main issue is that the project must pay construction costs before receiving sufficient cash. This may lead to additional borrowing costs. We need to identify the root causes and assess the duration of the funding shortage before proposing a solution.",
+        "Mô tả hiện trạng, tác động và nguyên nhân chưa xác minh bằng ngôn ngữ riêng biệt."
+      ]
+    },
+    "58": {
+      "vi": "Đề xuất giải pháp và hành động",
+      "objectives": [
+        "Dùng suggest/recommend + V-ing hoặc that + V.",
+        "Nêu phương án, mục đích và điều kiện.",
+        "Đề xuất bước tiếp theo khả thi và cụ thể."
+      ],
+      "warmup": "Ôn 5 phút: nêu một ý kiến về chủ đề hôm nay, sau đó thêm một lý do và một ví dụ.",
+      "structures": [
+        [
+          "I suggest/recommend + V-ing",
+          "Đề xuất hành động.",
+          "I recommend reviewing the payment assumptions.",
+          "Tôi đề xuất rà soát giả định thanh toán.",
+          "Không dùng recommend to review."
+        ],
+        [
+          "I suggest/recommend that + S + base verb",
+          "Đề xuất chủ thể thực hiện.",
+          "I suggest that the sales team update the forecast.",
+          "Tôi đề xuất nhóm bán hàng cập nhật dự báo.",
+          "Base verb sau that trong mẫu này."
+        ],
+        [
+          "One possible solution would be to + V",
+          "Nêu phương án tiềm năng.",
+          "One possible solution would be to adjust the collection schedule.",
+          "Một giải pháp có thể là điều chỉnh lịch thu tiền.",
+          "Would làm mềm."
+        ],
+        [
+          "We could + V in order to + V",
+          "Nêu hành động và mục đích.",
+          "We could revise the schedule in order to reduce funding pressure.",
+          "Chúng tôi có thể điều chỉnh tiến độ để giảm áp lực vốn.",
+          "Purpose."
+        ],
+        [
+          "The next step is to + V",
+          "Đề xuất bước tiếp theo.",
+          "The next step is to validate the updated assumptions.",
+          "Bước tiếp theo là xác minh các giả định mới.",
+          "Cụ thể hóa hành động."
+        ]
+      ],
+      "transcript": "Following our review of the project's cash flow, we identified several options for addressing the temporary funding gap. One possible solution would be to negotiate revised payment terms with the contractor. This could reduce the amount of cash required during the next two months, although it might also affect the construction schedule. Another option would be to accelerate collections from customers who are willing to pay early. We could offer a limited incentive in order to encourage earlier payments, but we would need to assess the cost of the incentive against the financing costs saved. I recommend reviewing the collection assumptions before making any changes because the current forecast may not accurately reflect actual customer behavior. I also suggest that the finance team explore whether additional short-term funding is available on acceptable terms. None of these options should be approved without understanding their financial and operational implications. In my view, the next step is to prepare a comparison showing the estimated cash flow improvement, additional costs, and key risks associated with each solution. We should assign a responsible department and set a deadline for confirming the necessary inputs. Once the alternatives have been assessed, management can choose a practical combination of actions rather than rely on a single measure. The goal is to address the immediate funding pressure without creating a larger problem later in the project.",
+      "questions": [
+        [
+          "What problem is the team addressing?",
+          "A temporary funding gap."
+        ],
+        [
+          "What could be negotiated with the contractor?",
+          "Revised payment terms."
+        ],
+        [
+          "How might early collections be encouraged?",
+          "A limited incentive."
+        ],
+        [
+          "What should be compared with incentive cost?",
+          "Financing costs saved."
+        ],
+        [
+          "What should finance explore?",
+          "Acceptable short-term funding."
+        ],
+        [
+          "What is the next step?",
+          "Compare improvement, costs and risks."
+        ]
+      ],
+      "vocab": [
+        [
+          "negotiate",
+          "đàm phán",
+          "We negotiate payment terms.",
+          "nɪˈɡoʊʃieɪt",
+          "negotiate an agreement",
+          "discuss terms",
+          "—",
+          "negotiate with"
+        ],
+        [
+          "accelerate",
+          "đẩy nhanh",
+          "Accelerate cash collections.",
+          "əkˈseləreɪt",
+          "accelerate progress",
+          "speed up",
+          "slow down",
+          "accelerate + noun"
+        ],
+        [
+          "incentive",
+          "ưu đãi, động lực",
+          "Offer an incentive.",
+          "ɪnˈsentɪv",
+          "payment incentive",
+          "encouragement",
+          "disincentive",
+          "incentive for/to"
+        ],
+        [
+          "acceptable",
+          "chấp nhận được",
+          "The terms are acceptable.",
+          "əkˈseptəbəl",
+          "acceptable terms",
+          "reasonable",
+          "unacceptable",
+          "acceptable to"
+        ],
+        [
+          "operational",
+          "thuộc vận hành",
+          "Assess operational risks.",
+          "ˌɑːpəˈreɪʃənəl",
+          "operational implications",
+          "practical (gần nghĩa)",
+          "—",
+          "operational + noun"
+        ],
+        [
+          "assign",
+          "giao, phân công",
+          "Assign responsibility.",
+          "əˈsaɪn",
+          "assign a task",
+          "allocate",
+          "—",
+          "assign X to Y"
+        ],
+        [
+          "measure",
+          "biện pháp",
+          "Take corrective measures.",
+          "ˈmeʒər",
+          "cost-saving measure",
+          "action",
+          "—",
+          "measure to"
+        ],
+        [
+          "combination",
+          "sự kết hợp",
+          "Use a combination of actions.",
+          "ˌkɑːmbəˈneɪʃən",
+          "effective combination",
+          "mix",
+          "—",
+          "combination of"
+        ],
+        [
+          "explore",
+          "tìm hiểu",
+          "Explore funding options.",
+          "ɪkˈsplɔːr",
+          "explore alternatives",
+          "investigate",
+          "—",
+          "explore + noun"
+        ],
+        [
+          "short-term",
+          "ngắn hạn",
+          "Consider short-term funding.",
+          "ˌʃɔːrt ˈtɜːrm",
+          "short-term solution",
+          "temporary",
+          "long-term",
+          "short-term + noun"
+        ],
+        [
+          "implementation",
+          "triển khai",
+          "Plan implementation carefully.",
+          "ˌɪmpləmenˈteɪʃən",
+          "implementation plan",
+          "execution",
+          "—",
+          "implementation of"
+        ],
+        [
+          "corrective",
+          "khắc phục",
+          "Take corrective action.",
+          "kəˈrektɪv",
+          "corrective measure",
+          "remedial",
+          "—",
+          "corrective + noun"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi đề xuất rà soát giả định thanh toán.",
+          "recommend V-ing",
+          "I recommend reviewing the payment assumptions.",
+          "I suggest checking the payment assumptions again.",
+          "Recommend V-ing."
+        ],
+        [
+          "Tôi đề xuất nhóm bán hàng cập nhật dự báo.",
+          "suggest that",
+          "I suggest that the sales team update the forecast.",
+          "I recommend that the sales team revise the forecast.",
+          "Base verb."
+        ],
+        [
+          "Một giải pháp có thể là điều chỉnh lịch thu tiền.",
+          "solution would be",
+          "One possible solution would be to adjust the collection schedule.",
+          "One option is to revise the collection schedule.",
+          "Would be to."
+        ],
+        [
+          "Chúng ta có thể điều chỉnh tiến độ để giảm áp lực vốn.",
+          "in order to",
+          "We could revise the schedule in order to reduce funding pressure.",
+          "We could adjust the schedule to ease funding pressure.",
+          "Purpose."
+        ],
+        [
+          "Bước tiếp theo là xác minh giả định mới.",
+          "next step",
+          "The next step is to validate the updated assumptions.",
+          "We should verify the revised assumptions next.",
+          "Next step."
+        ],
+        [
+          "Chúng tôi có thể đàm phán điều khoản thanh toán với nhà thầu.",
+          "negotiate",
+          "We could negotiate payment terms with the contractor.",
+          "We could discuss revised payment arrangements with the contractor.",
+          "With."
+        ],
+        [
+          "Tôi đề xuất đánh giá chi phí ưu đãi so với chi phí vay tiết kiệm được.",
+          "assess against",
+          "I recommend assessing the cost of the incentive against the borrowing costs saved.",
+          "I suggest comparing the incentive cost with the financing cost savings.",
+          "Against."
+        ],
+        [
+          "Chúng ta nên tìm hiểu liệu có nguồn vốn ngắn hạn phù hợp hay không.",
+          "explore whether",
+          "We should explore whether suitable short-term funding is available.",
+          "We should investigate the availability of suitable short-term financing.",
+          "Whether."
+        ],
+        [
+          "Cần phân công bộ phận chịu trách nhiệm cho từng hành động.",
+          "assign",
+          "We need to assign a responsible department to each action.",
+          "Each action should be assigned to a responsible department.",
+          "Assign to."
+        ],
+        [
+          "Chúng tôi muốn giảm áp lực vốn mà không gây ra vấn đề lớn hơn.",
+          "without V-ing",
+          "We want to reduce funding pressure without creating a larger problem.",
+          "Our goal is to ease funding pressure while avoiding further problems.",
+          "Without V-ing."
+        ],
+        [
+          "Tôi đề xuất chuẩn bị bảng so sánh các phương án.",
+          "",
+          "I suggest preparing a comparison of the options.",
+          "I recommend that we prepare a comparison of the alternatives.",
+          "Suggest."
+        ],
+        [
+          "Giải pháp cần khả thi cả về tài chính lẫn vận hành.",
+          "",
+          "The solution needs to be both financially and operationally feasible.",
+          "The solution must work from both a financial and an operational perspective.",
+          "Parallel."
+        ],
+        [
+          "Chúng ta không nên phê duyệt ưu đãi trước khi đánh giá tác động.",
+          "",
+          "We should not approve the incentive before assessing its impact.",
+          "We should evaluate the impact before approving the incentive.",
+          "Before."
+        ],
+        [
+          "Nếu cần, chúng tôi có thể kết hợp nhiều biện pháp.",
+          "",
+          "If necessary, we could combine several measures.",
+          "We could use a combination of measures if needed.",
+          "If necessary."
+        ],
+        [
+          "Mỗi phương án cần có người phụ trách và thời hạn rõ ràng.",
+          "",
+          "Each option needs a responsible person and a clear deadline.",
+          "We should assign an owner and a deadline to each option.",
+          "Each."
+        ],
+        [
+          "Tôi đề xuất ưu tiên giải pháp có thể giảm nhu cầu vốn nhanh nhất.",
+          "",
+          "I recommend prioritizing the solution that can reduce funding requirements most quickly.",
+          "I suggest focusing first on the option that can ease funding pressure the fastest.",
+          "Prioritize V-ing."
+        ],
+        [
+          "Sau khi các phương án được đánh giá, quản lý có thể lựa chọn giải pháp phù hợp nhất.",
+          "",
+          "Once the options have been assessed, management can select the most suitable solution.",
+          "Management can choose the best-fitting solution after reviewing the alternatives.",
+          "Once."
+        ]
+      ],
+      "paragraph": [
+        "Một giải pháp có thể là đàm phán lịch thanh toán mới với nhà thầu. Chúng ta cũng có thể khuyến khích khách hàng thanh toán sớm. Tuy nhiên, tôi đề xuất so sánh chi phí ưu đãi với chi phí vay có thể tiết kiệm. Bước tiếp theo là đánh giá tác động của từng giải pháp và phân công bộ phận chịu trách nhiệm. Sau khi hoàn thành phân tích, quản lý có thể lựa chọn phương án phù hợp nhất.",
+        "One possible solution would be to negotiate a revised payment schedule with the contractor. We could also encourage customers to pay early. However, I recommend comparing the incentive cost with the potential borrowing cost savings. The next step is to assess the impact of each solution and assign a responsible department. Once the analysis is complete, management can select the most suitable option.",
+        "Recommend/suggest + V-ing hoặc that + base verb; đề xuất kèm mục đích và điều kiện."
+      ]
+    },
+    "59": {
+      "vi": "Xây dựng lập luận ngắn, rõ ràng",
+      "objectives": [
+        "Xây dựng luận điểm, lý do, bằng chứng và kết luận.",
+        "Dùng ví dụ và phản biện phù hợp.",
+        "Viết đoạn lập luận 5–7 câu có liên kết."
+      ],
+      "warmup": "Ôn 5 phút: nêu một ý kiến về chủ đề hôm nay, sau đó thêm một lý do và một ví dụ.",
+      "structures": [
+        [
+          "My position is that + clause",
+          "Nêu luận điểm.",
+          "My position is that we should test both options.",
+          "Quan điểm của tôi là nên kiểm tra cả hai phương án.",
+          "Luận điểm cụ thể."
+        ],
+        [
+          "This is mainly because + clause",
+          "Giải thích lý do.",
+          "This is mainly because the assumptions remain uncertain.",
+          "Lý do chủ yếu là các giả định vẫn chưa chắc chắn.",
+          "Reason."
+        ],
+        [
+          "For instance, + clause",
+          "Minh họa luận điểm.",
+          "For instance, delayed collections may increase funding needs.",
+          "Ví dụ, thu tiền chậm có thể làm tăng nhu cầu vốn.",
+          "Ví dụ phải liên quan."
+        ],
+        [
+          "It is true that + clause. However, + clause",
+          "Thừa nhận phản biện và trả lời.",
+          "It is true that the option is cheaper. However, it involves more risk.",
+          "Đúng là phương án rẻ hơn. Tuy nhiên, nó có nhiều rủi ro hơn.",
+          "Không bỏ qua phản biện."
+        ],
+        [
+          "On balance, I would recommend + V-ing",
+          "Kết luận sau khi cân nhắc.",
+          "On balance, I would recommend further analysis.",
+          "Xét tổng thể, tôi đề xuất phân tích thêm.",
+          "On balance = cân nhắc hai phía."
+        ]
+      ],
+      "transcript": "Should our company approve a more flexible payment schedule immediately, or should we conduct further analysis first? My position is that we should evaluate the proposal under several scenarios before making a final decision. This is mainly because the financial impact depends on both sales performance and the timing of cash collections. A flexible schedule may attract more buyers, but the resulting increase in sales is not guaranteed. For instance, a buyer who expresses interest in a lower initial payment may still decide not to purchase because of concerns about total price or location. It is true that offering more flexible terms could make the project more competitive. However, if customers take longer to complete their payments, the company may need additional financing during construction. We should therefore compare the potential benefits with the cost of delayed collections. One way to do this is to test a base case in which sales improve moderately and a downside case in which sales remain below expectations. The results would help us determine how much additional funding the project might require under different market conditions. Some colleagues may argue that further analysis will delay the decision, particularly if competitors are already offering attractive payment terms. This is a reasonable concern. Nevertheless, a focused review of the key assumptions does not necessarily require a long period of time. On balance, I would recommend a short, targeted assessment before approval. This approach would allow the company to respond to the market while avoiding a decision based on overly optimistic assumptions.",
+      "questions": [
+        [
+          "What is the speaker's position?",
+          "Evaluate several scenarios before approval."
+        ],
+        [
+          "Why is a sales increase not guaranteed?",
+          "Buyers may still have concerns about price or location."
+        ],
+        [
+          "What is the financial risk?",
+          "Additional construction-period financing."
+        ],
+        [
+          "What scenarios are suggested?",
+          "Base case and downside case."
+        ],
+        [
+          "What counterargument is acknowledged?",
+          "Further analysis may delay the decision."
+        ],
+        [
+          "What is the conclusion?",
+          "Conduct a short, targeted assessment."
+        ]
+      ],
+      "vocab": [
+        [
+          "position",
+          "quan điểm",
+          "State your position clearly.",
+          "pəˈzɪʃən",
+          "take a position",
+          "viewpoint",
+          "—",
+          "position on"
+        ],
+        [
+          "claim",
+          "luận điểm, khẳng định",
+          "Support your claim.",
+          "kleɪm",
+          "make a claim",
+          "assertion",
+          "—",
+          "claim that"
+        ],
+        [
+          "guarantee",
+          "đảm bảo",
+          "Sales are not guaranteed.",
+          "ˌɡærənˈtiː",
+          "guarantee an outcome",
+          "ensure",
+          "—",
+          "guarantee that"
+        ],
+        [
+          "moderately",
+          "ở mức vừa phải",
+          "Sales improved moderately.",
+          "ˈmɑːdərətli",
+          "moderately higher",
+          "somewhat",
+          "dramatically (đối chiếu)",
+          "trạng từ"
+        ],
+        [
+          "downside case",
+          "kịch bản bất lợi",
+          "Test a downside case.",
+          "ˈdaʊnsaɪd keɪs",
+          "downside scenario",
+          "adverse case",
+          "upside case",
+          "under a downside case"
+        ],
+        [
+          "counterargument",
+          "phản biện",
+          "Address the counterargument.",
+          "ˈkaʊntərˌɑːrɡjəmənt",
+          "consider a counterargument",
+          "objection",
+          "—",
+          "counterargument to"
+        ],
+        [
+          "reasonable",
+          "hợp lý",
+          "This is a reasonable concern.",
+          "ˈriːzənəbəl",
+          "reasonable assumption",
+          "fair",
+          "unreasonable",
+          "reasonable to V"
+        ],
+        [
+          "targeted",
+          "có trọng tâm",
+          "Conduct a targeted assessment.",
+          "ˈtɑːrɡətɪd",
+          "targeted review",
+          "focused",
+          "unfocused",
+          "targeted at"
+        ],
+        [
+          "on balance",
+          "xét tổng thể",
+          "On balance, we should proceed.",
+          "ɑːn ˈbæləns",
+          "on balance, ...",
+          "all things considered",
+          "—",
+          "trạng từ nối"
+        ],
+        [
+          "justify",
+          "biện minh, chứng minh hợp lý",
+          "Justify the recommendation.",
+          "ˈdʒʌstəfaɪ",
+          "justify a decision",
+          "support with reasons",
+          "—",
+          "justify + noun/V-ing"
+        ],
+        [
+          "argument",
+          "lập luận",
+          "Build a strong argument.",
+          "ˈɑːrɡjəmənt",
+          "argument for/against",
+          "reasoning",
+          "—",
+          "argument for/against"
+        ],
+        [
+          "conclusion",
+          "kết luận",
+          "Draw a balanced conclusion.",
+          "kənˈkluːʒən",
+          "reach a conclusion",
+          "finding",
+          "premise (đối chiếu)",
+          "conclusion about"
+        ]
+      ],
+      "exercises": [
+        [
+          "Quan điểm của tôi là chúng ta nên kiểm tra cả hai phương án.",
+          "my position",
+          "My position is that we should test both options.",
+          "I believe we should assess both alternatives.",
+          "Claim."
+        ],
+        [
+          "Lý do chủ yếu là các giả định chưa chắc chắn.",
+          "mainly because",
+          "This is mainly because the assumptions remain uncertain.",
+          "The main reason is the uncertainty surrounding the assumptions.",
+          "Reason."
+        ],
+        [
+          "Ví dụ, thu tiền chậm có thể làm tăng nhu cầu vốn.",
+          "for instance",
+          "For instance, delayed collections may increase funding requirements.",
+          "For example, slower collections could increase funding needs.",
+          "Example."
+        ],
+        [
+          "Đúng là phương án rẻ hơn. Tuy nhiên, nó có nhiều rủi ro hơn.",
+          "it is true",
+          "It is true that the option is cheaper. However, it involves more risk.",
+          "Although the option is cheaper, it carries greater risk.",
+          "Concession."
+        ],
+        [
+          "Xét tổng thể, tôi đề xuất phân tích thêm.",
+          "on balance",
+          "On balance, I would recommend further analysis.",
+          "All things considered, I suggest conducting further analysis.",
+          "Conclusion."
+        ],
+        [
+          "Tôi cho rằng đề xuất có tiềm năng, nhưng bằng chứng chưa đủ.",
+          "claim",
+          "I believe the proposal has potential, but the evidence is insufficient.",
+          "The proposal appears promising, although the available evidence is limited.",
+          "Hedge."
+        ],
+        [
+          "Doanh số tăng không được đảm bảo.",
+          "guarantee",
+          "An increase in sales is not guaranteed.",
+          "There is no guarantee that sales will increase.",
+          "Passive."
+        ],
+        [
+          "Chúng tôi cần kiểm tra cả kịch bản cơ sở và bất lợi.",
+          "downside",
+          "We need to test both a base case and a downside case.",
+          "We should assess the central and adverse scenarios.",
+          "Both."
+        ],
+        [
+          "Một số đồng nghiệp có thể lập luận rằng việc rà soát sẽ làm chậm quyết định.",
+          "argue that",
+          "Some colleagues may argue that the review will delay the decision.",
+          "Some may argue that further assessment could slow the decision-making process.",
+          "Counterargument."
+        ],
+        [
+          "Đó là mối quan ngại hợp lý, nhưng chúng ta có thể rà soát có trọng tâm.",
+          "reasonable",
+          "That is a reasonable concern, but we can conduct a targeted review.",
+          "The concern is valid, although a focused review is possible.",
+          "Acknowledge."
+        ],
+        [
+          "Tôi không muốn đưa ra kết luận chỉ dựa trên một giả định.",
+          "",
+          "I do not want to draw a conclusion based on a single assumption.",
+          "We should avoid reaching conclusions on the basis of just one assumption.",
+          "Based on."
+        ],
+        [
+          "Nếu doanh số chỉ cải thiện nhẹ, lợi ích có thể không bù được chi phí.",
+          "",
+          "If sales improve only slightly, the benefits may not offset the costs.",
+          "A modest improvement in sales might be insufficient to cover the additional costs.",
+          "Condition."
+        ],
+        [
+          "Cần giải thích vì sao lợi ích tiềm năng lớn hơn rủi ro.",
+          "",
+          "We need to explain why the potential benefits outweigh the risks.",
+          "We should justify why the expected advantages exceed the risks.",
+          "Outweigh."
+        ],
+        [
+          "Một ví dụ cụ thể có thể giúp người nghe hiểu lập luận.",
+          "",
+          "A concrete example can help the audience understand the argument.",
+          "A specific illustration can make the reasoning clearer.",
+          "Example."
+        ],
+        [
+          "Chúng ta có thể phản hồi nhanh với thị trường mà vẫn kiểm tra các giả định trọng yếu.",
+          "",
+          "We can respond quickly to the market while still validating the key assumptions.",
+          "A timely market response is compatible with checking the critical assumptions.",
+          "While V-ing."
+        ],
+        [
+          "Tôi thừa nhận rằng dữ liệu còn hạn chế, vì vậy kết luận chỉ mang tính sơ bộ.",
+          "",
+          "I acknowledge that the data is limited, so the conclusion is preliminary.",
+          "Given the limited data, I consider the conclusion provisional.",
+          "Reason and result."
+        ],
+        [
+          "Xét cả lợi ích, chi phí và rủi ro, tôi đề xuất rà soát ngắn trước khi phê duyệt.",
+          "",
+          "Considering the benefits, costs, and risks, I recommend a short review before approval.",
+          "On balance, I would recommend a brief assessment before approving the proposal.",
+          "Balanced conclusion."
+        ]
+      ],
+      "paragraph": [
+        "Quan điểm của tôi là chúng ta cần kiểm tra đề xuất trước khi phê duyệt. Lý do chính là hiệu quả phụ thuộc vào cả doanh số và thời điểm thu tiền. Ví dụ, lịch thanh toán dài hơn có thể tăng nhu cầu vốn. Đúng là phương án linh hoạt có thể giúp dự án cạnh tranh hơn; tuy nhiên, doanh số tăng không được đảm bảo. Xét tổng thể, tôi đề xuất rà soát có trọng tâm cả kịch bản cơ sở và bất lợi trước khi quyết định.",
+        "My position is that we need to assess the proposal before approval. This is mainly because its financial performance depends on both sales and the timing of cash collections. For instance, a longer payment schedule may increase funding requirements. It is true that flexible terms could make the project more competitive; however, higher sales are not guaranteed. On balance, I recommend a targeted review of both the base and downside cases before making a decision.",
+        "Kiểm tra chuỗi luận điểm → lý do → ví dụ → phản biện → kết luận."
+      ]
+    },
     "61": {
       "vi": "Tư duy theo cụm từ – dịch tự nhiên",
       "objectives": [
