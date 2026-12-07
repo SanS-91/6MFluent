@@ -293,14 +293,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Doanh số thấp hơn dự báo, nhưng không thể từ đó suy ra chiến lược đã thất bại.",
         "",
         "Sales are below forecast, but it does not follow that the strategy has failed.",
-        "",
+        "Below-forecast sales alone do not establish that the strategy has failed.",
         "+ clause"
       ],
       [
         "Nếu giả định được chứng minh là sai, kết luận sẽ cần điều chỉnh.",
         "",
         "Were the assumption to prove incorrect, the conclusion would need to be revised.",
-        "",
+        "If the assumption turned out to be wrong, we would need to revise the conclusion.",
         "formal conditional inversion"
       ],
       [
@@ -551,14 +551,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "diagnosis of"
       ],
       [
-        "coherent",
-        "mạch lạc",
-        "Develop a coherent argument rather than listing facts.",
-        "koʊˈhɪrənt",
-        "coherent explanation",
-        "logical",
-        "incoherent",
-        "adjective"
+        "root cause",
+        "nguyên nhân gốc rễ",
+        "Identify the root cause before selecting an intervention.",
+        "ruːt kɔz",
+        "address the root cause",
+        "underlying cause",
+        "symptom",
+        "root cause of"
       ],
       [
         "interdependent",
@@ -642,14 +642,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Mức độ thành phố hưởng lợi phụ thuộc vào cách nhà ở và việc làm được phân bổ.",
         "",
         "The extent to which the city benefits depends on how housing and employment are distributed.",
-        "",
+        "How much the city benefits depends on the distribution of housing and employment.",
         "noun clause as subject"
       ],
       [
         "Khả năng tiếp cận không chỉ ảnh hưởng nhu cầu mà còn ảnh hưởng phân bố phát triển.",
         "",
         "Not only does accessibility affect demand, but it also influences the distribution of development.",
-        "",
+        "Accessibility influences both demand and the location of development.",
         "đảo trợ động từ khi not only đứng đầu"
       ],
       [
@@ -920,14 +920,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "+ object"
       ],
       [
-        "discretion",
-        "quyền tự quyết",
-        "Managers have discretion over staffing arrangements.",
-        "dɪˈskreʃən",
-        "exercise discretion",
-        "latitude",
-        "constraint",
-        "discretion over"
+        "counterargument",
+        "lập luận phản biện",
+        "Address the strongest counterargument fairly.",
+        "ˈkaʊntərˌɑrɡjumənt",
+        "raise a counterargument",
+        "objection",
+        "supporting argument",
+        "counterargument to"
       ]
     ],
     "exercises": [
@@ -991,14 +991,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Trái lại, biện pháp bảo vệ này làm đề xuất dễ bảo vệ hơn chứ không làm nó yếu đi.",
         "",
         "Far from weakening the proposal, this safeguard makes it more defensible.",
-        "",
+        "This safeguard strengthens the proposal rather than undermining it.",
         "far from + V-ing/noun"
       ],
       [
         "Phải thừa nhận làm từ xa có thể giảm tương tác tự nhiên; tuy nhiên cố vấn có kế hoạch có thể xử lý lo ngại đó.",
         "",
         "Admittedly, remote work may reduce informal interaction; nevertheless, planned mentoring could address that concern.",
-        "",
+        "Granted, remote working may limit informal interaction, but structured mentoring could mitigate that concern.",
         "concession + contrast"
       ],
       [
@@ -1340,14 +1340,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Mặc dù cả hai lo ngại có thể có cơ sở, bằng chứng hỗ trợ mỗi bên khác nhau.",
         "",
         "While both concerns may be valid, the evidence supporting each differs.",
-        "",
+        "Both concerns may be legitimate, although they rest on different evidence.",
         "concessive clause"
       ],
       [
         "Thay vì xem các lựa chọn loại trừ nhau, chúng ta có thể xem xét cách tiếp cận phân kỳ.",
         "",
         "Rather than treating the options as mutually exclusive, we could explore a phased approach.",
-        "",
+        "We could consider phasing instead of assuming that the alternatives exclude each other.",
         "rather than + V-ing"
       ],
       [
@@ -1689,14 +1689,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Liệu chúng ta có thể thống nhất tiêu chí ra quyết định trước khi tranh luận phương án ưu tiên?",
         "",
         "Could we agree on the decision criteria before debating the preferred option?",
-        "",
+        "Could we establish the decision criteria first and then discuss which option is preferable?",
         "before + V-ing"
       ],
       [
         "Điều còn phải thống nhất là bằng chứng cần có để phê duyệt triển khai.",
         "",
         "What remains to be agreed is the evidence required for implementation approval.",
-        "",
+        "The outstanding question is what evidence is needed for implementation approval.",
         "what-clause + is"
       ],
       [
@@ -1755,21 +1755,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Trả lời không chuẩn bị: What evidence would change your mind?",
     "structures": [
       [
-        "Reformulate the message",
+        "S + could + V but does not guarantee + noun",
         "Could vs guarantee.",
         "Better connectivity could support demand but does not guarantee price growth.",
         "Kết nối tốt hơn có thể hỗ trợ nhu cầu nhưng không bảo đảm tăng giá.",
         "Improved accessibility may strengthen demand without ensuring higher prices."
       ],
       [
-        "Reformulate the message",
+        "S + may already be + past participle",
         "May already.",
         "Some expectations may already be reflected in land prices.",
         "Một phần kỳ vọng có thể đã được phản ánh vào giá đất.",
         "Part of the anticipated upside may already be priced in."
       ],
       [
-        "Reformulate the message",
+        "distinguish A from B",
         "Distinguish from.",
         "We need to separate current value from upside contingent on future infrastructure.",
         "Cần tách giá trị hiện tại khỏi phần giá trị phụ thuộc hạ tầng tương lai.",
@@ -2038,14 +2038,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Xét tổng thể, đánh giá thêm có cơ sở nhưng triển khai còn quá sớm.",
         "",
         "On balance, further evaluation is justified, but implementation is premature.",
-        "",
+        "Overall, the evidence supports further assessment rather than immediate implementation.",
         "sentence adverbial"
       ],
       [
         "Trừ khi lợi ích thương mại được kiểm chứng, khó có cơ sở cho cam kết bổ sung.",
         "",
         "Unless the commercial benefit can be validated, the additional commitment is difficult to justify.",
-        "",
+        "The extra commitment would be difficult to justify without evidence of the commercial benefit.",
         "unless + clause"
       ],
       [
