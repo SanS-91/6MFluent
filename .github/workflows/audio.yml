@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'curriculum.js'
+      - 'curriculum-quality.js'
+      - 'month06-*.js'
       - 'scripts/generate_audio.py'
       - '.github/workflows/audio.yml'
 permissions:
