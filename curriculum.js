@@ -21468,6 +21468,1576 @@ window.FLUENT_DATA = {
         "Đại từ trong cụm tách được: figure it out, put it off, pass it on."
       ]
     },
+    "67": {
+      "vi": "Diễn đạt cảm xúc tự nhiên",
+      "objectives": [
+        "Gọi tên cảm xúc bằng cụm từ tự nhiên.",
+        "Diễn đạt mức độ và nguyên nhân cảm xúc.",
+        "Phân biệt cảm xúc nhất thời với trạng thái lâu dài."
+      ],
+      "warmup": "5 phút: nhớ lại 5 cụm từ cũ; kể một trải nghiệm bằng 3 câu không nhìn đáp án.",
+      "structures": [
+        [
+          "feel a bit overwhelmed",
+          "Cảm thấy hơi quá tải.",
+          "I feel a bit overwhelmed by everything I need to do.",
+          "Tôi thấy hơi quá tải vì mọi việc cần làm.",
+          "Overwhelmed by/with."
+        ],
+        [
+          "be relieved to + V",
+          "Nhẹ nhõm khi làm/biết điều gì.",
+          "I was relieved to hear the good news.",
+          "Tôi nhẹ nhõm khi nghe tin tốt.",
+          "Relieved to hear; relieved that."
+        ],
+        [
+          "look forward to + N/V-ing",
+          "Mong chờ.",
+          "I'm looking forward to seeing my friends.",
+          "Tôi mong được gặp bạn bè.",
+          "To là giới từ."
+        ],
+        [
+          "be hard on oneself",
+          "Khắt khe với bản thân.",
+          "I tend to be too hard on myself.",
+          "Tôi có xu hướng quá khắt khe với bản thân.",
+          "On + reflexive pronoun."
+        ],
+        [
+          "feel at ease with + N",
+          "Cảm thấy thoải mái.",
+          "I feel at ease with my new colleagues.",
+          "Tôi thấy thoải mái với đồng nghiệp mới.",
+          "At ease with/around."
+        ]
+      ],
+      "transcript": "Last week was more demanding than I had expected. I had several deadlines at work, and I was also trying to keep up with my English studies. By Wednesday evening, I felt a bit overwhelmed. I had spent the whole day moving from one task to another, yet I still felt as if I had not accomplished much. When a colleague asked how I was doing, I admitted that I was struggling to switch off after work. She told me that she sometimes felt the same way and that taking a proper break was not a waste of time.\n\nThat evening, I decided to go for a walk instead of opening my laptop again. At first, I felt guilty about leaving a few tasks unfinished. After a while, however, I began to feel more at ease. I realized that I had been putting unnecessary pressure on myself. The following morning, I was relieved to find that the issues I had been worrying about were manageable. I asked for help with one task and made a realistic plan for the rest.\n\nOn Friday, I had a short conversation in English with a colleague. I was nervous at first, but I was pleasantly surprised by how much I could express without preparing a script. I still made a few mistakes, but they did not prevent us from understanding each other. I felt proud of myself for giving it a try.\n\nNow I am looking forward to practicing again. I know that some days will be frustrating, and others will be rewarding. Rather than being hard on myself whenever things do not go as planned, I try to notice what went well and what I can improve. It makes learning feel much more manageable.",
+      "questions": [
+        [
+          "Why did the speaker feel overwhelmed?",
+          "Several work deadlines and English studies."
+        ],
+        [
+          "What did the colleague suggest?",
+          "Taking a proper break."
+        ],
+        [
+          "Why did the speaker initially feel guilty?",
+          "Leaving tasks unfinished."
+        ],
+        [
+          "What was the speaker relieved to discover?",
+          "The issues were manageable."
+        ],
+        [
+          "What was surprising about the English conversation?",
+          "The speaker could express quite a lot without a script."
+        ],
+        [
+          "How does the speaker approach mistakes now?",
+          "Notices what went well and what can improve."
+        ]
+      ],
+      "vocab": [
+        [
+          "overwhelmed",
+          "quá tải",
+          "I felt overwhelmed by my workload.",
+          "ˌoʊvərˈwelmd",
+          "feel overwhelmed by tasks",
+          "overloaded",
+          "at ease",
+          "by/with"
+        ],
+        [
+          "switch off",
+          "ngừng nghĩ về công việc",
+          "I find it hard to switch off.",
+          "swɪtʃ ɔːf",
+          "switch off after work",
+          "unwind",
+          "stay engaged",
+          "intransitive in this sense"
+        ],
+        [
+          "admit",
+          "thừa nhận",
+          "I admitted that I was tired.",
+          "ədˈmɪt",
+          "admit a mistake",
+          "acknowledge",
+          "deny",
+          "admit that/V-ing"
+        ],
+        [
+          "guilty",
+          "cảm thấy áy náy",
+          "I felt guilty about taking a break.",
+          "ˈɡɪlti",
+          "feel guilty about resting",
+          "remorseful",
+          "untroubled",
+          "about + N/V-ing"
+        ],
+        [
+          "at ease",
+          "thoải mái",
+          "I felt more at ease.",
+          "ət iːz",
+          "feel at ease",
+          "relaxed",
+          "tense",
+          "with/around"
+        ],
+        [
+          "relieved",
+          "nhẹ nhõm",
+          "I was relieved to hear the news.",
+          "rɪˈliːvd",
+          "relieved to hear",
+          "reassured",
+          "worried",
+          "to V/that"
+        ],
+        [
+          "manageable",
+          "có thể xử lý được",
+          "The tasks are manageable.",
+          "ˈmænɪdʒəbəl",
+          "manageable workload",
+          "achievable",
+          "unmanageable",
+          "manageable for"
+        ],
+        [
+          "pleasantly surprised",
+          "bất ngờ tích cực",
+          "I was pleasantly surprised by the result.",
+          "ˈplezəntli sərˈpraɪzd",
+          "be pleasantly surprised by",
+          "delighted",
+          "disappointed",
+          "by/at"
+        ],
+        [
+          "proud of",
+          "tự hào về",
+          "I'm proud of my progress.",
+          "praʊd əv",
+          "proud of progress",
+          "pleased with",
+          "ashamed of",
+          "of + N/V-ing"
+        ],
+        [
+          "give it a try",
+          "thử xem sao",
+          "I decided to give it a try.",
+          "ɡɪv ɪt ə traɪ",
+          "give it a try",
+          "try it",
+          "—",
+          "fixed chunk"
+        ],
+        [
+          "rewarding",
+          "đáng công sức",
+          "Learning is rewarding.",
+          "rɪˈwɔːrdɪŋ",
+          "rewarding experience",
+          "fulfilling",
+          "unrewarding",
+          "rewarding for"
+        ],
+        [
+          "look forward to",
+          "mong chờ",
+          "I look forward to hearing from you.",
+          "lʊk ˈfɔːrwərd tə",
+          "look forward to meeting",
+          "eagerly anticipate",
+          "dread",
+          "to + V-ing/N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi thấy hơi quá tải vì mọi việc cần làm.",
+          "feel a bit overwhelmed",
+          "I feel a bit overwhelmed by everything I need to do.",
+          "",
+          "Overwhelmed by/with."
+        ],
+        [
+          "Tôi nhẹ nhõm khi nghe tin tốt.",
+          "be relieved to + V",
+          "I was relieved to hear the good news.",
+          "",
+          "Relieved to hear; relieved that."
+        ],
+        [
+          "Tôi mong được gặp bạn bè.",
+          "look forward to + N/V-ing",
+          "I'm looking forward to seeing my friends.",
+          "",
+          "To là giới từ."
+        ],
+        [
+          "Tôi có xu hướng quá khắt khe với bản thân.",
+          "be hard on oneself",
+          "I tend to be too hard on myself.",
+          "",
+          "On + reflexive pronoun."
+        ],
+        [
+          "Tôi thấy thoải mái với đồng nghiệp mới.",
+          "feel at ease with + N",
+          "I feel at ease with my new colleagues.",
+          "",
+          "At ease with/around."
+        ],
+        [
+          "Tôi khó ngừng nghĩ về công việc sau khi về nhà.",
+          "I find …",
+          "I find it hard to switch off after I get home.",
+          "I struggle to unwind after work.",
+          "Switch off nghĩa bóng."
+        ],
+        [
+          "Tôi cảm thấy áy náy vì nghỉ giải lao.",
+          "I felt …",
+          "I felt guilty about taking a break.",
+          "I felt bad about taking a break.",
+          "About V-ing."
+        ],
+        [
+          "Cô ấy thừa nhận rằng mình đang mệt.",
+          "She admitted …",
+          "She admitted that she was tired.",
+          "She acknowledged that she was exhausted.",
+          "Admit that."
+        ],
+        [
+          "Công việc có vẻ dễ xử lý hơn tôi nghĩ.",
+          "The workload …",
+          "The workload seems more manageable than I expected.",
+          "The work looks less overwhelming than I thought.",
+          "Manageable."
+        ],
+        [
+          "Tôi bất ngờ tích cực về kết quả.",
+          "",
+          "I was pleasantly surprised by the result.",
+          "The result was a pleasant surprise.",
+          "Surprised by."
+        ],
+        [
+          "Tôi tự hào vì đã thử nói tiếng Anh.",
+          "",
+          "I'm proud of myself for trying to speak English.",
+          "I'm proud that I gave English speaking a try.",
+          "Proud of; for V-ing."
+        ],
+        [
+          "Việc học đôi khi gây nản lòng nhưng cũng rất đáng công sức.",
+          "",
+          "Learning can be frustrating at times, but it is also very rewarding.",
+          "Learning has frustrating moments, but it can be fulfilling.",
+          "Frustrating describes experience."
+        ],
+        [
+          "Tôi không muốn tự gây áp lực không cần thiết.",
+          "",
+          "I don't want to put unnecessary pressure on myself.",
+          "I don't want to be unnecessarily hard on myself.",
+          "Pressure on."
+        ],
+        [
+          "Tôi thấy nhẹ nhõm khi biết không có lỗi nghiêm trọng.",
+          "",
+          "I was relieved to learn that there were no serious errors.",
+          "It was a relief to find out there were no major mistakes.",
+          "Relief noun."
+        ],
+        [
+          "Tôi sẽ thử xem sao thay vì lo về lỗi sai.",
+          "",
+          "I'll give it a try instead of worrying about mistakes.",
+          "I'll try it rather than worry about making mistakes.",
+          "Instead of V-ing."
+        ],
+        [
+          "Mặc dù ngày hôm qua rất mệt mỏi, tôi vẫn thấy hài lòng với tiến bộ của mình.",
+          "",
+          "Although yesterday was exhausting, I'm still pleased with my progress.",
+          "Despite a tiring day yesterday, I feel good about the progress I've made.",
+          "Exhausting vs exhausted."
+        ]
+      ],
+      "paragraph": [
+        "Tuần trước tôi thấy hơi quá tải vì công việc. Tôi cảm thấy áy náy khi nghỉ ngơi, nhưng sau đó tôi thấy thoải mái hơn. Tôi nhẹ nhõm khi biết các vấn đề đều có thể xử lý được. Tôi tự hào vì đã thử nói tiếng Anh mà không chuẩn bị trước. Tôi mong chờ lần luyện tập tiếp theo.",
+        "Last week, I felt a bit overwhelmed by work. I felt guilty about taking a break, but afterward I felt more at ease. I was relieved to learn that the issues were manageable. I was proud of myself for giving English speaking a try without preparing in advance. I'm looking forward to my next practice session.",
+        "Dùng feel/ be + adjective, các giới từ cố định và cụm cảm xúc."
+      ]
+    },
+    "68": {
+      "vi": "Kể trải nghiệm cá nhân và bài học rút ra",
+      "objectives": [
+        "Kể trải nghiệm có bối cảnh và kết quả.",
+        "Dùng cụm từ phản ánh thay đổi nhận thức.",
+        "Diễn đạt bài học cá nhân bằng giọng tự nhiên."
+      ],
+      "warmup": "5 phút: nhớ lại 5 cụm từ cũ; kể một trải nghiệm bằng 3 câu không nhìn đáp án.",
+      "structures": [
+        [
+          "I remember + V-ing",
+          "Nhớ một việc đã trải qua.",
+          "I remember feeling nervous on my first day.",
+          "Tôi nhớ mình đã lo lắng ngày đầu tiên.",
+          "Remember to V là nhớ phải làm."
+        ],
+        [
+          "It took me a while to + V",
+          "Mất một thời gian để làm quen.",
+          "It took me a while to settle in.",
+          "Tôi mất một thời gian để hòa nhập.",
+          "Take + person + time + to V."
+        ],
+        [
+          "I ended up + V-ing",
+          "Cuối cùng lại làm việc khác dự kiến.",
+          "I ended up staying longer than planned.",
+          "Cuối cùng tôi ở lại lâu hơn dự kiến.",
+          "End up V-ing."
+        ],
+        [
+          "What surprised me was + N/clause",
+          "Nêu điều bất ngờ.",
+          "What surprised me was how friendly everyone was.",
+          "Điều khiến tôi bất ngờ là mọi người thân thiện đến vậy.",
+          "How + adj + S + V."
+        ],
+        [
+          "Looking back, + clause",
+          "Nhìn lại trải nghiệm.",
+          "Looking back, I'm glad I took the opportunity.",
+          "Nhìn lại, tôi vui vì đã nắm lấy cơ hội.",
+          "Cụm mở đầu."
+        ]
+      ],
+      "transcript": "A few years ago, I signed up for a weekend cooking class even though I had very little experience preparing complicated dishes. I remember feeling rather nervous when I arrived because most of the other participants seemed to know what they were doing. The instructor asked us to introduce ourselves and work in pairs. I was paired with a woman who cooked regularly for her family. She was patient and explained several techniques that I had never tried before.\n\nIt took me a while to get the hang of chopping vegetables quickly without making a mess. At one point, I added too much seasoning and thought I had ruined the dish. Instead of starting over, the instructor showed me how to balance the flavors with a few additional ingredients. What surprised me was how much a small adjustment could improve the result. I ended up enjoying the process far more than I had expected.\n\nDuring the break, I had a conversation with my partner about why we had joined the class. She wanted to learn new recipes, whereas I mainly wanted to try something outside my usual routine. We discovered that we had several interests in common and exchanged contact details. We have stayed in touch ever since, although we do not meet very often.\n\nLooking back, I'm glad I stepped out of my comfort zone. I did not become an expert cook in a single weekend, but I gained confidence in trying unfamiliar things. The experience also changed my attitude toward mistakes. I used to see mistakes as a sign that I was not good at something. Now I try to see them as opportunities to learn. Whenever I find a new activity intimidating, I remind myself that I do not need to be good at it before I begin.",
+      "questions": [
+        [
+          "Why did the speaker feel nervous?",
+          "Others seemed more experienced."
+        ],
+        [
+          "Who was the speaker paired with?",
+          "A woman who cooked regularly."
+        ],
+        [
+          "What mistake did the speaker make?",
+          "Added too much seasoning."
+        ],
+        [
+          "How was the dish improved?",
+          "By balancing flavors with additional ingredients."
+        ],
+        [
+          "Why did the speaker join the class?",
+          "To try something outside the usual routine."
+        ],
+        [
+          "What changed afterward?",
+          "Attitude toward mistakes and unfamiliar activities."
+        ]
+      ],
+      "vocab": [
+        [
+          "sign up for",
+          "đăng ký",
+          "I signed up for a class.",
+          "saɪn ʌp fər",
+          "sign up for a course",
+          "register for",
+          "withdraw from",
+          "for + N"
+        ],
+        [
+          "settle in",
+          "hòa nhập",
+          "It took time to settle in.",
+          "ˈsetəl ɪn",
+          "settle in at work",
+          "adjust",
+          "—",
+          "intransitive"
+        ],
+        [
+          "get the hang of",
+          "nắm được cách làm",
+          "I'm getting the hang of it.",
+          "ɡet ðə hæŋ əv",
+          "get the hang of cooking",
+          "learn how to",
+          "—",
+          "of + N/V-ing"
+        ],
+        [
+          "make a mess",
+          "làm bừa bộn",
+          "Don't make a mess.",
+          "meɪk ə mes",
+          "make a mess in the kitchen",
+          "create disorder",
+          "tidy up",
+          "in + place"
+        ],
+        [
+          "seasoning",
+          "gia vị nêm",
+          "Add a little seasoning.",
+          "ˈsiːzənɪŋ",
+          "add seasoning",
+          "flavoring",
+          "—",
+          "seasoning for"
+        ],
+        [
+          "ruin",
+          "làm hỏng",
+          "I thought I had ruined it.",
+          "ˈruːɪn",
+          "ruin a dish",
+          "spoil",
+          "restore",
+          "ruin + N"
+        ],
+        [
+          "start over",
+          "làm lại từ đầu",
+          "We don't need to start over.",
+          "stɑːrt ˈoʊvər",
+          "start over from scratch",
+          "begin again",
+          "continue",
+          "intransitive"
+        ],
+        [
+          "end up",
+          "cuối cùng lại",
+          "I ended up staying late.",
+          "end ʌp",
+          "end up enjoying it",
+          "eventually",
+          "—",
+          "V-ing/adjective"
+        ],
+        [
+          "in common",
+          "chung",
+          "We have a lot in common.",
+          "ɪn ˈkɑːmən",
+          "have interests in common",
+          "share interests",
+          "—",
+          "have X in common"
+        ],
+        [
+          "stay in touch",
+          "giữ liên lạc",
+          "Let's stay in touch.",
+          "steɪ ɪn tʌtʃ",
+          "stay in touch with friends",
+          "keep in contact",
+          "lose touch",
+          "with"
+        ],
+        [
+          "comfort zone",
+          "vùng an toàn",
+          "I left my comfort zone.",
+          "ˈkʌmfərt zoʊn",
+          "step out of your comfort zone",
+          "familiar territory",
+          "—",
+          "out of"
+        ],
+        [
+          "intimidating",
+          "gây e ngại",
+          "It looked intimidating.",
+          "ɪnˈtɪmədeɪtɪŋ",
+          "an intimidating task",
+          "daunting",
+          "reassuring",
+          "intimidating for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi nhớ mình đã lo lắng ngày đầu tiên.",
+          "I remember + V-ing",
+          "I remember feeling nervous on my first day.",
+          "",
+          "Remember to V là nhớ phải làm."
+        ],
+        [
+          "Tôi mất một thời gian để hòa nhập.",
+          "It took me a while to + V",
+          "It took me a while to settle in.",
+          "",
+          "Take + person + time + to V."
+        ],
+        [
+          "Cuối cùng tôi ở lại lâu hơn dự kiến.",
+          "I ended up + V-ing",
+          "I ended up staying longer than planned.",
+          "",
+          "End up V-ing."
+        ],
+        [
+          "Điều khiến tôi bất ngờ là mọi người thân thiện đến vậy.",
+          "What surprised me was + N/clause",
+          "What surprised me was how friendly everyone was.",
+          "",
+          "How + adj + S + V."
+        ],
+        [
+          "Nhìn lại, tôi vui vì đã nắm lấy cơ hội.",
+          "Looking back, + clause",
+          "Looking back, I'm glad I took the opportunity.",
+          "",
+          "Cụm mở đầu."
+        ],
+        [
+          "Tôi đăng ký một khóa học cuối tuần.",
+          "I signed …",
+          "I signed up for a weekend course.",
+          "I registered for a weekend class.",
+          "Sign up for."
+        ],
+        [
+          "Tôi đang dần nắm được cách sử dụng phần mềm.",
+          "I'm getting …",
+          "I'm getting the hang of using the software.",
+          "I'm gradually learning how to use the software.",
+          "Of V-ing."
+        ],
+        [
+          "Tôi nghĩ mình đã làm hỏng món ăn.",
+          "I thought …",
+          "I thought I had ruined the dish.",
+          "I thought I'd spoiled the dish.",
+          "Past perfect."
+        ],
+        [
+          "Chúng tôi không cần làm lại từ đầu.",
+          "We don't …",
+          "We don't need to start over.",
+          "We don't have to begin from scratch.",
+          "Start over."
+        ],
+        [
+          "Chúng tôi có nhiều sở thích chung.",
+          "",
+          "We have a lot of interests in common.",
+          "We share several interests.",
+          "In common."
+        ],
+        [
+          "Chúng tôi vẫn giữ liên lạc kể từ đó.",
+          "",
+          "We've stayed in touch ever since.",
+          "We've kept in contact since then.",
+          "Present perfect."
+        ],
+        [
+          "Tôi muốn bước ra khỏi vùng an toàn.",
+          "",
+          "I want to step out of my comfort zone.",
+          "I'd like to try something outside my comfort zone.",
+          "Step out of."
+        ],
+        [
+          "Ban đầu nhiệm vụ có vẻ đáng sợ.",
+          "",
+          "The task seemed intimidating at first.",
+          "At first, the task seemed daunting.",
+          "Seemed adj."
+        ],
+        [
+          "Tôi đã học được nhiều hơn dự kiến.",
+          "",
+          "I learned more than I had expected.",
+          "I got more out of it than I expected.",
+          "More than."
+        ],
+        [
+          "Tôi vui vì đã tận dụng cơ hội đó.",
+          "",
+          "I'm glad I took that opportunity.",
+          "I'm happy I made the most of that chance.",
+          "Glad clause."
+        ],
+        [
+          "Trải nghiệm này đã thay đổi cách tôi nhìn nhận lỗi sai.",
+          "",
+          "This experience changed the way I view mistakes.",
+          "The experience changed my attitude toward mistakes.",
+          "Attitude toward."
+        ]
+      ],
+      "paragraph": [
+        "Tôi nhớ mình đã lo lắng khi đăng ký khóa học mới. Tôi mất một thời gian để nắm được cách làm. Cuối cùng tôi lại thích khóa học hơn dự kiến. Điều khiến tôi bất ngờ là mình đã kết bạn với một người có nhiều sở thích chung. Nhìn lại, tôi vui vì đã bước ra khỏi vùng an toàn.",
+        "I remember feeling nervous when I signed up for a new course. It took me a while to get the hang of it. I ended up enjoying the course more than I had expected. What surprised me was that I made a friend with whom I shared several interests. Looking back, I'm glad I stepped out of my comfort zone.",
+        "Kể theo trình tự, dùng past simple và cụm phản ánh trải nghiệm."
+      ]
+    },
+    "69": {
+      "vi": "Thói quen và thay đổi lối sống",
+      "objectives": [
+        "Dùng used to, tend to và be in the habit of.",
+        "Nói về việc xây dựng, duy trì và bỏ thói quen.",
+        "Diễn đạt thay đổi bền vững."
+      ],
+      "warmup": "5 phút: nhớ lại 5 cụm từ cũ; kể một trải nghiệm bằng 3 câu không nhìn đáp án.",
+      "structures": [
+        [
+          "I used to + V, but now + clause",
+          "Đối chiếu thói quen cũ và hiện tại.",
+          "I used to stay up late, but now I go to bed earlier.",
+          "Trước đây tôi hay thức khuya nhưng giờ ngủ sớm hơn.",
+          "Used to + nguyên mẫu."
+        ],
+        [
+          "I'm trying to cut down on + N/V-ing",
+          "Cố giảm một thói quen.",
+          "I'm trying to cut down on screen time.",
+          "Tôi đang cố giảm thời gian dùng màn hình.",
+          "On + N."
+        ],
+        [
+          "get into the habit of + V-ing",
+          "Hình thành thói quen.",
+          "I've gotten into the habit of planning my day.",
+          "Tôi đã hình thành thói quen lên kế hoạch mỗi ngày.",
+          "Gotten là V3 Mỹ."
+        ],
+        [
+          "stick to + N",
+          "Tuân thủ kế hoạch.",
+          "I find it easier to stick to a simple routine.",
+          "Tôi thấy dễ duy trì lịch đơn giản hơn.",
+          "To + N."
+        ],
+        [
+          "make room for + N",
+          "Dành chỗ/thời gian cho.",
+          "I want to make room for activities I enjoy.",
+          "Tôi muốn dành thời gian cho các hoạt động mình thích.",
+          "For + N."
+        ]
+      ],
+      "transcript": "For a long time, I believed that a productive day meant filling every available hour with something useful. I used to check my phone as soon as I woke up, respond to messages during meals, and finish work late at night. Although I was busy, I did not always feel that I was making meaningful progress. I often put off studying English because I thought I needed a long, uninterrupted period of time.\n\nA few months ago, I decided to make some changes. Rather than creating a strict schedule, I started by identifying a few habits that were getting in the way of my goals. I began to cut down on unnecessary screen time and got into the habit of preparing a short to-do list in the morning. I also set aside a regular time for language practice. On busy days, I divided the session into smaller blocks instead of skipping it altogether.\n\nAt first, it was difficult to stick to the routine. I occasionally fell back into my old habits, particularly when work became stressful. Instead of giving up, I tried to identify what had caused the interruption and adjust my plan. Sometimes that meant reducing the number of tasks I expected to finish in one day.\n\nOver time, I found that a realistic routine helped me feel more in control. I had more energy for activities I enjoyed, and I was less likely to feel guilty about taking a break. I still have days when things do not go as planned. However, I no longer treat one difficult day as a reason to abandon the whole routine. My aim is to build habits that fit into my life rather than make my life revolve around a perfect schedule.",
+      "questions": [
+        [
+          "What did the speaker previously consider productive?",
+          "Filling every hour with useful activity."
+        ],
+        [
+          "Why was English often postponed?",
+          "The speaker thought a long uninterrupted period was necessary."
+        ],
+        [
+          "Which habits changed?",
+          "Screen time, planning and regular language practice."
+        ],
+        [
+          "What happened on stressful days?",
+          "Old habits sometimes returned."
+        ],
+        [
+          "How did the speaker respond?",
+          "Identified causes and adjusted the plan."
+        ],
+        [
+          "What is the speaker's ultimate aim?",
+          "Habits that fit real life."
+        ]
+      ],
+      "vocab": [
+        [
+          "uninterrupted",
+          "không gián đoạn",
+          "I need uninterrupted time.",
+          "ˌʌnɪntəˈrʌptɪd",
+          "uninterrupted time",
+          "continuous",
+          "interrupted",
+          "uninterrupted + N"
+        ],
+        [
+          "get in the way of",
+          "cản trở",
+          "Stress gets in the way of learning.",
+          "ɡet ɪn ðə weɪ əv",
+          "get in the way of progress",
+          "interfere with",
+          "facilitate",
+          "of + N/V-ing"
+        ],
+        [
+          "cut down on",
+          "giảm bớt",
+          "I'm cutting down on phone use.",
+          "kʌt daʊn ɑːn",
+          "cut down on screen time",
+          "reduce",
+          "increase",
+          "on + N/V-ing"
+        ],
+        [
+          "get into the habit of",
+          "hình thành thói quen",
+          "Get into the habit of planning.",
+          "ɡet ˈɪntu ðə ˈhæbɪt əv",
+          "get into the habit of reading",
+          "develop a habit",
+          "break a habit",
+          "of V-ing"
+        ],
+        [
+          "set aside",
+          "dành riêng",
+          "I set aside an hour.",
+          "set əˈsaɪd",
+          "set aside time",
+          "reserve",
+          "use up",
+          "set it aside for"
+        ],
+        [
+          "stick to",
+          "duy trì",
+          "I stick to my plan.",
+          "stɪk tə",
+          "stick to a routine",
+          "adhere to",
+          "deviate from",
+          "to + N"
+        ],
+        [
+          "skip",
+          "bỏ qua",
+          "Don't skip the review.",
+          "skɪp",
+          "skip a session",
+          "miss",
+          "attend",
+          "skip + N"
+        ],
+        [
+          "fall back into",
+          "quay lại thói quen cũ",
+          "I fell back into old habits.",
+          "fɔːl bæk ˈɪntu",
+          "fall back into old habits",
+          "revert to",
+          "break free from",
+          "into + N"
+        ],
+        [
+          "in control",
+          "kiểm soát được",
+          "I feel more in control.",
+          "ɪn kənˈtroʊl",
+          "feel in control",
+          "in charge",
+          "out of control",
+          "control of"
+        ],
+        [
+          "abandon",
+          "từ bỏ",
+          "Don't abandon the routine.",
+          "əˈbændən",
+          "abandon a plan",
+          "give up",
+          "maintain",
+          "abandon + N"
+        ],
+        [
+          "revolve around",
+          "xoay quanh",
+          "Life shouldn't revolve around work.",
+          "rɪˈvɑːlv əˈraʊnd",
+          "life revolves around work",
+          "center on",
+          "—",
+          "around + N"
+        ],
+        [
+          "sustainable",
+          "duy trì lâu dài",
+          "Choose a sustainable routine.",
+          "səˈsteɪnəbəl",
+          "sustainable routine",
+          "maintainable",
+          "unsustainable",
+          "sustainable for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Trước đây tôi hay thức khuya nhưng giờ ngủ sớm hơn.",
+          "I used to + V, but now + clause",
+          "I used to stay up late, but now I go to bed earlier.",
+          "",
+          "Used to + nguyên mẫu."
+        ],
+        [
+          "Tôi đang cố giảm thời gian dùng màn hình.",
+          "I'm trying to cut down on + N/V-ing",
+          "I'm trying to cut down on screen time.",
+          "",
+          "On + N."
+        ],
+        [
+          "Tôi đã hình thành thói quen lên kế hoạch mỗi ngày.",
+          "get into the habit of + V-ing",
+          "I've gotten into the habit of planning my day.",
+          "",
+          "Gotten là V3 Mỹ."
+        ],
+        [
+          "Tôi thấy dễ duy trì lịch đơn giản hơn.",
+          "stick to + N",
+          "I find it easier to stick to a simple routine.",
+          "",
+          "To + N."
+        ],
+        [
+          "Tôi muốn dành thời gian cho các hoạt động mình thích.",
+          "make room for + N",
+          "I want to make room for activities I enjoy.",
+          "",
+          "For + N."
+        ],
+        [
+          "Tôi cần một khoảng thời gian không bị gián đoạn.",
+          "I need …",
+          "I need a period of uninterrupted time.",
+          "I need some time without interruptions.",
+          "Uninterrupted + N."
+        ],
+        [
+          "Căng thẳng đôi khi cản trở việc học.",
+          "Stress sometimes …",
+          "Stress sometimes gets in the way of learning.",
+          "Stress can interfere with learning.",
+          "Of V-ing."
+        ],
+        [
+          "Tôi dành riêng một giờ để luyện nói.",
+          "I set …",
+          "I set aside an hour to practice speaking.",
+          "I reserve an hour for speaking practice.",
+          "Set aside."
+        ],
+        [
+          "Tôi không muốn bỏ buổi ôn tập.",
+          "I don't …",
+          "I don't want to skip the review session.",
+          "I'd rather not miss the review session.",
+          "Skip."
+        ],
+        [
+          "Tôi thỉnh thoảng quay lại thói quen cũ.",
+          "",
+          "I occasionally fall back into my old habits.",
+          "I sometimes revert to my old habits.",
+          "Into."
+        ],
+        [
+          "Tôi thấy mình kiểm soát được thời gian hơn.",
+          "",
+          "I feel more in control of my time.",
+          "I feel that I have more control over my time.",
+          "Control of/over."
+        ],
+        [
+          "Một ngày khó khăn không phải lý do để từ bỏ kế hoạch.",
+          "",
+          "One difficult day is not a reason to abandon the plan.",
+          "A bad day doesn't mean you should give up on the plan.",
+          "Abandon."
+        ],
+        [
+          "Tôi không muốn cuộc sống chỉ xoay quanh công việc.",
+          "",
+          "I don't want my life to revolve around work.",
+          "I don't want work to be the center of my life.",
+          "Around."
+        ],
+        [
+          "Tôi cần một thói quen có thể duy trì lâu dài.",
+          "",
+          "I need a sustainable routine.",
+          "I need a routine I can maintain in the long run.",
+          "Sustainable."
+        ],
+        [
+          "Nếu bận, tôi chia buổi học thành những khoảng ngắn hơn.",
+          "",
+          "If I'm busy, I divide my study session into shorter blocks.",
+          "On busy days, I break my study session into smaller chunks.",
+          "Divide into."
+        ],
+        [
+          "Thay vì cố hoàn thành mọi việc, tôi chọn vài ưu tiên quan trọng.",
+          "",
+          "Rather than trying to finish everything, I choose a few key priorities.",
+          "I focus on a few priorities instead of trying to do it all.",
+          "Rather than V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Trước đây tôi thường thức khuya và kiểm tra điện thoại liên tục. Tôi đang cố giảm thời gian dùng màn hình và hình thành thói quen lên kế hoạch mỗi sáng. Tôi dành riêng thời gian học tiếng Anh. Đôi khi tôi quay lại thói quen cũ, nhưng không vì thế mà từ bỏ kế hoạch. Tôi muốn xây dựng một lịch trình có thể duy trì lâu dài.",
+        "I used to stay up late and check my phone constantly. I'm trying to cut down on screen time and get into the habit of planning my day every morning. I set aside time for English. I sometimes fall back into old habits, but I don't abandon my plan because of that. I want to build a sustainable routine.",
+        "Phân biệt used to V, get used to V-ing, get into the habit of V-ing."
+      ]
+    },
+    "70": {
+      "vi": "Giao tiếp và duy trì mối quan hệ",
+      "objectives": [
+        "Dùng cụm từ về kết nối và sự tin tưởng.",
+        "Diễn đạt ranh giới, bất đồng và hỗ trợ lịch sự.",
+        "Nói về quan hệ bạn bè, gia đình và đồng nghiệp."
+      ],
+      "warmup": "5 phút: nhớ lại 5 cụm từ cũ; kể một trải nghiệm bằng 3 câu không nhìn đáp án.",
+      "structures": [
+        [
+          "get along with + person",
+          "Hòa hợp với ai.",
+          "I get along well with my colleagues.",
+          "Tôi hòa hợp với đồng nghiệp.",
+          "With + person."
+        ],
+        [
+          "make time for + N",
+          "Dành thời gian cho ai/việc gì.",
+          "We try to make time for each other.",
+          "Chúng tôi cố dành thời gian cho nhau.",
+          "For + N."
+        ],
+        [
+          "be there for + person",
+          "Ở bên hỗ trợ ai.",
+          "She was there for me when I needed help.",
+          "Cô ấy ở bên tôi khi tôi cần giúp đỡ.",
+          "For + person."
+        ],
+        [
+          "see eye to eye on + N",
+          "Đồng quan điểm.",
+          "We don't always see eye to eye on everything.",
+          "Chúng tôi không phải lúc nào cũng đồng quan điểm về mọi việc.",
+          "On vấn đề; with người."
+        ],
+        [
+          "talk things through",
+          "Trao đổi kỹ để hiểu và giải quyết.",
+          "Let's talk things through before we decide.",
+          "Hãy trao đổi kỹ trước khi quyết định.",
+          "Talk it through."
+        ]
+      ],
+      "transcript": "As people get busier, it can become difficult to maintain close relationships. A friend of mine recently moved to another part of the city, and we no longer see each other as often as we used to. At first, we both assumed that we would naturally find time to meet. After several weeks of postponing plans, we realized that we needed to make time for each other deliberately.\n\nWe agreed to have a short phone call once a week and meet for coffee whenever our schedules allowed. Sometimes one of us has to cancel at the last minute. We try not to take it personally, especially when the other person has a difficult week at work. What matters is that we stay in touch and are there for each other when it counts.\n\nOf course, maintaining a relationship does not mean agreeing on everything. My friend and I have different views about how to spend our free time. She enjoys making spontaneous plans, whereas I prefer to know what I will be doing in advance. We do not always see eye to eye, but we have learned to talk things through rather than assume that the other person is being unreasonable.\n\nI find the same principle useful at work. Getting along with colleagues does not require avoiding every disagreement. It requires listening to different views, respecting boundaries, and being willing to explain your own concerns. When someone makes an effort to understand my perspective, I am more likely to do the same for them.\n\nOver time, I have come to appreciate relationships in which people can be honest without being unkind. Small gestures, such as checking in on someone or remembering something important to them, can mean a great deal. Strong relationships are built through consistent care, not just occasional grand gestures.",
+      "questions": [
+        [
+          "Why do the friends meet less often?",
+          "One moved and both are busy."
+        ],
+        [
+          "How do they stay connected?",
+          "Weekly calls and occasional coffee."
+        ],
+        [
+          "What do they try not to take personally?",
+          "Last-minute cancellations."
+        ],
+        [
+          "How do their preferences differ?",
+          "Spontaneous versus planned activities."
+        ],
+        [
+          "How do they handle disagreements?",
+          "Talk things through."
+        ],
+        [
+          "What builds strong relationships?",
+          "Consistent care and small gestures."
+        ]
+      ],
+      "vocab": [
+        [
+          "maintain",
+          "duy trì",
+          "We maintain close relationships.",
+          "meɪnˈteɪn",
+          "maintain a relationship",
+          "sustain",
+          "neglect",
+          "maintain + N"
+        ],
+        [
+          "deliberately",
+          "có chủ đích",
+          "We deliberately set aside time.",
+          "dɪˈlɪbərətli",
+          "make time deliberately",
+          "intentionally",
+          "accidentally",
+          "adverb"
+        ],
+        [
+          "at the last minute",
+          "phút cuối",
+          "She canceled at the last minute.",
+          "ət ðə læst ˈmɪnət",
+          "cancel at the last minute",
+          "just before",
+          "in advance",
+          "fixed phrase"
+        ],
+        [
+          "take personally",
+          "để bụng",
+          "Don't take the comment personally.",
+          "teɪk ˈpɜːrsənəli",
+          "don't take it personally",
+          "feel personally offended",
+          "—",
+          "take it personally"
+        ],
+        [
+          "when it counts",
+          "khi thực sự cần",
+          "He helps when it counts.",
+          "wen ɪt kaʊnts",
+          "be there when it counts",
+          "when it matters",
+          "—",
+          "fixed phrase"
+        ],
+        [
+          "spontaneous",
+          "tự phát",
+          "I enjoy spontaneous plans.",
+          "spɑːnˈteɪniəs",
+          "spontaneous plans",
+          "unplanned",
+          "prearranged",
+          "spontaneous + N"
+        ],
+        [
+          "see eye to eye",
+          "đồng quan điểm",
+          "We see eye to eye on this.",
+          "siː aɪ tə aɪ",
+          "see eye to eye on priorities",
+          "agree",
+          "disagree",
+          "on/with"
+        ],
+        [
+          "boundary",
+          "ranh giới",
+          "Respect each other's boundaries.",
+          "ˈbaʊndəri",
+          "respect personal boundaries",
+          "limit",
+          "—",
+          "boundary between"
+        ],
+        [
+          "check in on",
+          "hỏi thăm",
+          "I'll check in on her.",
+          "tʃek ɪn ɑːn",
+          "check in on a friend",
+          "see how someone is",
+          "—",
+          "on + person"
+        ],
+        [
+          "gesture",
+          "cử chỉ",
+          "It was a kind gesture.",
+          "ˈdʒestʃər",
+          "a thoughtful gesture",
+          "act",
+          "—",
+          "gesture of"
+        ],
+        [
+          "mean a great deal",
+          "có ý nghĩa rất lớn",
+          "Your support means a great deal to me.",
+          "miːn ə ɡreɪt diːl",
+          "mean a great deal to me",
+          "matter a lot",
+          "mean little",
+          "to person"
+        ],
+        [
+          "thoughtful",
+          "chu đáo",
+          "That was thoughtful of you.",
+          "ˈθɔːtfəl",
+          "thoughtful message",
+          "considerate",
+          "thoughtless",
+          "thoughtful of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi hòa hợp với đồng nghiệp.",
+          "get along with + person",
+          "I get along well with my colleagues.",
+          "",
+          "With + person."
+        ],
+        [
+          "Chúng tôi cố dành thời gian cho nhau.",
+          "make time for + N",
+          "We try to make time for each other.",
+          "",
+          "For + N."
+        ],
+        [
+          "Cô ấy ở bên tôi khi tôi cần giúp đỡ.",
+          "be there for + person",
+          "She was there for me when I needed help.",
+          "",
+          "For + person."
+        ],
+        [
+          "Chúng tôi không phải lúc nào cũng đồng quan điểm về mọi việc.",
+          "see eye to eye on + N",
+          "We don't always see eye to eye on everything.",
+          "",
+          "On vấn đề; with người."
+        ],
+        [
+          "Hãy trao đổi kỹ trước khi quyết định.",
+          "talk things through",
+          "Let's talk things through before we decide.",
+          "",
+          "Talk it through."
+        ],
+        [
+          "Chúng tôi cố duy trì mối quan hệ dù bận rộn.",
+          "We try …",
+          "We try to maintain our relationship despite being busy.",
+          "We make an effort to stay connected even when we're busy.",
+          "Despite V-ing."
+        ],
+        [
+          "Cô ấy hủy cuộc hẹn vào phút cuối.",
+          "She canceled …",
+          "She canceled our plans at the last minute.",
+          "She called off our plans at the last minute.",
+          "At the last minute."
+        ],
+        [
+          "Đừng để bụng lời nhận xét đó.",
+          "Don't take …",
+          "Don't take that comment personally.",
+          "Try not to feel personally offended by that comment.",
+          "Take O personally."
+        ],
+        [
+          "Tôi thích các kế hoạch tự phát.",
+          "I enjoy …",
+          "I enjoy spontaneous plans.",
+          "I like doing things on the spur of the moment.",
+          "Spontaneous."
+        ],
+        [
+          "Chúng ta cần tôn trọng ranh giới của nhau.",
+          "",
+          "We need to respect each other's boundaries.",
+          "We should respect one another's personal limits.",
+          "Each other's."
+        ],
+        [
+          "Tôi sẽ hỏi thăm cô ấy vào tối nay.",
+          "",
+          "I'll check in on her tonight.",
+          "I'll see how she's doing tonight.",
+          "Check in on."
+        ],
+        [
+          "Sự hỗ trợ của bạn có ý nghĩa rất lớn với tôi.",
+          "",
+          "Your support means a great deal to me.",
+          "Your support means a lot to me.",
+          "To person."
+        ],
+        [
+          "Đó là một cử chỉ rất chu đáo.",
+          "",
+          "That was a very thoughtful gesture.",
+          "That was very considerate of you.",
+          "Thoughtful."
+        ],
+        [
+          "Tôi không muốn bất đồng làm ảnh hưởng đến tình bạn.",
+          "",
+          "I don't want a disagreement to damage our friendship.",
+          "I don't want differences of opinion to hurt our friendship.",
+          "Disagreement."
+        ],
+        [
+          "Điều quan trọng là chúng tôi có thể thành thật mà không làm tổn thương nhau.",
+          "",
+          "What matters is that we can be honest without hurting each other.",
+          "It's important that we can speak honestly without being unkind.",
+          "Without V-ing."
+        ],
+        [
+          "Chúng tôi học cách lắng nghe quan điểm khác nhau thay vì cho rằng mình luôn đúng.",
+          "",
+          "We've learned to listen to different perspectives rather than assume we're always right.",
+          "We try to understand each other's views instead of insisting we're right.",
+          "Rather than."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi không gặp nhau thường xuyên như trước vì cả hai đều bận. Tuy nhiên, chúng tôi cố dành thời gian cho nhau và giữ liên lạc. Chúng tôi không phải lúc nào cũng đồng quan điểm, nhưng có thể trao đổi kỹ. Tôi biết cô ấy sẽ ở bên tôi khi tôi cần. Những cử chỉ nhỏ của cô ấy có ý nghĩa rất lớn đối với tôi.",
+        "We don't see each other as often as we used to because we're both busy. However, we try to make time for each other and stay in touch. We don't always see eye to eye, but we can talk things through. I know she'll be there for me when I need her. Her small gestures mean a great deal to me.",
+        "Ưu tiên cụm giao tiếp tự nhiên, tránh dịch sát từng từ."
+      ]
+    },
+    "71": {
+      "vi": "Quyết định hằng ngày và cân nhắc lựa chọn",
+      "objectives": [
+        "Diễn đạt phân vân và cân nhắc.",
+        "Nêu ưu tiên và đánh đổi.",
+        "Giải thích quyết định trong tình huống đời sống."
+      ],
+      "warmup": "5 phút: nhớ lại 5 cụm từ cũ; kể một trải nghiệm bằng 3 câu không nhìn đáp án.",
+      "structures": [
+        [
+          "I'm torn between A and B",
+          "Phân vân giữa hai lựa chọn.",
+          "I'm torn between staying home and going out.",
+          "Tôi phân vân giữa ở nhà và ra ngoài.",
+          "Between + N/V-ing."
+        ],
+        [
+          "weigh the pros and cons",
+          "Cân nhắc ưu nhược điểm.",
+          "I need to weigh the pros and cons first.",
+          "Tôi cần cân nhắc ưu nhược điểm trước.",
+          "Pros and cons of."
+        ],
+        [
+          "It comes down to + N",
+          "Cuối cùng phụ thuộc vào yếu tố chính.",
+          "It comes down to how much time I have.",
+          "Cuối cùng phụ thuộc vào thời gian tôi có.",
+          "To + N/wh-clause."
+        ],
+        [
+          "I'd rather + V than + V",
+          "Ưu tiên một hành động.",
+          "I'd rather save money than buy something I don't need.",
+          "Tôi muốn tiết kiệm hơn mua thứ không cần.",
+          "Hai V nguyên mẫu."
+        ],
+        [
+          "go with + option",
+          "Chọn phương án.",
+          "I think I'll go with the simpler option.",
+          "Tôi nghĩ sẽ chọn phương án đơn giản hơn.",
+          "Go with informal."
+        ]
+      ],
+      "transcript": "Last Saturday, I was trying to decide whether to spend the afternoon shopping or stay home and finish a few personal tasks. I had been looking forward to having a relaxing weekend, but I also had several things that I had been putting off. I was torn between doing something enjoyable immediately and getting the unfinished tasks out of the way.\n\nI decided to weigh the pros and cons instead of making a decision based only on how I felt at that moment. Going shopping would give me a chance to look for a few things I needed, but it could easily turn into several hours of walking around stores. Staying home would allow me to finish my tasks, although I might feel disappointed about missing a chance to go out.\n\nIn the end, it came down to what would make me feel better by Sunday evening. I decided to spend the first two hours of the afternoon finishing the most important tasks, then meet a friend for coffee. This was a compromise that allowed me to be productive without giving up the entire afternoon.\n\nI face similar choices when deciding whether to buy something. I used to buy things simply because they were on sale. Now I ask myself whether I would still want the item if it were not discounted. If the answer is no, I usually hold off on buying it. I would rather save money for something I genuinely need than spend it on a temporary impulse.\n\nOf course, not every decision needs a detailed analysis. Sometimes it makes sense to go with your first instinct. For more important choices, however, a little reflection can help you avoid unnecessary regret and make room for the things you value most.",
+      "questions": [
+        [
+          "What two options was the speaker considering?",
+          "Shopping or finishing personal tasks."
+        ],
+        [
+          "Why might shopping take longer?",
+          "Several hours walking around stores."
+        ],
+        [
+          "What determined the choice?",
+          "How the speaker would feel by Sunday evening."
+        ],
+        [
+          "What compromise was made?",
+          "Finish key tasks and meet a friend."
+        ],
+        [
+          "How does the speaker assess sale items?",
+          "Would they still want the item without the discount?"
+        ],
+        [
+          "When is reflection more useful?",
+          "For more important choices."
+        ]
+      ],
+      "vocab": [
+        [
+          "torn between",
+          "phân vân giữa",
+          "I'm torn between two plans.",
+          "tɔːrn bɪˈtwiːn",
+          "torn between two options",
+          "undecided",
+          "decided",
+          "between A and B"
+        ],
+        [
+          "get out of the way",
+          "làm xong việc vướng bận",
+          "Let's get this task out of the way.",
+          "ɡet aʊt əv ðə weɪ",
+          "get tasks out of the way",
+          "finish off",
+          "put off",
+          "get O out of the way"
+        ],
+        [
+          "weigh",
+          "cân nhắc",
+          "Weigh the alternatives.",
+          "weɪ",
+          "weigh the pros and cons",
+          "consider",
+          "ignore",
+          "weigh + N"
+        ],
+        [
+          "come down to",
+          "quy về yếu tố chính",
+          "It comes down to time.",
+          "kʌm daʊn tə",
+          "come down to cost",
+          "depend mainly on",
+          "—",
+          "to + N/clause"
+        ],
+        [
+          "compromise",
+          "thỏa hiệp",
+          "We found a compromise.",
+          "ˈkɑːmprəmaɪz",
+          "reach a compromise",
+          "middle ground",
+          "—",
+          "compromise between"
+        ],
+        [
+          "on sale",
+          "đang giảm giá",
+          "The shoes are on sale.",
+          "ɑːn seɪl",
+          "buy something on sale",
+          "discounted",
+          "full price",
+          "on sale"
+        ],
+        [
+          "hold off on",
+          "tạm hoãn",
+          "I'll hold off on buying it.",
+          "hoʊld ɔːf ɑːn",
+          "hold off on buying",
+          "delay",
+          "go ahead with",
+          "on + V-ing"
+        ],
+        [
+          "genuinely",
+          "thực sự",
+          "I genuinely need it.",
+          "ˈdʒenjuɪnli",
+          "genuinely need",
+          "truly",
+          "insincerely",
+          "adverb"
+        ],
+        [
+          "impulse",
+          "thôi thúc nhất thời",
+          "I bought it on impulse.",
+          "ˈɪmpʌls",
+          "buy on impulse",
+          "urge",
+          "deliberation",
+          "on impulse"
+        ],
+        [
+          "instinct",
+          "trực giác",
+          "Trust your first instinct.",
+          "ˈɪnstɪŋkt",
+          "trust your instinct",
+          "intuition",
+          "—",
+          "instinct about"
+        ],
+        [
+          "reflection",
+          "suy ngẫm",
+          "Reflection helps me decide.",
+          "rɪˈflekʃən",
+          "a moment of reflection",
+          "consideration",
+          "—",
+          "reflection on"
+        ],
+        [
+          "regret",
+          "tiếc nuối",
+          "I regret buying it.",
+          "rɪˈɡret",
+          "avoid unnecessary regret",
+          "remorse",
+          "satisfaction",
+          "regret V-ing"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi phân vân giữa ở nhà và ra ngoài.",
+          "I'm torn between A and B",
+          "I'm torn between staying home and going out.",
+          "",
+          "Between + N/V-ing."
+        ],
+        [
+          "Tôi cần cân nhắc ưu nhược điểm trước.",
+          "weigh the pros and cons",
+          "I need to weigh the pros and cons first.",
+          "",
+          "Pros and cons of."
+        ],
+        [
+          "Cuối cùng phụ thuộc vào thời gian tôi có.",
+          "It comes down to + N",
+          "It comes down to how much time I have.",
+          "",
+          "To + N/wh-clause."
+        ],
+        [
+          "Tôi muốn tiết kiệm hơn mua thứ không cần.",
+          "I'd rather + V than + V",
+          "I'd rather save money than buy something I don't need.",
+          "",
+          "Hai V nguyên mẫu."
+        ],
+        [
+          "Tôi nghĩ sẽ chọn phương án đơn giản hơn.",
+          "go with + option",
+          "I think I'll go with the simpler option.",
+          "",
+          "Go with informal."
+        ],
+        [
+          "Tôi muốn hoàn thành việc này cho xong trước.",
+          "I want …",
+          "I want to get this task out of the way first.",
+          "I'd like to finish this task first.",
+          "Get O out of the way."
+        ],
+        [
+          "Chúng tôi tìm được một phương án thỏa hiệp.",
+          "We found …",
+          "We found a compromise.",
+          "We found a middle ground.",
+          "A compromise."
+        ],
+        [
+          "Chiếc áo đang giảm giá.",
+          "The shirt …",
+          "The shirt is on sale.",
+          "The shirt is discounted.",
+          "On sale US."
+        ],
+        [
+          "Tôi sẽ tạm hoãn việc mua nó.",
+          "I'll hold …",
+          "I'll hold off on buying it.",
+          "I'll wait before buying it.",
+          "On V-ing."
+        ],
+        [
+          "Tôi chỉ mua những gì mình thực sự cần.",
+          "",
+          "I only buy what I genuinely need.",
+          "I buy only things I really need.",
+          "Genuinely."
+        ],
+        [
+          "Tôi đã mua món đó vì bốc đồng.",
+          "",
+          "I bought it on impulse.",
+          "It was an impulse purchase.",
+          "On impulse."
+        ],
+        [
+          "Đôi khi nên tin vào trực giác ban đầu.",
+          "",
+          "Sometimes it makes sense to trust your first instinct.",
+          "Sometimes your initial intuition is worth trusting.",
+          "Trust."
+        ],
+        [
+          "Tôi tiếc vì đã chi quá nhiều tiền.",
+          "",
+          "I regret spending too much money.",
+          "I wish I hadn't spent so much money.",
+          "Regret V-ing."
+        ],
+        [
+          "Tôi sẽ suy nghĩ một chút trước khi quyết định.",
+          "",
+          "I'll take a moment to reflect before deciding.",
+          "I'll think it over before making a decision.",
+          "Reflect."
+        ],
+        [
+          "Phương án này cho phép tôi tiết kiệm thời gian mà không bỏ lỡ cuộc hẹn.",
+          "",
+          "This option allows me to save time without missing the appointment.",
+          "This way, I can save time and still make the appointment.",
+          "Without V-ing."
+        ],
+        [
+          "Không phải quyết định nào cũng cần phân tích chi tiết.",
+          "",
+          "Not every decision requires detailed analysis.",
+          "Some decisions don't need a thorough analysis.",
+          "Not every."
+        ]
+      ],
+      "paragraph": [
+        "Tôi phân vân giữa việc đi mua sắm và ở nhà hoàn thành công việc. Tôi cân nhắc ưu nhược điểm của hai lựa chọn. Cuối cùng, điều quan trọng là tôi muốn cảm thấy thế nào vào cuối tuần. Tôi quyết định hoàn thành các việc chính trước rồi gặp bạn. Đó là phương án thỏa hiệp phù hợp với tôi.",
+        "I was torn between going shopping and staying home to finish my tasks. I weighed the pros and cons of both options. In the end, it came down to how I wanted to feel by the end of the weekend. I decided to get the main tasks out of the way first and then meet a friend. It was a compromise that worked for me.",
+        "Dùng chunks cân nhắc lựa chọn, không dịch cứng từng chữ."
+      ]
+    },
     "91": {
       "vi": "Giới thiệu bản thân trong môi trường chuyên nghiệp",
       "objectives": [
