@@ -14520,6 +14520,1611 @@ window.FLUENT_DATA = {
         "Must have là suy luận mạnh, không phải nghĩa vụ; could/might nêu khả năng."
       ]
     },
+    "49": {
+      "vi": "Đối chiếu hai ý hoặc hai lựa chọn",
+      "objectives": [
+        "Dùng whereas, while và in contrast.",
+        "Dùng unlike và compared with.",
+        "Phân biệt đối chiếu với nhượng bộ."
+      ],
+      "warmup": "5 phút: nhớ lại ba cấu trúc của bài trước, nói hai câu mới rồi thử nối chúng thành một ý.",
+      "structures": [
+        [
+          "S + V, whereas + S + V",
+          "Đối chiếu hai đối tượng.",
+          "Option A requires less capital, whereas option B offers more flexibility.",
+          "Phương án A cần ít vốn hơn, trong khi B linh hoạt hơn.",
+          "Whereas không chỉ thời gian."
+        ],
+        [
+          "While + clause, main clause",
+          "Đặt hai đặc điểm tương phản.",
+          "While the first site is cheaper, the second is closer to the city center.",
+          "Trong khi khu đất đầu rẻ hơn, khu thứ hai gần trung tâm hơn.",
+          "While cũng có nghĩa trong lúc."
+        ],
+        [
+          "Unlike + noun, clause",
+          "Nêu sự khác biệt.",
+          "Unlike the old plan, the new plan allows phased construction.",
+          "Khác với kế hoạch cũ, kế hoạch mới cho phép thi công theo giai đoạn.",
+          "Hai đối tượng phải tương ứng."
+        ],
+        [
+          "S + V. In contrast, S + V",
+          "Đối chiếu giữa hai câu.",
+          "Demand fell in the north. In contrast, sales improved in the south.",
+          "Nhu cầu giảm ở miền Bắc. Ngược lại, doanh số cải thiện ở miền Nam.",
+          "Dùng dấu chấm hoặc chấm phẩy."
+        ],
+        [
+          "Compared with/to + N, clause",
+          "So sánh với đối tượng tham chiếu.",
+          "Compared with last year's forecast, the new estimate is more cautious.",
+          "So với dự báo năm ngoái, dự toán mới thận trọng hơn.",
+          "Chủ ngữ chính phải là đối tượng được so sánh."
+        ]
+      ],
+      "transcript": "Our team is comparing two development strategies for a residential project. Under the first strategy, the entire construction package would begin at the same time, whereas the second strategy would divide construction into smaller phases. The first strategy could reduce some unit construction costs because contractors would work on a larger scale. In contrast, the second strategy might reduce the amount of capital required at the beginning of the project. Unlike the first approach, the phased approach would allow us to adjust later stages in response to market demand. However, managing several construction packages might create additional coordination costs. Compared with the original feasibility study, both strategies assume a longer sales period. While the sales team prefers greater flexibility, the construction team is concerned about technical efficiency. Their views are different because they are focusing on different aspects of the same decision. The purpose of our analysis is to make these differences clear rather than to choose an option based on one department's priorities. We need to compare the timing of cash outflows, expected sales collections and the resulting financial returns. We should also explain which risks are specific to each option and which risks are common to both. A balanced comparison will allow management to understand the advantages and disadvantages before selecting the appropriate strategy.",
+      "questions": [
+        [
+          "How do the strategies differ?",
+          "Full-package versus phased construction."
+        ],
+        [
+          "What advantage could the first strategy offer?",
+          "Lower unit construction costs."
+        ],
+        [
+          "What advantage might the second strategy offer?",
+          "Lower initial capital needs."
+        ],
+        [
+          "What additional cost might phasing create?",
+          "Coordination costs."
+        ],
+        [
+          "Why do departments have different views?",
+          "They focus on different aspects."
+        ],
+        [
+          "What should management understand before deciding?",
+          "Advantages, disadvantages and risks."
+        ]
+      ],
+      "vocab": [
+        [
+          "whereas",
+          "trong khi, trái lại",
+          "Costs fell, whereas revenue rose.",
+          "werˈæz",
+          "whereas + clause",
+          "while (contrast)",
+          "—",
+          "nối hai mệnh đề"
+        ],
+        [
+          "unlike",
+          "khác với",
+          "Unlike the first option, this is flexible.",
+          "ʌnˈlaɪk",
+          "unlike the old plan",
+          "in contrast to",
+          "like",
+          "unlike + noun"
+        ],
+        [
+          "contrast",
+          "sự tương phản",
+          "There is a clear contrast.",
+          "ˈkɑːntræst",
+          "in contrast; sharp contrast",
+          "difference",
+          "similarity",
+          "contrast between"
+        ],
+        [
+          "phased",
+          "chia giai đoạn",
+          "We prefer phased construction.",
+          "feɪzd",
+          "phased approach",
+          "staged",
+          "simultaneous",
+          "phased + noun"
+        ],
+        [
+          "on a larger scale",
+          "ở quy mô lớn hơn",
+          "They operate on a larger scale.",
+          "ɑːn ə ˈlɑːrdʒər skeɪl",
+          "build on a large scale",
+          "at greater scale",
+          "on a smaller scale",
+          "on a scale"
+        ],
+        [
+          "unit cost",
+          "chi phí đơn vị",
+          "Unit costs are lower.",
+          "ˈjuːnɪt kɔːst",
+          "unit construction cost",
+          "cost per unit",
+          "—",
+          "cost per"
+        ],
+        [
+          "technical efficiency",
+          "hiệu quả kỹ thuật",
+          "Assess technical efficiency.",
+          "ˈteknɪkəl ɪˈfɪʃənsi",
+          "improve technical efficiency",
+          "operational effectiveness",
+          "inefficiency",
+          "efficiency of"
+        ],
+        [
+          "aspect",
+          "khía cạnh",
+          "Consider each aspect.",
+          "ˈæspekt",
+          "financial aspect",
+          "dimension",
+          "—",
+          "aspect of"
+        ],
+        [
+          "outflow",
+          "dòng tiền ra",
+          "Cash outflows increase.",
+          "ˈaʊtfloʊ",
+          "cash outflow",
+          "cash payment",
+          "inflow",
+          "outflow of"
+        ],
+        [
+          "specific",
+          "riêng, cụ thể",
+          "The risk is specific to this option.",
+          "spəˈsɪfɪk",
+          "specific risk",
+          "particular",
+          "general",
+          "specific to"
+        ],
+        [
+          "common",
+          "chung",
+          "Both options share common risks.",
+          "ˈkɑːmən",
+          "common feature",
+          "shared",
+          "unique",
+          "common to"
+        ],
+        [
+          "balanced",
+          "cân bằng",
+          "We need a balanced comparison.",
+          "ˈbælənst",
+          "balanced view",
+          "even-handed",
+          "biased",
+          "balanced approach"
+        ]
+      ],
+      "exercises": [
+        [
+          "Phương án A cần ít vốn hơn, trong khi phương án B linh hoạt hơn.",
+          "whereas",
+          "Option A requires less capital, whereas option B offers more flexibility.",
+          "Option A needs less funding, while option B is more flexible.",
+          "Whereas."
+        ],
+        [
+          "Khu đất đầu rẻ hơn, trong khi khu thứ hai gần trung tâm hơn.",
+          "while",
+          "While the first site is cheaper, the second is closer to the city center.",
+          "The first site costs less, whereas the second is more centrally located.",
+          "Contrast."
+        ],
+        [
+          "Khác với kế hoạch cũ, kế hoạch mới cho phép thi công theo giai đoạn.",
+          "unlike",
+          "Unlike the old plan, the new plan allows phased construction.",
+          "The new plan allows phased construction, unlike the old one.",
+          "Unlike + N."
+        ],
+        [
+          "Nhu cầu giảm ở khu A. Ngược lại, doanh số khu B tăng.",
+          "in contrast",
+          "Demand fell in area A. In contrast, sales increased in area B.",
+          "Demand declined in area A, whereas sales improved in area B.",
+          "Dấu câu."
+        ],
+        [
+          "So với dự báo cũ, dự toán mới thận trọng hơn.",
+          "compared with",
+          "Compared with the old forecast, the new estimate is more cautious.",
+          "The new estimate is more conservative than the old forecast.",
+          "Comparison."
+        ],
+        [
+          "Nhóm bán hàng quan tâm đến nhu cầu, trong khi nhóm tài chính tập trung dòng tiền.",
+          "whereas",
+          "The sales team focuses on demand, whereas the finance team focuses on cash flow.",
+          "Sales focuses on demand, while finance focuses on cash flow.",
+          "Parallel."
+        ],
+        [
+          "Khác với căn hộ đầu tiên, căn thứ hai có tầm nhìn ra sông.",
+          "unlike",
+          "Unlike the first apartment, the second has a river view.",
+          "The second apartment has a river view, unlike the first.",
+          "Comparable nouns."
+        ],
+        [
+          "So với tháng trước, chi phí đơn vị đã giảm.",
+          "compared with",
+          "Compared with last month, unit costs have decreased.",
+          "Unit costs are lower than they were last month.",
+          "Compared with."
+        ],
+        [
+          "Phương án đầu có chi phí thấp hơn nhưng phương án hai có ít rủi ro hơn.",
+          "while",
+          "The first option has lower costs, while the second has fewer risks.",
+          "The first option costs less, whereas the second involves less risk.",
+          "Fewer + plural."
+        ],
+        [
+          "Rủi ro này chỉ liên quan đến phương án B.",
+          "specific to",
+          "This risk is specific to option B.",
+          "This risk applies only to option B.",
+          "Specific to."
+        ],
+        [
+          "Hai phương án có một số rủi ro chung.",
+          "",
+          "The two options have some common risks.",
+          "Several risks are shared by both options.",
+          "Common to."
+        ],
+        [
+          "Dự án A có thể triển khai ngay. Ngược lại, dự án B cần thêm phê duyệt.",
+          "",
+          "Project A can proceed immediately. In contrast, project B requires further approval.",
+          "Project A can start now, whereas project B needs more approvals.",
+          "Contrast."
+        ],
+        [
+          "Kế hoạch mới cần ít vốn ban đầu hơn kế hoạch cũ.",
+          "",
+          "The new plan requires less initial capital than the old one.",
+          "Compared with the old plan, the new plan needs less initial funding.",
+          "Less + uncountable."
+        ],
+        [
+          "Một nhóm đánh giá lợi ích kỹ thuật, nhóm kia đánh giá tác động tài chính.",
+          "",
+          "One team assesses technical benefits, while the other evaluates financial impacts.",
+          "The teams focus on technical benefits and financial impacts respectively.",
+          "Two subjects."
+        ],
+        [
+          "Chúng tôi không chỉ so sánh tổng chi phí mà còn so sánh thời điểm thu tiền.",
+          "",
+          "We compare not only total costs but also the timing of cash collections.",
+          "Our comparison covers both total costs and collection timing.",
+          "Parallel."
+        ],
+        [
+          "Dù hai phương án có chung mục tiêu, cách triển khai của chúng rất khác nhau.",
+          "",
+          "Although the two options share the same goal, their implementation approaches are very different.",
+          "The options have a common goal, but their implementation differs considerably.",
+          "Nhượng bộ."
+        ],
+        [
+          "Một bản so sánh cân bằng cần thể hiện điểm mạnh và hạn chế của từng phương án.",
+          "",
+          "A balanced comparison should show the strengths and limitations of each option.",
+          "An even-handed comparison should highlight each option's advantages and drawbacks.",
+          "Each + singular."
+        ]
+      ],
+      "paragraph": [
+        "Phương án đầu tiên có thể giảm chi phí đơn vị, trong khi phương án thứ hai cần ít vốn ban đầu hơn. Khác với kế hoạch đầu, kế hoạch chia giai đoạn cho phép điều chỉnh theo nhu cầu. Tuy nhiên, việc phối hợp nhiều gói có thể làm tăng chi phí. So với dự báo cũ, cả hai phương án đều có thời gian bán hàng dài hơn. Chúng tôi cần so sánh cả ưu điểm và rủi ro trước khi quyết định.",
+        "The first option may reduce unit costs, whereas the second requires less initial capital. Unlike the first plan, the phased plan allows adjustments in response to demand. However, coordinating multiple packages may increase costs. Compared with the old forecast, both options assume a longer sales period. We need to compare both advantages and risks before making a decision.",
+        "Dùng whereas/unlike/compared with để đối chiếu rõ đối tượng."
+      ]
+    },
+    "50": {
+      "vi": "Nhượng bộ và thừa nhận hạn chế",
+      "objectives": [
+        "Dùng although/even though với mệnh đề.",
+        "Dùng despite/in spite of với danh từ hoặc V-ing.",
+        "Thừa nhận điểm bất lợi mà không làm mất luận điểm chính."
+      ],
+      "warmup": "5 phút: nhớ lại ba cấu trúc của bài trước, nói hai câu mới rồi thử nối chúng thành một ý.",
+      "structures": [
+        [
+          "Although/Even though + clause, main clause",
+          "Thừa nhận thực tế trái kỳ vọng.",
+          "Although costs increased, the plan remains viable.",
+          "Mặc dù chi phí tăng, kế hoạch vẫn khả thi.",
+          "Không thêm but."
+        ],
+        [
+          "Despite/In spite of + N/V-ing, clause",
+          "Nhượng bộ bằng cụm danh từ.",
+          "Despite higher costs, the plan remains viable.",
+          "Mặc dù chi phí cao hơn, kế hoạch vẫn khả thi.",
+          "Không dùng despite of."
+        ],
+        [
+          "Despite the fact that + clause",
+          "Nhượng bộ bằng mệnh đề đầy đủ.",
+          "Despite the fact that demand fell, sales met the target.",
+          "Dù nhu cầu giảm, doanh số đạt mục tiêu.",
+          "Despite cần the fact that trước clause."
+        ],
+        [
+          "S + V. Nevertheless, S + V",
+          "Chuyển ý sau khi thừa nhận khó khăn.",
+          "The data is limited. Nevertheless, it provides useful guidance.",
+          "Dữ liệu hạn chế. Tuy vậy, nó cung cấp định hướng hữu ích.",
+          "Nevertheless trang trọng."
+        ],
+        [
+          "Even if + clause, main clause",
+          "Nhượng bộ giả định.",
+          "Even if prices fall, we will continue the review.",
+          "Ngay cả nếu giá giảm, chúng tôi vẫn tiếp tục rà soát.",
+          "Even though là thực tế, even if là giả định."
+        ]
+      ],
+      "transcript": "The latest market report indicates that demand for high-end apartments has weakened. Even though several developers have introduced discounts, transaction volumes have not recovered significantly. Despite these challenges, our sales team believes that a well-positioned project can still attract buyers. The project offers several advantages, including a convenient location and a flexible payment schedule. Nevertheless, the surrounding neighborhood is not yet fully developed, and some buyers may prefer areas with established facilities. Although the sales forecast is more cautious than before, we need to examine whether the revised assumptions are realistic. The project may remain financially viable despite a slower sales period, provided that construction costs stay within budget. Even if the market improves next year, we should not assume that every product type will benefit equally. Our finance team recommends testing a scenario in which absorption remains below the original target. This does not mean that we have rejected the sales team's proposal. Rather, we are acknowledging the uncertainty while assessing the potential benefits. Despite the fact that the final outcome is difficult to predict, a structured analysis can help us make a better decision. We should present the strengths of the proposal and the limitations of the evidence together, so that management understands why further evaluation is necessary.",
+      "questions": [
+        [
+          "What has weakened?",
+          "Demand for high-end apartments."
+        ],
+        [
+          "Have discounts led to a strong recovery?",
+          "No."
+        ],
+        [
+          "What advantages does the project offer?",
+          "Location and flexible payments."
+        ],
+        [
+          "What is a neighborhood limitation?",
+          "Facilities are not fully developed."
+        ],
+        [
+          "What condition supports viability?",
+          "Costs remain within budget."
+        ],
+        [
+          "What does finance recommend?",
+          "A lower-absorption scenario."
+        ]
+      ],
+      "vocab": [
+        [
+          "weaken",
+          "suy yếu",
+          "Demand has weakened.",
+          "ˈwiːkən",
+          "weaken demand",
+          "decline",
+          "strengthen",
+          "weaken + noun"
+        ],
+        [
+          "recover",
+          "phục hồi",
+          "Sales have not recovered.",
+          "rɪˈkʌvər",
+          "recover gradually",
+          "rebound",
+          "deteriorate",
+          "recover from"
+        ],
+        [
+          "well-positioned",
+          "có vị thế tốt",
+          "The project is well-positioned.",
+          "ˌwel pəˈzɪʃənd",
+          "well-positioned project",
+          "well placed",
+          "poorly positioned",
+          "positioned to"
+        ],
+        [
+          "established",
+          "đã hình thành",
+          "The area has established facilities.",
+          "ɪˈstæblɪʃt",
+          "established neighborhood",
+          "developed",
+          "emerging (đối chiếu)",
+          "established + noun"
+        ],
+        [
+          "nevertheless",
+          "tuy vậy",
+          "Nevertheless, we will proceed.",
+          "ˌnevərðəˈles",
+          "nevertheless, ...",
+          "nonetheless",
+          "—",
+          "trạng từ nối"
+        ],
+        [
+          "despite",
+          "mặc dù",
+          "Despite the delay, we finished.",
+          "dɪˈspaɪt",
+          "despite difficulties",
+          "in spite of",
+          "—",
+          "despite + N/V-ing"
+        ],
+        [
+          "within budget",
+          "trong ngân sách",
+          "Costs remain within budget.",
+          "wɪˈðɪn ˈbʌdʒɪt",
+          "stay within budget",
+          "on budget",
+          "over budget",
+          "within + noun"
+        ],
+        [
+          "equally",
+          "như nhau",
+          "Not all units benefit equally.",
+          "ˈiːkwəli",
+          "equally important",
+          "to the same extent",
+          "unequally",
+          "trạng từ"
+        ],
+        [
+          "acknowledge",
+          "thừa nhận",
+          "Acknowledge the risk.",
+          "əkˈnɑːlɪdʒ",
+          "acknowledge limitations",
+          "recognize",
+          "deny",
+          "acknowledge that"
+        ],
+        [
+          "uncertainty",
+          "sự bất định",
+          "There is considerable uncertainty.",
+          "ʌnˈsɜːrtənti",
+          "market uncertainty",
+          "unpredictability",
+          "certainty",
+          "uncertainty about"
+        ],
+        [
+          "limitation",
+          "hạn chế",
+          "Explain the limitations.",
+          "ˌlɪməˈteɪʃən",
+          "data limitation",
+          "constraint",
+          "advantage (đối chiếu)",
+          "limitation of"
+        ],
+        [
+          "evaluation",
+          "đánh giá",
+          "Further evaluation is necessary.",
+          "ɪˌvæljuˈeɪʃən",
+          "financial evaluation",
+          "assessment",
+          "—",
+          "evaluation of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Mặc dù chi phí tăng, kế hoạch vẫn khả thi.",
+          "although",
+          "Although costs increased, the plan remains viable.",
+          "Despite higher costs, the plan remains viable.",
+          "Không thêm but."
+        ],
+        [
+          "Mặc dù có chiết khấu, giao dịch chưa phục hồi.",
+          "despite",
+          "Despite the discounts, transaction volumes have not recovered.",
+          "Even though discounts were offered, transaction volumes have not recovered.",
+          "Despite + noun."
+        ],
+        [
+          "Dù khách hàng thận trọng hơn, dự án vẫn có lợi thế.",
+          "even though",
+          "Even though buyers are more cautious, the project still has advantages.",
+          "Despite greater caution among buyers, the project retains its advantages.",
+          "Even though + clause."
+        ],
+        [
+          "Dữ liệu còn hạn chế. Tuy vậy, nó vẫn hữu ích.",
+          "nevertheless",
+          "The data is limited. Nevertheless, it remains useful.",
+          "The data is limited, but it is still useful.",
+          "Nevertheless."
+        ],
+        [
+          "Ngay cả nếu giá giảm, chúng tôi vẫn tiếp tục phân tích.",
+          "even if",
+          "Even if prices fall, we will continue the analysis.",
+          "We will continue the analysis even if prices decline.",
+          "Giả định."
+        ],
+        [
+          "Mặc dù đã làm việc nhiều giờ, tôi vẫn chưa hoàn thành báo cáo.",
+          "despite V-ing",
+          "Despite working for many hours, I have not finished the report.",
+          "Although I have worked for many hours, the report is still unfinished.",
+          "Cùng chủ ngữ."
+        ],
+        [
+          "Dù thị trường khó dự đoán, chúng ta vẫn có thể chuẩn bị kịch bản.",
+          "although",
+          "Although the market is difficult to predict, we can still prepare scenarios.",
+          "Despite market uncertainty, we can prepare scenarios.",
+          "Although."
+        ],
+        [
+          "Mặc dù nhu cầu giảm, doanh số đạt mục tiêu.",
+          "despite the fact",
+          "Despite the fact that demand fell, sales met the target.",
+          "Although demand declined, sales reached the target.",
+          "Fact that."
+        ],
+        [
+          "Phương án đắt hơn. Tuy nhiên, nó linh hoạt hơn.",
+          "however",
+          "The option is more expensive. However, it is more flexible.",
+          "Although the option costs more, it offers greater flexibility.",
+          "Contrast/concession."
+        ],
+        [
+          "Mặc dù chi phí xây dựng tăng, tổng chi phí vẫn trong ngân sách.",
+          "despite",
+          "Despite the increase in construction costs, total costs remain within budget.",
+          "Even though construction costs increased, total costs are still within budget.",
+          "Despite."
+        ],
+        [
+          "Ngay cả nếu nhu cầu phục hồi, không phải mọi loại sản phẩm đều được hưởng lợi.",
+          "",
+          "Even if demand recovers, not all product types will benefit.",
+          "A recovery in demand would not necessarily benefit every product type.",
+          "Even if."
+        ],
+        [
+          "Tôi thừa nhận rằng dữ liệu chưa đầy đủ nhưng vẫn muốn kiểm tra phương án.",
+          "",
+          "I acknowledge that the data is incomplete, but I still want to test the option.",
+          "Despite the incomplete data, I would like to evaluate the option.",
+          "Acknowledge."
+        ],
+        [
+          "Mặc dù lịch bán hàng dài hơn dự kiến, hiệu quả có thể vẫn chấp nhận được.",
+          "",
+          "Although the sales period is longer than expected, returns may still be acceptable.",
+          "Despite a longer-than-expected sales period, returns may remain acceptable.",
+          "Longer-than-expected."
+        ],
+        [
+          "Dù có một số hạn chế, phân tích cung cấp cơ sở để thảo luận.",
+          "",
+          "Despite several limitations, the analysis provides a basis for discussion.",
+          "Although the analysis has limitations, it provides a basis for discussion.",
+          "Despite N."
+        ],
+        [
+          "Mặc dù chưa có quyết định cuối, nhóm đã đạt tiến bộ.",
+          "",
+          "Although no final decision has been made, the team has made progress.",
+          "Despite the lack of a final decision, the team has made progress.",
+          "Perfect passive."
+        ],
+        [
+          "Tôi không bác bỏ đề xuất, dù tôi còn lo ngại về nhu cầu vốn.",
+          "",
+          "I am not rejecting the proposal, although I still have concerns about funding requirements.",
+          "Despite my concerns about funding requirements, I am not rejecting the proposal.",
+          "Although."
+        ],
+        [
+          "Ngay cả nếu kết quả tốt hơn dự kiến, chúng ta vẫn cần xác minh giả định.",
+          "",
+          "Even if the results are better than expected, we still need to validate the assumptions.",
+          "Better-than-expected results would not remove the need to validate the assumptions.",
+          "Even if."
+        ]
+      ],
+      "paragraph": [
+        "Mặc dù nhu cầu đã suy yếu, dự án vẫn có một số lợi thế. Dù khu vực xung quanh chưa phát triển đầy đủ, lịch thanh toán linh hoạt có thể thu hút khách hàng. Tuy vậy, chúng tôi cần kiểm tra kịch bản hấp thụ thấp hơn. Ngay cả nếu thị trường phục hồi, chúng ta không nên giả định mọi sản phẩm đều hưởng lợi. Mặc dù dữ liệu còn hạn chế, phân tích có thể giúp đưa ra quyết định tốt hơn.",
+        "Although demand has weakened, the project still has several advantages. Even though the surrounding area is not fully developed, flexible payment terms may attract buyers. Nevertheless, we need to test a lower-absorption scenario. Even if the market recovers, we should not assume that every product will benefit. Despite the limited data, the analysis can help us make a better decision.",
+        "Phân biệt even if/even though; tránh despite of và although...but."
+      ]
+    },
+    "51": {
+      "vi": "Nguyên nhân và tác động phức hợp",
+      "objectives": [
+        "Diễn đạt nguyên nhân với because of, due to và owing to.",
+        "Dùng result from, result in, contribute to.",
+        "Phân biệt nguyên nhân chính và yếu tố góp phần."
+      ],
+      "warmup": "5 phút: nhớ lại ba cấu trúc của bài trước, nói hai câu mới rồi thử nối chúng thành một ý.",
+      "structures": [
+        [
+          "S + result(s) from + cause",
+          "Nêu nguyên nhân của kết quả.",
+          "The delay resulted from late approvals.",
+          "Sự chậm trễ bắt nguồn từ phê duyệt muộn.",
+          "Result from = bắt nguồn."
+        ],
+        [
+          "S + result(s) in/lead(s) to + effect",
+          "Nêu tác động.",
+          "Delayed collections result in higher funding needs.",
+          "Thu tiền chậm dẫn đến nhu cầu vốn cao hơn.",
+          "Result in = dẫn tới."
+        ],
+        [
+          "S + contribute(s) to + N/V-ing",
+          "Yếu tố góp phần, không nhất thiết duy nhất.",
+          "Higher costs contributed to lower margins.",
+          "Chi phí cao hơn góp phần làm giảm biên lợi nhuận.",
+          "To là giới từ."
+        ],
+        [
+          "S + be attributed to + N",
+          "Quy nguyên nhân có căn cứ.",
+          "The decline was attributed to weaker demand.",
+          "Sự suy giảm được cho là do nhu cầu yếu hơn.",
+          "Không đồng nghĩa chứng minh chắc chắn."
+        ],
+        [
+          "As a result of + N, clause",
+          "Mở đầu bằng nguyên nhân.",
+          "As a result of the delay, the team revised the schedule.",
+          "Do sự chậm trễ, nhóm điều chỉnh tiến độ.",
+          "As a result of + noun."
+        ]
+      ],
+      "transcript": "The revised financial model shows a lower projected return than the previous version. This decline results from several changes rather than a single assumption. First, the construction budget has increased due to higher material and labor costs. The increase in total costs has contributed to a lower profit margin. Second, the sales team has proposed a longer payment schedule. Although this may improve affordability for buyers, delayed cash collections could result in higher funding requirements during construction. Third, the handover date has been moved back because the approval process is taking longer than expected. As a result of the revised schedule, the project may recognize revenue later than originally planned. It would be inaccurate to attribute the entire reduction in returns to the payment schedule. The combined impact of pricing, cost and timing assumptions needs to be considered. To clarify the relationship between these changes, our team has prepared a bridge showing the financial impact of each assumption separately. We will also test the interactions between the assumptions because the effect of one change may depend on another. For example, faster sales could partly offset the impact of delayed collections. The purpose of this analysis is to understand the main drivers of the difference and identify which changes require the most attention.",
+      "questions": [
+        [
+          "Why is the projected return lower?",
+          "Several changes in cost, payments and timing."
+        ],
+        [
+          "What caused the construction budget increase?",
+          "Material and labor costs."
+        ],
+        [
+          "What might longer payments lead to?",
+          "Higher funding requirements."
+        ],
+        [
+          "Why has handover moved back?",
+          "Approval takes longer."
+        ],
+        [
+          "Why is blaming payment timing alone inaccurate?",
+          "Several assumptions interact."
+        ],
+        [
+          "What tool did the team prepare?",
+          "A financial impact bridge."
+        ]
+      ],
+      "vocab": [
+        [
+          "result from",
+          "bắt nguồn từ",
+          "The change results from higher costs.",
+          "rɪˈzʌlt frəm",
+          "result from delays",
+          "arise from",
+          "result in (đảo chiều)",
+          "from + cause"
+        ],
+        [
+          "result in",
+          "dẫn đến",
+          "Delays result in higher costs.",
+          "rɪˈzʌlt ɪn",
+          "result in losses",
+          "lead to",
+          "result from (đảo chiều)",
+          "in + effect"
+        ],
+        [
+          "contribute to",
+          "góp phần",
+          "Costs contribute to lower margins.",
+          "kənˈtrɪbjuːt tə",
+          "contribute to growth",
+          "help bring about",
+          "—",
+          "to + N/V-ing"
+        ],
+        [
+          "attribute to",
+          "quy cho",
+          "They attribute the decline to demand.",
+          "əˈtrɪbjuːt tə",
+          "attribute a change to",
+          "ascribe to",
+          "—",
+          "attribute A to B"
+        ],
+        [
+          "labor cost",
+          "chi phí nhân công",
+          "Labor costs increased.",
+          "ˈleɪbər kɔːst",
+          "rising labor costs",
+          "workforce expense",
+          "—",
+          "cost of labor"
+        ],
+        [
+          "affordability",
+          "khả năng chi trả",
+          "Terms improve affordability.",
+          "əˌfɔːrdəˈbɪləti",
+          "housing affordability",
+          "ability to afford",
+          "unaffordability",
+          "affordability for"
+        ],
+        [
+          "recognize revenue",
+          "ghi nhận doanh thu",
+          "We recognize revenue at handover.",
+          "ˈrekəɡnaɪz ˈrevənuː",
+          "revenue recognition",
+          "record revenue",
+          "—",
+          "recognize + N"
+        ],
+        [
+          "combined",
+          "kết hợp",
+          "Assess the combined impact.",
+          "kəmˈbaɪnd",
+          "combined effect",
+          "joint",
+          "separate",
+          "combined with"
+        ],
+        [
+          "interaction",
+          "tương tác",
+          "Test the interactions.",
+          "ˌɪntərˈækʃən",
+          "interaction between assumptions",
+          "interplay",
+          "—",
+          "interaction between"
+        ],
+        [
+          "driver",
+          "yếu tố dẫn dắt",
+          "Identify the main drivers.",
+          "ˈdraɪvər",
+          "key financial driver",
+          "factor",
+          "—",
+          "driver of"
+        ],
+        [
+          "partly",
+          "một phần",
+          "Sales partly offset costs.",
+          "ˈpɑːrtli",
+          "partly due to",
+          "partially",
+          "entirely",
+          "trạng từ"
+        ],
+        [
+          "bridge",
+          "bảng phân tích chênh lệch",
+          "Prepare a return bridge.",
+          "brɪdʒ",
+          "variance bridge",
+          "reconciliation (gần nghĩa)",
+          "—",
+          "bridge between"
+        ]
+      ],
+      "exercises": [
+        [
+          "Sự chậm trễ bắt nguồn từ phê duyệt muộn.",
+          "result from",
+          "The delay resulted from late approvals.",
+          "The delay was caused by late approvals.",
+          "From + cause."
+        ],
+        [
+          "Thu tiền chậm dẫn đến nhu cầu vốn cao hơn.",
+          "result in",
+          "Delayed collections result in higher funding needs.",
+          "Late cash collections lead to higher funding requirements.",
+          "In + effect."
+        ],
+        [
+          "Chi phí tăng góp phần làm giảm biên lợi nhuận.",
+          "contribute to",
+          "Higher costs contributed to lower profit margins.",
+          "Rising costs were one factor behind lower margins.",
+          "Không khẳng định nguyên nhân duy nhất."
+        ],
+        [
+          "Sự suy giảm được cho là do nhu cầu yếu hơn.",
+          "attributed to",
+          "The decline was attributed to weaker demand.",
+          "Weaker demand was identified as a possible cause of the decline.",
+          "Attribution."
+        ],
+        [
+          "Do tiến độ thay đổi, nhóm đã cập nhật mô hình.",
+          "as a result of",
+          "As a result of the schedule change, the team updated the model.",
+          "The team updated the model because the schedule changed.",
+          "Noun vs clause."
+        ],
+        [
+          "Lịch thanh toán dài hơn có thể cải thiện khả năng chi trả.",
+          "affordability",
+          "A longer payment schedule may improve affordability.",
+          "Extended payment terms could make the product more affordable.",
+          "May."
+        ],
+        [
+          "Chi phí nhân công cao hơn làm tăng ngân sách.",
+          "cause",
+          "Higher labor costs caused the budget to increase.",
+          "The budget increased due to higher labor costs.",
+          "Cause + O + to V."
+        ],
+        [
+          "Thời điểm bàn giao mới có thể dẫn đến ghi nhận doanh thu muộn hơn.",
+          "lead to",
+          "The new handover date may lead to later revenue recognition.",
+          "Revenue may be recognized later due to the new handover date.",
+          "Lead to + N."
+        ],
+        [
+          "Chúng tôi cần đánh giá tác động kết hợp của giá và chi phí.",
+          "combined impact",
+          "We need to assess the combined impact of prices and costs.",
+          "We need to evaluate how prices and costs affect returns together.",
+          "Combined."
+        ],
+        [
+          "Tốc độ bán nhanh hơn có thể bù đắp một phần chi phí.",
+          "partly offset",
+          "Faster sales may partly offset the additional costs.",
+          "Higher sales velocity could partially compensate for the extra costs.",
+          "Partly."
+        ],
+        [
+          "Không thể quy toàn bộ sự suy giảm cho một giả định.",
+          "",
+          "The entire decline cannot be attributed to a single assumption.",
+          "One assumption cannot explain the whole reduction.",
+          "Passive."
+        ],
+        [
+          "Tôi muốn hiểu yếu tố nào góp phần nhiều nhất vào chênh lệch.",
+          "",
+          "I want to understand which factor contributed most to the difference.",
+          "I'd like to identify the main driver of the variance.",
+          "Which subject."
+        ],
+        [
+          "Sự thay đổi doanh thu là kết quả của cả giá và số lượng bán.",
+          "",
+          "The change in revenue results from both prices and sales volumes.",
+          "Both prices and sales volumes contributed to the revenue change.",
+          "Both A and B."
+        ],
+        [
+          "Vì nhu cầu giảm, nhóm bán hàng đã điều chỉnh dự báo.",
+          "",
+          "The sales team revised its forecast because demand weakened.",
+          "The sales forecast was revised as a result of weaker demand.",
+          "Cause."
+        ],
+        [
+          "Chi phí phát sinh có thể ảnh hưởng đến dòng tiền trong giai đoạn xây dựng.",
+          "",
+          "Additional costs may affect cash flow during construction.",
+          "Extra costs could put pressure on cash flow during construction.",
+          "May."
+        ],
+        [
+          "Tác động của một giả định có thể phụ thuộc vào giả định khác.",
+          "",
+          "The impact of one assumption may depend on another assumption.",
+          "The effect of one input can depend on other inputs.",
+          "Depend on."
+        ],
+        [
+          "Chúng tôi cần phân tích từng yếu tố riêng để hiểu nguyên nhân chính của sự chênh lệch.",
+          "",
+          "We need to analyze each factor separately to understand the main causes of the discrepancy.",
+          "A separate assessment of each driver will help us understand the variance.",
+          "Each + singular."
+        ]
+      ],
+      "paragraph": [
+        "Hiệu quả dự kiến giảm do nhiều thay đổi. Chi phí vật liệu và nhân công cao hơn góp phần làm giảm biên lợi nhuận. Thu tiền chậm có thể dẫn đến nhu cầu vốn lớn hơn. Do tiến độ bàn giao thay đổi, doanh thu có thể được ghi nhận muộn hơn. Chúng tôi cần đánh giá tác động kết hợp thay vì quy toàn bộ chênh lệch cho một giả định.",
+        "Projected returns have declined as a result of several changes. Higher material and labor costs have contributed to lower margins. Delayed cash collections may result in higher funding requirements. Due to the revised handover schedule, revenue may be recognized later. We need to assess the combined impact rather than attribute the entire difference to a single assumption.",
+        "Kiểm tra chiều nguyên nhân/kết quả: result from vs result in."
+      ]
+    },
+    "52": {
+      "vi": "Mức độ: too, enough, so và such",
+      "objectives": [
+        "Phân biệt too và very.",
+        "Dùng enough đúng vị trí.",
+        "Dùng so/such ... that để diễn đạt hệ quả."
+      ],
+      "warmup": "5 phút: nhớ lại ba cấu trúc của bài trước, nói hai câu mới rồi thử nối chúng thành một ý.",
+      "structures": [
+        [
+          "too + adjective + to V",
+          "Mức độ vượt khả năng hoặc yêu cầu.",
+          "The price is too high for some buyers to afford.",
+          "Giá quá cao để một số khách hàng có thể chi trả.",
+          "Too mang nghĩa vượt mức."
+        ],
+        [
+          "adjective + enough + to V",
+          "Mức độ đủ.",
+          "The report is clear enough to use.",
+          "Báo cáo đủ rõ để sử dụng.",
+          "Enough đứng sau adj."
+        ],
+        [
+          "enough + noun + to V",
+          "Số lượng đủ.",
+          "We have enough data to compare the options.",
+          "Chúng tôi có đủ dữ liệu để so sánh các lựa chọn.",
+          "Enough đứng trước N."
+        ],
+        [
+          "so + adj/adv + that + clause",
+          "Mức độ dẫn đến kết quả.",
+          "The schedule was so tight that we needed extra help.",
+          "Tiến độ gấp đến mức chúng tôi cần hỗ trợ thêm.",
+          "So + adj/adv."
+        ],
+        [
+          "such + (a/an) + adj + noun + that",
+          "Mức độ của danh từ dẫn đến kết quả.",
+          "It was such a useful discussion that we continued it the next day.",
+          "Đó là cuộc thảo luận hữu ích đến mức chúng tôi tiếp tục vào ngày sau.",
+          "Such a + singular N."
+        ]
+      ],
+      "transcript": "Our team recently reviewed a set of slides prepared for a management meeting. The original presentation contained too much information for a twenty-minute discussion. Some charts were so complicated that it was difficult to identify the main trends. Other slides had such small labels that the figures could not be read comfortably from the back of the room. We decided to simplify the content rather than reduce the font size further. First, we checked whether the key assumptions were clear enough for the audience to understand without reading the detailed model. Then we moved the supporting calculations to an appendix. We kept enough information in the main slides to explain the differences between the options. The manager asked us not to remove important risks simply to make the presentation shorter. A slide can be visually attractive but still too vague to support a decision. We therefore used a few carefully selected charts to show both the expected benefits and the potential disadvantages. The revised version was concise enough to present within the available time. It also generated such a focused discussion that we were able to agree on the next steps before the meeting ended. The experience showed us that effective communication requires a balance between detail and clarity.",
+      "questions": [
+        [
+          "Why was the original presentation unsuitable?",
+          "Too much information for twenty minutes."
+        ],
+        [
+          "What made charts difficult to understand?",
+          "Complicated charts and small labels."
+        ],
+        [
+          "Where were supporting calculations moved?",
+          "An appendix."
+        ],
+        [
+          "What did the manager warn against?",
+          "Removing important risks."
+        ],
+        [
+          "What was the revised version like?",
+          "Concise enough for the available time."
+        ],
+        [
+          "What did the team agree on?",
+          "Next steps."
+        ]
+      ],
+      "vocab": [
+        [
+          "vague",
+          "mơ hồ",
+          "The explanation is vague.",
+          "veɪɡ",
+          "vague statement",
+          "unclear",
+          "specific",
+          "vague about"
+        ],
+        [
+          "label",
+          "nhãn",
+          "Read the chart labels.",
+          "ˈleɪbəl",
+          "axis label",
+          "caption",
+          "—",
+          "label for"
+        ],
+        [
+          "comfortably",
+          "thoải mái",
+          "Read the text comfortably.",
+          "ˈkʌmftərbli",
+          "fit comfortably",
+          "with ease",
+          "uncomfortably",
+          "trạng từ"
+        ],
+        [
+          "simplify",
+          "đơn giản hóa",
+          "Simplify the chart.",
+          "ˈsɪmpləfaɪ",
+          "simplify a process",
+          "streamline",
+          "complicate",
+          "simplify + noun"
+        ],
+        [
+          "supporting",
+          "hỗ trợ, bổ trợ",
+          "Show supporting data.",
+          "səˈpɔːrtɪŋ",
+          "supporting calculations",
+          "supplementary",
+          "primary (đối chiếu)",
+          "supporting + noun"
+        ],
+        [
+          "appendix",
+          "phụ lục",
+          "Put details in the appendix.",
+          "əˈpendɪks",
+          "include an appendix",
+          "supplement",
+          "—",
+          "appendix to"
+        ],
+        [
+          "remove",
+          "loại bỏ",
+          "Remove unnecessary details.",
+          "rɪˈmuːv",
+          "remove duplicate data",
+          "delete",
+          "retain",
+          "remove X from Y"
+        ],
+        [
+          "visually",
+          "về mặt thị giác",
+          "The chart is visually clear.",
+          "ˈvɪʒuəli",
+          "visually attractive",
+          "in appearance",
+          "—",
+          "trước tính từ"
+        ],
+        [
+          "carefully selected",
+          "được chọn lọc kỹ",
+          "Use carefully selected examples.",
+          "ˈkerfəli səˈlektɪd",
+          "carefully selected figures",
+          "well chosen",
+          "randomly selected",
+          "selected for"
+        ],
+        [
+          "available time",
+          "thời gian hiện có",
+          "Use the available time.",
+          "əˈveɪləbəl taɪm",
+          "within the available time",
+          "time allotted",
+          "—",
+          "time for"
+        ],
+        [
+          "focused",
+          "tập trung",
+          "We had a focused discussion.",
+          "ˈfoʊkəst",
+          "focused discussion",
+          "targeted",
+          "unfocused",
+          "focused on"
+        ],
+        [
+          "clarity",
+          "sự rõ ràng",
+          "Improve clarity.",
+          "ˈklerəti",
+          "clarity of presentation",
+          "clearness",
+          "ambiguity",
+          "clarity of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Giá quá cao để một số người mua có thể chi trả.",
+          "too",
+          "The price is too high for some buyers to afford.",
+          "Some buyers cannot afford the price because it is too high.",
+          "Too ... for O to V."
+        ],
+        [
+          "Báo cáo đủ rõ để sử dụng.",
+          "enough",
+          "The report is clear enough to use.",
+          "The report is sufficiently clear for use.",
+          "Adj + enough."
+        ],
+        [
+          "Chúng tôi có đủ dữ liệu để so sánh.",
+          "enough data",
+          "We have enough data to compare the options.",
+          "We have sufficient data for a comparison.",
+          "Enough + noun."
+        ],
+        [
+          "Tiến độ gấp đến mức chúng tôi cần hỗ trợ thêm.",
+          "so that",
+          "The schedule was so tight that we needed extra help.",
+          "The tight schedule meant we needed additional support.",
+          "So + adj."
+        ],
+        [
+          "Đó là cuộc thảo luận hữu ích đến mức chúng tôi tiếp tục ngày sau.",
+          "such that",
+          "It was such a useful discussion that we continued it the next day.",
+          "The discussion was so useful that we continued it the next day.",
+          "Such a."
+        ],
+        [
+          "Có quá nhiều thông tin trên một slide.",
+          "too much",
+          "There is too much information on one slide.",
+          "The slide contains too much information.",
+          "Uncountable."
+        ],
+        [
+          "Biểu đồ quá phức tạp để hiểu nhanh.",
+          "too",
+          "The chart is too complicated to understand quickly.",
+          "The chart is overly complicated for a quick review.",
+          "Too."
+        ],
+        [
+          "Chữ không đủ lớn để đọc từ xa.",
+          "not enough",
+          "The text is not large enough to read from a distance.",
+          "The text is too small to read from a distance.",
+          "Not adj enough."
+        ],
+        [
+          "Các số liệu rõ đến mức mọi người hiểu sự khác biệt.",
+          "so",
+          "The figures were so clear that everyone understood the difference.",
+          "The figures were clear enough for everyone to understand the difference.",
+          "So that."
+        ],
+        [
+          "Chúng tôi có quá ít thời gian để kiểm tra mọi chi tiết.",
+          "too little",
+          "We have too little time to check every detail.",
+          "We do not have enough time to review every detail.",
+          "Too little."
+        ],
+        [
+          "Có quá nhiều câu hỏi chưa được giải đáp.",
+          "",
+          "There are too many unanswered questions.",
+          "Too many questions remain unanswered.",
+          "Countable."
+        ],
+        [
+          "Đề xuất này đủ linh hoạt để điều chỉnh sau.",
+          "",
+          "This proposal is flexible enough to be adjusted later.",
+          "The proposal offers sufficient flexibility for later adjustments.",
+          "Passive infinitive."
+        ],
+        [
+          "Đó là một giả định quan trọng đến mức chúng ta cần xác minh riêng.",
+          "",
+          "It is such an important assumption that we need to validate it separately.",
+          "The assumption is so important that it needs separate validation.",
+          "Such an."
+        ],
+        [
+          "Báo cáo rất dài nhưng chưa chắc quá dài.",
+          "",
+          "The report is very long, but it is not necessarily too long.",
+          "Although the report is lengthy, it may still be appropriate.",
+          "Very vs too."
+        ],
+        [
+          "Phần giải thích quá mơ hồ để hỗ trợ quyết định.",
+          "",
+          "The explanation is too vague to support a decision.",
+          "The explanation lacks sufficient clarity to support a decision.",
+          "Too vague."
+        ],
+        [
+          "Chúng tôi giữ đủ chi tiết để người nghe có thể hiểu rủi ro.",
+          "",
+          "We kept enough detail for the audience to understand the risks.",
+          "We retained sufficient detail to help the audience understand the risks.",
+          "Enough detail."
+        ],
+        [
+          "Phiên bản mới cô đọng đến mức chúng tôi có thể trình bày trong 20 phút.",
+          "",
+          "The new version is so concise that we can present it in twenty minutes.",
+          "The new version is concise enough to present in twenty minutes.",
+          "So vs enough."
+        ]
+      ],
+      "paragraph": [
+        "Bản trình bày ban đầu có quá nhiều thông tin cho cuộc họp 20 phút. Một số biểu đồ phức tạp đến mức khó hiểu. Chúng tôi đơn giản hóa nội dung và giữ đủ dữ liệu để giải thích sự khác biệt. Phần chi tiết được chuyển vào phụ lục. Phiên bản mới đủ cô đọng để trình bày trong thời gian cho phép.",
+        "The original presentation contained too much information for a twenty-minute meeting. Some charts were so complicated that they were difficult to understand. We simplified the content and kept enough data to explain the differences. The details were moved to an appendix. The revised version is concise enough to present within the available time.",
+        "Too chỉ vượt mức; enough trước danh từ, sau tính từ; so/such theo cấu trúc."
+      ]
+    },
+    "53": {
+      "vi": "Cấu trúc song song",
+      "objectives": [
+        "Giữ cùng dạng từ và cấu trúc trong liệt kê.",
+        "Dùng both...and, either...or, neither...nor.",
+        "Dùng not only...but also và rather than cân đối."
+      ],
+      "warmup": "5 phút: nhớ lại ba cấu trúc của bài trước, nói hai câu mới rồi thử nối chúng thành một ý.",
+      "structures": [
+        [
+          "V-ing, V-ing, and V-ing",
+          "Liệt kê hoạt động đồng dạng.",
+          "My role involves reviewing costs, updating models, and preparing reports.",
+          "Công việc gồm rà soát chi phí, cập nhật mô hình và chuẩn bị báo cáo.",
+          "Không trộn V-ing với to V."
+        ],
+        [
+          "both A and B",
+          "Hai thành phần song song.",
+          "We need both reliable data and clear assumptions.",
+          "Chúng tôi cần cả dữ liệu đáng tin cậy và giả định rõ ràng.",
+          "A/B cùng chức năng."
+        ],
+        [
+          "either A or B",
+          "Một trong hai.",
+          "We can either revise the budget or adjust the schedule.",
+          "Chúng tôi có thể điều chỉnh ngân sách hoặc tiến độ.",
+          "Either trước thành phần được chọn."
+        ],
+        [
+          "neither A nor B",
+          "Phủ định cả hai.",
+          "Neither the cost estimate nor the sales forecast is final.",
+          "Cả dự toán chi phí lẫn dự báo bán hàng đều chưa cuối cùng.",
+          "Chia động từ theo chủ ngữ gần nhất trong cách dùng phổ biến."
+        ],
+        [
+          "not only A but also B",
+          "Nhấn mạnh cả hai.",
+          "The plan not only reduces costs but also improves flexibility.",
+          "Kế hoạch không chỉ giảm chi phí mà còn cải thiện tính linh hoạt.",
+          "Hai động từ song song."
+        ]
+      ],
+      "transcript": "When preparing a written report, I often notice that a sentence can be grammatically understandable but difficult to read because its elements are not balanced. For example, a list might begin with two verbs and end with a noun phrase. The reader then needs extra effort to understand how the items relate to one another. In our monthly review, we describe our responsibilities as collecting data, checking assumptions, updating models, and preparing recommendations. Each item has the same grammatical form. This makes the sentence more concise and easier to follow. We also use parallel structures when comparing business options. One approach may either reduce the initial funding requirement or improve the timing of cash collections. A proposal should not only address customer needs but also meet the company's financial objectives. When presenting risks, we should distinguish between issues that affect construction costs and issues that affect sales performance. Both the benefits and the limitations need to be explained clearly. Neither the preliminary model nor the draft report should be treated as final until the assumptions have been confirmed. Rather than listing every detail, we aim to identify the key issues and explain their implications. A consistent sentence structure helps readers recognize the relationships between ideas and concentrate on the message rather than the wording.",
+      "questions": [
+        [
+          "Why can an unbalanced sentence be difficult?",
+          "Its elements use inconsistent forms."
+        ],
+        [
+          "How are responsibilities listed?",
+          "Using parallel V-ing forms."
+        ],
+        [
+          "What should a proposal address?",
+          "Customer needs and financial objectives."
+        ],
+        [
+          "Which two risk types are distinguished?",
+          "Construction costs and sales performance."
+        ],
+        [
+          "When can the documents be treated as final?",
+          "After confirmation."
+        ],
+        [
+          "Why use parallel structure?",
+          "To make relationships and messages clearer."
+        ]
+      ],
+      "vocab": [
+        [
+          "parallel",
+          "song song",
+          "Use parallel structures.",
+          "ˈpærəlel",
+          "parallel wording",
+          "balanced",
+          "nonparallel",
+          "parallel to"
+        ],
+        [
+          "element",
+          "thành phần",
+          "Each element has a role.",
+          "ˈeləmənt",
+          "sentence element",
+          "component",
+          "—",
+          "element of"
+        ],
+        [
+          "grammatical",
+          "thuộc ngữ pháp",
+          "Check grammatical form.",
+          "ɡrəˈmætɪkəl",
+          "grammatical structure",
+          "syntactic (gần nghĩa)",
+          "ungrammatical",
+          "grammatical + noun"
+        ],
+        [
+          "relate",
+          "liên hệ",
+          "The items relate to costs.",
+          "rɪˈleɪt",
+          "relate to a topic",
+          "connect",
+          "—",
+          "relate to"
+        ],
+        [
+          "concise",
+          "cô đọng",
+          "The wording is concise.",
+          "kənˈsaɪs",
+          "concise explanation",
+          "brief",
+          "wordy",
+          "concise + noun"
+        ],
+        [
+          "address",
+          "xử lý, đáp ứng",
+          "Address customer needs.",
+          "əˈdres",
+          "address concerns",
+          "deal with",
+          "ignore",
+          "address + noun"
+        ],
+        [
+          "objective",
+          "mục tiêu",
+          "Meet financial objectives.",
+          "əbˈdʒektɪv",
+          "business objective",
+          "goal",
+          "—",
+          "objective of"
+        ],
+        [
+          "treat as",
+          "xem như",
+          "Treat the model as preliminary.",
+          "triːt æz",
+          "treat as final",
+          "regard as",
+          "—",
+          "treat A as B"
+        ],
+        [
+          "wording",
+          "cách diễn đạt",
+          "Improve the wording.",
+          "ˈwɜːrdɪŋ",
+          "clear wording",
+          "phrasing",
+          "—",
+          "wording of"
+        ],
+        [
+          "recognize",
+          "nhận ra",
+          "Recognize the relationship.",
+          "ˈrekəɡnaɪz",
+          "recognize patterns",
+          "identify",
+          "overlook",
+          "recognize + noun"
+        ],
+        [
+          "consistent",
+          "nhất quán",
+          "Use consistent forms.",
+          "kənˈsɪstənt",
+          "consistent structure",
+          "uniform",
+          "inconsistent",
+          "consistent with"
+        ],
+        [
+          "respectively",
+          "tương ứng",
+          "Costs rose by 2% and 3%, respectively.",
+          "rɪˈspektɪvli",
+          "A and B, respectively",
+          "in that order",
+          "—",
+          "cuối câu"
+        ]
+      ],
+      "exercises": [
+        [
+          "Công việc của tôi gồm kiểm tra dữ liệu, cập nhật mô hình và chuẩn bị báo cáo.",
+          "V-ing list",
+          "My role involves checking data, updating models, and preparing reports.",
+          "My responsibilities include data review, model updates, and report preparation.",
+          "Cùng dạng."
+        ],
+        [
+          "Chúng tôi cần cả dữ liệu đáng tin cậy và giả định rõ ràng.",
+          "both and",
+          "We need both reliable data and clear assumptions.",
+          "Reliable data and clear assumptions are both necessary.",
+          "Both nouns."
+        ],
+        [
+          "Chúng ta có thể điều chỉnh ngân sách hoặc tiến độ.",
+          "either or",
+          "We can either revise the budget or adjust the schedule.",
+          "We can revise either the budget or the schedule.",
+          "Đặt either đúng phạm vi."
+        ],
+        [
+          "Cả dự toán chi phí lẫn dự báo bán hàng đều chưa được xác nhận.",
+          "neither nor",
+          "Neither the cost estimate nor the sales forecast has been confirmed.",
+          "Both the cost estimate and the sales forecast remain unconfirmed.",
+          "Neither + nor."
+        ],
+        [
+          "Kế hoạch không chỉ giảm chi phí mà còn cải thiện tính linh hoạt.",
+          "not only",
+          "The plan not only reduces costs but also improves flexibility.",
+          "The plan both reduces costs and improves flexibility.",
+          "Hai V."
+        ],
+        [
+          "Tôi thích đọc báo cáo và phân tích số liệu hơn chuẩn bị slide.",
+          "parallel V-ing",
+          "I prefer reading reports and analyzing figures to preparing slides.",
+          "I would rather read reports and analyze figures than prepare slides.",
+          "Cùng dạng."
+        ],
+        [
+          "Chúng tôi muốn xác định rủi ro, đánh giá tác động và đề xuất giải pháp.",
+          "parallel V",
+          "We want to identify risks, assess impacts, and propose solutions.",
+          "Our goals are to identify risks, assess impacts, and propose solutions.",
+          "To dùng chung."
+        ],
+        [
+          "Phương án này vừa thực tế vừa linh hoạt.",
+          "both",
+          "This option is both practical and flexible.",
+          "This is a practical and flexible option.",
+          "Both adj."
+        ],
+        [
+          "Bạn có thể gửi file qua email hoặc chia sẻ qua thư mục chung.",
+          "either",
+          "You can either email the file or share it through the common folder.",
+          "You can send the file by email or share it in the common folder.",
+          "Either V or V."
+        ],
+        [
+          "Chúng tôi không cần đổi giá hay kéo dài lịch thanh toán.",
+          "neither",
+          "We need neither to change prices nor to extend the payment schedule.",
+          "We do not need to change prices or extend the payment schedule.",
+          "No double negative."
+        ],
+        [
+          "Thay vì chỉ nhìn chi phí, chúng ta cần đánh giá cả rủi ro và lợi ích.",
+          "",
+          "Rather than looking only at costs, we need to assess both risks and benefits.",
+          "Instead of focusing solely on costs, we should consider risks and benefits.",
+          "Rather than V-ing."
+        ],
+        [
+          "Báo cáo nên rõ ràng, chính xác và dễ hiểu.",
+          "",
+          "The report should be clear, accurate, and easy to understand.",
+          "The report should provide clear, accurate, understandable information.",
+          "Adj list."
+        ],
+        [
+          "Mục tiêu là giảm lỗi, tiết kiệm thời gian và cải thiện phối hợp.",
+          "",
+          "The goal is to reduce errors, save time, and improve coordination.",
+          "Our objectives are error reduction, time savings, and better coordination.",
+          "Parallel."
+        ],
+        [
+          "Doanh thu và chi phí tăng lần lượt 5% và 3%.",
+          "",
+          "Revenue and costs increased by five percent and three percent, respectively.",
+          "Revenue increased by five percent, while costs increased by three percent.",
+          "Respectively."
+        ],
+        [
+          "Cả hai phương án đều cần được xem xét, nhưng không phương án nào đã được phê duyệt.",
+          "",
+          "Both options need to be reviewed, but neither has been approved.",
+          "We need to review both options; neither is approved yet.",
+          "Both/neither."
+        ],
+        [
+          "Đề xuất không chỉ đáp ứng nhu cầu khách hàng mà còn phù hợp mục tiêu tài chính.",
+          "",
+          "The proposal not only meets customer needs but also aligns with financial objectives.",
+          "The proposal addresses both customer needs and financial objectives.",
+          "Song song."
+        ],
+        [
+          "Chúng tôi muốn cách trình bày có thể giúp người nghe hiểu số liệu, so sánh phương án và đưa ra quyết định.",
+          "",
+          "We want a presentation that helps the audience understand the figures, compare options, and make a decision.",
+          "Our presentation should help listeners understand data, evaluate alternatives, and decide.",
+          "Help + O + V."
+        ]
+      ],
+      "paragraph": [
+        "Vai trò của nhóm là thu thập dữ liệu, kiểm tra giả định và cập nhật mô hình. Chúng tôi cần cả dữ liệu đáng tin cậy và phương pháp nhất quán. Phương án mới không chỉ cần đáp ứng nhu cầu khách hàng mà còn phải phù hợp với mục tiêu tài chính. Thay vì trình bày mọi chi tiết, chúng tôi muốn xác định vấn đề chính và giải thích tác động. Cả lợi ích và hạn chế đều cần được trình bày rõ ràng.",
+        "Our team's role is to collect data, check assumptions, and update models. We need both reliable data and consistent methods. The new option must not only address customer needs but also align with financial objectives. Rather than presenting every detail, we want to identify the key issues and explain their implications. Both benefits and limitations need to be presented clearly.",
+        "Kiểm tra các thành phần song song về dạng từ và chức năng."
+      ]
+    },
     "61": {
       "vi": "Tư duy theo cụm từ – dịch tự nhiên",
       "objectives": [
