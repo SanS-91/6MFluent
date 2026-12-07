@@ -20084,6 +20084,1390 @@ window.FLUENT_DATA = {
         "Dùng chunks thay cho dịch từng chữ: keep up with, one step at a time, make the most of, get used to."
       ]
     },
+    "62": {
+      "vi": "Collocations với make và do",
+      "objectives": [
+        "Phân biệt make và do theo cụm từ.",
+        "Dùng cụm từ về hành động, kết quả và công việc.",
+        "Dịch tự nhiên thay vì dịch từng chữ."
+      ],
+      "warmup": "5 phút: nhớ 5 cụm từ của bài trước và nói 3 câu mới mà không nhìn đáp án.",
+      "structures": [
+        [
+          "make a decision / make a choice",
+          "Đưa ra quyết định hoặc lựa chọn.",
+          "We need to make a decision by Friday.",
+          "Chúng ta cần quyết định chậm nhất thứ Sáu.",
+          "Không do a decision."
+        ],
+        [
+          "do research / do some work",
+          "Thực hiện hoạt động.",
+          "I did some research before the meeting.",
+          "Tôi nghiên cứu một chút trước cuộc họp.",
+          "Research không đếm được."
+        ],
+        [
+          "make progress / make an improvement",
+          "Đạt tiến bộ hoặc tạo cải thiện.",
+          "We've made good progress this week.",
+          "Tuần này chúng tôi tiến bộ khá tốt.",
+          "Progress không đếm được."
+        ],
+        [
+          "do someone a favor / do one's best",
+          "Giúp ai hoặc cố hết sức.",
+          "Could you do me a favor?",
+          "Bạn giúp tôi một việc được không?",
+          "Favor là chính tả Mỹ."
+        ],
+        [
+          "make a difference / make an effort",
+          "Tạo khác biệt hoặc nỗ lực.",
+          "Small changes can make a difference.",
+          "Những thay đổi nhỏ có thể tạo khác biệt.",
+          "Make an effort to V."
+        ]
+      ],
+      "transcript": "On Monday, my manager asked me to do some research before we made a decision about a new reporting tool. I compared three products, read customer reviews, and made a list of the features we actually needed. At first, I made the mistake of focusing on the most expensive option. It looked impressive, but it would not necessarily make our work easier. A colleague did me a favor by showing me how her team handled similar tasks. Their system was simple, and they rarely had to do the same work twice.\n\nI made an effort to understand their workflow instead of assuming that a new tool would solve every problem. We did a few tests using sample data and made several adjustments to the template. One adjustment made a noticeable difference: the system flagged missing inputs before a report could be submitted. That meant less time spent checking files manually. By Thursday, we had made enough progress to present a recommendation.\n\nWe still had to do a cost comparison. The cheapest option lacked an important feature, while the most expensive one offered features that we would hardly ever use. We finally made a choice based on our team's needs rather than the price alone. The experience reminded me that doing good research is often more valuable than making a quick decision.\n\nThe same principle applies to learning English. I used to make long vocabulary lists but rarely did anything with them. Now I make time to use new expressions in actual sentences. I do my best to practice regularly, even on busy days. Making mistakes is part of learning, provided that I pay attention to them and make an effort to correct them. Over time, this routine has made a real difference to my confidence.",
+      "questions": [
+        [
+          "What did the manager ask for?",
+          "Research before choosing a reporting tool."
+        ],
+        [
+          "What mistake did the speaker make?",
+          "Focusing on the most expensive option."
+        ],
+        [
+          "How did the colleague help?",
+          "Showed a simpler workflow."
+        ],
+        [
+          "Which adjustment helped?",
+          "Flagging missing inputs before submission."
+        ],
+        [
+          "What determined the final choice?",
+          "The team's needs rather than price alone."
+        ],
+        [
+          "How has the speaker changed vocabulary learning?",
+          "Uses expressions in actual sentences."
+        ],
+        [
+          "What is the main lesson?",
+          "Research and deliberate practice matter more than quick choices."
+        ]
+      ],
+      "vocab": [
+        [
+          "make a decision",
+          "đưa ra quyết định",
+          "We made a decision yesterday.",
+          "meɪk ə dɪˈsɪʒən",
+          "make an informed decision",
+          "decide",
+          "remain undecided",
+          "decision on/about"
+        ],
+        [
+          "do research",
+          "nghiên cứu",
+          "I did some research.",
+          "duː rɪˈsɜːrtʃ",
+          "do market research",
+          "conduct research",
+          "—",
+          "research into/on"
+        ],
+        [
+          "make a list",
+          "lập danh sách",
+          "Make a list of priorities.",
+          "meɪk ə lɪst",
+          "make a shopping list",
+          "draw up a list",
+          "—",
+          "list of"
+        ],
+        [
+          "make a mistake",
+          "mắc lỗi",
+          "I made a mistake.",
+          "meɪk ə mɪˈsteɪk",
+          "make a common mistake",
+          "make an error",
+          "get it right",
+          "mistake in"
+        ],
+        [
+          "do someone a favor",
+          "giúp ai một việc",
+          "Can you do me a favor?",
+          "duː ˈsʌmwʌn ə ˈfeɪvər",
+          "do me a small favor",
+          "help someone",
+          "—",
+          "favor for"
+        ],
+        [
+          "make an effort",
+          "nỗ lực",
+          "Make an effort to listen.",
+          "meɪk ən ˈefərt",
+          "make a conscious effort",
+          "try hard",
+          "make no effort",
+          "effort to V"
+        ],
+        [
+          "do a test",
+          "thực hiện kiểm tra",
+          "We did a test.",
+          "duː ə test",
+          "do a simple test",
+          "run a test",
+          "—",
+          "test on"
+        ],
+        [
+          "make adjustments",
+          "thực hiện điều chỉnh",
+          "We made minor adjustments.",
+          "meɪk əˈdʒʌstmənts",
+          "make necessary adjustments",
+          "modify",
+          "leave unchanged",
+          "adjustment to"
+        ],
+        [
+          "make a difference",
+          "tạo khác biệt",
+          "It made a real difference.",
+          "meɪk ə ˈdɪfərəns",
+          "make a big difference",
+          "have an impact",
+          "make no difference",
+          "difference to/in"
+        ],
+        [
+          "make progress",
+          "đạt tiến bộ",
+          "We've made progress.",
+          "meɪk ˈprɑːɡres",
+          "make steady progress",
+          "advance",
+          "fall behind",
+          "progress in/on"
+        ],
+        [
+          "do a comparison",
+          "thực hiện so sánh",
+          "We did a cost comparison.",
+          "duː ə kəmˈpærəsən",
+          "do a detailed comparison",
+          "compare",
+          "—",
+          "comparison between"
+        ],
+        [
+          "make a choice",
+          "lựa chọn",
+          "We made a choice.",
+          "meɪk ə tʃɔɪs",
+          "make the right choice",
+          "choose",
+          "—",
+          "choice between"
+        ],
+        [
+          "make time",
+          "sắp xếp thời gian",
+          "I make time for English.",
+          "meɪk taɪm",
+          "make time for exercise",
+          "set aside time",
+          "—",
+          "make time for/to"
+        ],
+        [
+          "do one's best",
+          "cố hết sức",
+          "I'll do my best.",
+          "duː wʌnz best",
+          "do your best to help",
+          "try one's hardest",
+          "—",
+          "best to V"
+        ],
+        [
+          "do the work",
+          "thực hiện công việc",
+          "We need to do the work.",
+          "duː ðə wɜːrk",
+          "do the necessary work",
+          "carry out the work",
+          "—",
+          "work on"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng tôi cần đưa ra quyết định chậm nhất thứ Sáu.",
+          "make",
+          "We need to make a decision by Friday.",
+          "We need to decide by Friday.",
+          "Make a decision."
+        ],
+        [
+          "Tôi đã nghiên cứu thị trường trước cuộc họp.",
+          "do",
+          "I did some market research before the meeting.",
+          "I conducted market research before the meeting.",
+          "Do research."
+        ],
+        [
+          "Tôi lập danh sách những việc cần làm.",
+          "make a list",
+          "I made a list of things to do.",
+          "I drew up a to-do list.",
+          "List of."
+        ],
+        [
+          "Tôi mắc lỗi khi sử dụng file cũ.",
+          "make a mistake",
+          "I made the mistake of using the old file.",
+          "I mistakenly used the old file.",
+          "Mistake of V-ing."
+        ],
+        [
+          "Bạn giúp tôi một việc được không?",
+          "favor",
+          "Could you do me a favor?",
+          "Could you help me with something?",
+          "Do me a favor."
+        ],
+        [
+          "Chúng tôi đã tiến bộ đáng kể.",
+          "progress",
+          "We've made considerable progress.",
+          "We've come a long way.",
+          "No a progress."
+        ],
+        [
+          "Tôi cố gắng dành thời gian học tiếng Anh.",
+          "effort",
+          "I make an effort to find time to study English.",
+          "I try to make time for English.",
+          "Effort to V."
+        ],
+        [
+          "Chúng tôi thực hiện vài kiểm tra với dữ liệu mẫu.",
+          "do tests",
+          "We did a few tests with sample data.",
+          "We ran a few tests using sample data.",
+          "Run tests also natural."
+        ],
+        [
+          "Một thay đổi nhỏ tạo ra khác biệt lớn.",
+          "difference",
+          "A small change made a big difference.",
+          "A minor change had a major impact.",
+          "Make a difference."
+        ],
+        [
+          "Chúng tôi cần điều chỉnh giả định.",
+          "adjustments",
+          "We need to make adjustments to the assumptions.",
+          "We need to adjust the assumptions.",
+          "To."
+        ],
+        [
+          "Tôi sẽ cố hết sức để hoàn thành đúng hạn.",
+          "",
+          "I'll do my best to finish on time.",
+          "I'll try my hardest to meet the deadline.",
+          "Do my best."
+        ],
+        [
+          "Tôi dành thời gian tập thể dục mỗi tuần.",
+          "",
+          "I make time for exercise every week.",
+          "I set aside time to exercise every week.",
+          "Make time for."
+        ],
+        [
+          "Chúng ta cần so sánh chi phí trước khi lựa chọn.",
+          "",
+          "We need to do a cost comparison before making a choice.",
+          "We need to compare costs before deciding.",
+          "Do/make."
+        ],
+        [
+          "Tôi không muốn làm cùng một việc hai lần.",
+          "",
+          "I don't want to do the same work twice.",
+          "I'd rather not duplicate my work.",
+          "Do work."
+        ],
+        [
+          "Chúng tôi chọn dựa trên nhu cầu thực tế.",
+          "",
+          "We made a choice based on our actual needs.",
+          "We chose based on what we actually needed.",
+          "Based on."
+        ],
+        [
+          "Thay vì quyết định vội, hãy nghiên cứu thêm.",
+          "",
+          "Rather than making a quick decision, do some more research.",
+          "Do more research instead of rushing into a decision.",
+          "Parallel chunks."
+        ]
+      ],
+      "paragraph": [
+        "Tôi đã nghiên cứu trước khi đưa ra quyết định. Ban đầu tôi mắc lỗi vì chỉ chú ý đến giá. Đồng nghiệp giúp tôi xem xét quy trình thực tế. Chúng tôi thực hiện vài kiểm tra và điều chỉnh mẫu báo cáo. Những thay đổi này tạo ra khác biệt đáng kể.",
+        "I did some research before making a decision. At first, I made the mistake of focusing only on price. A colleague did me a favor by helping me review the actual workflow. We did a few tests and made adjustments to the reporting template. These changes made a significant difference.",
+        "Nhận diện make/do theo collocation, không theo nghĩa tiếng Việt."
+      ]
+    },
+    "63": {
+      "vi": "Collocations với take và have",
+      "objectives": [
+        "Dùng take cho hành động và trách nhiệm.",
+        "Dùng have cho trải nghiệm, cuộc trao đổi và trạng thái.",
+        "Phân biệt cụm gần nghĩa và giới từ."
+      ],
+      "warmup": "5 phút: nhớ 5 cụm từ của bài trước và nói 3 câu mới mà không nhìn đáp án.",
+      "structures": [
+        [
+          "take responsibility for + N/V-ing",
+          "Chịu trách nhiệm.",
+          "I take responsibility for checking the figures.",
+          "Tôi chịu trách nhiệm kiểm tra số liệu.",
+          "For + V-ing."
+        ],
+        [
+          "take a break / take notes",
+          "Nghỉ hoặc ghi chép.",
+          "Let's take a short break.",
+          "Hãy nghỉ một chút.",
+          "Take notes không cần a."
+        ],
+        [
+          "have a look at + N",
+          "Xem qua.",
+          "Could you have a look at this file?",
+          "Bạn xem qua file này được không?",
+          "At + N."
+        ],
+        [
+          "have difficulty/trouble + V-ing",
+          "Gặp khó khăn.",
+          "I have difficulty expressing complex ideas.",
+          "Tôi gặp khó khăn khi diễn đạt ý phức tạp.",
+          "Không to V."
+        ],
+        [
+          "take advantage of / have an opportunity to",
+          "Tận dụng hoặc có cơ hội.",
+          "We have an opportunity to improve the process.",
+          "Chúng tôi có cơ hội cải thiện quy trình.",
+          "Advantage of; opportunity to V."
+        ]
+      ],
+      "transcript": "I recently had an opportunity to join a workshop on communicating financial information. Before the workshop, I had doubts about whether it would be useful because I already knew how to prepare financial reports. However, the instructor focused on how people interpret information rather than on technical calculations. We took turns explaining a simple chart to a partner. I had trouble keeping my explanation short, even though I understood the figures well.\n\nThe instructor asked us to take a step back and consider what the audience needed to know. She suggested that we have a look at our slides from the perspective of someone who had not seen the model. We took notes on the questions that came up during the exercise. Some participants had concerns about simplifying the information too much. Others felt that the main issue was not the amount of information but the way it was organized.\n\nAfter a short break, we had a discussion about how to present uncertainty. The instructor reminded us to take responsibility for distinguishing assumptions from confirmed facts. We should not give the impression that a forecast is guaranteed simply because the numbers are precise. She also encouraged us to take advantage of opportunities to practice speaking without reading a full script.\n\nAt the end of the day, I had a better understanding of why some presentations are difficult to follow. I decided to take a few minutes before each meeting to identify my main message. If I have trouble explaining an idea in simple language, I take another look at the underlying reasoning. This habit takes time, but it helps me have more productive conversations. I now try to take an active role in discussions rather than wait until I have the perfect answer.",
+      "questions": [
+        [
+          "What was the workshop about?",
+          "Communicating financial information."
+        ],
+        [
+          "What was difficult for the speaker?",
+          "Keeping the explanation short."
+        ],
+        [
+          "What did the instructor ask participants to consider?",
+          "What the audience needed to know."
+        ],
+        [
+          "What responsibility did she emphasize?",
+          "Distinguish assumptions from confirmed facts."
+        ],
+        [
+          "How does the speaker prepare now?",
+          "Identifies the main message before meetings."
+        ],
+        [
+          "What role does the speaker try to take?",
+          "An active role in discussions."
+        ]
+      ],
+      "vocab": [
+        [
+          "have an opportunity",
+          "có cơ hội",
+          "I had an opportunity to speak.",
+          "hæv ən ˌɑːpərˈtuːnəti",
+          "have a good opportunity",
+          "get a chance",
+          "miss an opportunity",
+          "opportunity to V"
+        ],
+        [
+          "have doubts",
+          "có nghi ngờ",
+          "I have doubts about the forecast.",
+          "hæv daʊts",
+          "have serious doubts",
+          "be uncertain",
+          "have confidence",
+          "doubts about"
+        ],
+        [
+          "take turns",
+          "thay phiên",
+          "We took turns speaking.",
+          "teɪk tɜːrnz",
+          "take turns doing something",
+          "alternate",
+          "—",
+          "turns + V-ing"
+        ],
+        [
+          "have trouble",
+          "gặp khó khăn",
+          "I have trouble concentrating.",
+          "hæv ˈtrʌbəl",
+          "have trouble understanding",
+          "struggle with",
+          "find it easy",
+          "trouble + V-ing"
+        ],
+        [
+          "take a step back",
+          "lùi lại để nhìn tổng thể",
+          "Let's take a step back.",
+          "teɪk ə step bæk",
+          "take a step back and reflect",
+          "reassess",
+          "—",
+          "chunk"
+        ],
+        [
+          "have a look",
+          "xem qua",
+          "Have a look at the report.",
+          "hæv ə lʊk",
+          "have a quick look",
+          "take a look",
+          "—",
+          "look at"
+        ],
+        [
+          "take notes",
+          "ghi chép",
+          "I took notes during the call.",
+          "teɪk noʊts",
+          "take detailed notes",
+          "write notes",
+          "—",
+          "notes on"
+        ],
+        [
+          "have concerns",
+          "có lo ngại",
+          "We have concerns about costs.",
+          "hæv kənˈsɜːrnz",
+          "have some concerns",
+          "be concerned",
+          "be reassured",
+          "concerns about"
+        ],
+        [
+          "take a break",
+          "nghỉ giải lao",
+          "Let's take a break.",
+          "teɪk ə breɪk",
+          "take a short break",
+          "have a break",
+          "keep working",
+          "break from"
+        ],
+        [
+          "have a discussion",
+          "thảo luận",
+          "We had a discussion.",
+          "hæv ə dɪˈskʌʃən",
+          "have a productive discussion",
+          "discuss",
+          "—",
+          "discussion about/with"
+        ],
+        [
+          "take responsibility",
+          "chịu trách nhiệm",
+          "I take responsibility for this.",
+          "teɪk rɪˌspɑːnsəˈbɪləti",
+          "take full responsibility",
+          "be accountable",
+          "avoid responsibility",
+          "for + N/V-ing"
+        ],
+        [
+          "take advantage of",
+          "tận dụng",
+          "Take advantage of this chance.",
+          "teɪk ədˈvæntɪdʒ əv",
+          "take full advantage of",
+          "make the most of",
+          "waste",
+          "of + N"
+        ],
+        [
+          "have an understanding of",
+          "hiểu về",
+          "I have a better understanding of risk.",
+          "hæv ən ˌʌndərˈstændɪŋ əv",
+          "have a clear understanding of",
+          "understand",
+          "misunderstand",
+          "of + N"
+        ],
+        [
+          "take an active role",
+          "đóng vai trò tích cực",
+          "She takes an active role.",
+          "teɪk ən ˈæktɪv roʊl",
+          "take an active role in",
+          "participate actively",
+          "remain passive",
+          "role in"
+        ],
+        [
+          "have an impact",
+          "có tác động",
+          "The change has an impact.",
+          "hæv ən ˈɪmpækt",
+          "have a major impact",
+          "affect",
+          "have no effect",
+          "impact on"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi chịu trách nhiệm kiểm tra số liệu.",
+          "take responsibility",
+          "I take responsibility for checking the figures.",
+          "I'm responsible for verifying the figures.",
+          "For V-ing."
+        ],
+        [
+          "Hãy nghỉ một chút.",
+          "take a break",
+          "Let's take a short break.",
+          "Let's have a quick break.",
+          "Break."
+        ],
+        [
+          "Bạn xem qua báo cáo này được không?",
+          "have a look",
+          "Could you have a look at this report?",
+          "Could you take a look at this report?",
+          "At."
+        ],
+        [
+          "Tôi gặp khó khăn khi giải thích ý tưởng phức tạp.",
+          "have difficulty",
+          "I have difficulty explaining complex ideas.",
+          "I struggle to explain complex ideas.",
+          "Difficulty V-ing."
+        ],
+        [
+          "Chúng ta có cơ hội cải thiện quy trình.",
+          "opportunity",
+          "We have an opportunity to improve the process.",
+          "We have a chance to improve the process.",
+          "To V."
+        ],
+        [
+          "Chúng tôi thay phiên nhau trình bày.",
+          "take turns",
+          "We took turns presenting.",
+          "We alternated giving presentations.",
+          "Turns V-ing."
+        ],
+        [
+          "Tôi ghi chép trong cuộc họp.",
+          "take notes",
+          "I took notes during the meeting.",
+          "I made notes during the meeting.",
+          "Take notes common US."
+        ],
+        [
+          "Tôi có một số lo ngại về chi phí.",
+          "have concerns",
+          "I have some concerns about costs.",
+          "I'm concerned about costs.",
+          "About."
+        ],
+        [
+          "Chúng ta cần lùi lại để nhìn tổng thể.",
+          "step back",
+          "We need to take a step back.",
+          "We need to look at the bigger picture.",
+          "Figurative."
+        ],
+        [
+          "Tôi muốn tận dụng cơ hội này.",
+          "take advantage",
+          "I want to take advantage of this opportunity.",
+          "I'd like to make the most of this opportunity.",
+          "Of."
+        ],
+        [
+          "Chúng tôi đã có một cuộc thảo luận hữu ích.",
+          "",
+          "We had a productive discussion.",
+          "We discussed the matter productively.",
+          "Have a discussion."
+        ],
+        [
+          "Tôi hiểu rõ hơn các giả định.",
+          "",
+          "I have a better understanding of the assumptions.",
+          "I understand the assumptions better now.",
+          "Understanding of."
+        ],
+        [
+          "Cô ấy đóng vai trò tích cực trong nhóm.",
+          "",
+          "She takes an active role in the team.",
+          "She participates actively in the team.",
+          "Role in."
+        ],
+        [
+          "Thay đổi này có tác động đáng kể đến dòng tiền.",
+          "",
+          "This change has a significant impact on cash flow.",
+          "This change significantly affects cash flow.",
+          "Impact on."
+        ],
+        [
+          "Tôi nghi ngờ liệu dự báo có thực tế hay không.",
+          "",
+          "I have doubts about whether the forecast is realistic.",
+          "I'm not sure the forecast is realistic.",
+          "Doubts about."
+        ],
+        [
+          "Tôi sẽ xem lại số liệu trước khi chịu trách nhiệm về kết luận.",
+          "",
+          "I'll take another look at the figures before taking responsibility for the conclusion.",
+          "I'll review the figures again before accepting responsibility for the conclusion.",
+          "Take another look."
+        ]
+      ],
+      "paragraph": [
+        "Tôi có cơ hội tham gia một buổi đào tạo. Ban đầu tôi gặp khó khăn khi giải thích các biểu đồ ngắn gọn. Chúng tôi thay phiên trình bày và ghi lại các câu hỏi. Tôi nhận ra mình cần chịu trách nhiệm về tính chính xác của thông tin. Tôi muốn tận dụng những cơ hội luyện nói như vậy.",
+        "I had an opportunity to attend a training session. At first, I had trouble explaining the charts briefly. We took turns presenting and took notes on the questions. I realized that I needed to take responsibility for the accuracy of the information. I want to take advantage of speaking opportunities like these.",
+        "Take/have theo cụm, giữ giới từ cố định."
+      ]
+    },
+    "64": {
+      "vi": "Collocations với get, give và keep",
+      "objectives": [
+        "Dùng get để diễn đạt chuyển biến và đạt được.",
+        "Dùng give cho phản hồi, giải thích và hỗ trợ.",
+        "Dùng keep để duy trì trạng thái hoặc cập nhật."
+      ],
+      "warmup": "5 phút: nhớ 5 cụm từ của bài trước và nói 3 câu mới mà không nhìn đáp án.",
+      "structures": [
+        [
+          "get better/worse / get used to + N",
+          "Diễn đạt chuyển biến.",
+          "I'm getting better at explaining figures.",
+          "Tôi đang giỏi hơn trong việc giải thích số liệu.",
+          "Get better at V-ing."
+        ],
+        [
+          "get in touch with + N",
+          "Liên hệ.",
+          "I'll get in touch with the project team.",
+          "Tôi sẽ liên hệ nhóm dự án.",
+          "With + người."
+        ],
+        [
+          "give feedback / give someone an update",
+          "Cung cấp phản hồi hoặc cập nhật.",
+          "Could you give me an update on the schedule?",
+          "Bạn cập nhật tiến độ cho tôi được không?",
+          "Feedback không đếm được."
+        ],
+        [
+          "keep someone informed/updated",
+          "Duy trì thông tin cho người khác.",
+          "Please keep me informed of any changes.",
+          "Vui lòng cập nhật cho tôi mọi thay đổi.",
+          "Informed of/about."
+        ],
+        [
+          "keep track of / keep in mind",
+          "Theo dõi hoặc ghi nhớ.",
+          "We need to keep track of outstanding items.",
+          "Chúng ta cần theo dõi hạng mục tồn đọng.",
+          "Track of; keep in mind that."
+        ]
+      ],
+      "transcript": "When our team started a new project, it took a while to get used to the way information was shared. Each department had a different schedule, and we often had trouble keeping track of outstanding items. I suggested creating a simple log that would show what information had been received and what was still missing. The project manager gave us some feedback on the first version and asked us to keep the list short enough to update every day.\n\nWe decided that each department would give the team an update before the weekly meeting. If a major assumption changed, the person responsible would get in touch with the relevant colleagues immediately. This helped us avoid situations in which one department was using a newer version than another. We also agreed to keep our manager informed of issues that could affect the overall schedule.\n\nAt first, a few colleagues were concerned that maintaining a log would create extra work. However, the process gradually got easier. We found that it actually saved time because people no longer needed to search through long email chains. One colleague gave me a useful tip: keep in mind that a good tracking system should help people make decisions, not simply record everything that happens.\n\nI try to apply the same idea to my English studies. I keep track of useful expressions, but I do not save every new word I encounter. I give myself a realistic goal and get feedback whenever possible. If I get stuck on a sentence, I try a simpler expression first and then improve it. Keeping a regular routine has helped me get better at expressing my thoughts without spending too much time searching for the perfect word.",
+      "questions": [
+        [
+          "What problem did the team have?",
+          "Tracking outstanding items."
+        ],
+        [
+          "What did the speaker suggest?",
+          "A simple information log."
+        ],
+        [
+          "When should departments provide updates?",
+          "Before weekly meetings."
+        ],
+        [
+          "How are major changes communicated?",
+          "Contact relevant colleagues immediately."
+        ],
+        [
+          "Why did the log save time?",
+          "Reduced searching through emails."
+        ],
+        [
+          "What does the speaker do when stuck?",
+          "Uses a simpler expression first."
+        ]
+      ],
+      "vocab": [
+        [
+          "get used to",
+          "dần quen với",
+          "I got used to the system.",
+          "ɡet ˈjuːst tə",
+          "get used to a routine",
+          "adjust to",
+          "—",
+          "to N/V-ing"
+        ],
+        [
+          "get better at",
+          "giỏi hơn về",
+          "I'm getting better at writing.",
+          "ɡet ˈbetər æt",
+          "get better at speaking",
+          "improve at",
+          "get worse at",
+          "at V-ing"
+        ],
+        [
+          "get in touch",
+          "liên hệ",
+          "I'll get in touch with her.",
+          "ɡet ɪn tʌtʃ",
+          "get in touch with a colleague",
+          "contact",
+          "lose touch",
+          "with"
+        ],
+        [
+          "get stuck",
+          "bị mắc kẹt, bí ý",
+          "I got stuck on a question.",
+          "ɡet stʌk",
+          "get stuck on a problem",
+          "be unable to proceed",
+          "get unstuck",
+          "on/with"
+        ],
+        [
+          "get feedback",
+          "nhận phản hồi",
+          "I want to get feedback.",
+          "ɡet ˈfiːdbæk",
+          "get constructive feedback",
+          "receive feedback",
+          "—",
+          "feedback on/from"
+        ],
+        [
+          "give feedback",
+          "đưa phản hồi",
+          "She gave me helpful feedback.",
+          "ɡɪv ˈfiːdbæk",
+          "give constructive feedback",
+          "provide comments",
+          "—",
+          "feedback on"
+        ],
+        [
+          "give an update",
+          "cập nhật thông tin",
+          "Give me an update.",
+          "ɡɪv ən ˈʌpdeɪt",
+          "give a progress update",
+          "brief someone",
+          "—",
+          "update on"
+        ],
+        [
+          "give a tip",
+          "đưa mẹo",
+          "She gave me a useful tip.",
+          "ɡɪv ə tɪp",
+          "give practical tips",
+          "offer advice",
+          "—",
+          "tip on/for"
+        ],
+        [
+          "give oneself a goal",
+          "đặt mục tiêu cho mình",
+          "I give myself a small goal.",
+          "ɡɪv wʌnˈself ə ɡoʊl",
+          "give yourself a realistic goal",
+          "set a goal",
+          "—",
+          "goal to V"
+        ],
+        [
+          "keep track of",
+          "theo dõi",
+          "Keep track of your progress.",
+          "kiːp træk əv",
+          "keep track of costs",
+          "monitor",
+          "lose track of",
+          "of N"
+        ],
+        [
+          "keep informed",
+          "giữ cập nhật",
+          "Keep me informed of changes.",
+          "kiːp ɪnˈfɔːrmd",
+          "keep stakeholders informed",
+          "keep updated",
+          "leave uninformed",
+          "of/about"
+        ],
+        [
+          "keep in mind",
+          "ghi nhớ",
+          "Keep in mind that costs may rise.",
+          "kiːp ɪn maɪnd",
+          "keep the risks in mind",
+          "remember",
+          "forget",
+          "that clause"
+        ],
+        [
+          "keep a record",
+          "lưu hồ sơ",
+          "Keep a record of decisions.",
+          "kiːp ə ˈrekərd",
+          "keep an accurate record",
+          "document",
+          "—",
+          "record of"
+        ],
+        [
+          "keep up with",
+          "theo kịp",
+          "Keep up with changes.",
+          "kiːp ʌp wɪð",
+          "keep up with demand",
+          "stay abreast of",
+          "fall behind",
+          "with"
+        ],
+        [
+          "keep it simple",
+          "giữ đơn giản",
+          "Let's keep it simple.",
+          "kiːp ɪt ˈsɪmpəl",
+          "keep the process simple",
+          "avoid complexity",
+          "overcomplicate",
+          "keep O adj"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi đang giỏi hơn trong việc giải thích số liệu.",
+          "get better",
+          "I'm getting better at explaining figures.",
+          "I'm improving my ability to explain figures.",
+          "At V-ing."
+        ],
+        [
+          "Tôi sẽ liên hệ bộ phận dự án.",
+          "get in touch",
+          "I'll get in touch with the project team.",
+          "I'll contact the project team.",
+          "With."
+        ],
+        [
+          "Bạn cập nhật cho tôi về tiến độ được không?",
+          "give an update",
+          "Could you give me an update on the schedule?",
+          "Could you update me on the schedule?",
+          "On."
+        ],
+        [
+          "Vui lòng cập nhật cho tôi mọi thay đổi.",
+          "keep informed",
+          "Please keep me informed of any changes.",
+          "Please keep me updated on any changes.",
+          "Of/on."
+        ],
+        [
+          "Chúng ta cần theo dõi các hạng mục tồn đọng.",
+          "keep track",
+          "We need to keep track of outstanding items.",
+          "We need to monitor outstanding items.",
+          "Of."
+        ],
+        [
+          "Tôi dần quen với cách làm việc mới.",
+          "get used to",
+          "I'm getting used to the new way of working.",
+          "I'm gradually adjusting to the new workflow.",
+          "To V-ing."
+        ],
+        [
+          "Cô ấy đã góp ý hữu ích cho bản nháp.",
+          "give feedback",
+          "She gave me helpful feedback on the draft.",
+          "She provided useful comments on the draft.",
+          "Feedback uncountable."
+        ],
+        [
+          "Tôi bị bí khi dịch câu này.",
+          "get stuck",
+          "I got stuck on this sentence.",
+          "I had trouble translating this sentence.",
+          "Stuck on."
+        ],
+        [
+          "Hãy nhớ rằng dự báo vẫn là giả định.",
+          "keep in mind",
+          "Keep in mind that the forecast is still an assumption.",
+          "Remember that the forecast is based on assumptions.",
+          "That."
+        ],
+        [
+          "Tôi lưu lại các quyết định của cuộc họp.",
+          "keep a record",
+          "I keep a record of the meeting decisions.",
+          "I document the decisions made in meetings.",
+          "Of."
+        ],
+        [
+          "Tôi muốn nhận phản hồi về phát âm.",
+          "",
+          "I want to get feedback on my pronunciation.",
+          "I'd like to receive feedback on my pronunciation.",
+          "On."
+        ],
+        [
+          "Nhóm đang gặp khó khăn theo kịp thay đổi.",
+          "",
+          "The team is struggling to keep up with changes.",
+          "The team is finding it hard to keep pace with changes.",
+          "Keep up with."
+        ],
+        [
+          "Tôi đặt cho mình một mục tiêu thực tế.",
+          "",
+          "I give myself a realistic goal.",
+          "I set myself a realistic goal.",
+          "Set a goal is common."
+        ],
+        [
+          "Hãy giữ quy trình đơn giản.",
+          "",
+          "Let's keep the process simple.",
+          "Let's avoid overcomplicating the process.",
+          "Keep O adj."
+        ],
+        [
+          "Cô ấy cho tôi một mẹo để tiết kiệm thời gian.",
+          "",
+          "She gave me a tip for saving time.",
+          "She offered me some advice on saving time.",
+          "Tip for."
+        ],
+        [
+          "Khi nhận thông tin mới, hãy cập nhật cho nhóm.",
+          "",
+          "When you get new information, please keep the team updated.",
+          "Please inform the team whenever you receive new information.",
+          "Keep O updated."
+        ]
+      ],
+      "paragraph": [
+        "Ban đầu chúng tôi khó theo dõi thông tin còn thiếu. Quản lý góp ý rằng cần giữ danh sách đơn giản. Mỗi bộ phận cập nhật tiến độ trước cuộc họp và liên hệ đồng nghiệp nếu có thay đổi. Dần dần mọi người quen với quy trình mới. Chúng tôi cũng luôn ghi nhớ rằng mục đích của hệ thống là hỗ trợ quyết định.",
+        "At first, we had trouble keeping track of missing information. The manager gave us feedback suggesting that we keep the list simple. Each department gives a progress update before the meeting and gets in touch with colleagues if anything changes. Gradually, everyone got used to the new process. We also keep in mind that the purpose of the system is to support decisions.",
+        "Get/give/keep kết hợp theo cụm, không dịch máy móc."
+      ]
+    },
+    "65": {
+      "vi": "Phrasal verbs thông dụng",
+      "objectives": [
+        "Hiểu phrasal verbs qua ngữ cảnh.",
+        "Phân biệt cụm tách được và không tách được.",
+        "Dùng phrasal verbs trong giao tiếp tự nhiên."
+      ],
+      "warmup": "5 phút: nhớ 5 cụm từ của bài trước và nói 3 câu mới mà không nhìn đáp án.",
+      "structures": [
+        [
+          "figure out + N / wh-clause",
+          "Tìm ra cách hiểu hoặc giải quyết.",
+          "We need to figure out why the figures differ.",
+          "Chúng ta cần tìm ra tại sao số liệu khác nhau.",
+          "Figure it out, không figure out it."
+        ],
+        [
+          "look into + N",
+          "Tìm hiểu, điều tra.",
+          "I'll look into the issue tomorrow.",
+          "Tôi sẽ tìm hiểu vấn đề ngày mai.",
+          "Không tách look into."
+        ],
+        [
+          "put off + N/V-ing",
+          "Trì hoãn.",
+          "Don't put off checking the assumptions.",
+          "Đừng trì hoãn việc kiểm tra giả định.",
+          "Put it off."
+        ],
+        [
+          "follow up on/with + N",
+          "Theo dõi tiếp việc hoặc liên hệ người.",
+          "I'll follow up with the sales team.",
+          "Tôi sẽ liên hệ lại nhóm bán hàng.",
+          "On vấn đề; with người."
+        ],
+        [
+          "go over / bring up + N",
+          "Rà lại hoặc nêu vấn đề.",
+          "Let's go over the main points.",
+          "Hãy rà lại các ý chính.",
+          "Bring it up; go over it."
+        ]
+      ],
+      "transcript": "Last week, our manager brought up a problem during the weekly project meeting. The latest report showed a difference between the expected cash collections and the actual amounts received. Nobody could immediately figure out why the difference was so large. I offered to look into the issue and follow up with the sales team.\n\nWhen I went over the detailed schedule, I found that some customers had been given additional time to make their payments. The changes had been recorded in the sales system but had not been passed on to the finance team. I contacted a colleague to find out whether other payment arrangements had also changed. She said she would look them up and get back to me the following morning.\n\nWe decided not to put off updating the forecast until every detail had been confirmed. Instead, we worked out a preliminary estimate and clearly marked the assumptions that still needed checking. We then went through the main figures with our manager. She pointed out that the new estimate should also take into account the construction payments due that month.\n\nBy Friday, the team had sorted out most of the discrepancies. We still needed to follow up on a few outstanding customer accounts, but the overall picture was clearer. The manager asked us to set up a process for sharing payment changes automatically so that the same problem would not come up again.\n\nThis experience taught me how useful everyday phrasal verbs can be in professional conversations. Words such as investigate, postpone, and resolve are perfectly appropriate, but look into, put off, and sort out often sound more natural in informal discussions. The important thing is to choose expressions that suit the situation rather than replace every formal word with a phrasal verb.",
+      "questions": [
+        [
+          "What did the manager bring up?",
+          "A cash collection discrepancy."
+        ],
+        [
+          "What did the speaker find?",
+          "Customers had received payment extensions."
+        ],
+        [
+          "What had not been passed on?",
+          "Payment changes to finance."
+        ],
+        [
+          "Why did they prepare a preliminary estimate?",
+          "Avoid delaying the update."
+        ],
+        [
+          "What was still outstanding Friday?",
+          "Some customer accounts."
+        ],
+        [
+          "What process was proposed?",
+          "Automatic sharing of payment changes."
+        ],
+        [
+          "What is the language lesson?",
+          "Choose phrasal verbs appropriate to context."
+        ]
+      ],
+      "vocab": [
+        [
+          "bring up",
+          "nêu ra",
+          "She brought up a concern.",
+          "brɪŋ ʌp",
+          "bring up an issue",
+          "raise",
+          "—",
+          "bring it up"
+        ],
+        [
+          "figure out",
+          "tìm ra",
+          "We figured out the cause.",
+          "ˈfɪɡjər aʊt",
+          "figure out how",
+          "work out",
+          "—",
+          "figure it out"
+        ],
+        [
+          "look into",
+          "tìm hiểu",
+          "I'll look into the matter.",
+          "lʊk ˈɪntu",
+          "look into a complaint",
+          "investigate",
+          "ignore",
+          "into + N"
+        ],
+        [
+          "follow up",
+          "theo dõi tiếp",
+          "I'll follow up on the request.",
+          "ˈfɑːloʊ ʌp",
+          "follow up on an issue",
+          "check on",
+          "—",
+          "on issue; with person"
+        ],
+        [
+          "go over",
+          "rà lại",
+          "Let's go over the report.",
+          "ɡoʊ ˈoʊvər",
+          "go over the details",
+          "review",
+          "—",
+          "go over it"
+        ],
+        [
+          "pass on",
+          "chuyển tiếp",
+          "Pass on the information.",
+          "pæs ɑːn",
+          "pass on a message",
+          "relay",
+          "withhold",
+          "pass it on to"
+        ],
+        [
+          "find out",
+          "tìm ra thông tin",
+          "I found out what happened.",
+          "faɪnd aʊt",
+          "find out whether",
+          "discover",
+          "—",
+          "wh-clause"
+        ],
+        [
+          "look up",
+          "tra cứu",
+          "Look up the figure.",
+          "lʊk ʌp",
+          "look up a word",
+          "search for",
+          "—",
+          "look it up"
+        ],
+        [
+          "get back to",
+          "phản hồi lại",
+          "I'll get back to you tomorrow.",
+          "ɡet bæk tə",
+          "get back to someone",
+          "respond later",
+          "—",
+          "to person"
+        ],
+        [
+          "put off",
+          "trì hoãn",
+          "Don't put it off.",
+          "pʊt ɔːf",
+          "put off a decision",
+          "postpone",
+          "bring forward",
+          "put it off; V-ing"
+        ],
+        [
+          "work out",
+          "tính ra, giải quyết",
+          "We worked out an estimate.",
+          "wɜːrk aʊt",
+          "work out a solution",
+          "calculate; resolve",
+          "—",
+          "work it out"
+        ],
+        [
+          "point out",
+          "chỉ ra",
+          "She pointed out an error.",
+          "pɔɪnt aʊt",
+          "point out a problem",
+          "highlight",
+          "—",
+          "point out that"
+        ],
+        [
+          "sort out",
+          "giải quyết",
+          "We sorted out the issue.",
+          "sɔːrt aʊt",
+          "sort out a problem",
+          "resolve",
+          "—",
+          "sort it out"
+        ],
+        [
+          "set up",
+          "thiết lập",
+          "We set up a new process.",
+          "set ʌp",
+          "set up a meeting",
+          "establish; arrange",
+          "dismantle (system)",
+          "set it up"
+        ],
+        [
+          "come up",
+          "phát sinh",
+          "A problem came up.",
+          "kʌm ʌp",
+          "an issue comes up",
+          "arise",
+          "—",
+          "intransitive"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng ta cần tìm ra tại sao số liệu khác nhau.",
+          "figure out",
+          "We need to figure out why the figures differ.",
+          "We need to work out the reason for the discrepancy.",
+          "Wh clause."
+        ],
+        [
+          "Tôi sẽ tìm hiểu vấn đề ngày mai.",
+          "look into",
+          "I'll look into the issue tomorrow.",
+          "I'll investigate the issue tomorrow.",
+          "Inseparable."
+        ],
+        [
+          "Đừng trì hoãn kiểm tra giả định.",
+          "put off",
+          "Don't put off checking the assumptions.",
+          "Don't postpone reviewing the assumptions.",
+          "V-ing."
+        ],
+        [
+          "Tôi sẽ liên hệ lại nhóm bán hàng.",
+          "follow up",
+          "I'll follow up with the sales team.",
+          "I'll check back with the sales team.",
+          "With person."
+        ],
+        [
+          "Hãy rà lại các ý chính.",
+          "go over",
+          "Let's go over the main points.",
+          "Let's review the key points.",
+          "Go over."
+        ],
+        [
+          "Cô ấy nêu vấn đề trong cuộc họp.",
+          "bring up",
+          "She brought up the issue during the meeting.",
+          "She raised the issue in the meeting.",
+          "Bring it up."
+        ],
+        [
+          "Vui lòng chuyển thông tin này cho bộ phận tài chính.",
+          "pass on",
+          "Please pass this information on to finance.",
+          "Please forward this information to finance.",
+          "Pass it on."
+        ],
+        [
+          "Tôi muốn biết điều gì đã xảy ra.",
+          "find out",
+          "I want to find out what happened.",
+          "I'd like to discover what happened.",
+          "Find out."
+        ],
+        [
+          "Tôi sẽ tra cứu con số đó.",
+          "look up",
+          "I'll look up that figure.",
+          "I'll check the figure in the records.",
+          "Look it up."
+        ],
+        [
+          "Tôi sẽ phản hồi lại bạn sáng mai.",
+          "get back",
+          "I'll get back to you tomorrow morning.",
+          "I'll respond tomorrow morning.",
+          "To you."
+        ],
+        [
+          "Chúng tôi đã tính ra một dự toán sơ bộ.",
+          "",
+          "We worked out a preliminary estimate.",
+          "We calculated a preliminary estimate.",
+          "Work out."
+        ],
+        [
+          "Quản lý chỉ ra một sai sót.",
+          "",
+          "The manager pointed out an error.",
+          "The manager highlighted a mistake.",
+          "Point out."
+        ],
+        [
+          "Chúng tôi đã giải quyết hầu hết các vấn đề.",
+          "",
+          "We've sorted out most of the issues.",
+          "We've resolved most of the issues.",
+          "Sort out."
+        ],
+        [
+          "Hãy thiết lập một cuộc họp ngắn.",
+          "",
+          "Let's set up a short meeting.",
+          "Let's arrange a brief meeting.",
+          "Set up."
+        ],
+        [
+          "Nếu vấn đề phát sinh, hãy thông báo cho tôi.",
+          "",
+          "If a problem comes up, please let me know.",
+          "Please inform me if an issue arises.",
+          "Come up."
+        ],
+        [
+          "Chúng ta cần tiếp tục theo dõi yêu cầu chưa hoàn tất.",
+          "",
+          "We need to follow up on the outstanding request.",
+          "We need to check the status of the unresolved request.",
+          "On issue."
+        ]
+      ],
+      "paragraph": [
+        "Quản lý nêu một chênh lệch trong cuộc họp. Tôi đề nghị tìm hiểu nguyên nhân và liên hệ lại nhóm bán hàng. Khi rà soát lịch thanh toán, tôi phát hiện thông tin chưa được chuyển cho nhóm tài chính. Chúng tôi tính ra dự toán sơ bộ thay vì trì hoãn. Cuối cùng nhóm giải quyết hầu hết vấn đề và thiết lập quy trình mới.",
+        "The manager brought up a discrepancy during the meeting. I offered to look into the cause and follow up with the sales team. When I went over the payment schedule, I found that the information had not been passed on to finance. We worked out a preliminary estimate instead of putting off the update. In the end, the team sorted out most of the issues and set up a new process.",
+        "Đại từ trong cụm tách được: figure it out, put it off, pass it on."
+      ]
+    },
     "91": {
       "vi": "Giới thiệu bản thân trong môi trường chuyên nghiệp",
       "objectives": [
