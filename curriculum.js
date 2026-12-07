@@ -40749,6 +40749,1354 @@ window.FLUENT_DATA = {
         "Giữ đúng mức độ chắc chắn: suggest, may, would, cannot rule out. Không biến dự báo thành sự thật chắc chắn."
       ]
     },
+    "122": {
+      "vi": "Hàm ý và suy luận từ bằng chứng",
+      "objectives": [
+        "Phân biệt thông tin được nêu trực tiếp với hàm ý.",
+        "Dùng suy luận có mức độ chắc chắn phù hợp.",
+        "Giữ đúng sắc thái khi dịch kết luận từ dữ liệu."
+      ],
+      "warmup": "5 phút: tự nói 3 câu về chủ đề; ghi lại một ý còn khó diễn đạt. Khi luyện dịch, làm trước khi mở đáp án, sau đó đọc thành tiếng và thử cách diễn đạt khác.",
+      "structures": [
+        [
+          "X suggests that + clause",
+          "Gợi ra nhận định, chưa chứng minh.",
+          "The data suggests that buyers may be postponing their decisions.",
+          "Dữ liệu cho thấy người mua có thể đang trì hoãn quyết định.",
+          "Suggests ≠ proves."
+        ],
+        [
+          "This implies that + clause",
+          "Nêu hàm ý logic của nhận định.",
+          "This implies that funding needs could persist for longer.",
+          "Điều này hàm ý nhu cầu vốn có thể kéo dài.",
+          "Implies mạnh hơn suggests trong một số ngữ cảnh."
+        ],
+        [
+          "It would be premature to conclude that + clause",
+          "Tránh kết luận quá sớm.",
+          "It would be premature to conclude that the market has recovered.",
+          "Còn quá sớm để kết luận rằng thị trường đã phục hồi.",
+          "Premature to V."
+        ],
+        [
+          "One possible interpretation is that + clause",
+          "Nêu một cách hiểu.",
+          "One possible interpretation is that buyers value affordability more than size.",
+          "Một cách hiểu là khách hàng coi trọng khả năng chi trả hơn diện tích.",
+          "Possible không phải duy nhất."
+        ],
+        [
+          "X does not necessarily follow from Y.",
+          "Kiểm tra suy luận.",
+          "Higher returns do not necessarily follow from higher revenue.",
+          "Hiệu quả cao hơn không nhất thiết suy ra từ doanh thu tăng.",
+          "Follow from."
+        ]
+      ],
+      "transcript": "Imagine a town where a new commuter rail service has recently opened. Within several months, café owners near the station report more customers, and some property agents advertise higher asking prices. Local commentators describe these developments as evidence that the entire area is undergoing a permanent transformation. The observations are interesting, but the conclusion goes considerably beyond what the information establishes.\n\nThe increase in café visitors suggests that more people may be spending time near the station. It does not tell us whether those people are residents, commuters passing through, or tourists attracted by the novelty of the service. Nor does it establish that every business in the surrounding area has benefited equally. A café located directly opposite the station may experience very different conditions from a shop several streets away.\n\nHigher asking prices are similarly open to interpretation. Owners may anticipate stronger demand and adjust their expectations accordingly. However, a rise in advertised prices does not necessarily imply that buyers are willing to pay those prices. We would need actual transaction evidence, information about the types of properties sold, and a comparison with similar areas before estimating the effect on property values.\n\nA further complication is that the rail service may have coincided with other changes. A new employer might have opened nearby, or borrowing conditions might have improved. Either could contribute to stronger demand. Even if the station appears to have played a role, it would be premature to attribute the entire change to transport infrastructure alone.\n\nThis does not mean that we should ignore early signs of improvement. They can help us formulate a hypothesis and identify which indicators to monitor. One possible interpretation is that better connectivity is gradually expanding the area's appeal. Another is that the initial increase reflects a short-lived response to the opening.\n\nA careful analyst would explain both interpretations, identify the missing evidence, and avoid turning an inference into an established fact. For instance, we might say that the early evidence is consistent with improved accessibility supporting local activity, but the long-term effect remains uncertain. That sentence is less dramatic than a claim of permanent transformation, yet it communicates more accurately what we know and what we still need to find out.\n\nThe same discipline applies outside market research. In everyday discussions, people frequently infer motives from behavior or assume that one event caused another simply because they occurred together. Learning to distinguish observations from interpretations allows us to discuss uncertainty without becoming vague or indecisive.",
+      "questions": [
+        [
+          "What happened near the new station?",
+          "Some cafés reported more customers and agents raised asking prices."
+        ],
+        [
+          "Why is higher café activity insufficient to prove broad improvement?",
+          "Visitors and benefits may differ across locations."
+        ],
+        [
+          "What is missing from advertised price data?",
+          "Verified transactions, property mix and comparables."
+        ],
+        [
+          "What other changes could explain demand?",
+          "Employment or borrowing conditions."
+        ],
+        [
+          "What are two possible interpretations?",
+          "Gradual accessibility benefits or a temporary opening effect."
+        ],
+        [
+          "How should an analyst describe early evidence?",
+          "As consistent with a hypothesis, not definitive proof."
+        ]
+      ],
+      "vocab": [
+        [
+          "inference",
+          "suy luận",
+          "We should distinguish an inference from an observation.",
+          "ˈɪnfərəns",
+          "draw an inference",
+          "deduction (gần nghĩa)",
+          "—",
+          "inference from"
+        ],
+        [
+          "implication",
+          "hàm ý",
+          "The implication for funding remains unclear.",
+          "ˌɪmpləˈkeɪʃən",
+          "consider the implications",
+          "consequence",
+          "—",
+          "implication for"
+        ],
+        [
+          "attribute",
+          "quy nguyên nhân cho",
+          "We cannot attribute the entire increase to one factor.",
+          "əˈtrɪbjuːt",
+          "attribute growth to infrastructure",
+          "ascribe",
+          "—",
+          "attribute A to B"
+        ],
+        [
+          "corroborate",
+          "củng cố bằng chứng",
+          "Independent data could corroborate the finding.",
+          "kəˈrɑːbəreɪt",
+          "corroborate a finding",
+          "substantiate",
+          "contradict",
+          "corroborate + N"
+        ],
+        [
+          "coincide",
+          "trùng thời điểm",
+          "The recovery coincided with lower borrowing costs.",
+          "ˌkoʊɪnˈsaɪd",
+          "coincide with a change",
+          "occur simultaneously",
+          "—",
+          "coincide with"
+        ],
+        [
+          "premature",
+          "quá sớm",
+          "It is premature to dismiss the alternative explanation.",
+          "ˌpriːməˈtʃʊr",
+          "premature conclusion",
+          "hasty",
+          "well-founded (đối chiếu)",
+          "premature to V"
+        ],
+        [
+          "consistent with",
+          "phù hợp với",
+          "The observations are consistent with improved accessibility.",
+          "kənˈsɪstənt wɪð",
+          "evidence consistent with a hypothesis",
+          "compatible with",
+          "inconsistent with",
+          "with + N"
+        ],
+        [
+          "establish",
+          "xác lập, chứng minh",
+          "The figures do not establish a causal relationship.",
+          "ɪˈstæblɪʃ",
+          "establish causation",
+          "demonstrate",
+          "—",
+          "establish that"
+        ],
+        [
+          "interpretation",
+          "cách diễn giải",
+          "There is more than one interpretation of these results.",
+          "ɪnˌtɜːrprəˈteɪʃən",
+          "alternative interpretation",
+          "reading",
+          "misinterpretation",
+          "interpretation of"
+        ],
+        [
+          "substantiate",
+          "chứng minh bằng căn cứ",
+          "Further evidence is needed to substantiate the claim.",
+          "səbˈstænʃieɪt",
+          "substantiate a claim",
+          "support with evidence",
+          "refute",
+          "substantiate + N"
+        ],
+        [
+          "hypothesis",
+          "giả thuyết",
+          "We can test the hypothesis using transaction data.",
+          "haɪˈpɑːθəsɪs",
+          "test a hypothesis",
+          "proposed explanation",
+          "—",
+          "hypothesis about"
+        ],
+        [
+          "novelty",
+          "sự mới lạ",
+          "The novelty may wear off.",
+          "ˈnɑːvəlti",
+          "novelty effect",
+          "newness",
+          "familiarity",
+          "novelty of"
+        ],
+        [
+          "short-lived",
+          "ngắn ngủi",
+          "The increase could be short-lived.",
+          "ˌʃɔːrt ˈlɪvd",
+          "short-lived recovery",
+          "temporary",
+          "lasting",
+          "adj + N"
+        ],
+        [
+          "observation",
+          "quan sát",
+          "Start with a direct observation.",
+          "ˌɑːbzərˈveɪʃən",
+          "direct observation",
+          "observed fact",
+          "inference (đối chiếu)",
+          "observation of"
+        ],
+        [
+          "causal",
+          "thuộc quan hệ nhân quả",
+          "A causal link needs evidence.",
+          "ˈkɔːzəl",
+          "causal relationship",
+          "cause-and-effect",
+          "noncausal",
+          "causal link between"
+        ]
+      ],
+      "exercises": [
+        [
+          "Dữ liệu cho thấy người mua có thể đang trì hoãn quyết định.",
+          "X suggests that + clause",
+          "The data suggests that buyers may be postponing their decisions.",
+          "The figures point to a possible delay in purchasing decisions.",
+          "Suggests ≠ proves."
+        ],
+        [
+          "Điều này hàm ý nhu cầu vốn có thể kéo dài.",
+          "This implies that + clause",
+          "This implies that funding needs could persist for longer.",
+          "The implication is that funding may be needed for a longer period.",
+          "Implies mạnh hơn suggests trong một số ngữ cảnh."
+        ],
+        [
+          "Còn quá sớm để kết luận rằng thị trường đã phục hồi.",
+          "It would be premature to conclude that + clause",
+          "It would be premature to conclude that the market has recovered.",
+          "We cannot yet conclude that the market has recovered.",
+          "Premature to V."
+        ],
+        [
+          "Một cách hiểu là khách hàng coi trọng khả năng chi trả hơn diện tích.",
+          "One possible interpretation is that + clause",
+          "One possible interpretation is that buyers value affordability more than size.",
+          "The findings could indicate that affordability matters more to buyers than space.",
+          "Possible không phải duy nhất."
+        ],
+        [
+          "Hiệu quả cao hơn không nhất thiết suy ra từ doanh thu tăng.",
+          "X does not necessarily follow from Y.",
+          "Higher returns do not necessarily follow from higher revenue.",
+          "An increase in revenue does not automatically translate into better returns.",
+          "Follow from."
+        ],
+        [
+          "Chúng ta nên phân biệt suy luận với quan sát.",
+          "",
+          "We should distinguish an inference from an observation.",
+          "An inference is different from an observed fact.",
+          "inference from"
+        ],
+        [
+          "Hàm ý đối với nguồn vốn vẫn chưa rõ.",
+          "",
+          "The implication for funding remains unclear.",
+          "It is unclear what this means for funding.",
+          "implication for"
+        ],
+        [
+          "Chúng ta không thể quy toàn bộ mức tăng cho một yếu tố.",
+          "",
+          "We cannot attribute the entire increase to one factor.",
+          "One factor cannot explain the entire increase.",
+          "attribute A to B"
+        ],
+        [
+          "Dữ liệu độc lập có thể củng cố phát hiện này.",
+          "",
+          "Independent data could corroborate the finding.",
+          "Separate evidence could support the finding.",
+          "corroborate + N"
+        ],
+        [
+          "Sự phục hồi trùng với thời điểm chi phí vay giảm.",
+          "",
+          "The recovery coincided with lower borrowing costs.",
+          "The recovery occurred at the same time as lower borrowing costs.",
+          "coincide with"
+        ],
+        [
+          "Còn quá sớm để bác bỏ cách giải thích khác.",
+          "",
+          "It is premature to dismiss the alternative explanation.",
+          "We should not rule out the alternative explanation yet.",
+          "premature to V"
+        ],
+        [
+          "Các quan sát phù hợp với giả thuyết khả năng tiếp cận được cải thiện.",
+          "",
+          "The observations are consistent with improved accessibility.",
+          "The observations support, but do not prove, improved accessibility.",
+          "with + N"
+        ],
+        [
+          "Số liệu không xác lập quan hệ nhân quả.",
+          "",
+          "The figures do not establish a causal relationship.",
+          "The data does not prove that one event caused the other.",
+          "establish that"
+        ],
+        [
+          "Có nhiều hơn một cách diễn giải các kết quả này.",
+          "",
+          "There is more than one interpretation of these results.",
+          "These results can be interpreted in several ways.",
+          "interpretation of"
+        ],
+        [
+          "Cần thêm bằng chứng để chứng minh nhận định này.",
+          "",
+          "Further evidence is needed to substantiate the claim.",
+          "The claim needs stronger evidential support.",
+          "substantiate + N"
+        ]
+      ],
+      "paragraph": [
+        "Hoạt động thương mại tăng gần nhà ga có thể cho thấy khả năng tiếp cận được cải thiện. Tuy nhiên, mức tăng giá chào bán không nhất thiết hàm ý giá giao dịch thực tế đã tăng. Một cách diễn giải khác là sự mới lạ tạo ra nhu cầu tạm thời. Còn quá sớm để quy toàn bộ thay đổi cho tuyến đường sắt. Cần thêm dữ liệu để kiểm tra giả thuyết.",
+        "Higher commercial activity near the station may suggest improved accessibility. However, an increase in asking prices does not necessarily imply that actual transaction prices have risen. An alternative interpretation is that the novelty has generated temporary demand. It would be premature to attribute the entire change to the rail service. Further data is needed to test the hypothesis.",
+        "Tự kiểm tra observation → inference → alternative explanation → evidence."
+      ]
+    },
+    "123": {
+      "vi": "Các mức độ xác suất và chắc chắn",
+      "objectives": [
+        "Phân biệt likely, possible, unlikely, bound to và may well.",
+        "Diễn đạt suy đoán hiện tại, quá khứ và tương lai.",
+        "Không biến khả năng thành cam kết hoặc xác suất giả."
+      ],
+      "warmup": "5 phút: tự nói 3 câu về chủ đề; ghi lại một ý còn khó diễn đạt. Khi luyện dịch, làm trước khi mở đáp án, sau đó đọc thành tiếng và thử cách diễn đạt khác.",
+      "structures": [
+        [
+          "X is highly likely to + V",
+          "Khả năng cao.",
+          "The schedule is highly likely to be revised.",
+          "Tiến độ rất có khả năng phải điều chỉnh.",
+          "Không gán % nếu chưa có dữ liệu."
+        ],
+        [
+          "X may well + V",
+          "Khả năng khá hợp lý.",
+          "Demand may well increase after the amenities open.",
+          "Nhu cầu rất có thể tăng sau khi tiện ích mở cửa.",
+          "May well ≠ certainly."
+        ],
+        [
+          "X is unlikely to + V",
+          "Khả năng thấp.",
+          "The estimate is unlikely to be ready before Monday.",
+          "Dự toán ít có khả năng hoàn thành trước thứ Hai.",
+          "Unlikely to."
+        ],
+        [
+          "S must/might/can't have + V3",
+          "Suy đoán quá khứ.",
+          "The team might have used an earlier version.",
+          "Nhóm có thể đã dùng phiên bản cũ.",
+          "Must have: suy luận mạnh; can't have: rất khó xảy ra."
+        ],
+        [
+          "There is little/no reason to believe that + clause",
+          "Nêu giới hạn căn cứ.",
+          "There is little reason to believe that prices will rise sharply.",
+          "Chưa có nhiều cơ sở để tin giá sẽ tăng mạnh.",
+          "Little reason ≠ impossibility."
+        ]
+      ],
+      "transcript": "When preparing a forecast, analysts often need to describe events whose outcomes are not yet known. The challenge is not simply choosing a word that means \"possible.\" Different expressions communicate different levels of confidence, and the appropriate choice depends on the quality of the evidence.\n\nConsider a hypothetical project that is waiting for an updated construction estimate. The contractor has completed most of the review, and the remaining items are relatively minor. If the contractor has confirmed that the estimate will be issued on Friday, we might say that it is expected on Friday. If the contractor has only indicated that Friday is achievable, it would be more accurate to describe that date as likely or as the current target.\n\nNow suppose that a colleague has noticed a discrepancy between two financial models. The earlier version uses a different collection schedule. If we have not yet checked the source files, we could say that the analyst might have used an older schedule. That wording identifies a possible explanation without accusing anyone of making a confirmed error. If the file history clearly shows that the older schedule was used, we can state the fact directly rather than continue to speculate.\n\nThe distinction becomes particularly important when discussing market demand. A new transport connection may well attract additional buyers to an area, but the scale and timing of the response are difficult to predict. It would be misleading to say that prices are bound to increase simply because the infrastructure will improve. Other factors, including competition, affordability, and financing conditions, may offset the benefit.\n\nWhen a colleague asks for a numerical probability, we should consider whether we have a defensible basis for providing one. A scenario analysis can show the financial consequences of alternative assumptions, but it does not automatically tell us how probable each scenario is. Assigning precise probabilities without supporting evidence can create a false impression of accuracy.\n\nIn professional conversations, calibrated language helps us communicate both confidence and uncertainty. We can be clear about the likely direction of a change while acknowledging that its magnitude is unknown. We can also describe an outcome as unlikely without implying that it is impossible.\n\nA good rule is to separate the evidence, the judgment, and the implication. For example, the contractor has completed most of the estimate; delivery by Friday appears likely; therefore, we can prepare the next review on that basis while retaining a contingency. This allows the team to make practical plans without treating a forecast as a guarantee.",
+      "questions": [
+        [
+          "What determines the appropriate probability expression?",
+          "Quality of evidence."
+        ],
+        [
+          "How should an achievable but unconfirmed Friday date be described?",
+          "Likely or a target, not a guarantee."
+        ],
+        [
+          "Why say might have used an older schedule?",
+          "The explanation is not yet verified."
+        ],
+        [
+          "Why is bound to increase too strong for prices?",
+          "Other factors may offset infrastructure benefits."
+        ],
+        [
+          "Does scenario analysis establish probabilities?",
+          "Not by itself."
+        ],
+        [
+          "What three elements should be separated?",
+          "Evidence, judgment and implication."
+        ]
+      ],
+      "vocab": [
+        [
+          "likelihood",
+          "khả năng xảy ra",
+          "The likelihood of a delay remains uncertain.",
+          "ˈlaɪklihʊd",
+          "assess the likelihood",
+          "probability",
+          "—",
+          "likelihood of"
+        ],
+        [
+          "plausible",
+          "có vẻ hợp lý",
+          "That is a plausible explanation for the discrepancy.",
+          "ˈplɔːzəbəl",
+          "plausible explanation",
+          "credible",
+          "implausible",
+          "adj + N"
+        ],
+        [
+          "bound to",
+          "gần như chắc chắn",
+          "We should not assume that prices are bound to rise.",
+          "baʊnd tə",
+          "be bound to happen",
+          "almost certain to",
+          "unlikely to",
+          "to V"
+        ],
+        [
+          "inevitable",
+          "không thể tránh khỏi",
+          "A delay is not inevitable.",
+          "ɪˈnevətəbəl",
+          "inevitable consequence",
+          "unavoidable",
+          "avoidable",
+          "adj + N"
+        ],
+        [
+          "speculate",
+          "suy đoán",
+          "It is better to verify than to speculate.",
+          "ˈspekjəleɪt",
+          "speculate about causes",
+          "conjecture",
+          "verify (đối chiếu)",
+          "about/on"
+        ],
+        [
+          "defensible",
+          "có thể bảo vệ bằng căn cứ",
+          "We need a defensible basis for the probability estimate.",
+          "dɪˈfensəbəl",
+          "defensible assumption",
+          "justifiable",
+          "indefensible",
+          "defensible on the basis of"
+        ],
+        [
+          "calibrated",
+          "được điều chỉnh đúng mức",
+          "Calibrated language reflects the available evidence.",
+          "ˈkælɪbreɪtɪd",
+          "calibrated language",
+          "appropriately qualified",
+          "overconfident",
+          "adj + N"
+        ],
+        [
+          "magnitude",
+          "độ lớn",
+          "The magnitude of the benefit is not yet known.",
+          "ˈmæɡnətuːd",
+          "magnitude of an impact",
+          "scale",
+          "—",
+          "magnitude of"
+        ],
+        [
+          "contingency",
+          "phương án dự phòng",
+          "We should retain a contingency for late delivery.",
+          "kənˈtɪndʒənsi",
+          "retain a contingency",
+          "backup plan",
+          "—",
+          "contingency for"
+        ],
+        [
+          "false precision",
+          "độ chính xác giả tạo",
+          "Unsupported probabilities can create false precision.",
+          "fɔːls prɪˈsɪʒən",
+          "avoid false precision",
+          "misleading exactness",
+          "—",
+          "fixed term"
+        ],
+        [
+          "judgment",
+          "nhận định",
+          "Use professional judgment.",
+          "ˈdʒʌdʒmənt",
+          "professional judgment",
+          "assessment",
+          "—",
+          "judgment about"
+        ],
+        [
+          "conceivable",
+          "có thể hình dung",
+          "A further delay is conceivable.",
+          "kənˈsiːvəbəl",
+          "conceivable outcome",
+          "possible",
+          "inconceivable",
+          "conceivable that"
+        ],
+        [
+          "probably",
+          "có lẽ, khả năng cao",
+          "The schedule will probably change.",
+          "ˈprɑːbəbli",
+          "will probably change",
+          "likely",
+          "probably not",
+          "adverb"
+        ],
+        [
+          "certainty",
+          "sự chắc chắn",
+          "We cannot offer certainty.",
+          "ˈsɜːrtənti",
+          "degree of certainty",
+          "confidence",
+          "uncertainty",
+          "certainty about"
+        ],
+        [
+          "outdated",
+          "lỗi thời",
+          "Check for outdated inputs.",
+          "ˌaʊtˈdeɪtɪd",
+          "outdated version",
+          "obsolete",
+          "up-to-date",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tiến độ rất có khả năng phải điều chỉnh.",
+          "X is highly likely to + V",
+          "The schedule is highly likely to be revised.",
+          "A schedule revision is very likely.",
+          "Không gán % nếu chưa có dữ liệu."
+        ],
+        [
+          "Nhu cầu rất có thể tăng sau khi tiện ích mở cửa.",
+          "X may well + V",
+          "Demand may well increase after the amenities open.",
+          "It is quite possible that demand will rise once the amenities open.",
+          "May well ≠ certainly."
+        ],
+        [
+          "Dự toán ít có khả năng hoàn thành trước thứ Hai.",
+          "X is unlikely to + V",
+          "The estimate is unlikely to be ready before Monday.",
+          "We probably won't have the estimate before Monday.",
+          "Unlikely to."
+        ],
+        [
+          "Nhóm có thể đã dùng phiên bản cũ.",
+          "S must/might/can't have + V3",
+          "The team might have used an earlier version.",
+          "It's possible that the team used an outdated version.",
+          "Must have: suy luận mạnh; can't have: rất khó xảy ra."
+        ],
+        [
+          "Chưa có nhiều cơ sở để tin giá sẽ tăng mạnh.",
+          "There is little/no reason to believe that + clause",
+          "There is little reason to believe that prices will rise sharply.",
+          "There is limited evidence of a sharp future price increase.",
+          "Little reason ≠ impossibility."
+        ],
+        [
+          "Khả năng chậm trễ vẫn chưa rõ.",
+          "",
+          "The likelihood of a delay remains uncertain.",
+          "We are still unsure how likely a delay is.",
+          "likelihood of"
+        ],
+        [
+          "Đó là một cách giải thích hợp lý cho chênh lệch.",
+          "",
+          "That is a plausible explanation for the discrepancy.",
+          "That could reasonably explain the difference.",
+          "adj + N"
+        ],
+        [
+          "Không nên giả định giá chắc chắn sẽ tăng.",
+          "",
+          "We should not assume that prices are bound to rise.",
+          "We should avoid treating price growth as inevitable.",
+          "to V"
+        ],
+        [
+          "Chậm trễ không phải là điều không thể tránh khỏi.",
+          "",
+          "A delay is not inevitable.",
+          "A delay can still be avoided.",
+          "adj + N"
+        ],
+        [
+          "Tốt hơn là xác minh thay vì suy đoán.",
+          "",
+          "It is better to verify than to speculate.",
+          "We should check the facts rather than guess.",
+          "about/on"
+        ],
+        [
+          "Chúng tôi cần cơ sở có căn cứ cho ước tính xác suất.",
+          "",
+          "We need a defensible basis for the probability estimate.",
+          "The probability estimate must be supported by evidence.",
+          "defensible on the basis of"
+        ],
+        [
+          "Cách diễn đạt đúng mức phản ánh bằng chứng hiện có.",
+          "",
+          "Calibrated language reflects the available evidence.",
+          "The wording should match the strength of the evidence.",
+          "adj + N"
+        ],
+        [
+          "Độ lớn của lợi ích vẫn chưa được xác định.",
+          "",
+          "The magnitude of the benefit is not yet known.",
+          "We do not yet know how large the benefit will be.",
+          "magnitude of"
+        ],
+        [
+          "Chúng ta nên giữ phương án dự phòng nếu giao muộn.",
+          "",
+          "We should retain a contingency for late delivery.",
+          "We need a backup plan in case delivery is late.",
+          "contingency for"
+        ],
+        [
+          "Xác suất thiếu căn cứ có thể tạo độ chính xác giả.",
+          "",
+          "Unsupported probabilities can create false precision.",
+          "Precise probabilities may be misleading without evidence.",
+          "fixed term"
+        ]
+      ],
+      "paragraph": [
+        "Dự toán có khả năng hoàn thành vào thứ Sáu nhưng chưa có xác nhận chắc chắn. Nhóm có thể đã dùng lịch thanh toán cũ, tuy nhiên cần kiểm tra lịch sử file. Kết nối hạ tầng rất có thể cải thiện nhu cầu, nhưng mức độ tác động chưa rõ. Chúng tôi không nên gán xác suất chính xác khi chưa có cơ sở. Vì vậy, kế hoạch cần có phương án dự phòng.",
+        "The estimate is likely to be ready by Friday, but firm confirmation is still pending. The team might have used an earlier payment schedule, although the file history needs checking. Improved connectivity may well strengthen demand, but the magnitude of the effect is unclear. We should not assign precise probabilities without a defensible basis. The plan should therefore retain a contingency.",
+        "Mức chắc chắn phải phù hợp bằng chứng; modal + have + V3 cho suy đoán quá khứ."
+      ]
+    },
+    "124": {
+      "vi": "Quan điểm có sắc thái và điều kiện",
+      "objectives": [
+        "Trình bày quan điểm thay vì chỉ đồng ý hoặc phản đối.",
+        "Giới hạn nhận định theo phạm vi, thời gian và điều kiện.",
+        "Cân bằng các mặt của vấn đề mà không mơ hồ."
+      ],
+      "warmup": "5 phút: tự nói 3 câu về chủ đề; ghi lại một ý còn khó diễn đạt. Khi luyện dịch, làm trước khi mở đáp án, sau đó đọc thành tiếng và thử cách diễn đạt khác.",
+      "structures": [
+        [
+          "To some extent, I agree that + clause",
+          "Đồng ý một phần.",
+          "To some extent, I agree that higher density supports local services.",
+          "Ở một mức độ nào đó, tôi đồng ý rằng mật độ cao hỗ trợ dịch vụ.",
+          "Nêu giới hạn sau đó."
+        ],
+        [
+          "While I acknowledge X, I would argue that Y.",
+          "Ghi nhận rồi lập luận khác.",
+          "While I acknowledge the benefits of higher density, I would argue that infrastructure matters just as much.",
+          "Tôi ghi nhận lợi ích của mật độ cao, nhưng cho rằng hạ tầng cũng quan trọng.",
+          "While concession."
+        ],
+        [
+          "X is not so much A as B.",
+          "Điều chỉnh trọng tâm.",
+          "The issue is not so much a lack of demand as a question of affordability.",
+          "Vấn đề không hẳn là thiếu nhu cầu mà là khả năng chi trả.",
+          "Hai vế tương đương."
+        ],
+        [
+          "My view depends largely on + N",
+          "Nêu điều kiện quan điểm.",
+          "My view depends largely on the capacity of the infrastructure.",
+          "Quan điểm của tôi phụ thuộc nhiều vào khả năng đáp ứng của hạ tầng.",
+          "Depends on."
+        ],
+        [
+          "I would distinguish between A and B.",
+          "Tách khía cạnh.",
+          "I would distinguish between short-term benefits and long-term impacts.",
+          "Tôi sẽ phân biệt lợi ích ngắn hạn và tác động dài hạn.",
+          "Between A and B."
+        ]
+      ],
+      "transcript": "The debate about higher-density housing is often presented as a choice between development and quality of life. Some people argue that building more homes in established urban areas is essential to improve affordability and support public transport. Others worry that greater density will increase congestion, put pressure on public facilities, and change the character of their neighborhoods. Both perspectives raise valid concerns, but neither provides a complete answer on its own.\n\nTo some extent, I agree that density can help support local businesses and public services. A neighborhood with more residents may be able to sustain a wider range of shops, restaurants, and transport options. It may also make better use of land that is already served by infrastructure. However, these benefits depend on the quality of the development and the capacity of the surrounding facilities.\n\nI would distinguish between density itself and the way density is managed. A well-designed development with pedestrian routes, public spaces, and access to transport may provide a very different living experience from a similarly dense development that depends entirely on private vehicles. The issue is not so much the number of homes alone as the relationship between that number and the services available to residents.\n\nThere is also a question of affordability. Increasing the supply of housing can help address shortages, but additional construction will not necessarily benefit every income group equally. If most new homes are designed for high-income buyers, the immediate effect on affordability for lower-income households may be limited. That does not mean the new supply has no value; it means the distribution of benefits needs closer examination.\n\nMy view therefore depends largely on the location, the target population, and the accompanying investment in infrastructure. I would support higher density where the evidence indicates that services can adapt and where the development addresses identifiable housing needs. I would be more cautious in areas with inadequate roads, drainage, or public facilities.\n\nA nuanced opinion does not require giving equal weight to every argument. It involves explaining which considerations matter most, acknowledging the conditions under which an opposing view may be valid, and stating what would change your judgment. That is more useful than saying that density is always good or always bad. The objective should be to evaluate particular proposals rather than treat an entire development approach as universally desirable or undesirable.",
+      "questions": [
+        [
+          "What are the two broad perspectives?",
+          "Housing supply benefits versus pressure on quality of life."
+        ],
+        [
+          "What can density support?",
+          "Local businesses, services and transport."
+        ],
+        [
+          "What distinction does the speaker make?",
+          "Density versus how it is managed."
+        ],
+        [
+          "Why may additional housing not benefit every group equally?",
+          "Product pricing and target incomes differ."
+        ],
+        [
+          "What does the speaker's view depend on?",
+          "Location, population and infrastructure."
+        ],
+        [
+          "Does nuance require equal weight for all arguments?",
+          "No, it requires explicit priorities and conditions."
+        ]
+      ],
+      "vocab": [
+        [
+          "nuanced",
+          "có sắc thái",
+          "We need a more nuanced assessment of density.",
+          "ˈnuːɑːnst",
+          "nuanced opinion",
+          "subtle",
+          "simplistic",
+          "adj + N"
+        ],
+        [
+          "valid",
+          "hợp lý, có căn cứ",
+          "Both sides raise valid concerns.",
+          "ˈvælɪd",
+          "valid concern",
+          "legitimate",
+          "invalid",
+          "valid for"
+        ],
+        [
+          "sustain",
+          "duy trì",
+          "A larger population can sustain more local services.",
+          "səˈsteɪn",
+          "sustain local services",
+          "maintain",
+          "undermine",
+          "sustain + N"
+        ],
+        [
+          "capacity",
+          "khả năng đáp ứng",
+          "The assessment depends on infrastructure capacity.",
+          "kəˈpæsəti",
+          "infrastructure capacity",
+          "capability",
+          "—",
+          "capacity to/for"
+        ],
+        [
+          "distribution",
+          "sự phân bổ",
+          "The distribution of benefits requires closer examination.",
+          "ˌdɪstrəˈbjuːʃən",
+          "distribution of benefits",
+          "allocation",
+          "—",
+          "distribution of"
+        ],
+        [
+          "inadequate",
+          "không đủ",
+          "Public facilities may be inadequate for the population.",
+          "ɪnˈædɪkwət",
+          "inadequate public facilities",
+          "insufficient",
+          "adequate",
+          "inadequate for"
+        ],
+        [
+          "universally",
+          "trong mọi trường hợp",
+          "No single approach is universally desirable.",
+          "ˌjuːnəˈvɜːrsəli",
+          "universally desirable",
+          "in all cases",
+          "—",
+          "adverb"
+        ],
+        [
+          "simplistic",
+          "đơn giản hóa quá mức",
+          "That would be a simplistic conclusion.",
+          "sɪmˈplɪstɪk",
+          "simplistic conclusion",
+          "oversimplified",
+          "nuanced",
+          "adj + N"
+        ],
+        [
+          "acknowledge",
+          "ghi nhận",
+          "I acknowledge that the benefits may differ by location.",
+          "əkˈnɑːlɪdʒ",
+          "acknowledge a limitation",
+          "recognize",
+          "deny",
+          "acknowledge that"
+        ],
+        [
+          "conditional",
+          "có điều kiện",
+          "My support is conditional on adequate infrastructure.",
+          "kənˈdɪʃənəl",
+          "conditional support",
+          "contingent",
+          "unconditional",
+          "conditional on"
+        ],
+        [
+          "character",
+          "đặc trưng",
+          "Development can alter neighborhood character.",
+          "ˈkerəktər",
+          "neighborhood character",
+          "identity",
+          "—",
+          "character of"
+        ],
+        [
+          "pedestrian",
+          "người đi bộ, thuộc đi bộ",
+          "Pedestrian routes improve access.",
+          "pəˈdestriən",
+          "pedestrian route",
+          "walking route",
+          "vehicular (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "shortage",
+          "thiếu hụt",
+          "Supply can address a shortage.",
+          "ˈʃɔːrtɪdʒ",
+          "housing shortage",
+          "deficit",
+          "surplus",
+          "shortage of"
+        ],
+        [
+          "accompanying",
+          "đi kèm",
+          "Accompanying investment matters.",
+          "əˈkʌmpəniɪŋ",
+          "accompanying investment",
+          "associated",
+          "—",
+          "adj + N"
+        ],
+        [
+          "dimension",
+          "khía cạnh",
+          "Consider the social dimension.",
+          "dɪˈmenʃən",
+          "social dimension",
+          "aspect",
+          "—",
+          "dimension of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Ở một mức độ nào đó, tôi đồng ý rằng mật độ cao hỗ trợ dịch vụ.",
+          "To some extent, I agree that + clause",
+          "To some extent, I agree that higher density supports local services.",
+          "I partly agree that higher density can support local services.",
+          "Nêu giới hạn sau đó."
+        ],
+        [
+          "Tôi ghi nhận lợi ích của mật độ cao, nhưng cho rằng hạ tầng cũng quan trọng.",
+          "While I acknowledge X, I would argue that Y.",
+          "While I acknowledge the benefits of higher density, I would argue that infrastructure matters just as much.",
+          "Higher density has benefits, but infrastructure is equally important.",
+          "While concession."
+        ],
+        [
+          "Vấn đề không hẳn là thiếu nhu cầu mà là khả năng chi trả.",
+          "X is not so much A as B.",
+          "The issue is not so much a lack of demand as a question of affordability.",
+          "The main issue is affordability rather than a lack of demand.",
+          "Hai vế tương đương."
+        ],
+        [
+          "Quan điểm của tôi phụ thuộc nhiều vào khả năng đáp ứng của hạ tầng.",
+          "My view depends largely on + N",
+          "My view depends largely on the capacity of the infrastructure.",
+          "My position depends mainly on whether the infrastructure can cope.",
+          "Depends on."
+        ],
+        [
+          "Tôi sẽ phân biệt lợi ích ngắn hạn và tác động dài hạn.",
+          "I would distinguish between A and B.",
+          "I would distinguish between short-term benefits and long-term impacts.",
+          "We should treat immediate benefits and longer-term effects separately.",
+          "Between A and B."
+        ],
+        [
+          "Cần đánh giá mật độ có sắc thái hơn.",
+          "",
+          "We need a more nuanced assessment of density.",
+          "The assessment should recognize more than one dimension.",
+          "adj + N"
+        ],
+        [
+          "Cả hai bên đều nêu quan ngại hợp lý.",
+          "",
+          "Both sides raise valid concerns.",
+          "Each side has legitimate concerns.",
+          "valid for"
+        ],
+        [
+          "Dân số lớn hơn có thể duy trì nhiều dịch vụ địa phương hơn.",
+          "",
+          "A larger population can sustain more local services.",
+          "More residents can support a wider range of services.",
+          "sustain + N"
+        ],
+        [
+          "Đánh giá phụ thuộc vào khả năng đáp ứng của hạ tầng.",
+          "",
+          "The assessment depends on infrastructure capacity.",
+          "We need to consider whether infrastructure can cope.",
+          "capacity to/for"
+        ],
+        [
+          "Cần xem xét kỹ hơn việc phân bổ lợi ích.",
+          "",
+          "The distribution of benefits requires closer examination.",
+          "We need to examine who benefits.",
+          "distribution of"
+        ],
+        [
+          "Tiện ích công cộng có thể không đủ cho dân số.",
+          "",
+          "Public facilities may be inadequate for the population.",
+          "The available public facilities may not meet residents' needs.",
+          "inadequate for"
+        ],
+        [
+          "Không có cách tiếp cận nào đáng mong muốn trong mọi trường hợp.",
+          "",
+          "No single approach is universally desirable.",
+          "No approach is suitable for every situation.",
+          "adverb"
+        ],
+        [
+          "Đó sẽ là một kết luận đơn giản hóa quá mức.",
+          "",
+          "That would be a simplistic conclusion.",
+          "That conclusion overlooks important complexities.",
+          "adj + N"
+        ],
+        [
+          "Tôi ghi nhận lợi ích có thể khác nhau tùy vị trí.",
+          "",
+          "I acknowledge that the benefits may differ by location.",
+          "I recognize that location can affect the benefits.",
+          "acknowledge that"
+        ],
+        [
+          "Sự ủng hộ của tôi phụ thuộc điều kiện hạ tầng đủ đáp ứng.",
+          "",
+          "My support is conditional on adequate infrastructure.",
+          "I would support the proposal only if infrastructure is adequate.",
+          "conditional on"
+        ]
+      ],
+      "paragraph": [
+        "Tôi đồng ý ở một mức độ nào đó rằng mật độ cao có thể hỗ trợ dịch vụ địa phương. Tuy nhiên, tôi sẽ phân biệt mật độ với cách quản lý mật độ. Vấn đề không hẳn là số lượng căn hộ mà là khả năng đáp ứng của hạ tầng. Quan điểm của tôi phụ thuộc vào vị trí và nhu cầu của cư dân mục tiêu. Tôi sẽ ủng hộ các phương án có bằng chứng về khả năng đáp ứng dịch vụ.",
+        "To some extent, I agree that higher density can support local services. However, I would distinguish between density and the way it is managed. The issue is not so much the number of homes as the capacity of the infrastructure. My view depends on the location and the needs of the target residents. I would support proposals backed by evidence of adequate service capacity.",
+        "Nêu quan điểm rõ ràng, điều kiện và yếu tố có thể làm thay đổi nhận định."
+      ]
+    },
+    "125": {
+      "vi": "Modal verbs trong giao tiếp chuyên nghiệp",
+      "objectives": [
+        "Phân biệt nghĩa vụ, khuyến nghị, khả năng và quyền lựa chọn.",
+        "Dùng must, should, could, may, need to và be required to đúng ngữ cảnh.",
+        "Giữ đúng mức độ cam kết khi dịch biên bản và email."
+      ],
+      "warmup": "5 phút: tự nói 3 câu về chủ đề; ghi lại một ý còn khó diễn đạt. Khi luyện dịch, làm trước khi mở đáp án, sau đó đọc thành tiếng và thử cách diễn đạt khác.",
+      "structures": [
+        [
+          "X must be + V3",
+          "Nghĩa vụ hoặc yêu cầu bắt buộc.",
+          "Critical assumptions must be approved before implementation.",
+          "Các giả định trọng yếu phải được phê duyệt trước khi triển khai.",
+          "Chỉ dùng must khi thực sự bắt buộc."
+        ],
+        [
+          "X should be + V3",
+          "Khuyến nghị.",
+          "Sensitivity to costs should be tested.",
+          "Nên kiểm tra độ nhạy của kết quả đối với chi phí.",
+          "Should ≠ must."
+        ],
+        [
+          "X may be + V3",
+          "Khả năng hoặc quyền cho phép tùy ngữ cảnh.",
+          "The scope may be revised after the review.",
+          "Phạm vi có thể được điều chỉnh sau lần rà soát.",
+          "May có thể là permission hoặc possibility."
+        ],
+        [
+          "S would be able to + V if + clause",
+          "Khả năng có điều kiện.",
+          "We would be able to finish earlier if the data were confirmed.",
+          "Chúng tôi có thể hoàn thành sớm hơn nếu dữ liệu được xác nhận.",
+          "Giả định."
+        ],
+        [
+          "S need not + V / does not need to + V",
+          "Không cần thiết.",
+          "The team need not resubmit the entire report.",
+          "Nhóm không cần trình lại toàn bộ báo cáo.",
+          "Không cần ≠ must not."
+        ]
+      ],
+      "transcript": "In a professional setting, a small change in a modal verb can substantially alter the meaning of a statement. Imagine that a meeting concludes with a discussion about updating a development plan. One participant suggests that the cost assumptions should be reviewed before the next presentation. Another explains that any material increase in the approved budget must be authorized by the relevant decision-maker. Both statements concern review and approval, but their force is different.\n\nThe first is a recommendation intended to improve the quality of the analysis. The second describes a mandatory condition within the hypothetical company's governance process. If the meeting minutes record both statements using \"must,\" a recommendation may inadvertently become an apparent obligation. If both are recorded using \"could,\" a genuine approval requirement may appear optional.\n\nPermission and possibility can also be expressed using the same modal. For instance, \"The team may revise the draft\" could mean that the team has permission to revise it or that a revision might occur. Where the distinction matters, it is better to use explicit wording. We could write that the team is authorized to revise the draft, or that the draft may need to be revised, depending on what was actually agreed.\n\nAnother common difficulty arises when discussing conditional commitments. A colleague might say that the team would be able to deliver an update by Friday if all the inputs were available on Wednesday. The condition should not disappear when the statement is summarized. Recording that the team will deliver by Friday would turn a conditional possibility into a firm commitment.\n\nSimilarly, \"need not\" or \"does not need to\" indicates that an action is unnecessary, whereas \"must not\" indicates prohibition. If a department does not need to submit a separate report, it may still be allowed to do so. That is very different from saying that it must not submit one.\n\nThe most useful approach is to identify the source of each obligation or permission. Does it come from a confirmed policy, an agreed decision, a suggestion, or simply the speaker's judgment? We should also identify any condition attached to the statement.\n\nIn international project discussions, accurate modality helps prevent misunderstandings about responsibilities and deadlines. It also makes recommendations more effective: a speaker can be firm when discussing actual requirements and appropriately tentative when discussing uncertain outcomes. Precision is not a matter of always using strong language. It is a matter of matching the strength of the wording to the intended meaning.",
+      "questions": [
+        [
+          "How do should and must differ in the example?",
+          "Recommendation versus mandatory condition."
+        ],
+        [
+          "What risk arises when minutes use must for both?",
+          "A suggestion may appear obligatory."
+        ],
+        [
+          "Why can may be ambiguous?",
+          "It expresses permission or possibility."
+        ],
+        [
+          "What condition applies to Friday delivery?",
+          "Inputs available Wednesday."
+        ],
+        [
+          "How does need not differ from must not?",
+          "Unnecessary versus prohibited."
+        ],
+        [
+          "What should be identified before choosing modality?",
+          "Source and conditions of obligation or permission."
+        ]
+      ],
+      "vocab": [
+        [
+          "modality",
+          "sắc thái tình thái",
+          "Modality affects the force of a statement.",
+          "moʊˈdæləti",
+          "express modality accurately",
+          "modal meaning",
+          "—",
+          "modality in"
+        ],
+        [
+          "mandatory",
+          "bắt buộc",
+          "Approval is mandatory for implementation.",
+          "ˈmændətɔːri",
+          "mandatory requirement",
+          "required",
+          "optional",
+          "mandatory for"
+        ],
+        [
+          "optional",
+          "tùy chọn",
+          "The additional review is optional.",
+          "ˈɑːpʃənəl",
+          "optional review",
+          "discretionary",
+          "mandatory",
+          "optional for"
+        ],
+        [
+          "obligation",
+          "nghĩa vụ",
+          "The suggestion does not create an obligation.",
+          "ˌɑːbləˈɡeɪʃən",
+          "create an obligation",
+          "duty",
+          "—",
+          "obligation to"
+        ],
+        [
+          "permission",
+          "sự cho phép",
+          "We need permission to modify the scope.",
+          "pərˈmɪʃən",
+          "grant permission",
+          "authorization",
+          "prohibition",
+          "permission to"
+        ],
+        [
+          "prohibition",
+          "sự cấm",
+          "The wording indicates a prohibition.",
+          "ˌproʊəˈbɪʃən",
+          "explicit prohibition",
+          "ban",
+          "permission",
+          "prohibition on"
+        ],
+        [
+          "inadvertently",
+          "vô tình",
+          "The summary inadvertently changes the commitment.",
+          "ˌɪnədˈvɜːrtəntli",
+          "inadvertently create a commitment",
+          "unintentionally",
+          "deliberately",
+          "adverb"
+        ],
+        [
+          "discretionary",
+          "tùy quyền quyết định",
+          "The additional check is discretionary.",
+          "dɪˈskreʃəneri",
+          "discretionary action",
+          "optional",
+          "mandatory",
+          "adj + N"
+        ],
+        [
+          "tentative",
+          "tạm thời, chưa chắc chắn",
+          "Friday remains a tentative deadline.",
+          "ˈtentətɪv",
+          "tentative deadline",
+          "provisional",
+          "firm",
+          "adj + N"
+        ],
+        [
+          "authorized",
+          "được cho phép",
+          "The team is authorized to amend the draft.",
+          "ˈɔːθəraɪzd",
+          "authorized to amend",
+          "permitted",
+          "unauthorized",
+          "authorized to V"
+        ],
+        [
+          "force",
+          "mức độ mạnh của lời nói",
+          "Preserve the force of the original statement.",
+          "fɔːrs",
+          "force of a statement",
+          "strength",
+          "—",
+          "force of"
+        ],
+        [
+          "explicit",
+          "tường minh",
+          "Make the permission explicit.",
+          "ɪkˈsplɪsɪt",
+          "explicit wording",
+          "clear",
+          "implicit",
+          "explicit about"
+        ],
+        [
+          "governance",
+          "cơ chế quản trị",
+          "Follow the governance process.",
+          "ˈɡʌvərnəns",
+          "governance process",
+          "management framework",
+          "—",
+          "governance of"
+        ],
+        [
+          "binding",
+          "ràng buộc",
+          "Clarify whether it is binding.",
+          "ˈbaɪndɪŋ",
+          "binding requirement",
+          "enforceable",
+          "nonbinding",
+          "binding on"
+        ],
+        [
+          "unnecessary",
+          "không cần thiết",
+          "A second submission is unnecessary.",
+          "ʌnˈnesəseri",
+          "unnecessary submission",
+          "not required",
+          "necessary",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Các giả định trọng yếu phải được phê duyệt trước khi triển khai.",
+          "X must be + V3",
+          "Critical assumptions must be approved before implementation.",
+          "Approval of critical assumptions is required before implementation.",
+          "Chỉ dùng must khi thực sự bắt buộc."
+        ],
+        [
+          "Nên kiểm tra độ nhạy của kết quả đối với chi phí.",
+          "X should be + V3",
+          "Sensitivity to costs should be tested.",
+          "We recommend testing cost sensitivity.",
+          "Should ≠ must."
+        ],
+        [
+          "Phạm vi có thể được điều chỉnh sau lần rà soát.",
+          "X may be + V3",
+          "The scope may be revised after the review.",
+          "The scope could be adjusted following the review.",
+          "May có thể là permission hoặc possibility."
+        ],
+        [
+          "Chúng tôi có thể hoàn thành sớm hơn nếu dữ liệu được xác nhận.",
+          "S would be able to + V if + clause",
+          "We would be able to finish earlier if the data were confirmed.",
+          "Earlier completion would be possible if the inputs were confirmed.",
+          "Giả định."
+        ],
+        [
+          "Nhóm không cần trình lại toàn bộ báo cáo.",
+          "S need not + V / does not need to + V",
+          "The team need not resubmit the entire report.",
+          "The team does not need to resubmit the full report.",
+          "Không cần ≠ must not."
+        ],
+        [
+          "Tình thái ảnh hưởng mức độ mạnh của một phát biểu.",
+          "",
+          "Modality affects the force of a statement.",
+          "Modal choices alter how strongly a statement is expressed.",
+          "modality in"
+        ],
+        [
+          "Phê duyệt là bắt buộc để triển khai.",
+          "",
+          "Approval is mandatory for implementation.",
+          "Implementation requires approval.",
+          "mandatory for"
+        ],
+        [
+          "Lần rà soát bổ sung là tùy chọn.",
+          "",
+          "The additional review is optional.",
+          "The extra review is not required.",
+          "optional for"
+        ],
+        [
+          "Đề xuất không tạo ra nghĩa vụ.",
+          "",
+          "The suggestion does not create an obligation.",
+          "The suggestion is not a binding requirement.",
+          "obligation to"
+        ],
+        [
+          "Cần được phép thay đổi phạm vi.",
+          "",
+          "We need permission to modify the scope.",
+          "We need authorization before changing the scope.",
+          "permission to"
+        ],
+        [
+          "Cách diễn đạt thể hiện sự cấm.",
+          "",
+          "The wording indicates a prohibition.",
+          "The wording means the action is not permitted.",
+          "prohibition on"
+        ],
+        [
+          "Bản tóm tắt vô tình thay đổi cam kết.",
+          "",
+          "The summary inadvertently changes the commitment.",
+          "The summary unintentionally alters what was agreed.",
+          "adverb"
+        ],
+        [
+          "Kiểm tra bổ sung tùy quyền quyết định.",
+          "",
+          "The additional check is discretionary.",
+          "The team can decide whether to perform the extra check.",
+          "adj + N"
+        ],
+        [
+          "Thứ Sáu vẫn là hạn tạm thời.",
+          "",
+          "Friday remains a tentative deadline.",
+          "Friday is still a provisional target.",
+          "adj + N"
+        ],
+        [
+          "Nhóm được phép chỉnh sửa bản nháp.",
+          "",
+          "The team is authorized to amend the draft.",
+          "The team has permission to revise the draft.",
+          "authorized to V"
+        ]
+      ],
+      "paragraph": [
+        "Nên rà soát dự toán trước cuộc họp tiếp theo, nhưng mọi thay đổi trọng yếu của ngân sách phải được cấp có thẩm quyền phê duyệt. Nhóm được phép cập nhật bản nháp mà không cần nộp lại toàn bộ báo cáo. Chúng tôi có thể hoàn thành vào thứ Sáu nếu nhận đủ dữ liệu vào thứ Tư. Điều kiện này phải được giữ trong biên bản. Không nên biến một khuyến nghị thành nghĩa vụ bắt buộc.",
+        "The estimate should be reviewed before the next meeting, but any material budget change must be approved by the authorized decision-maker. The team is permitted to update the draft without resubmitting the entire report. We would be able to finish by Friday if all the inputs were available on Wednesday. This condition must be retained in the minutes. A recommendation should not be turned into a mandatory obligation.",
+        "Phân biệt obligation, recommendation, permission, possibility, prohibition và conditional commitment."
+      ]
+    },
     "151": {
       "vi": "Một ý – nhiều cách diễn đạt linh hoạt",
       "objectives": [
