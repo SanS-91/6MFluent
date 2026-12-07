@@ -6175,6 +6175,1491 @@ window.FLUENT_DATA = {
         "Kiểm tra mẫu động từ theo sau, đặc biệt enjoy/avoid/finish và decide/hope."
       ]
     },
+    "25": {
+      "vi": "Diễn đạt nguyên nhân",
+      "objectives": [
+        "Dùng because, since, as + mệnh đề.",
+        "Dùng because of, due to + danh từ.",
+        "Phân biệt nguyên nhân và kết quả trong câu."
+      ],
+      "warmup": "Ôn 5 phút: tự nói 3 câu về một việc gần đây và thử nối hai câu thành một câu dài.",
+      "structures": [
+        [
+          "S + V + because + S + V",
+          "Nêu lý do trực tiếp.",
+          "I stayed home because I felt tired.",
+          "Tôi ở nhà vì cảm thấy mệt.",
+          "Because + mệnh đề."
+        ],
+        [
+          "Because of + noun, S + V",
+          "Nêu nguyên nhân dạng danh từ.",
+          "Because of the rain, we stayed home.",
+          "Vì trời mưa, chúng tôi ở nhà.",
+          "Because of + noun/V-ing."
+        ],
+        [
+          "Since/As + S + V, S + V",
+          "Nêu lý do đã rõ.",
+          "Since the figures are incomplete, we need more time.",
+          "Vì số liệu chưa đầy đủ, chúng tôi cần thêm thời gian.",
+          "Since có thể chỉ thời gian; xem ngữ cảnh."
+        ],
+        [
+          "S + be + due to + noun",
+          "Nêu nguyên nhân của một sự việc.",
+          "The delay was due to bad weather.",
+          "Sự chậm trễ là do thời tiết xấu.",
+          "Due to + noun."
+        ],
+        [
+          "The reason (why) + clause + is that + clause",
+          "Giải thích lý do đầy đủ.",
+          "The reason I am studying English is that I want to communicate better.",
+          "Lý do tôi học tiếng Anh là vì tôi muốn giao tiếp tốt hơn.",
+          "Không cần because sau is that."
+        ]
+      ],
+      "transcript": "Our team planned to send the monthly report on Monday, but we needed one more day. The delay was due to a change in the sales forecast. We received new information on Friday, and some assumptions in the model were no longer accurate. Because the new forecast was different from the original plan, we had to review the expected cash collections. The finance team also asked us to check the construction schedule because of a recent cost increase. Since the report would be used in an important meeting, our manager wanted the figures to be reliable. We decided to explain the reasons for the delay rather than send an incomplete report. I contacted the partner and said we needed extra time because we were checking the updated assumptions. The partner understood the situation. In the end, we sent the report on Tuesday morning. I learned that explaining the reason for a delay clearly can help maintain trust.",
+      "questions": [
+        [
+          "When was the report originally due?",
+          "Monday."
+        ],
+        [
+          "What caused the delay?",
+          "A change in the sales forecast."
+        ],
+        [
+          "Why did the team check the construction schedule?",
+          "A recent cost increase."
+        ],
+        [
+          "Why did the manager want reliable figures?",
+          "The report would be used in an important meeting."
+        ],
+        [
+          "When did they send the report?",
+          "Tuesday morning."
+        ]
+      ],
+      "vocab": [
+        [
+          "cause",
+          "nguyên nhân; gây ra",
+          "What caused the delay?",
+          "kɔːz",
+          "main cause; cause a problem",
+          "reason; lead to",
+          "effect (đối chiếu)",
+          "cause of; cause + noun"
+        ],
+        [
+          "due to",
+          "do, bởi vì",
+          "The delay was due to rain.",
+          "duː tə",
+          "due to a change",
+          "because of",
+          "—",
+          "due to + noun"
+        ],
+        [
+          "no longer",
+          "không còn",
+          "The figures are no longer accurate.",
+          "noʊ ˈlɔːŋɡər",
+          "no longer valid",
+          "not anymore",
+          "still",
+          "trước V thường, sau be"
+        ],
+        [
+          "accurate",
+          "chính xác",
+          "The data is accurate.",
+          "ˈækjərət",
+          "accurate figures",
+          "correct",
+          "inaccurate",
+          "accurate to"
+        ],
+        [
+          "original",
+          "ban đầu",
+          "Check the original plan.",
+          "əˈrɪdʒənəl",
+          "original version",
+          "initial",
+          "revised (đối chiếu)",
+          "original + noun"
+        ],
+        [
+          "expected",
+          "dự kiến",
+          "Check expected collections.",
+          "ɪkˈspektɪd",
+          "expected result",
+          "anticipated",
+          "unexpected",
+          "expected to + V"
+        ],
+        [
+          "cash collection",
+          "thu tiền",
+          "Cash collections increased.",
+          "kæʃ kəˈlekʃən",
+          "expected cash collections",
+          "cash receipts",
+          "—",
+          "collection of"
+        ],
+        [
+          "reliable",
+          "đáng tin cậy",
+          "We need reliable data.",
+          "rɪˈlaɪəbəl",
+          "reliable evidence",
+          "dependable",
+          "unreliable",
+          "rely on"
+        ],
+        [
+          "trust",
+          "niềm tin",
+          "We need to maintain trust.",
+          "trʌst",
+          "build trust",
+          "confidence",
+          "distrust",
+          "trust in"
+        ],
+        [
+          "extra time",
+          "thời gian bổ sung",
+          "We need extra time.",
+          "ˈekstrə taɪm",
+          "allow extra time",
+          "additional time",
+          "—",
+          "time for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi ở nhà vì cảm thấy mệt.",
+          "S + V + because + S + V",
+          "I stayed home because I felt tired.",
+          "I stayed home because I felt tired.",
+          "Because + mệnh đề."
+        ],
+        [
+          "Vì trời mưa, chúng tôi ở nhà.",
+          "Because of + noun, S + V",
+          "Because of the rain, we stayed home.",
+          "Because of the rain, we stayed home.",
+          "Because of + noun/V-ing."
+        ],
+        [
+          "Vì số liệu chưa đầy đủ, chúng tôi cần thêm thời gian.",
+          "Since/As + S + V, S + V",
+          "Since the figures are incomplete, we need more time.",
+          "Since the figures are incomplete, we need more time.",
+          "Since có thể chỉ thời gian; xem ngữ cảnh."
+        ],
+        [
+          "Sự chậm trễ là do thời tiết xấu.",
+          "S + be + due to + noun",
+          "The delay was due to bad weather.",
+          "The delay was due to bad weather.",
+          "Due to + noun."
+        ],
+        [
+          "Lý do tôi học tiếng Anh là vì tôi muốn giao tiếp tốt hơn.",
+          "The reason (why) + clause + is that + clause",
+          "The reason I am studying English is that I want to communicate better.",
+          "The reason I am studying English is that I want to communicate better.",
+          "Không cần because sau is that."
+        ],
+        [
+          "Tôi ở nhà vì trời mưa.",
+          "because",
+          "I stayed home because it was raining.",
+          "I stayed home because of the rain.",
+          "Mệnh đề hoặc danh từ."
+        ],
+        [
+          "Cuộc họp bị hoãn vì thiếu thông tin.",
+          "because of",
+          "The meeting was postponed because of a lack of information.",
+          "The meeting was postponed because we lacked information.",
+          "Because of + noun."
+        ],
+        [
+          "Vì số liệu chưa đầy đủ, chúng ta cần kiểm tra lại.",
+          "since",
+          "Since the figures are incomplete, we need to check them again.",
+          "As the figures are incomplete, we need to review them again.",
+          "Since/as nêu lý do."
+        ],
+        [
+          "Sự chậm trễ là do thay đổi tiến độ.",
+          "due to",
+          "The delay was due to a change in the schedule.",
+          "A schedule change caused the delay.",
+          "Due to + noun."
+        ],
+        [
+          "Tôi muốn học tiếng Anh vì công việc.",
+          "because",
+          "I want to learn English because of my job.",
+          "I want to improve my English for work.",
+          "Because of + noun."
+        ],
+        [
+          "Chi phí tăng vì giá vật liệu cao hơn.",
+          "because",
+          "Costs increased because material prices were higher.",
+          "Costs rose due to higher material prices.",
+          "Hai cách."
+        ],
+        [
+          "Chúng tôi cần thêm thời gian vì đang cập nhật dữ liệu.",
+          "extra time",
+          "We need extra time because we are updating the data.",
+          "We need more time to update the data.",
+          "Reason/purpose khác sắc thái."
+        ],
+        [
+          "Tôi không đi làm hôm qua vì cảm thấy không khỏe.",
+          "",
+          "I did not go to work yesterday because I felt unwell.",
+          "I stayed home from work yesterday because I wasn't feeling well.",
+          "Did not + V."
+        ],
+        [
+          "Lý do chúng tôi thay đổi kế hoạch là vì nhu cầu đã giảm.",
+          "",
+          "The reason we changed the plan is that demand has fallen.",
+          "We changed the plan because demand had fallen.",
+          "Thì theo góc nhìn thời gian."
+        ],
+        [
+          "Một số giả định không còn chính xác vì thị trường đã thay đổi.",
+          "",
+          "Some assumptions are no longer accurate because the market has changed.",
+          "Some assumptions are no longer valid due to changes in the market.",
+          "No longer."
+        ],
+        [
+          "Chúng tôi kiểm tra chi tiết vì báo cáo sẽ được dùng trong cuộc họp.",
+          "",
+          "We are checking the details because the report will be used in the meeting.",
+          "Since the report will be used in the meeting, we are checking the details.",
+          "Passive tương lai."
+        ],
+        [
+          "Tôi giải thích lý do vì không muốn đối tác hiểu nhầm.",
+          "",
+          "I explained the reason because I did not want the partner to misunderstand.",
+          "I explained why to avoid a misunderstanding with the partner.",
+          "Because + clause."
+        ]
+      ],
+      "paragraph": [
+        "Báo cáo bị chậm một ngày vì dự báo bán hàng thay đổi. Một số giả định không còn chính xác do dữ liệu mới. Vì báo cáo sẽ được dùng trong cuộc họp quan trọng, chúng tôi cần thêm thời gian để rà soát. Tôi đã giải thích lý do cho đối tác. Việc này giúp chúng tôi duy trì niềm tin.",
+        "The report was delayed by one day because the sales forecast changed. Some assumptions were no longer accurate due to the new data. Since the report would be used in an important meeting, we needed extra time to review it. I explained the reason to the partner. This helped us maintain trust.",
+        "Dùng because + clause, due to + noun; không dùng because of + câu đầy đủ."
+      ]
+    },
+    "26": {
+      "vi": "Diễn đạt kết quả",
+      "objectives": [
+        "Dùng so, therefore và as a result.",
+        "Dùng so ... that, such ... that.",
+        "Nêu hậu quả và tác động bằng lead to/result in."
+      ],
+      "warmup": "Ôn 5 phút: tự nói 3 câu về một việc gần đây và thử nối hai câu thành một câu dài.",
+      "structures": [
+        [
+          "S + V, so + S + V",
+          "Kết quả trực tiếp.",
+          "The meeting ended early, so I had time to study.",
+          "Cuộc họp kết thúc sớm nên tôi có thời gian học.",
+          "So nối hai mệnh đề."
+        ],
+        [
+          "S + V. Therefore/As a result, S + V",
+          "Kết quả trong văn viết.",
+          "Costs increased. As a result, we revised the budget.",
+          "Chi phí tăng. Kết quả là chúng tôi điều chỉnh ngân sách.",
+          "Dùng dấu chấm/chấm phẩy."
+        ],
+        [
+          "so + adjective/adverb + that + clause",
+          "Mức độ dẫn đến kết quả.",
+          "The report was so clear that everyone understood it.",
+          "Báo cáo rõ đến mức mọi người đều hiểu.",
+          "So + adjective."
+        ],
+        [
+          "such + (a/an) + adjective + noun + that",
+          "Danh từ có mức độ dẫn đến kết quả.",
+          "It was such a useful meeting that we decided to meet again.",
+          "Đó là cuộc họp hữu ích đến mức chúng tôi quyết định gặp lại.",
+          "Such a + singular noun."
+        ],
+        [
+          "S + lead(s) to/result(s) in + noun",
+          "Diễn đạt tác động.",
+          "Higher costs may lead to lower profits.",
+          "Chi phí cao hơn có thể dẫn đến lợi nhuận thấp hơn.",
+          "To/in + noun/V-ing."
+        ]
+      ],
+      "transcript": "Last month, our team changed the way we prepared weekly reports. Previously, every department sent its own spreadsheet, so it took a long time to combine the figures. We introduced a common template and asked everyone to use the same format. As a result, the reports became easier to compare. The new template was so simple that most people understood it after one short training session. It also helped us identify differences between the figures more quickly. However, a few employees were still using outdated files, which led to some confusion during the first week. We therefore added a clear version number and a shared folder for the latest template. The improvement was such a useful change that other teams decided to adopt the same process. We now spend less time checking formatting and more time analyzing the actual results. A small improvement in the way we work can result in meaningful time savings.",
+      "questions": [
+        [
+          "Why did combining figures take a long time?",
+          "Departments used different spreadsheets."
+        ],
+        [
+          "What did the team introduce?",
+          "A common template."
+        ],
+        [
+          "What was the result?",
+          "Reports became easier to compare."
+        ],
+        [
+          "What caused confusion?",
+          "Some employees used outdated files."
+        ],
+        [
+          "What do they spend more time doing now?",
+          "Analyzing actual results."
+        ]
+      ],
+      "vocab": [
+        [
+          "result",
+          "kết quả",
+          "Check the results.",
+          "rɪˈzʌlt",
+          "expected result",
+          "outcome",
+          "cause (đối chiếu)",
+          "result of; result in"
+        ],
+        [
+          "therefore",
+          "vì vậy",
+          "We therefore revised the plan.",
+          "ˈðerfɔːr",
+          "therefore, we...",
+          "consequently",
+          "—",
+          "trạng từ nối"
+        ],
+        [
+          "template",
+          "mẫu",
+          "Use the new template.",
+          "ˈtempleɪt",
+          "common template",
+          "model",
+          "—",
+          "template for"
+        ],
+        [
+          "combine",
+          "kết hợp",
+          "Combine the figures.",
+          "kəmˈbaɪn",
+          "combine data",
+          "merge",
+          "separate",
+          "combine A with B"
+        ],
+        [
+          "format",
+          "định dạng",
+          "Follow the same format.",
+          "ˈfɔːrmæt",
+          "standard format",
+          "layout",
+          "—",
+          "format for"
+        ],
+        [
+          "outdated",
+          "lỗi thời",
+          "This file is outdated.",
+          "ˌaʊtˈdeɪtɪd",
+          "outdated information",
+          "obsolete",
+          "up-to-date",
+          "outdated + noun"
+        ],
+        [
+          "confusion",
+          "nhầm lẫn",
+          "This caused confusion.",
+          "kənˈfjuːʒən",
+          "cause confusion",
+          "misunderstanding",
+          "clarity",
+          "confusion about"
+        ],
+        [
+          "version number",
+          "số phiên bản",
+          "Check the version number.",
+          "ˈvɜːrʒən ˈnʌmbər",
+          "latest version number",
+          "revision identifier",
+          "—",
+          "number of"
+        ],
+        [
+          "adopt",
+          "áp dụng",
+          "We adopted the process.",
+          "əˈdɑːpt",
+          "adopt a method",
+          "implement",
+          "abandon",
+          "adopt + noun"
+        ],
+        [
+          "time savings",
+          "tiết kiệm thời gian",
+          "The change led to time savings.",
+          "taɪm ˈseɪvɪŋz",
+          "significant time savings",
+          "reduced time spent",
+          "—",
+          "savings in"
+        ]
+      ],
+      "exercises": [
+        [
+          "Cuộc họp kết thúc sớm nên tôi có thời gian học.",
+          "S + V, so + S + V",
+          "The meeting ended early, so I had time to study.",
+          "The meeting ended early, so I had time to study.",
+          "So nối hai mệnh đề."
+        ],
+        [
+          "Chi phí tăng. Kết quả là chúng tôi điều chỉnh ngân sách.",
+          "S + V. Therefore/As a result, S + V",
+          "Costs increased. As a result, we revised the budget.",
+          "Costs increased. As a result, we revised the budget.",
+          "Dùng dấu chấm/chấm phẩy."
+        ],
+        [
+          "Báo cáo rõ đến mức mọi người đều hiểu.",
+          "so + adjective/adverb + that + clause",
+          "The report was so clear that everyone understood it.",
+          "The report was so clear that everyone understood it.",
+          "So + adjective."
+        ],
+        [
+          "Đó là cuộc họp hữu ích đến mức chúng tôi quyết định gặp lại.",
+          "such + (a/an) + adjective + noun + that",
+          "It was such a useful meeting that we decided to meet again.",
+          "It was such a useful meeting that we decided to meet again.",
+          "Such a + singular noun."
+        ],
+        [
+          "Chi phí cao hơn có thể dẫn đến lợi nhuận thấp hơn.",
+          "S + lead(s) to/result(s) in + noun",
+          "Higher costs may lead to lower profits.",
+          "Higher costs may lead to lower profits.",
+          "To/in + noun/V-ing."
+        ],
+        [
+          "Tôi mệt nên đi ngủ sớm.",
+          "so",
+          "I was tired, so I went to bed early.",
+          "I went to bed early because I was tired.",
+          "So chỉ kết quả."
+        ],
+        [
+          "Chi phí tăng. Vì vậy, chúng tôi điều chỉnh kế hoạch.",
+          "therefore",
+          "Costs increased. Therefore, we revised the plan.",
+          "Costs increased, so we revised the plan.",
+          "Dấu câu."
+        ],
+        [
+          "Mẫu mới rõ đến mức mọi người hiểu ngay.",
+          "so ... that",
+          "The new template was so clear that everyone understood it immediately.",
+          "The new template was clear enough for everyone to understand immediately.",
+          "So + adj."
+        ],
+        [
+          "Đó là một buổi đào tạo hữu ích đến mức chúng tôi muốn học thêm.",
+          "such ... that",
+          "It was such a useful training session that we wanted to learn more.",
+          "The training session was so useful that we wanted to learn more.",
+          "Such a + noun."
+        ],
+        [
+          "Việc chậm trễ có thể dẫn đến chi phí cao hơn.",
+          "lead to",
+          "The delay could lead to higher costs.",
+          "The delay might result in higher costs.",
+          "Lead to + noun."
+        ],
+        [
+          "Chúng tôi dùng cùng định dạng nên dễ đối chiếu hơn.",
+          "as a result",
+          "We use the same format. As a result, comparisons are easier.",
+          "We use the same format, so it is easier to compare the figures.",
+          "Result clause."
+        ],
+        [
+          "Các file cũ đã gây nhầm lẫn.",
+          "cause confusion",
+          "The outdated files caused confusion.",
+          "The old files led to some confusion.",
+          "Past."
+        ],
+        [
+          "Chúng tôi đã giảm thời gian chuẩn bị báo cáo.",
+          "",
+          "We have reduced the time needed to prepare reports.",
+          "We now spend less time preparing reports.",
+          "Spend + time + V-ing."
+        ],
+        [
+          "Số liệu quá phức tạp đến mức tôi không hiểu được.",
+          "",
+          "The figures were so complicated that I could not understand them.",
+          "The figures were too complicated for me to understand.",
+          "So that vs too."
+        ],
+        [
+          "Nhóm khác đã áp dụng quy trình này.",
+          "",
+          "Other teams have adopted this process.",
+          "Other teams have started using this process.",
+          "Adopt."
+        ],
+        [
+          "Một thay đổi nhỏ có thể tiết kiệm nhiều thời gian.",
+          "",
+          "A small change can result in significant time savings.",
+          "A small change can save a lot of time.",
+          "Result in."
+        ],
+        [
+          "Chúng tôi có ít lỗi hơn, vì vậy báo cáo đáng tin cậy hơn.",
+          "",
+          "We have fewer errors, so the reports are more reliable.",
+          "With fewer errors, the reports have become more reliable.",
+          "Fewer + countable."
+        ]
+      ],
+      "paragraph": [
+        "Trước đây mỗi bộ phận dùng định dạng riêng nên chúng tôi mất nhiều thời gian tổng hợp số liệu. Chúng tôi áp dụng mẫu chung. Kết quả là việc đối chiếu dễ dàng hơn. Mẫu mới đơn giản đến mức mọi người có thể sử dụng sau một buổi hướng dẫn. Thay đổi này giúp tiết kiệm đáng kể thời gian.",
+        "Previously, each department used its own format, so it took us a long time to combine the figures. We adopted a common template. As a result, comparisons became easier. The new template was so simple that everyone could use it after one training session. This change resulted in significant time savings.",
+        "Dùng so, as a result, so...that và result in."
+      ]
+    },
+    "27": {
+      "vi": "Diễn đạt mục đích",
+      "objectives": [
+        "Dùng to, in order to và so as to.",
+        "Dùng so that + mệnh đề.",
+        "Phân biệt mục đích của người thực hiện và tác dụng của sự vật."
+      ],
+      "warmup": "Ôn 5 phút: tự nói 3 câu về một việc gần đây và thử nối hai câu thành một câu dài.",
+      "structures": [
+        [
+          "S + V + to + V",
+          "Mục đích ngắn gọn.",
+          "I study English to communicate better.",
+          "Tôi học tiếng Anh để giao tiếp tốt hơn.",
+          "To + V."
+        ],
+        [
+          "in order to + V",
+          "Mục đích được nhấn mạnh.",
+          "We collected more data in order to assess the risk.",
+          "Chúng tôi thu thập thêm dữ liệu để đánh giá rủi ro.",
+          "Trang trọng hơn to."
+        ],
+        [
+          "so that + S + can/could/will + V",
+          "Mục đích với chủ ngữ hoặc khả năng rõ.",
+          "I wrote a summary so that everyone could understand the plan.",
+          "Tôi viết bản tóm tắt để mọi người hiểu kế hoạch.",
+          "So that + clause."
+        ],
+        [
+          "in order not to + V",
+          "Mục đích tránh điều gì.",
+          "I checked the file in order not to send the wrong version.",
+          "Tôi kiểm tra file để tránh gửi nhầm phiên bản.",
+          "Not đứng trước to."
+        ],
+        [
+          "for + noun/V-ing",
+          "Mục đích sử dụng của vật hoặc hoạt động.",
+          "This template is for recording expenses.",
+          "Mẫu này dùng để ghi nhận chi phí.",
+          "For + V-ing, không for to V."
+        ]
+      ],
+      "transcript": "I am preparing a short presentation for a meeting with our project partners. I want to explain the latest financial results in a way that is easy to follow. To prepare, I reviewed the assumptions and selected the most important figures. I created a simple chart so that the audience could compare the two scenarios quickly. I also wrote a short introduction in order to make the purpose of the meeting clear. Instead of including every detail, I moved some calculations to an appendix. The appendix is for answering more specific questions if needed. I checked the final version carefully in order not to confuse the audience with outdated data. I plan to practice the presentation aloud tonight so that I can speak more confidently tomorrow. My goal is not to use complicated language, but to help everyone understand the key issues and make an informed decision.",
+      "questions": [
+        [
+          "What is the speaker preparing?",
+          "A short presentation."
+        ],
+        [
+          "Why did the speaker create a chart?",
+          "So the audience could compare scenarios quickly."
+        ],
+        [
+          "What is the appendix for?",
+          "Answering specific questions."
+        ],
+        [
+          "Why was the final version checked?",
+          "To avoid confusing the audience with outdated data."
+        ],
+        [
+          "Why will the speaker practice aloud?",
+          "To speak more confidently."
+        ]
+      ],
+      "vocab": [
+        [
+          "purpose",
+          "mục đích",
+          "Explain the purpose.",
+          "ˈpɜːrpəs",
+          "main purpose",
+          "aim",
+          "—",
+          "purpose of"
+        ],
+        [
+          "audience",
+          "người nghe",
+          "Know your audience.",
+          "ˈɔːdiəns",
+          "target audience",
+          "listeners",
+          "—",
+          "audience for"
+        ],
+        [
+          "select",
+          "lựa chọn",
+          "Select the key figures.",
+          "səˈlekt",
+          "select an option",
+          "choose",
+          "reject (đối lập)",
+          "select from"
+        ],
+        [
+          "specific",
+          "cụ thể",
+          "Ask a specific question.",
+          "spəˈsɪfɪk",
+          "specific issue",
+          "particular",
+          "general",
+          "specific to"
+        ],
+        [
+          "aloud",
+          "thành tiếng",
+          "Read the sentence aloud.",
+          "əˈlaʊd",
+          "practice aloud",
+          "out loud",
+          "silently",
+          "trạng từ"
+        ],
+        [
+          "informed",
+          "có đầy đủ thông tin",
+          "Make an informed decision.",
+          "ɪnˈfɔːrmd",
+          "informed choice",
+          "well-informed",
+          "uninformed",
+          "informed about"
+        ],
+        [
+          "calculation",
+          "phép tính",
+          "Check the calculations.",
+          "ˌkælkjəˈleɪʃən",
+          "detailed calculation",
+          "computation",
+          "—",
+          "calculation of"
+        ],
+        [
+          "key issue",
+          "vấn đề trọng tâm",
+          "Identify key issues.",
+          "kiː ˈɪʃuː",
+          "discuss key issues",
+          "main concern",
+          "minor issue",
+          "issue with"
+        ],
+        [
+          "goal",
+          "mục tiêu",
+          "Set a clear goal.",
+          "ɡoʊl",
+          "achieve a goal",
+          "objective",
+          "—",
+          "goal of; goal for"
+        ],
+        [
+          "avoid",
+          "tránh",
+          "Avoid confusion.",
+          "əˈvɔɪd",
+          "avoid errors",
+          "prevent (gần nghĩa)",
+          "—",
+          "avoid + noun/V-ing"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi học tiếng Anh để giao tiếp tốt hơn.",
+          "S + V + to + V",
+          "I study English to communicate better.",
+          "I study English to communicate better.",
+          "To + V."
+        ],
+        [
+          "Chúng tôi thu thập thêm dữ liệu để đánh giá rủi ro.",
+          "in order to + V",
+          "We collected more data in order to assess the risk.",
+          "We collected more data in order to assess the risk.",
+          "Trang trọng hơn to."
+        ],
+        [
+          "Tôi viết bản tóm tắt để mọi người hiểu kế hoạch.",
+          "so that + S + can/could/will + V",
+          "I wrote a summary so that everyone could understand the plan.",
+          "I wrote a summary so that everyone could understand the plan.",
+          "So that + clause."
+        ],
+        [
+          "Tôi kiểm tra file để tránh gửi nhầm phiên bản.",
+          "in order not to + V",
+          "I checked the file in order not to send the wrong version.",
+          "I checked the file in order not to send the wrong version.",
+          "Not đứng trước to."
+        ],
+        [
+          "Mẫu này dùng để ghi nhận chi phí.",
+          "for + noun/V-ing",
+          "This template is for recording expenses.",
+          "This template is for recording expenses.",
+          "For + V-ing, không for to V."
+        ],
+        [
+          "Tôi học tiếng Anh để giao tiếp tốt hơn.",
+          "to",
+          "I study English to communicate better.",
+          "I learn English to improve my communication skills.",
+          "To + V."
+        ],
+        [
+          "Chúng tôi thu thập dữ liệu để đánh giá phương án.",
+          "in order to",
+          "We collected data in order to assess the option.",
+          "We gathered data to evaluate the option.",
+          "In order to."
+        ],
+        [
+          "Tôi tạo biểu đồ để mọi người dễ so sánh.",
+          "so that",
+          "I created a chart so that everyone could compare the figures easily.",
+          "I created a chart to make the comparison easier for everyone.",
+          "So that + clause."
+        ],
+        [
+          "Tôi kiểm tra file để không gửi nhầm bản.",
+          "in order not to",
+          "I checked the file in order not to send the wrong version.",
+          "I checked the file to avoid sending the wrong version.",
+          "Avoid + V-ing."
+        ],
+        [
+          "Mẫu này dùng để ghi nhận chi phí.",
+          "for",
+          "This template is for recording expenses.",
+          "This template is used to record expenses.",
+          "For + V-ing."
+        ],
+        [
+          "Tôi muốn luyện nói thành tiếng để tự tin hơn.",
+          "aloud",
+          "I want to practice speaking aloud to become more confident.",
+          "I want to practice aloud so that I can speak more confidently.",
+          "Purpose."
+        ],
+        [
+          "Chúng ta cần giải thích mục đích của cuộc họp.",
+          "purpose",
+          "We need to explain the purpose of the meeting.",
+          "We need to clarify why we are meeting.",
+          "Purpose of."
+        ],
+        [
+          "Tôi sẽ gửi bản tóm tắt để bạn xem trước.",
+          "",
+          "I will send you the summary so that you can review it in advance.",
+          "I'll send the summary for you to review in advance.",
+          "Subject khác nhau."
+        ],
+        [
+          "Chúng tôi đưa chi tiết vào phụ lục để tránh quá nhiều thông tin.",
+          "",
+          "We put the details in the appendix to avoid including too much information.",
+          "We moved the details to an appendix so that the main presentation would not be overloaded.",
+          "To avoid."
+        ],
+        [
+          "Tôi chọn số liệu quan trọng để bài trình bày dễ hiểu.",
+          "",
+          "I selected the key figures to make the presentation easy to understand.",
+          "I chose the most important figures so that the presentation would be easy to follow.",
+          "Make + O + adj."
+        ],
+        [
+          "Công cụ này dùng để theo dõi tiến độ.",
+          "",
+          "This tool is for tracking progress.",
+          "This tool is used to track progress.",
+          "For + V-ing."
+        ],
+        [
+          "Mục tiêu của chúng ta là giúp ban lãnh đạo đưa ra quyết định có đầy đủ thông tin.",
+          "",
+          "Our goal is to help management make an informed decision.",
+          "Our objective is to enable management to make an informed decision.",
+          "Help/enable."
+        ]
+      ],
+      "paragraph": [
+        "Tôi đang chuẩn bị một bài thuyết trình để giải thích kết quả tài chính. Tôi chọn những số liệu quan trọng để người nghe có thể theo dõi dễ dàng. Tôi tạo biểu đồ để so sánh các kịch bản. Các chi tiết được đưa vào phụ lục để tránh làm bài trình bày quá dài. Tôi sẽ luyện nói thành tiếng tối nay để tự tin hơn vào ngày mai.",
+        "I am preparing a presentation to explain the financial results. I selected the key figures so that the audience can follow easily. I created a chart to compare the scenarios. The details are included in an appendix to avoid making the presentation too long. I will practice aloud tonight so that I can speak more confidently tomorrow.",
+        "Dùng to khi cùng chủ ngữ, so that khi cần nêu người hưởng lợi."
+      ]
+    },
+    "28": {
+      "vi": "Điều kiện thực tế",
+      "objectives": [
+        "Dùng zero conditional và first conditional.",
+        "Dùng unless, as long as và provided that.",
+        "Phân biệt điều kiện với thời gian."
+      ],
+      "warmup": "Ôn 5 phút: tự nói 3 câu về một việc gần đây và thử nối hai câu thành một câu dài.",
+      "structures": [
+        [
+          "If + present simple, present simple",
+          "Điều kiện mang tính quy luật.",
+          "If demand falls, prices often come under pressure.",
+          "Nếu nhu cầu giảm, giá thường chịu áp lực.",
+          "Hai vế hiện tại cho quy luật."
+        ],
+        [
+          "If + present simple, will/can/may + V",
+          "Điều kiện tương lai có khả năng.",
+          "If we receive the data today, we will finish tomorrow.",
+          "Nếu nhận dữ liệu hôm nay, chúng tôi sẽ hoàn thành ngày mai.",
+          "Không dùng will trong if thông thường."
+        ],
+        [
+          "Unless + present simple, will + V",
+          "Trừ khi, tương đương if not.",
+          "We will miss the deadline unless we receive the figures today.",
+          "Chúng tôi sẽ trễ hạn trừ khi nhận số liệu hôm nay.",
+          "Không phủ định kép."
+        ],
+        [
+          "As long as + present simple, S + can/will + V",
+          "Điều kiện đủ trong ngữ cảnh.",
+          "We can proceed as long as the budget is approved.",
+          "Chúng ta có thể triển khai miễn là ngân sách được duyệt.",
+          "As long as = miễn là."
+        ],
+        [
+          "When + present simple, will + V",
+          "Sự kiện tương lai được kỳ vọng xảy ra.",
+          "I will call you when the meeting ends.",
+          "Tôi sẽ gọi bạn khi cuộc họp kết thúc.",
+          "When khác if về mức độ kỳ vọng."
+        ]
+      ],
+      "transcript": "Our team is planning to update a financial model this week. If we receive the latest sales figures by Wednesday, we will be able to complete the analysis on Thursday. However, we may need more time if the payment schedule changes. Unless the sales team confirms the new assumptions, we cannot finalize the report. We can prepare a preliminary version as long as we clearly identify the figures that still need checking. If the proposed prices increase, the expected revenue may rise, but we also need to consider customer demand. When the manager reviews the model, she will ask us to explain the main risks. I think we can finish on time provided that everyone shares information promptly. If an important issue comes up, I will arrange a short meeting. It is better to identify problems early than to make assumptions without checking them.",
+      "questions": [
+        [
+          "When must the sales figures arrive for Thursday completion?",
+          "By Wednesday."
+        ],
+        [
+          "What might require more time?",
+          "A change in the payment schedule."
+        ],
+        [
+          "What must sales confirm?",
+          "The new assumptions."
+        ],
+        [
+          "What condition allows a preliminary report?",
+          "Clearly identify figures needing checks."
+        ],
+        [
+          "What will the speaker do if an important issue comes up?",
+          "Arrange a short meeting."
+        ]
+      ],
+      "vocab": [
+        [
+          "condition",
+          "điều kiện",
+          "Check the conditions.",
+          "kənˈdɪʃən",
+          "under certain conditions",
+          "requirement",
+          "—",
+          "condition for"
+        ],
+        [
+          "confirm",
+          "xác nhận",
+          "Please confirm the figures.",
+          "kənˈfɜːrm",
+          "confirm an assumption",
+          "verify",
+          "deny",
+          "confirm that"
+        ],
+        [
+          "finalize",
+          "hoàn tất",
+          "We need to finalize the report.",
+          "ˈfaɪnəlaɪz",
+          "finalize a plan",
+          "complete",
+          "—",
+          "finalize + noun"
+        ],
+        [
+          "proceed",
+          "tiến hành",
+          "We can proceed.",
+          "prəˈsiːd",
+          "proceed with the plan",
+          "go ahead",
+          "stop",
+          "proceed with/to"
+        ],
+        [
+          "provided that",
+          "với điều kiện",
+          "We can proceed provided that it is approved.",
+          "prəˈvaɪdɪd ðæt",
+          "provided that + clause",
+          "as long as",
+          "—",
+          "mệnh đề điều kiện"
+        ],
+        [
+          "promptly",
+          "kịp thời",
+          "Reply promptly.",
+          "ˈprɑːmptli",
+          "respond promptly",
+          "quickly",
+          "belatedly",
+          "trạng từ"
+        ],
+        [
+          "come up",
+          "phát sinh",
+          "An issue came up.",
+          "kʌm ʌp",
+          "a problem comes up",
+          "arise",
+          "—",
+          "come up during"
+        ],
+        [
+          "revenue",
+          "doanh thu",
+          "Revenue may rise.",
+          "ˈrevənuː",
+          "sales revenue",
+          "income (tùy nghĩa)",
+          "expense (đối chiếu)",
+          "revenue from"
+        ],
+        [
+          "assumption",
+          "giả định",
+          "Check every assumption.",
+          "əˈsʌmpʃən",
+          "underlying assumption",
+          "premise",
+          "—",
+          "assumption that"
+        ],
+        [
+          "on time",
+          "đúng giờ, đúng hạn",
+          "We finished on time.",
+          "ɑːn taɪm",
+          "deliver on time",
+          "punctually",
+          "late",
+          "on time"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nếu nhu cầu giảm, giá thường chịu áp lực.",
+          "If + present simple, present simple",
+          "If demand falls, prices often come under pressure.",
+          "If demand falls, prices often come under pressure.",
+          "Hai vế hiện tại cho quy luật."
+        ],
+        [
+          "Nếu nhận dữ liệu hôm nay, chúng tôi sẽ hoàn thành ngày mai.",
+          "If + present simple, will/can/may + V",
+          "If we receive the data today, we will finish tomorrow.",
+          "If we receive the data today, we will finish tomorrow.",
+          "Không dùng will trong if thông thường."
+        ],
+        [
+          "Chúng tôi sẽ trễ hạn trừ khi nhận số liệu hôm nay.",
+          "Unless + present simple, will + V",
+          "We will miss the deadline unless we receive the figures today.",
+          "We will miss the deadline unless we receive the figures today.",
+          "Không phủ định kép."
+        ],
+        [
+          "Chúng ta có thể triển khai miễn là ngân sách được duyệt.",
+          "As long as + present simple, S + can/will + V",
+          "We can proceed as long as the budget is approved.",
+          "We can proceed as long as the budget is approved.",
+          "As long as = miễn là."
+        ],
+        [
+          "Tôi sẽ gọi bạn khi cuộc họp kết thúc.",
+          "When + present simple, will + V",
+          "I will call you when the meeting ends.",
+          "I will call you when the meeting ends.",
+          "When khác if về mức độ kỳ vọng."
+        ],
+        [
+          "Nếu tôi có thời gian, tôi sẽ luyện tiếng Anh tối nay.",
+          "if + present",
+          "If I have time, I will practice English tonight.",
+          "I'll practice English tonight if I have time.",
+          "Không if I will have."
+        ],
+        [
+          "Nếu nhu cầu giảm, doanh thu có thể giảm.",
+          "may",
+          "If demand falls, revenue may decline.",
+          "Revenue may fall if demand decreases.",
+          "May + V."
+        ],
+        [
+          "Chúng tôi sẽ trễ hạn nếu không nhận được số liệu hôm nay.",
+          "unless",
+          "We will miss the deadline unless we receive the figures today.",
+          "We will miss the deadline if we do not receive the figures today.",
+          "Unless = if not."
+        ],
+        [
+          "Chúng ta có thể tiến hành miễn là ngân sách được phê duyệt.",
+          "as long as",
+          "We can proceed as long as the budget is approved.",
+          "We can go ahead provided that the budget is approved.",
+          "Điều kiện."
+        ],
+        [
+          "Tôi sẽ gọi bạn khi cuộc họp kết thúc.",
+          "when",
+          "I will call you when the meeting ends.",
+          "I'll call you after the meeting.",
+          "When + present."
+        ],
+        [
+          "Nếu giá tăng, chúng ta cần đánh giá tác động.",
+          "if",
+          "If prices increase, we need to assess the impact.",
+          "We need to assess the impact if prices rise.",
+          "Need + to."
+        ],
+        [
+          "Chúng tôi chưa thể hoàn tất báo cáo trừ khi các giả định được xác nhận.",
+          "unless",
+          "We cannot finalize the report unless the assumptions are confirmed.",
+          "We can only finalize the report once the assumptions are confirmed.",
+          "Tránh unless not."
+        ],
+        [
+          "Nếu có vấn đề phát sinh, hãy thông báo cho tôi.",
+          "",
+          "If an issue comes up, please let me know.",
+          "Please inform me if any problems arise.",
+          "If + imperative."
+        ],
+        [
+          "Miễn là bạn luyện tập đều đặn, bạn có thể tiến bộ.",
+          "",
+          "As long as you practice regularly, you can make progress.",
+          "You can improve if you practice consistently.",
+          "As long as."
+        ],
+        [
+          "Nếu số liệu không chính xác, kết quả có thể gây hiểu nhầm.",
+          "",
+          "If the figures are inaccurate, the results may be misleading.",
+          "Inaccurate figures can lead to misleading results.",
+          "Present + may."
+        ],
+        [
+          "Khi nhận được phản hồi, chúng tôi sẽ cập nhật mô hình.",
+          "",
+          "When we receive feedback, we will update the model.",
+          "We will update the model once we receive feedback.",
+          "When/once."
+        ],
+        [
+          "Nếu mọi người chia sẻ thông tin kịp thời, chúng tôi có thể hoàn thành đúng hạn.",
+          "",
+          "If everyone shares information promptly, we can finish on time.",
+          "We should be able to finish on time if everyone shares information promptly.",
+          "Everyone + shares."
+        ]
+      ],
+      "paragraph": [
+        "Nếu nhận số liệu mới chậm nhất thứ Tư, chúng tôi sẽ hoàn thành phân tích vào thứ Năm. Tuy nhiên, có thể cần thêm thời gian nếu lịch thanh toán thay đổi. Chúng tôi có thể chuẩn bị báo cáo sơ bộ miễn là ghi rõ những giả định chưa xác nhận. Nếu có vấn đề phát sinh, tôi sẽ sắp xếp cuộc họp. Khi nhận phản hồi, chúng tôi sẽ cập nhật mô hình.",
+        "If we receive the latest figures by Wednesday, we will complete the analysis on Thursday. However, we may need more time if the payment schedule changes. We can prepare a preliminary report as long as we clearly identify the unconfirmed assumptions. If an issue comes up, I will arrange a meeting. When we receive feedback, we will update the model.",
+        "Dùng hiện tại đơn sau if/when cho điều kiện tương lai."
+      ]
+    },
+    "29": {
+      "vi": "Kết nối các ý trong câu và đoạn văn",
+      "objectives": [
+        "Dùng and, but, or, so và yet.",
+        "Dùng however, therefore, moreover và for example.",
+        "Tạo đoạn văn ngắn có ý chính, giải thích và kết luận."
+      ],
+      "warmup": "Ôn 5 phút: tự nói 3 câu về một việc gần đây và thử nối hai câu thành một câu dài.",
+      "structures": [
+        [
+          "S + V, and/but/or/so + S + V",
+          "Nối hai mệnh đề độc lập.",
+          "The option is cheaper, but it has more risks.",
+          "Phương án rẻ hơn nhưng có nhiều rủi ro hơn.",
+          "Dùng dấu phẩy khi hai mệnh đề độc lập."
+        ],
+        [
+          "Although + clause, main clause",
+          "Nhượng bộ.",
+          "Although costs are higher, the plan is still feasible.",
+          "Mặc dù chi phí cao hơn, kế hoạch vẫn khả thi.",
+          "Không thêm but sau although."
+        ],
+        [
+          "S + V. However, S + V",
+          "Chuyển ý trái chiều.",
+          "Demand is improving. However, customers remain cautious.",
+          "Nhu cầu cải thiện. Tuy nhiên, khách hàng vẫn thận trọng.",
+          "However không nối bằng dấu phẩy đơn."
+        ],
+        [
+          "In addition/Moreover, + clause",
+          "Bổ sung ý.",
+          "In addition, we need to review the schedule.",
+          "Ngoài ra, chúng ta cần rà soát tiến độ.",
+          "Moreover trang trọng hơn."
+        ],
+        [
+          "For example / In conclusion, + clause",
+          "Minh họa hoặc kết luận.",
+          "In conclusion, we recommend further review.",
+          "Tóm lại, chúng tôi đề xuất rà soát thêm.",
+          "Không dùng conclusion cho mọi chuyển ý."
+        ]
+      ],
+      "transcript": "Our team is considering two options for a residential project. The first option can be implemented sooner, and it requires less initial funding. However, it may limit the number of units we can sell later. The second option requires more time to prepare, but it offers greater flexibility in the development schedule. Although the second option is more expensive, it may provide better long-term results. We also need to consider customer demand. For example, some buyers may prefer smaller units with more flexible payment terms. In addition, we should review the construction schedule to understand whether either option could cause delays. At this stage, we do not have enough information to make a final decision. Therefore, I recommend testing both options under several assumptions. In conclusion, the best option is not necessarily the cheapest one. It is the option that offers a reasonable balance between costs, risks and potential benefits.",
+      "questions": [
+        [
+          "What are the advantages of the first option?",
+          "Earlier implementation and less initial funding."
+        ],
+        [
+          "What is the advantage of the second option?",
+          "More flexibility."
+        ],
+        [
+          "What example of customer preference is given?",
+          "Smaller units with flexible payment terms."
+        ],
+        [
+          "Why is a final decision not possible yet?",
+          "Insufficient information."
+        ],
+        [
+          "What does the speaker recommend?",
+          "Testing both options under several assumptions."
+        ]
+      ],
+      "vocab": [
+        [
+          "implement",
+          "triển khai",
+          "We can implement the plan.",
+          "ˈɪmpləment",
+          "implement a proposal",
+          "carry out",
+          "abandon",
+          "implement + noun"
+        ],
+        [
+          "initial",
+          "ban đầu",
+          "Check initial funding.",
+          "ɪˈnɪʃəl",
+          "initial cost",
+          "first",
+          "final",
+          "initial + noun"
+        ],
+        [
+          "funding",
+          "nguồn vốn",
+          "We need more funding.",
+          "ˈfʌndɪŋ",
+          "initial funding",
+          "financing",
+          "—",
+          "funding for"
+        ],
+        [
+          "flexibility",
+          "sự linh hoạt",
+          "The plan offers flexibility.",
+          "ˌfleksəˈbɪləti",
+          "greater flexibility",
+          "adaptability",
+          "rigidity",
+          "flexibility in"
+        ],
+        [
+          "long-term",
+          "dài hạn",
+          "Consider long-term results.",
+          "ˌlɔːŋ ˈtɜːrm",
+          "long-term benefit",
+          "lasting",
+          "short-term",
+          "long-term + noun"
+        ],
+        [
+          "at this stage",
+          "ở giai đoạn này",
+          "At this stage, we need data.",
+          "ət ðɪs steɪdʒ",
+          "at this stage of",
+          "at present",
+          "—",
+          "stage of"
+        ],
+        [
+          "necessarily",
+          "nhất thiết",
+          "It is not necessarily better.",
+          "ˌnesəˈserəli",
+          "not necessarily",
+          "inevitably (khác sắc thái)",
+          "—",
+          "not necessarily + V"
+        ],
+        [
+          "balance",
+          "cân bằng",
+          "Find a balance.",
+          "ˈbæləns",
+          "reasonable balance",
+          "equilibrium",
+          "imbalance",
+          "balance between"
+        ],
+        [
+          "benefit",
+          "lợi ích",
+          "Consider the benefits.",
+          "ˈbenəfɪt",
+          "potential benefit",
+          "advantage",
+          "drawback",
+          "benefit of"
+        ],
+        [
+          "further review",
+          "rà soát thêm",
+          "We recommend further review.",
+          "ˈfɜːrðər rɪˈvjuː",
+          "require further review",
+          "additional assessment",
+          "—",
+          "review of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Phương án rẻ hơn nhưng có nhiều rủi ro hơn.",
+          "S + V, and/but/or/so + S + V",
+          "The option is cheaper, but it has more risks.",
+          "The option is cheaper, but it has more risks.",
+          "Dùng dấu phẩy khi hai mệnh đề độc lập."
+        ],
+        [
+          "Mặc dù chi phí cao hơn, kế hoạch vẫn khả thi.",
+          "Although + clause, main clause",
+          "Although costs are higher, the plan is still feasible.",
+          "Although costs are higher, the plan is still feasible.",
+          "Không thêm but sau although."
+        ],
+        [
+          "Nhu cầu cải thiện. Tuy nhiên, khách hàng vẫn thận trọng.",
+          "S + V. However, S + V",
+          "Demand is improving. However, customers remain cautious.",
+          "Demand is improving. However, customers remain cautious.",
+          "However không nối bằng dấu phẩy đơn."
+        ],
+        [
+          "Ngoài ra, chúng ta cần rà soát tiến độ.",
+          "In addition/Moreover, + clause",
+          "In addition, we need to review the schedule.",
+          "In addition, we need to review the schedule.",
+          "Moreover trang trọng hơn."
+        ],
+        [
+          "Tóm lại, chúng tôi đề xuất rà soát thêm.",
+          "For example / In conclusion, + clause",
+          "In conclusion, we recommend further review.",
+          "In conclusion, we recommend further review.",
+          "Không dùng conclusion cho mọi chuyển ý."
+        ],
+        [
+          "Phương án này rẻ hơn nhưng có nhiều rủi ro hơn.",
+          "but",
+          "This option is cheaper, but it has more risks.",
+          "This option costs less but involves more risk.",
+          "But."
+        ],
+        [
+          "Mặc dù chi phí tăng, kế hoạch vẫn khả thi.",
+          "although",
+          "Although costs have increased, the plan is still feasible.",
+          "Despite higher costs, the plan remains feasible.",
+          "Không thêm but."
+        ],
+        [
+          "Nhu cầu đang cải thiện. Tuy nhiên, người mua vẫn thận trọng.",
+          "however",
+          "Demand is improving. However, buyers remain cautious.",
+          "Demand is improving, but buyers are still cautious.",
+          "However cần dấu câu."
+        ],
+        [
+          "Ngoài ra, chúng ta cần rà soát tiến độ.",
+          "in addition",
+          "In addition, we need to review the schedule.",
+          "We also need to review the schedule.",
+          "In addition."
+        ],
+        [
+          "Ví dụ, khách hàng có thể thích các căn nhỏ hơn.",
+          "for example",
+          "For example, customers may prefer smaller units.",
+          "Some customers may prefer smaller units, for instance.",
+          "For example."
+        ],
+        [
+          "Vì vậy, tôi đề xuất kiểm tra cả hai phương án.",
+          "therefore",
+          "Therefore, I recommend testing both options.",
+          "I therefore suggest testing both options.",
+          "Recommend + V-ing."
+        ],
+        [
+          "Phương án thứ hai đắt hơn nhưng linh hoạt hơn.",
+          "flexibility",
+          "The second option is more expensive, but it offers greater flexibility.",
+          "The second option costs more but is more flexible.",
+          "But."
+        ],
+        [
+          "Ở giai đoạn này, chúng ta chưa có đủ thông tin.",
+          "",
+          "At this stage, we do not have enough information.",
+          "We still lack sufficient information at this stage.",
+          "At."
+        ],
+        [
+          "Phương án rẻ nhất không nhất thiết tốt nhất.",
+          "",
+          "The cheapest option is not necessarily the best.",
+          "The least expensive option is not always the best one.",
+          "Not necessarily."
+        ],
+        [
+          "Chúng ta cần cân bằng chi phí và lợi ích.",
+          "",
+          "We need to find a balance between costs and benefits.",
+          "We need to balance costs against benefits.",
+          "Between A and B."
+        ],
+        [
+          "Tôi thích phương án đầu vì có thể triển khai sớm.",
+          "",
+          "I prefer the first option because it can be implemented sooner.",
+          "I favor the first option as it can be implemented earlier.",
+          "Because/as."
+        ],
+        [
+          "Tóm lại, chúng tôi đề xuất rà soát thêm trước khi quyết định.",
+          "",
+          "In conclusion, we recommend further review before making a decision.",
+          "To sum up, we suggest further assessment before deciding.",
+          "In conclusion."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi đang cân nhắc hai phương án. Phương án đầu có thể triển khai sớm hơn, nhưng có thể hạn chế tính linh hoạt. Mặc dù phương án thứ hai đắt hơn, nó có thể mang lại hiệu quả dài hạn tốt hơn. Ngoài ra, chúng tôi cần đánh giá nhu cầu và tiến độ. Vì vậy, chúng tôi đề xuất kiểm tra cả hai phương án trước khi đưa ra quyết định cuối cùng.",
+        "We are considering two options. The first option can be implemented sooner, but it may limit flexibility. Although the second option is more expensive, it may offer better long-term results. In addition, we need to assess demand and the schedule. Therefore, we recommend testing both options before making a final decision.",
+        "Đoạn văn có luận điểm, đối chiếu, bổ sung và đề xuất; không dùng quá nhiều từ nối."
+      ]
+    },
     "31": {
       "vi": "Mệnh đề quan hệ – bổ sung thông tin trong câu",
       "objectives": [
