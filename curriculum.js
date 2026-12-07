@@ -11275,6 +11275,1646 @@ window.FLUENT_DATA = {
         "Không dùng will sau when/once/as soon as/until trong mệnh đề thời gian."
       ]
     },
+    "37": {
+      "vi": "Câu bị động trong thực tế",
+      "objectives": [
+        "Chuyển câu chủ động sang bị động ở các thì cơ bản.",
+        "Dùng bị động với modal verbs.",
+        "Chọn bị động khi người thực hiện không quan trọng hoặc chưa rõ."
+      ],
+      "warmup": "Ôn 5 phút: viết 3 câu từ bài trước, sau đó thử nói 2 câu về chủ đề hôm nay.",
+      "structures": [
+        [
+          "S + am/is/are + V3",
+          "Quy trình hoặc trạng thái hiện tại.",
+          "The report is reviewed every month.",
+          "Báo cáo được rà soát mỗi tháng.",
+          "Be chia theo chủ ngữ."
+        ],
+        [
+          "S + was/were + V3",
+          "Sự kiện hoàn thành trong quá khứ.",
+          "The budget was approved yesterday.",
+          "Ngân sách được phê duyệt hôm qua.",
+          "Was/were + V3."
+        ],
+        [
+          "S + have/has been + V3",
+          "Kết quả đến hiện tại.",
+          "The figures have been updated.",
+          "Số liệu đã được cập nhật.",
+          "Không bỏ been."
+        ],
+        [
+          "S + modal + be + V3",
+          "Yêu cầu, khả năng hoặc dự đoán.",
+          "The assumptions must be confirmed.",
+          "Các giả định phải được xác nhận.",
+          "Modal + be."
+        ],
+        [
+          "S + be being + V3",
+          "Hành động bị động đang diễn ra.",
+          "The proposal is being reviewed.",
+          "Đề xuất đang được rà soát.",
+          "Không nhầm is reviewed."
+        ]
+      ],
+      "transcript": "A new reporting process was introduced at our company last month. Previously, data was collected through separate emails, and the final report was prepared manually. Several errors were identified during a management review, so the process was changed. Under the new system, information is entered into a shared template. Each department is responsible for its own figures, but the consolidated report is prepared by the financial planning team. The assumptions must be confirmed before the report can be submitted. At the moment, the first monthly report is being reviewed. Some figures have already been verified, while several cost items are still being checked. Once all the details have been confirmed, the report will be sent to management. The aim is to ensure that every decision is based on reliable information. We do not need to mention who performs each step because the responsibilities have already been defined. However, if a discrepancy is found, it must be reported to the relevant department. The new process is expected to reduce errors and improve coordination between teams.",
+      "questions": [
+        [
+          "Why was the process changed?",
+          "Errors were identified during a review."
+        ],
+        [
+          "How is data entered now?",
+          "Into a shared template."
+        ],
+        [
+          "Who prepares the consolidated report?",
+          "The financial planning team."
+        ],
+        [
+          "What must happen before submission?",
+          "Assumptions must be confirmed."
+        ],
+        [
+          "What is being reviewed now?",
+          "The first monthly report."
+        ],
+        [
+          "What happens if a discrepancy is found?",
+          "It must be reported to the relevant department."
+        ]
+      ],
+      "vocab": [
+        [
+          "manually",
+          "thủ công",
+          "The report was prepared manually.",
+          "ˈmænjuəli",
+          "enter data manually",
+          "by hand",
+          "automatically",
+          "trạng từ"
+        ],
+        [
+          "identify",
+          "xác định",
+          "Several errors were identified.",
+          "aɪˈdentəfaɪ",
+          "identify an error",
+          "detect",
+          "overlook",
+          "identify + noun"
+        ],
+        [
+          "enter",
+          "nhập",
+          "Enter the figures here.",
+          "ˈentər",
+          "enter data",
+          "input",
+          "remove",
+          "enter into a system"
+        ],
+        [
+          "consolidated",
+          "tổng hợp",
+          "The consolidated report is ready.",
+          "kənˈsɑːlədeɪtɪd",
+          "consolidated financial statements",
+          "combined",
+          "separate",
+          "consolidated + noun"
+        ],
+        [
+          "submit",
+          "nộp, trình",
+          "Submit the report by Friday.",
+          "səbˈmɪt",
+          "submit a proposal",
+          "present; file",
+          "withdraw",
+          "submit to"
+        ],
+        [
+          "verify",
+          "xác minh",
+          "The data has been verified.",
+          "ˈverəfaɪ",
+          "verify a figure",
+          "confirm",
+          "—",
+          "verify against"
+        ],
+        [
+          "ensure",
+          "đảm bảo",
+          "Ensure the data is accurate.",
+          "ɪnˈʃʊr",
+          "ensure accuracy",
+          "make sure",
+          "—",
+          "ensure that"
+        ],
+        [
+          "define",
+          "xác định rõ",
+          "Roles are clearly defined.",
+          "dɪˈfaɪn",
+          "define responsibilities",
+          "specify",
+          "—",
+          "define + noun"
+        ],
+        [
+          "discrepancy",
+          "chênh lệch, sai khác",
+          "We found a discrepancy.",
+          "dɪˈskrepənsi",
+          "identify a discrepancy",
+          "difference",
+          "agreement",
+          "discrepancy between"
+        ],
+        [
+          "relevant",
+          "liên quan",
+          "Contact the relevant team.",
+          "ˈreləvənt",
+          "relevant information",
+          "pertinent",
+          "irrelevant",
+          "relevant to"
+        ],
+        [
+          "coordination",
+          "phối hợp",
+          "Coordination has improved.",
+          "koʊˌɔːrdəˈneɪʃən",
+          "improve coordination",
+          "collaboration",
+          "—",
+          "coordination between"
+        ],
+        [
+          "expected",
+          "được kỳ vọng",
+          "The process is expected to improve.",
+          "ɪkˈspektɪd",
+          "be expected to",
+          "anticipated",
+          "unexpected",
+          "expected to V"
+        ]
+      ],
+      "exercises": [
+        [
+          "Báo cáo được rà soát mỗi tháng.",
+          "present passive",
+          "The report is reviewed every month.",
+          "The report undergoes a monthly review.",
+          "Is + V3."
+        ],
+        [
+          "Ngân sách được phê duyệt hôm qua.",
+          "past passive",
+          "The budget was approved yesterday.",
+          "The budget received approval yesterday.",
+          "Was approved."
+        ],
+        [
+          "Số liệu đã được cập nhật.",
+          "perfect passive",
+          "The figures have been updated.",
+          "The figures are now up to date.",
+          "Have been + V3."
+        ],
+        [
+          "Các giả định phải được xác nhận.",
+          "modal passive",
+          "The assumptions must be confirmed.",
+          "The assumptions require confirmation.",
+          "Must be."
+        ],
+        [
+          "Đề xuất đang được rà soát.",
+          "continuous passive",
+          "The proposal is being reviewed.",
+          "The proposal is currently under review.",
+          "Being + V3."
+        ],
+        [
+          "Dữ liệu được nhập vào một mẫu chung.",
+          "entered into",
+          "The data is entered into a shared template.",
+          "Data is input into a common template.",
+          "Into."
+        ],
+        [
+          "Một số sai sót được phát hiện trong cuộc họp.",
+          "identified",
+          "Several errors were identified during the meeting.",
+          "Several errors were found during the meeting.",
+          "Past passive."
+        ],
+        [
+          "Báo cáo sẽ được gửi cho quản lý vào ngày mai.",
+          "will be",
+          "The report will be sent to management tomorrow.",
+          "Management will receive the report tomorrow.",
+          "Will be + V3."
+        ],
+        [
+          "Chi phí này chưa được kiểm tra.",
+          "not yet",
+          "This cost has not been checked yet.",
+          "This cost still needs checking.",
+          "Perfect passive."
+        ],
+        [
+          "Các trách nhiệm đã được xác định rõ.",
+          "defined",
+          "The responsibilities have been clearly defined.",
+          "The roles have been clearly specified.",
+          "Adverb before V3."
+        ],
+        [
+          "Thông tin này có thể được sử dụng trong báo cáo.",
+          "",
+          "This information can be used in the report.",
+          "We can use this information in the report.",
+          "Can be + V3."
+        ],
+        [
+          "Quy trình được thay đổi để giảm sai sót.",
+          "",
+          "The process was changed to reduce errors.",
+          "Changes were made to the process to reduce errors.",
+          "Purpose."
+        ],
+        [
+          "Khi số liệu được xác nhận, chúng tôi sẽ chạy mô hình.",
+          "",
+          "Once the figures are confirmed, we will run the model.",
+          "We will run the model once the figures have been confirmed.",
+          "Time clause."
+        ],
+        [
+          "Các tài liệu mật không được chia sẻ khi chưa có phép.",
+          "",
+          "Confidential documents must not be shared without permission.",
+          "Staff must not share confidential documents without approval.",
+          "Must not be."
+        ],
+        [
+          "Bản dự toán đang được nhóm xây dựng cập nhật.",
+          "",
+          "The estimate is being updated by the construction team.",
+          "The construction team is currently updating the estimate.",
+          "By + agent."
+        ],
+        [
+          "Một số hạng mục chưa được đưa vào ngân sách.",
+          "",
+          "Several items have not been included in the budget.",
+          "The budget does not yet include several items.",
+          "Included in."
+        ],
+        [
+          "Quy trình mới được kỳ vọng sẽ cải thiện sự phối hợp.",
+          "",
+          "The new process is expected to improve coordination.",
+          "We expect the new process to improve coordination.",
+          "Expected to."
+        ],
+        [
+          "Nếu phát hiện chênh lệch, vấn đề phải được báo cáo cho bộ phận liên quan.",
+          "",
+          "If a discrepancy is found, it must be reported to the relevant department.",
+          "Any discrepancy found must be reported to the relevant department.",
+          "Passive in both clauses."
+        ]
+      ],
+      "paragraph": [
+        "Một quy trình báo cáo mới được giới thiệu tháng trước. Dữ liệu hiện được nhập vào một mẫu chung. Các giả định phải được xác nhận trước khi báo cáo được nộp. Hiện nay báo cáo đầu tiên đang được rà soát. Sau khi mọi chi tiết đã được kiểm tra, báo cáo sẽ được gửi cho ban lãnh đạo.",
+        "A new reporting process was introduced last month. Data is now entered into a shared template. The assumptions must be confirmed before the report is submitted. The first report is currently being reviewed. Once all the details have been checked, the report will be sent to management.",
+        "Giữ be và V3; chọn đúng thì cho từng bước."
+      ]
+    },
+    "38": {
+      "vi": "Hiện tại hoàn thành trong ngữ cảnh",
+      "objectives": [
+        "Phân biệt kết quả hiện tại với sự kiện quá khứ.",
+        "Dùng present perfect và present perfect continuous theo trọng tâm.",
+        "Diễn đạt tiến độ và thay đổi từ một mốc thời gian."
+      ],
+      "warmup": "Ôn 5 phút: viết 3 câu từ bài trước, sau đó thử nói 2 câu về chủ đề hôm nay.",
+      "structures": [
+        [
+          "S + have/has + V3 + so far",
+          "Nêu kết quả đến hiện tại.",
+          "We have completed three scenarios so far.",
+          "Đến nay chúng tôi đã hoàn thành ba kịch bản.",
+          "So far thường đi với perfect."
+        ],
+        [
+          "S + have/has been + V-ing + for/since",
+          "Nêu hoạt động kéo dài.",
+          "We have been reviewing costs for two weeks.",
+          "Chúng tôi đã và đang rà soát chi phí trong hai tuần.",
+          "Nhấn mạnh quá trình."
+        ],
+        [
+          "S + have/has just/already + V3",
+          "Nêu kết quả gần đây.",
+          "The team has just confirmed the figures.",
+          "Nhóm vừa xác nhận số liệu.",
+          "Just trước V3."
+        ],
+        [
+          "S + have/has not + V3 + yet",
+          "Nêu việc chưa hoàn thành.",
+          "We have not received approval yet.",
+          "Chúng tôi vẫn chưa nhận phê duyệt.",
+          "Yet cuối câu."
+        ],
+        [
+          "S + V-ed + specific finished time",
+          "Sự kiện có mốc kết thúc.",
+          "We received the draft last Monday.",
+          "Chúng tôi nhận bản nháp thứ Hai tuần trước.",
+          "Không dùng perfect với last Monday."
+        ]
+      ],
+      "transcript": "We have been working on a revised feasibility study since the beginning of this month. So far, we have completed the revenue analysis and reviewed most of the construction costs. The sales team has just confirmed the updated payment schedule, but we have not received the final handover dates yet. Last Monday, we received a preliminary estimate from the construction team. Since then, several cost assumptions have changed. We have been discussing the impact of these changes with the finance department, particularly the additional funding required during construction. Our manager has already reviewed the first scenario and asked us to prepare two alternatives. We have made considerable progress, although the analysis is not finished. Over the past few days, I have been checking whether the cash collection assumptions are consistent with the latest sales plan. I found an error in the original model yesterday and corrected it immediately. We have not shared the updated version with the partner yet because we want to confirm the remaining assumptions first. The project team hopes to finish the review by Friday.",
+      "questions": [
+        [
+          "Since when has the team worked on the study?",
+          "Since the beginning of the month."
+        ],
+        [
+          "What has been completed so far?",
+          "Revenue analysis and most construction cost review."
+        ],
+        [
+          "What has not been received yet?",
+          "Final handover dates."
+        ],
+        [
+          "When did the preliminary estimate arrive?",
+          "Last Monday."
+        ],
+        [
+          "What error was found yesterday?",
+          "An error in the original model."
+        ],
+        [
+          "Why has the model not been shared?",
+          "Remaining assumptions need confirmation."
+        ]
+      ],
+      "vocab": [
+        [
+          "so far",
+          "cho đến nay",
+          "We have finished two tasks so far.",
+          "soʊ fɑːr",
+          "progress so far",
+          "to date",
+          "—",
+          "thường dùng perfect"
+        ],
+        [
+          "preliminary",
+          "sơ bộ",
+          "We received a preliminary estimate.",
+          "prɪˈlɪməneri",
+          "preliminary assessment",
+          "initial",
+          "final",
+          "preliminary + noun"
+        ],
+        [
+          "handover date",
+          "ngày bàn giao",
+          "The handover date is confirmed.",
+          "ˈhændˌoʊvər deɪt",
+          "planned handover date",
+          "delivery date",
+          "—",
+          "date of handover"
+        ],
+        [
+          "funding",
+          "nguồn vốn",
+          "The project requires funding.",
+          "ˈfʌndɪŋ",
+          "additional funding",
+          "financing",
+          "—",
+          "funding for"
+        ],
+        [
+          "alternative",
+          "phương án thay thế",
+          "We prepared an alternative.",
+          "ɔːlˈtɜːrnətɪv",
+          "alternative scenario",
+          "option",
+          "—",
+          "alternative to"
+        ],
+        [
+          "considerable",
+          "đáng kể",
+          "We made considerable progress.",
+          "kənˈsɪdərəbəl",
+          "considerable improvement",
+          "substantial",
+          "minor",
+          "considerable + noun"
+        ],
+        [
+          "consistent",
+          "nhất quán",
+          "The figures are consistent.",
+          "kənˈsɪstənt",
+          "consistent assumptions",
+          "aligned",
+          "inconsistent",
+          "consistent with"
+        ],
+        [
+          "remaining",
+          "còn lại",
+          "Check the remaining items.",
+          "rɪˈmeɪnɪŋ",
+          "remaining tasks",
+          "outstanding",
+          "completed",
+          "remaining + noun"
+        ],
+        [
+          "correct",
+          "sửa, chính xác",
+          "I corrected the error.",
+          "kəˈrekt",
+          "correct a mistake",
+          "fix",
+          "—",
+          "correct + noun"
+        ],
+        [
+          "immediately",
+          "ngay lập tức",
+          "We corrected it immediately.",
+          "ɪˈmiːdiətli",
+          "respond immediately",
+          "right away",
+          "later",
+          "trạng từ"
+        ],
+        [
+          "over the past",
+          "trong khoảng thời gian vừa qua",
+          "Costs rose over the past year.",
+          "ˈoʊvər ðə pæst",
+          "over the past month",
+          "in the last",
+          "—",
+          "past + duration"
+        ],
+        [
+          "confirm",
+          "xác nhận",
+          "Please confirm the schedule.",
+          "kənˈfɜːrm",
+          "confirm a date",
+          "verify",
+          "deny",
+          "confirm that"
+        ]
+      ],
+      "exercises": [
+        [
+          "Đến nay chúng tôi đã hoàn thành ba kịch bản.",
+          "so far",
+          "We have completed three scenarios so far.",
+          "So far, we have finished three scenarios.",
+          "Perfect."
+        ],
+        [
+          "Chúng tôi đã rà soát chi phí trong hai tuần.",
+          "for",
+          "We have been reviewing costs for two weeks.",
+          "We have reviewed costs for two weeks.",
+          "Quá trình."
+        ],
+        [
+          "Nhóm vừa xác nhận số liệu.",
+          "just",
+          "The team has just confirmed the figures.",
+          "The team just confirmed the figures.",
+          "Quá khứ đơn cũng phổ biến ở Mỹ."
+        ],
+        [
+          "Chúng tôi vẫn chưa nhận phê duyệt.",
+          "yet",
+          "We have not received approval yet.",
+          "We are still waiting for approval.",
+          "Yet."
+        ],
+        [
+          "Tôi nhận bản nháp thứ Hai tuần trước.",
+          "last Monday",
+          "I received the draft last Monday.",
+          "The draft arrived last Monday.",
+          "Past simple."
+        ],
+        [
+          "Kể từ đó chi phí đã thay đổi.",
+          "since then",
+          "Costs have changed since then.",
+          "There have been changes in costs since then.",
+          "Since then."
+        ],
+        [
+          "Quản lý đã xem kịch bản đầu tiên rồi.",
+          "already",
+          "The manager has already reviewed the first scenario.",
+          "The manager has reviewed the first scenario already.",
+          "Already."
+        ],
+        [
+          "Tôi đang kiểm tra dữ liệu từ đầu tháng.",
+          "since",
+          "I have been checking the data since the beginning of the month.",
+          "I have been reviewing the data since the start of the month.",
+          "Since + mốc."
+        ],
+        [
+          "Chúng tôi đã đạt tiến bộ đáng kể.",
+          "progress",
+          "We have made considerable progress.",
+          "We have made substantial progress.",
+          "Progress uncountable."
+        ],
+        [
+          "Bạn đã hoàn thành bao nhiêu hạng mục đến nay?",
+          "how many",
+          "How many items have you completed so far?",
+          "How many tasks have you finished to date?",
+          "How many + plural."
+        ],
+        [
+          "Tôi phát hiện lỗi hôm qua và sửa ngay.",
+          "",
+          "I found an error yesterday and corrected it immediately.",
+          "I identified and fixed an error yesterday.",
+          "Finished time."
+        ],
+        [
+          "Chúng tôi chưa chia sẻ phiên bản mới với đối tác.",
+          "",
+          "We have not shared the new version with the partner yet.",
+          "The updated version has not been shared with the partner yet.",
+          "Share with."
+        ],
+        [
+          "Nhóm tài chính đang thảo luận vấn đề này trong vài ngày qua.",
+          "",
+          "The finance team has been discussing this issue over the past few days.",
+          "The finance team has been discussing the issue for several days.",
+          "Continuous."
+        ],
+        [
+          "Trong tháng này, chúng tôi đã nhận ba đề xuất.",
+          "",
+          "We have received three proposals this month.",
+          "Three proposals have been received this month.",
+          "This month nếu chưa kết thúc."
+        ],
+        [
+          "Tôi đã kiểm tra tất cả chi phí và không phát hiện lỗi.",
+          "",
+          "I have checked all the costs and found no errors.",
+          "I have reviewed all the costs and identified no errors.",
+          "Kết quả."
+        ],
+        [
+          "Báo cáo đã được cập nhật nhưng chưa được phê duyệt.",
+          "",
+          "The report has been updated but has not been approved yet.",
+          "The report is up to date but is still awaiting approval.",
+          "Perfect passive."
+        ],
+        [
+          "Bạn đã làm việc về dự án này bao lâu rồi?",
+          "",
+          "How long have you been working on this project?",
+          "How long have you worked on this project?",
+          "How long."
+        ],
+        [
+          "Chúng tôi đã dành nhiều thời gian rà soát giả định, nhưng vẫn chưa hoàn thành phân tích.",
+          "",
+          "We have spent a lot of time reviewing the assumptions, but we have not finished the analysis yet.",
+          "We have been reviewing the assumptions for a long time, but the analysis is still incomplete.",
+          "Result and process."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi đã làm việc về nghiên cứu khả thi từ đầu tháng. Đến nay đã hoàn thành phần doanh thu và rà soát phần lớn chi phí. Nhóm bán hàng vừa xác nhận lịch thanh toán mới, nhưng chúng tôi vẫn chưa nhận ngày bàn giao. Hôm qua tôi phát hiện và sửa một lỗi trong mô hình. Chúng tôi đã đạt tiến bộ đáng kể, mặc dù báo cáo chưa hoàn tất.",
+        "We have been working on the feasibility study since the beginning of the month. So far, we have completed the revenue analysis and reviewed most of the costs. The sales team has just confirmed the new payment schedule, but we have not received the handover dates yet. Yesterday, I found and corrected an error in the model. We have made considerable progress, although the report is not finished.",
+        "Phân biệt quá trình, kết quả và mốc quá khứ đã kết thúc."
+      ]
+    },
+    "39": {
+      "vi": "Quá khứ hoàn thành",
+      "objectives": [
+        "Dùng had + V3 để xác định sự kiện xảy ra trước mốc quá khứ.",
+        "Phân biệt quá khứ đơn với quá khứ hoàn thành.",
+        "Kể lại nguyên nhân và diễn biến sự việc rõ ràng."
+      ],
+      "warmup": "Ôn 5 phút: viết 3 câu từ bài trước, sau đó thử nói 2 câu về chủ đề hôm nay.",
+      "structures": [
+        [
+          "S + had + V3 + before + past clause",
+          "Nêu việc xảy ra trước.",
+          "We had checked the figures before the meeting started.",
+          "Chúng tôi đã kiểm tra số liệu trước khi cuộc họp bắt đầu.",
+          "Had dùng cho mọi chủ ngữ."
+        ],
+        [
+          "By the time + past, S + had + V3",
+          "Việc đã xong tại một mốc quá khứ.",
+          "By the time I arrived, they had left.",
+          "Khi tôi đến, họ đã rời đi.",
+          "Had left xảy ra trước arrived."
+        ],
+        [
+          "S + had not + V3 + when + past",
+          "Việc chưa hoàn thành tại mốc quá khứ.",
+          "We had not finished the report when she called.",
+          "Chúng tôi chưa hoàn thành báo cáo khi cô ấy gọi.",
+          "Not sau had."
+        ],
+        [
+          "S + past + because + S + had + V3",
+          "Giải thích nguyên nhân xảy ra trước.",
+          "The meeting was delayed because the data had not arrived.",
+          "Cuộc họp bị hoãn vì dữ liệu chưa đến.",
+          "Nguyên nhân trước kết quả."
+        ],
+        [
+          "S + said/explained + that + S + had + V3",
+          "Thuật lại việc xảy ra trước lời nói.",
+          "She explained that she had sent the file earlier.",
+          "Cô ấy giải thích rằng đã gửi file trước đó.",
+          "Past perfect trong lời thuật."
+        ]
+      ],
+      "transcript": "Last month, our team prepared a report for an important meeting with a project partner. We had collected the sales figures and checked the cost estimates before the meeting was scheduled. However, the day before the presentation, the sales team sent a revised payment schedule. By the time I opened the email, my colleague had already prepared the final slides using the previous assumptions. We had not included the latest collection terms, so the projected cash flow was no longer accurate. Our manager asked us to revise the model immediately. I explained that we had received the new information after finishing the first version. Fortunately, we had saved a separate copy of the model, which made the update easier. We recalculated the main indicators and replaced the affected slides. By the time the partner arrived the next morning, we had finished the revised presentation. During the meeting, we explained why the figures had changed. The partner appreciated the explanation. Afterward, we agreed to introduce a deadline for confirming assumptions so that similar problems would not happen again.",
+      "questions": [
+        [
+          "What had been collected before scheduling the meeting?",
+          "Sales figures and cost estimates."
+        ],
+        [
+          "What arrived the day before the presentation?",
+          "A revised payment schedule."
+        ],
+        [
+          "What had the colleague already prepared?",
+          "The final slides using old assumptions."
+        ],
+        [
+          "Why was cash flow inaccurate?",
+          "Latest collection terms had not been included."
+        ],
+        [
+          "What made updating easier?",
+          "A separate saved copy of the model."
+        ],
+        [
+          "What did the team agree afterward?",
+          "Introduce a deadline for confirming assumptions."
+        ]
+      ],
+      "vocab": [
+        [
+          "previous",
+          "trước đó",
+          "Use the previous assumptions.",
+          "ˈpriːviəs",
+          "previous version",
+          "earlier",
+          "next",
+          "previous + noun"
+        ],
+        [
+          "affected",
+          "bị ảnh hưởng",
+          "Replace the affected slides.",
+          "əˈfektɪd",
+          "affected items",
+          "impacted",
+          "unaffected",
+          "affected by"
+        ],
+        [
+          "recalculate",
+          "tính lại",
+          "We recalculated the indicators.",
+          "riːˈkælkjəleɪt",
+          "recalculate costs",
+          "compute again",
+          "—",
+          "recalculate + noun"
+        ],
+        [
+          "indicator",
+          "chỉ số",
+          "Review the key indicators.",
+          "ˈɪndəkeɪtər",
+          "financial indicator",
+          "metric",
+          "—",
+          "indicator of"
+        ],
+        [
+          "replace",
+          "thay thế",
+          "Replace the old file.",
+          "rɪˈpleɪs",
+          "replace a version",
+          "substitute",
+          "retain",
+          "replace A with B"
+        ],
+        [
+          "separate",
+          "riêng biệt",
+          "Save a separate copy.",
+          "ˈsepərət",
+          "separate file",
+          "distinct",
+          "combined",
+          "separate from"
+        ],
+        [
+          "appreciate",
+          "đánh giá cao",
+          "We appreciate your help.",
+          "əˈpriːʃieɪt",
+          "appreciate the explanation",
+          "value",
+          "—",
+          "appreciate + noun"
+        ],
+        [
+          "similar",
+          "tương tự",
+          "Avoid similar problems.",
+          "ˈsɪmələr",
+          "similar situation",
+          "comparable",
+          "different",
+          "similar to"
+        ],
+        [
+          "schedule",
+          "lên lịch",
+          "The meeting was scheduled.",
+          "ˈskedʒuːl",
+          "schedule a meeting",
+          "arrange",
+          "cancel (đối lập)",
+          "schedule for"
+        ],
+        [
+          "earlier",
+          "sớm hơn, trước đó",
+          "She sent it earlier.",
+          "ˈɜːrliər",
+          "earlier version",
+          "beforehand",
+          "later",
+          "earlier than"
+        ],
+        [
+          "fortunately",
+          "may mắn thay",
+          "Fortunately, we had a copy.",
+          "ˈfɔːrtʃənətli",
+          "fortunately for us",
+          "luckily",
+          "unfortunately",
+          "trạng từ câu"
+        ],
+        [
+          "accurate",
+          "chính xác",
+          "The forecast is accurate.",
+          "ˈækjərət",
+          "accurate forecast",
+          "correct",
+          "inaccurate",
+          "accurate to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng tôi đã kiểm tra số liệu trước khi cuộc họp bắt đầu.",
+          "had + V3",
+          "We had checked the figures before the meeting started.",
+          "We checked the figures before the meeting began.",
+          "Had nhấn mạnh trước."
+        ],
+        [
+          "Khi tôi đến, họ đã rời đi.",
+          "by the time",
+          "By the time I arrived, they had left.",
+          "They had already left when I arrived.",
+          "Past perfect."
+        ],
+        [
+          "Chúng tôi chưa hoàn thành báo cáo khi cô ấy gọi.",
+          "had not",
+          "We had not finished the report when she called.",
+          "The report was still unfinished when she called.",
+          "Had not."
+        ],
+        [
+          "Cuộc họp bị hoãn vì dữ liệu chưa đến.",
+          "because",
+          "The meeting was delayed because the data had not arrived.",
+          "The meeting was postponed because we had not received the data.",
+          "Nguyên nhân trước."
+        ],
+        [
+          "Cô ấy giải thích rằng đã gửi file trước đó.",
+          "reported",
+          "She explained that she had sent the file earlier.",
+          "She said she had already sent the file.",
+          "Had sent."
+        ],
+        [
+          "Khi tôi mở email, đồng nghiệp đã chuẩn bị slide.",
+          "by the time",
+          "By the time I opened the email, my colleague had prepared the slides.",
+          "My colleague had already prepared the slides when I opened the email.",
+          "Earlier action."
+        ],
+        [
+          "Chúng tôi đã lưu một bản riêng trước khi sửa mô hình.",
+          "before",
+          "We had saved a separate copy before revising the model.",
+          "We saved a separate copy before we revised the model.",
+          "Same subject."
+        ],
+        [
+          "Báo cáo chưa bao gồm lịch thanh toán mới.",
+          "had not",
+          "The report had not included the new payment schedule.",
+          "The new payment schedule had not been included in the report.",
+          "Past context."
+        ],
+        [
+          "Tôi không biết rằng lịch bàn giao đã thay đổi.",
+          "did not know",
+          "I did not know that the handover schedule had changed.",
+          "I was unaware that the handover date had changed.",
+          "Had changed."
+        ],
+        [
+          "Khi đối tác đến, chúng tôi đã hoàn thành bản sửa đổi.",
+          "by the time",
+          "By the time the partner arrived, we had completed the revised version.",
+          "We had finished the revision before the partner arrived.",
+          "Past order."
+        ],
+        [
+          "Chúng tôi phải tính lại chỉ số vì giả định đã thay đổi.",
+          "",
+          "We had to recalculate the indicators because the assumptions had changed.",
+          "Changes to the assumptions meant we had to recalculate the indicators.",
+          "Earlier cause."
+        ],
+        [
+          "Cô ấy hỏi liệu tôi đã kiểm tra số liệu chưa.",
+          "",
+          "She asked whether I had checked the figures.",
+          "She asked if I had reviewed the numbers.",
+          "Reported question."
+        ],
+        [
+          "Tôi đã từng gặp vấn đề tương tự trước cuộc họp đó.",
+          "",
+          "I had encountered a similar problem before that meeting.",
+          "I had faced a similar issue before that meeting.",
+          "Had encountered."
+        ],
+        [
+          "Quản lý chưa phê duyệt khi chúng tôi gửi bản nháp.",
+          "",
+          "The manager had not approved it when we sent the draft.",
+          "We sent the draft before the manager had approved it.",
+          "Earlier status."
+        ],
+        [
+          "Sau khi kiểm tra mọi thứ, chúng tôi gửi báo cáo.",
+          "",
+          "After we had checked everything, we sent the report.",
+          "After checking everything, we sent the report.",
+          "After clarifies order."
+        ],
+        [
+          "Tôi nhận ra rằng đã sử dụng nhầm phiên bản.",
+          "",
+          "I realized that I had used the wrong version.",
+          "I noticed that I had worked with the wrong version.",
+          "Had used."
+        ],
+        [
+          "Khi cuộc họp kết thúc, chúng tôi đã thống nhất các bước tiếp theo.",
+          "",
+          "By the time the meeting ended, we had agreed on the next steps.",
+          "We had agreed on the next steps before the meeting ended.",
+          "By the time."
+        ],
+        [
+          "Chúng tôi giải thích rằng số liệu đã thay đổi vì nhận được thông tin mới sau khi hoàn thành bản đầu.",
+          "",
+          "We explained that the figures had changed because we had received new information after finishing the first version.",
+          "We explained that new information received after the first version was completed had changed the figures.",
+          "Past sequence."
+        ]
+      ],
+      "paragraph": [
+        "Trước cuộc họp, chúng tôi đã chuẩn bị bản trình bày dựa trên giả định cũ. Khi tôi mở email, nhóm bán hàng đã gửi lịch thanh toán mới. Chúng tôi phải tính lại dòng tiền vì bản đầu chưa bao gồm thông tin này. May mắn thay, chúng tôi đã lưu một bản riêng của mô hình. Khi đối tác đến, chúng tôi đã hoàn thành bản sửa đổi.",
+        "Before the meeting, we had prepared the presentation using the old assumptions. By the time I opened the email, the sales team had sent a new payment schedule. We had to recalculate cash flow because the first version had not included this information. Fortunately, we had saved a separate copy of the model. By the time the partner arrived, we had completed the revised version.",
+        "Xác định mốc quá khứ trước khi chọn had + V3."
+      ]
+    },
+    "40": {
+      "vi": "Tương lai tiếp diễn và tương lai hoàn thành",
+      "objectives": [
+        "Dùng will be V-ing cho hoạt động tại mốc tương lai.",
+        "Dùng will have V3 cho kết quả trước hạn tương lai.",
+        "Trình bày tiến độ và kỳ vọng theo thời điểm."
+      ],
+      "warmup": "Ôn 5 phút: viết 3 câu từ bài trước, sau đó thử nói 2 câu về chủ đề hôm nay.",
+      "structures": [
+        [
+          "S + will be + V-ing + future time",
+          "Hoạt động đang diễn ra tại mốc tương lai.",
+          "I will be attending a meeting at ten tomorrow.",
+          "Tôi sẽ đang tham dự cuộc họp lúc mười giờ ngày mai.",
+          "Will be + V-ing."
+        ],
+        [
+          "S + will have + V3 + by + time",
+          "Hoàn thành trước hoặc tại mốc.",
+          "We will have finished the analysis by Friday.",
+          "Chúng tôi sẽ hoàn thành phân tích chậm nhất thứ Sáu.",
+          "Will have + V3."
+        ],
+        [
+          "By the time + present, S + will have + V3",
+          "Hoàn thành trước sự kiện tương lai.",
+          "By the time the partner arrives, we will have checked the figures.",
+          "Khi đối tác đến, chúng tôi sẽ kiểm tra xong số liệu.",
+          "Present sau by the time."
+        ],
+        [
+          "Will + S + be + V-ing?",
+          "Hỏi kế hoạch tại thời điểm tương lai.",
+          "Will you be working from home tomorrow?",
+          "Ngày mai bạn sẽ làm việc ở nhà à?",
+          "Câu hỏi lịch sự về kế hoạch."
+        ],
+        [
+          "S + will still be + V-ing",
+          "Hoạt động còn tiếp diễn.",
+          "We will still be reviewing costs next week.",
+          "Tuần sau chúng tôi vẫn sẽ đang rà soát chi phí.",
+          "Still trước be hoặc sau be tùy cấu trúc."
+        ]
+      ],
+      "transcript": "Our team has prepared a schedule for the next management review. On Monday morning, we will be collecting the final assumptions from sales and construction. By Tuesday afternoon, we expect to have received all the necessary information. On Wednesday, we will be running several scenarios while the finance team reviews the funding requirements. By Thursday morning, we will have completed the main financial analysis, provided that no major assumptions change. We will then be preparing the presentation for Friday's meeting. By the time management receives the report, we will have checked the key indicators and discussed the main risks with the relevant departments. One colleague will be working remotely on Thursday, so we need to arrange a short online review. I will also be practicing my English introduction during the evening. We hope that by the end of the month we will have established a more efficient reporting process. However, we will still be monitoring the project's cash flow after the review because the market situation may continue to change.",
+      "questions": [
+        [
+          "What will the team be doing on Monday?",
+          "Collecting final assumptions."
+        ],
+        [
+          "By when do they expect all information?",
+          "Tuesday afternoon."
+        ],
+        [
+          "What will happen Wednesday?",
+          "Scenario runs and funding review."
+        ],
+        [
+          "What is expected to be completed by Thursday?",
+          "The main financial analysis."
+        ],
+        [
+          "Why is an online review needed?",
+          "A colleague will work remotely."
+        ],
+        [
+          "What will continue after the review?",
+          "Monitoring project cash flow."
+        ]
+      ],
+      "vocab": [
+        [
+          "necessary",
+          "cần thiết",
+          "Collect the necessary information.",
+          "ˈnesəseri",
+          "necessary documents",
+          "essential",
+          "unnecessary",
+          "necessary for/to"
+        ],
+        [
+          "remotely",
+          "từ xa",
+          "She works remotely.",
+          "rɪˈmoʊtli",
+          "work remotely",
+          "off-site",
+          "on-site (đối chiếu)",
+          "trạng từ"
+        ],
+        [
+          "monitor",
+          "theo dõi",
+          "We monitor cash flow.",
+          "ˈmɑːnətər",
+          "monitor progress",
+          "track",
+          "ignore",
+          "monitor + noun"
+        ],
+        [
+          "establish",
+          "thiết lập",
+          "We established a process.",
+          "ɪˈstæblɪʃ",
+          "establish a system",
+          "set up",
+          "abolish",
+          "establish + noun"
+        ],
+        [
+          "efficient",
+          "hiệu quả",
+          "The process is efficient.",
+          "ɪˈfɪʃənt",
+          "efficient process",
+          "productive",
+          "inefficient",
+          "efficient at"
+        ],
+        [
+          "provided that",
+          "với điều kiện",
+          "We can finish provided that data arrives.",
+          "prəˈvaɪdɪd ðæt",
+          "provided that approved",
+          "as long as",
+          "—",
+          "provided that + clause"
+        ],
+        [
+          "by the end of",
+          "chậm nhất vào cuối",
+          "Finish by the end of June.",
+          "baɪ ði end əv",
+          "by the end of the month",
+          "no later than the end of",
+          "—",
+          "by + deadline"
+        ],
+        [
+          "online review",
+          "buổi rà soát trực tuyến",
+          "We arranged an online review.",
+          "ˈɑːnlaɪn rɪˈvjuː",
+          "hold an online review",
+          "virtual review",
+          "in-person review",
+          "review of"
+        ],
+        [
+          "funding requirement",
+          "nhu cầu vốn",
+          "Funding requirements increased.",
+          "ˈfʌndɪŋ rɪˈkwaɪərmənt",
+          "assess funding requirements",
+          "financing need",
+          "—",
+          "requirement for"
+        ],
+        [
+          "relevant",
+          "liên quan",
+          "Talk to the relevant team.",
+          "ˈreləvənt",
+          "relevant department",
+          "pertinent",
+          "irrelevant",
+          "relevant to"
+        ],
+        [
+          "continue",
+          "tiếp tục",
+          "We will continue monitoring.",
+          "kənˈtɪnjuː",
+          "continue working",
+          "carry on",
+          "stop",
+          "continue + V-ing/to V"
+        ],
+        [
+          "expect",
+          "kỳ vọng",
+          "We expect to finish Friday.",
+          "ɪkˈspekt",
+          "expect a result",
+          "anticipate",
+          "—",
+          "expect to V/that"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi sẽ đang họp lúc mười giờ sáng mai.",
+          "will be V-ing",
+          "I will be attending a meeting at ten tomorrow morning.",
+          "I'll be in a meeting at ten tomorrow morning.",
+          "Mốc tương lai."
+        ],
+        [
+          "Chúng tôi sẽ hoàn thành phân tích chậm nhất thứ Sáu.",
+          "will have V3",
+          "We will have completed the analysis by Friday.",
+          "We expect to complete the analysis by Friday.",
+          "Future perfect."
+        ],
+        [
+          "Khi đối tác đến, chúng tôi sẽ kiểm tra xong số liệu.",
+          "by the time",
+          "By the time the partner arrives, we will have checked the figures.",
+          "We will have verified the figures before the partner arrives.",
+          "Present in time clause."
+        ],
+        [
+          "Ngày mai bạn sẽ làm ở nhà à?",
+          "question",
+          "Will you be working from home tomorrow?",
+          "Are you going to work from home tomorrow?",
+          "Will you be."
+        ],
+        [
+          "Tuần tới chúng tôi vẫn sẽ rà soát chi phí.",
+          "still",
+          "We will still be reviewing costs next week.",
+          "The cost review will still be ongoing next week.",
+          "Still be."
+        ],
+        [
+          "Chậm nhất chiều thứ Ba, chúng tôi sẽ nhận đủ thông tin.",
+          "by",
+          "By Tuesday afternoon, we will have received all the information.",
+          "We expect to have all the information by Tuesday afternoon.",
+          "Future completion."
+        ],
+        [
+          "Vào thứ Tư, nhóm tài chính sẽ đang rà soát nhu cầu vốn.",
+          "on Wednesday",
+          "On Wednesday, the finance team will be reviewing funding requirements.",
+          "The finance team will review funding requirements on Wednesday.",
+          "Continuous highlights ongoing."
+        ],
+        [
+          "Cuối tháng chúng tôi sẽ thiết lập xong quy trình mới.",
+          "by end",
+          "By the end of the month, we will have established a new process.",
+          "We expect the new process to be in place by month-end.",
+          "Have established."
+        ],
+        [
+          "Lúc này ngày mai tôi sẽ đang luyện thuyết trình.",
+          "this time tomorrow",
+          "This time tomorrow, I will be practicing my presentation.",
+          "At this time tomorrow, I will be rehearsing my presentation.",
+          "Future continuous."
+        ],
+        [
+          "Khi nhận báo cáo, quản lý sẽ thấy rằng chúng tôi đã kiểm tra các chỉ số.",
+          "by the time",
+          "By the time management receives the report, we will have checked the indicators.",
+          "We will have verified the indicators before management receives the report.",
+          "Earlier future action."
+        ],
+        [
+          "Chúng tôi sẽ không hoàn thành mọi hạng mục trước thứ Năm.",
+          "",
+          "We will not have completed every item by Thursday.",
+          "We will not be able to finish all the items by Thursday.",
+          "Future perfect negative."
+        ],
+        [
+          "Bạn sẽ sử dụng phòng họp chiều mai không?",
+          "",
+          "Will you be using the meeting room tomorrow afternoon?",
+          "Do you plan to use the meeting room tomorrow afternoon?",
+          "Polite inquiry."
+        ],
+        [
+          "Vào cuối tuần, tôi sẽ hoàn thành năm bài tiếng Anh.",
+          "",
+          "By the end of the week, I will have completed five English lessons.",
+          "I expect to finish five English lessons by the weekend.",
+          "By end."
+        ],
+        [
+          "Nhóm sẽ vẫn theo dõi thị trường sau cuộc họp.",
+          "",
+          "The team will still be monitoring the market after the meeting.",
+          "The team will continue to monitor the market after the meeting.",
+          "Continuous."
+        ],
+        [
+          "Nếu dữ liệu đến đúng hạn, chúng tôi sẽ hoàn tất báo cáo trước cuộc họp.",
+          "",
+          "If the data arrives on time, we will have finalized the report before the meeting.",
+          "Provided that the data arrives on time, the report will be finalized before the meeting.",
+          "If + present."
+        ],
+        [
+          "Chúng tôi dự kiến đã nhận phản hồi trước khi chạy kịch bản mới.",
+          "",
+          "We expect to have received feedback before running the new scenario.",
+          "We expect to receive feedback before we run the new scenario.",
+          "Perfect infinitive."
+        ],
+        [
+          "Lúc đối tác đang xem slide, tôi sẽ đang giải thích giả định.",
+          "",
+          "While the partner is reviewing the slides, I will be explaining the assumptions.",
+          "I will explain the assumptions as the partner looks through the slides.",
+          "Time clause present."
+        ],
+        [
+          "Chậm nhất thứ Sáu, chúng tôi sẽ hoàn thành phân tích và sẽ đang chuẩn bị cho buổi trình bày.",
+          "",
+          "By Friday, we will have completed the analysis and will be preparing for the presentation.",
+          "We expect the analysis to be complete by Friday and presentation preparation to be underway.",
+          "Kết quả và quá trình."
+        ]
+      ],
+      "paragraph": [
+        "Thứ Hai chúng tôi sẽ đang thu thập giả định mới. Chậm nhất chiều thứ Ba, chúng tôi sẽ nhận đủ thông tin. Thứ Tư chúng tôi sẽ đang chạy các kịch bản. Khi ban lãnh đạo nhận báo cáo, chúng tôi sẽ kiểm tra xong các chỉ số chính. Sau cuộc họp, nhóm vẫn sẽ tiếp tục theo dõi dòng tiền.",
+        "On Monday, we will be collecting the new assumptions. By Tuesday afternoon, we will have received all the information. On Wednesday, we will be running the scenarios. By the time management receives the report, we will have checked the key indicators. After the meeting, the team will still be monitoring cash flow.",
+        "Phân biệt will be V-ing và will have V3."
+      ]
+    },
+    "41": {
+      "vi": "Câu tường thuật",
+      "objectives": [
+        "Tường thuật lời nói và câu hỏi.",
+        "Lùi thì khi cần và đổi đại từ/mốc thời gian theo ngữ cảnh.",
+        "Tường thuật yêu cầu và chỉ dẫn."
+      ],
+      "warmup": "Ôn 5 phút: viết 3 câu từ bài trước, sau đó thử nói 2 câu về chủ đề hôm nay.",
+      "structures": [
+        [
+          "S + said (that) + clause",
+          "Thuật lại phát biểu.",
+          "She said that the report was ready.",
+          "Cô ấy nói rằng báo cáo đã sẵn sàng.",
+          "Say không có tân ngữ người trực tiếp."
+        ],
+        [
+          "S + told + O + that + clause",
+          "Thuật lại thông tin cho ai.",
+          "He told me that the meeting had been canceled.",
+          "Anh ấy nói với tôi cuộc họp đã bị hủy.",
+          "Tell cần tân ngữ người."
+        ],
+        [
+          "S + asked + O + if/whether + clause",
+          "Thuật lại câu hỏi có/không.",
+          "She asked me whether I had checked the figures.",
+          "Cô ấy hỏi tôi đã kiểm tra số liệu chưa.",
+          "Không đảo."
+        ],
+        [
+          "S + asked + wh + clause",
+          "Thuật lại câu hỏi thông tin.",
+          "He asked when the report would be ready.",
+          "Anh ấy hỏi khi nào báo cáo sẵn sàng.",
+          "Will → would khi lùi thì."
+        ],
+        [
+          "S + asked/told + O + to/not to V",
+          "Thuật lại yêu cầu.",
+          "The manager asked us to update the model.",
+          "Quản lý yêu cầu chúng tôi cập nhật mô hình.",
+          "Not to V cho yêu cầu phủ định."
+        ]
+      ],
+      "transcript": "Yesterday, I attended a meeting with several departments to discuss a proposed change to our business plan. The sales manager said that customer demand was improving, but she warned that buyers were still sensitive to initial payment amounts. She told us that her team had collected additional market information the previous week. The finance manager asked whether the new payment schedule would increase the funding requirement. He also asked when the updated cost estimate would be available. I explained that the construction team was still reviewing the figures and expected to finish by Thursday. Our manager asked us to prepare two alternative scenarios and told us not to share the preliminary results with the partner until the assumptions were confirmed. After the meeting, I sent a short summary to all participants. I reported that the team had agreed to test the impact of different collection periods. I also noted that the final decision would depend on the financial results. One colleague later asked me to clarify which assumptions were still outstanding. I replied that we were waiting for confirmation of the handover date. The summary helped everyone remember what had been agreed.",
+      "questions": [
+        [
+          "What did the sales manager say about demand?",
+          "It was improving."
+        ],
+        [
+          "What were buyers sensitive to?",
+          "Initial payment amounts."
+        ],
+        [
+          "What did finance ask about?",
+          "Funding and timing of the cost estimate."
+        ],
+        [
+          "What did the manager ask the team to prepare?",
+          "Two alternative scenarios."
+        ],
+        [
+          "What instruction was given about preliminary results?",
+          "Do not share before confirmation."
+        ],
+        [
+          "What information was still outstanding?",
+          "Confirmation of the handover date."
+        ]
+      ],
+      "vocab": [
+        [
+          "report",
+          "tường thuật",
+          "I reported the decision.",
+          "rɪˈpɔːrt",
+          "report findings",
+          "communicate",
+          "—",
+          "report to; report that"
+        ],
+        [
+          "warn",
+          "cảnh báo",
+          "She warned us about delays.",
+          "wɔːrn",
+          "warn about a risk",
+          "alert",
+          "reassure (đối lập)",
+          "warn O about/that"
+        ],
+        [
+          "sensitive",
+          "nhạy cảm",
+          "Buyers are sensitive to price.",
+          "ˈsensətɪv",
+          "price-sensitive buyers",
+          "responsive",
+          "insensitive",
+          "sensitive to"
+        ],
+        [
+          "participant",
+          "người tham gia",
+          "Send notes to participants.",
+          "pɑːrˈtɪsəpənt",
+          "meeting participant",
+          "attendee",
+          "—",
+          "participant in"
+        ],
+        [
+          "previous week",
+          "tuần trước đó",
+          "We met the previous week.",
+          "ˈpriːviəs wiːk",
+          "the previous week",
+          "the week before",
+          "following week",
+          "reported time"
+        ],
+        [
+          "outstanding",
+          "chưa hoàn tất",
+          "Several items are outstanding.",
+          "aʊtˈstændɪŋ",
+          "outstanding issues",
+          "unresolved",
+          "completed",
+          "outstanding + noun"
+        ],
+        [
+          "note",
+          "ghi nhận",
+          "She noted that costs had risen.",
+          "noʊt",
+          "note a change",
+          "mention",
+          "—",
+          "note that"
+        ],
+        [
+          "reply",
+          "trả lời",
+          "I replied to her question.",
+          "rɪˈplaɪ",
+          "reply promptly",
+          "respond",
+          "—",
+          "reply to"
+        ],
+        [
+          "instruction",
+          "chỉ dẫn",
+          "Follow the instructions.",
+          "ɪnˈstrʌkʃən",
+          "clear instructions",
+          "direction",
+          "—",
+          "instruction to"
+        ],
+        [
+          "request",
+          "yêu cầu",
+          "We received a request.",
+          "rɪˈkwest",
+          "formal request",
+          "ask (verb)",
+          "—",
+          "request for"
+        ],
+        [
+          "depend on",
+          "phụ thuộc vào",
+          "Returns depend on costs.",
+          "dɪˈpend ɑːn",
+          "depend on assumptions",
+          "rely on",
+          "—",
+          "on + noun/clause"
+        ],
+        [
+          "agree",
+          "thống nhất",
+          "We agreed to test the option.",
+          "əˈɡriː",
+          "agree on a plan",
+          "reach agreement",
+          "disagree",
+          "agree with/on/to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Cô ấy nói rằng báo cáo đã sẵn sàng.",
+          "said",
+          "She said that the report was ready.",
+          "She said the report was ready.",
+          "That optional."
+        ],
+        [
+          "Anh ấy nói với tôi rằng cuộc họp đã bị hủy.",
+          "told",
+          "He told me that the meeting had been canceled.",
+          "He said to me that the meeting had been canceled.",
+          "Tell + O."
+        ],
+        [
+          "Cô ấy hỏi tôi đã kiểm tra số liệu chưa.",
+          "asked whether",
+          "She asked me whether I had checked the figures.",
+          "She asked if I had checked the numbers.",
+          "No inversion."
+        ],
+        [
+          "Anh ấy hỏi khi nào báo cáo sẽ sẵn sàng.",
+          "asked when",
+          "He asked when the report would be ready.",
+          "He asked when we would finish the report.",
+          "Would."
+        ],
+        [
+          "Quản lý yêu cầu chúng tôi cập nhật mô hình.",
+          "asked to",
+          "The manager asked us to update the model.",
+          "The manager requested that we update the model.",
+          "Ask O to."
+        ],
+        [
+          "Cô ấy nói rằng nhu cầu đang cải thiện.",
+          "said",
+          "She said that demand was improving.",
+          "She reported that demand was improving.",
+          "Backshift."
+        ],
+        [
+          "Anh ấy cảnh báo rằng chi phí có thể tăng.",
+          "warned",
+          "He warned that costs might increase.",
+          "He warned us that costs could rise.",
+          "May → might."
+        ],
+        [
+          "Quản lý yêu cầu chúng tôi không chia sẻ kết quả sơ bộ.",
+          "told not to",
+          "The manager told us not to share the preliminary results.",
+          "The manager asked us to keep the preliminary results confidential.",
+          "Not to."
+        ],
+        [
+          "Cô ấy hỏi liệu lịch thanh toán mới có ảnh hưởng đến dòng tiền không.",
+          "whether",
+          "She asked whether the new payment schedule would affect cash flow.",
+          "She asked if the new schedule would have an impact on cash flow.",
+          "Would."
+        ],
+        [
+          "Tôi giải thích rằng nhóm xây dựng vẫn đang kiểm tra chi phí.",
+          "explained",
+          "I explained that the construction team was still checking costs.",
+          "I explained that construction was still reviewing the cost estimates.",
+          "Was."
+        ],
+        [
+          "Anh ấy nói đã gửi tài liệu ngày hôm trước.",
+          "",
+          "He said that he had sent the document the day before.",
+          "He told us he had sent the document the previous day.",
+          "Reported time."
+        ],
+        [
+          "Tôi hỏi cô ấy cần thêm bao nhiêu thời gian.",
+          "",
+          "I asked her how much more time she needed.",
+          "I asked how much additional time she needed.",
+          "No inversion."
+        ],
+        [
+          "Cô ấy yêu cầu tôi xác nhận ngày bàn giao.",
+          "",
+          "She asked me to confirm the handover date.",
+          "She requested confirmation of the handover date.",
+          "Ask O to."
+        ],
+        [
+          "Tôi báo cáo rằng chúng tôi đã thống nhất thử hai phương án.",
+          "",
+          "I reported that we had agreed to test two options.",
+          "I noted that the team had agreed to evaluate two alternatives.",
+          "Had agreed."
+        ],
+        [
+          "Anh ấy nói rằng mình sẽ làm việc ở nhà ngày hôm sau.",
+          "",
+          "He said that he would work from home the next day.",
+          "He said he would be working remotely the following day.",
+          "Tomorrow → next day."
+        ],
+        [
+          "Quản lý hỏi ai chịu trách nhiệm về ngân sách.",
+          "",
+          "The manager asked who was responsible for the budget.",
+          "The manager asked who was in charge of the budget.",
+          "Who subject."
+        ],
+        [
+          "Tôi nói với nhóm rằng quyết định cuối sẽ phụ thuộc vào kết quả phân tích.",
+          "",
+          "I told the team that the final decision would depend on the analysis results.",
+          "I explained to the team that the final decision would depend on the findings.",
+          "Tell O."
+        ],
+        [
+          "Cô ấy hỏi tại sao chúng tôi chưa hoàn tất báo cáo và yêu cầu gửi bản mới trước thứ Sáu.",
+          "",
+          "She asked why we had not finalized the report and asked us to send the new version before Friday.",
+          "She wanted to know why the report was still unfinished and requested the revised version before Friday.",
+          "Reported question + request."
+        ]
+      ],
+      "paragraph": [
+        "Trong cuộc họp, nhóm bán hàng nói rằng nhu cầu đang cải thiện. Nhóm tài chính hỏi liệu lịch thanh toán mới có làm tăng nhu cầu vốn không. Tôi giải thích rằng nhóm xây dựng vẫn đang rà soát chi phí. Quản lý yêu cầu chúng tôi chuẩn bị hai kịch bản và không chia sẻ kết quả sơ bộ. Sau cuộc họp, tôi báo cáo rằng quyết định cuối sẽ phụ thuộc vào kết quả phân tích.",
+        "During the meeting, the sales team said that demand was improving. The finance team asked whether the new payment schedule would increase funding requirements. I explained that the construction team was still reviewing costs. The manager asked us to prepare two scenarios and told us not to share the preliminary results. After the meeting, I reported that the final decision would depend on the analysis results.",
+        "Lùi thì theo ngữ cảnh; không đảo trong reported questions."
+      ]
+    },
     "61": {
       "vi": "Tư duy theo cụm từ – dịch tự nhiên",
       "objectives": [
