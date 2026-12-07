@@ -10,18 +10,22 @@ OUT.mkdir(exist_ok=True)
 VOICE="en-US-JennyNeural"
 data=json.loads((ROOT/"curriculum.js").read_text(encoding="utf-8").split("=",1)[1].strip().removesuffix(";"))
 texts=set()
+passages=set()
 for lesson in data["lessons"].values():
     t=lesson["transcript"]
     texts.add(t)
+    passages.add(t)
     if lesson.get("paragraph"):
         texts.add(lesson["paragraph"][1])
+        passages.add(lesson["paragraph"][1])
     texts.update(x.strip() for x in re.findall(r"[^.!?]+[.!?]+",t))
     texts.update(s[2] for s in lesson["structures"])
     texts.update(v[0] for v in lesson["vocab"])
     texts.update(v[2] for v in lesson["vocab"])
     texts.update(e[2] for e in lesson["exercises"])
     texts.update(e[3] for e in lesson["exercises"])
-texts=sorted(t for t in texts if t)
+scope=os.environ.get('AUDIO_SCOPE','all')
+texts=sorted(t for t in (passages if scope=='passages' else texts) if t)
 manifest_path=OUT/"manifest-en-US.json"
 try:
     old=json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -58,9 +62,10 @@ async def generate(t):
             await asyncio.sleep(2**attempt)
     return t,None
 async def main():
-    manifest={}
-    # Prioritise full passages before smaller clips.
-    order=sorted(texts,key=len,reverse=True)
+    manifest={t:name for t,name in old.items() if (OUT/name).is_file() and (OUT/name).stat().st_size>500}
+    # Preserve existing valid clips; prioritise full passages.
+    order=sorted(texts,key=lambda t:(t in passages,len(t)),reverse=True)
+    completed=0
     for i in range(0,len(order),3):
         results=await asyncio.gather(*(generate(t) for t in order[i:i+3]))
         for t,name in results:
@@ -68,11 +73,13 @@ async def main():
                 manifest[t]=name
             elif t in old and (OUT/old[t]).exists():
                 manifest[t]=old[t]
-        print(f"{len(manifest)}/{len(texts)} clips",flush=True)
+        completed+=len(results)
+        print(f"{completed}/{len(order)} processed; {len(manifest)} available",flush=True)
         manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    if not manifest:
-        raise RuntimeError("No audio generated; check speech service availability.")
-    if len(manifest)<len(texts):
-        print(f"WARNING: {len(texts)-len(manifest)} clips missing; webapp falls back to device speech.")
+    missing=sum(t not in manifest for t in texts)
+    if missing:
+        print(f"WARNING: {missing} requested clips missing; webapp falls back to device speech.")
+    if missing==len(texts):
+        raise RuntimeError('No requested audio available; check speech service availability.')
 if __name__=="__main__":
     asyncio.run(main())
