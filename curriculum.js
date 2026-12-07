@@ -42097,6 +42097,424 @@ window.FLUENT_DATA = {
         "Phân biệt obligation, recommendation, permission, possibility, prohibition và conditional commitment."
       ]
     },
+    "126": {
+      "vi": "Ôn tập 17 – Sắc thái, suy luận và mức độ chắc chắn",
+      "objectives": [
+        "Dùng hedging và suy luận đúng với bằng chứng.",
+        "Phân biệt xác suất, nghĩa vụ và quyền lựa chọn.",
+        "Trình bày quan điểm có điều kiện trong ngữ cảnh mới."
+      ],
+      "warmup": "5 phút: tự nhớ 5 cấu trúc và 10 cụm từ đã học. Làm bài nghe và dịch độc lập trước khi mở đáp án.",
+      "structures": [
+        [
+          "It appears/seems that + clause",
+          "Nêu nhận định dựa trên thông tin chưa hoàn chỉnh.",
+          "It appears that demand is improving.",
+          "Có vẻ nhu cầu đang cải thiện.",
+          "Không dùng appears to that."
+        ],
+        [
+          "This implies that + clause",
+          "Nêu hàm ý logic của nhận định.",
+          "This implies that funding needs could persist for longer.",
+          "Điều này hàm ý nhu cầu vốn có thể kéo dài.",
+          "Implies mạnh hơn suggests trong một số ngữ cảnh."
+        ],
+        [
+          "X is unlikely to + V",
+          "Khả năng thấp.",
+          "The estimate is unlikely to be ready before Monday.",
+          "Dự toán ít có khả năng hoàn thành trước thứ Hai.",
+          "Unlikely to."
+        ],
+        [
+          "My view depends largely on + N",
+          "Nêu điều kiện quan điểm.",
+          "My view depends largely on the capacity of the infrastructure.",
+          "Quan điểm của tôi phụ thuộc nhiều vào khả năng đáp ứng của hạ tầng.",
+          "Depends on."
+        ],
+        [
+          "S need not + V / does not need to + V",
+          "Không cần thiết.",
+          "The team need not resubmit the entire report.",
+          "Nhóm không cần trình lại toàn bộ báo cáo.",
+          "Không cần ≠ must not."
+        ]
+      ],
+      "transcript": "A hypothetical developer is considering a new payment policy after a period of weaker-than-expected sales. Several competing developments have introduced more flexible payment terms, and the sales team believes that a similar approach could improve demand for the company's products. However, the information available to the investment team does not yet establish how customers would respond.\n\nThe initial observations suggest that affordability may have become a more important factor in purchasing decisions. One possible interpretation is that buyers are postponing their purchases because they face higher financing costs. Another is that prospective customers are waiting for additional amenities to open. The two explanations could both be relevant, and the current evidence is insufficient to determine their relative importance.\n\nIt would therefore be premature to conclude that longer payment terms will necessarily improve absorption. The policy may well attract some additional buyers, but the magnitude of the response remains uncertain. Furthermore, even if the number of sales increases, stronger financial returns do not necessarily follow. Slower collections could increase the amount of capital required during construction.\n\nI would distinguish between the commercial rationale for testing the policy and the financial case for implementing it across the entire project. To some extent, I agree that greater payment flexibility may help improve affordability. However, my support for a broader rollout would depend on the cost of the policy, the availability of funding, and evidence of actual customer conversions.\n\nThe team should assess these factors before making its recommendation. Under the hypothetical governance process, a material change to the approved policy must be authorized by the relevant decision-maker. The sales team may be permitted to prepare a limited trial proposal, but this permission does not constitute approval to launch the trial.\n\nA further question concerns the timing of the analysis. The team expects to complete a preliminary comparison by Friday, although the date remains tentative because several inputs are outstanding. It would be misleading to describe the target as a guaranteed commitment.\n\nBased on the available evidence, I would recommend preparing a focused assessment and identifying the assumptions that need further validation. This recommendation is not based on a precise probability of success, since no defensible estimate is currently available. Rather, it reflects a judgment that the potential benefit deserves investigation and that the uncertainty can be managed through a clearly defined review process.\n\nThe key lesson is that accurate language distinguishes evidence, interpretation, possibility, recommendation, and obligation. We can express a clear view while recognizing the limits of our knowledge. Doing so makes a discussion more useful because everyone understands what has been established, what remains uncertain, and what action is justified.",
+      "questions": [
+        [
+          "What do the initial observations suggest?",
+          "Affordability may matter more."
+        ],
+        [
+          "What alternative explanations are offered?",
+          "Financing costs and waiting for amenities."
+        ],
+        [
+          "Why is it premature to conclude the policy will improve absorption?",
+          "Customer response is not established."
+        ],
+        [
+          "Why might more sales fail to improve returns?",
+          "Slower collections may raise funding needs."
+        ],
+        [
+          "What distinction does the speaker make?",
+          "Testing rationale versus full implementation case."
+        ],
+        [
+          "What must be authorized?",
+          "A material change to the approved policy."
+        ],
+        [
+          "Why is Friday tentative?",
+          "Several inputs remain outstanding."
+        ],
+        [
+          "What recommendation is supported?",
+          "Focused assessment and further validation."
+        ]
+      ],
+      "vocab": [
+        [
+          "overstate",
+          "phóng đại, nói quá mức",
+          "We should not overstate the benefits.",
+          "ˌoʊvərˈsteɪt",
+          "overstate the benefits; overstate certainty",
+          "exaggerate",
+          "understate",
+          "overstate + noun"
+        ],
+        [
+          "time frame",
+          "khung thời gian",
+          "Management has a limited time frame.",
+          "taɪm freɪm",
+          "limited time frame; within a time frame",
+          "period; timeframe",
+          "—",
+          "within a time frame; time frame for"
+        ],
+        [
+          "in favor of",
+          "ủng hộ",
+          "There is an argument in favor of the proposal.",
+          "ɪn ˈfeɪvər əv",
+          "argument in favor of; vote in favor of",
+          "in support of",
+          "against; opposed to",
+          "of + noun/V-ing"
+        ],
+        [
+          "accessible to",
+          "dễ tiếp cận đối với",
+          "The product may be more accessible to buyers.",
+          "əkˈsesəbəl tə",
+          "accessible to buyers; accessible information",
+          "available to; reachable by",
+          "inaccessible to",
+          "accessible to + noun"
+        ],
+        [
+          "inference",
+          "suy luận",
+          "We should distinguish an inference from an observation.",
+          "ˈɪnfərəns",
+          "draw an inference",
+          "deduction (gần nghĩa)",
+          "—",
+          "inference from"
+        ],
+        [
+          "implication",
+          "hàm ý",
+          "The implication for funding remains unclear.",
+          "ˌɪmpləˈkeɪʃən",
+          "consider the implications",
+          "consequence",
+          "—",
+          "implication for"
+        ],
+        [
+          "attribute",
+          "quy nguyên nhân cho",
+          "We cannot attribute the entire increase to one factor.",
+          "əˈtrɪbjuːt",
+          "attribute growth to infrastructure",
+          "ascribe",
+          "—",
+          "attribute A to B"
+        ],
+        [
+          "corroborate",
+          "củng cố bằng chứng",
+          "Independent data could corroborate the finding.",
+          "kəˈrɑːbəreɪt",
+          "corroborate a finding",
+          "substantiate",
+          "contradict",
+          "corroborate + N"
+        ],
+        [
+          "likelihood",
+          "khả năng xảy ra",
+          "The likelihood of a delay remains uncertain.",
+          "ˈlaɪklihʊd",
+          "assess the likelihood",
+          "probability",
+          "—",
+          "likelihood of"
+        ],
+        [
+          "plausible",
+          "có vẻ hợp lý",
+          "That is a plausible explanation for the discrepancy.",
+          "ˈplɔːzəbəl",
+          "plausible explanation",
+          "credible",
+          "implausible",
+          "adj + N"
+        ],
+        [
+          "bound to",
+          "gần như chắc chắn",
+          "We should not assume that prices are bound to rise.",
+          "baʊnd tə",
+          "be bound to happen",
+          "almost certain to",
+          "unlikely to",
+          "to V"
+        ],
+        [
+          "inevitable",
+          "không thể tránh khỏi",
+          "A delay is not inevitable.",
+          "ɪˈnevətəbəl",
+          "inevitable consequence",
+          "unavoidable",
+          "avoidable",
+          "adj + N"
+        ],
+        [
+          "nuanced",
+          "có sắc thái",
+          "We need a more nuanced assessment of density.",
+          "ˈnuːɑːnst",
+          "nuanced opinion",
+          "subtle",
+          "simplistic",
+          "adj + N"
+        ],
+        [
+          "valid",
+          "hợp lý, có căn cứ",
+          "Both sides raise valid concerns.",
+          "ˈvælɪd",
+          "valid concern",
+          "legitimate",
+          "invalid",
+          "valid for"
+        ],
+        [
+          "sustain",
+          "duy trì",
+          "A larger population can sustain more local services.",
+          "səˈsteɪn",
+          "sustain local services",
+          "maintain",
+          "undermine",
+          "sustain + N"
+        ],
+        [
+          "capacity",
+          "khả năng đáp ứng",
+          "The assessment depends on infrastructure capacity.",
+          "kəˈpæsəti",
+          "infrastructure capacity",
+          "capability",
+          "—",
+          "capacity to/for"
+        ],
+        [
+          "modality",
+          "sắc thái tình thái",
+          "Modality affects the force of a statement.",
+          "moʊˈdæləti",
+          "express modality accurately",
+          "modal meaning",
+          "—",
+          "modality in"
+        ],
+        [
+          "mandatory",
+          "bắt buộc",
+          "Approval is mandatory for implementation.",
+          "ˈmændətɔːri",
+          "mandatory requirement",
+          "required",
+          "optional",
+          "mandatory for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Dữ liệu hiện có cho thấy khả năng chi trả có thể quan trọng hơn trước.",
+          "",
+          "The available data suggests that affordability may matter more than before.",
+          "The evidence points to a possible increase in the importance of affordability.",
+          "Hedging."
+        ],
+        [
+          "Một cách diễn giải là khách hàng trì hoãn mua vì chi phí vay cao.",
+          "",
+          "One possible interpretation is that buyers are delaying purchases because of higher borrowing costs.",
+          "Higher borrowing costs could explain why buyers are postponing purchases.",
+          "Inference."
+        ],
+        [
+          "Còn quá sớm để kết luận chính sách chắc chắn cải thiện hấp thụ.",
+          "",
+          "It would be premature to conclude that the policy will definitely improve absorption.",
+          "We cannot yet establish that the policy will improve absorption.",
+          "Premature to V."
+        ],
+        [
+          "Nhu cầu rất có thể tăng nhưng mức độ tác động chưa rõ.",
+          "",
+          "Demand may well increase, but the magnitude of the impact remains unclear.",
+          "An increase in demand is plausible, although its scale is uncertain.",
+          "May well."
+        ],
+        [
+          "Nhóm có thể đã đánh giá thấp tác động của việc thu tiền chậm.",
+          "",
+          "The team might have underestimated the impact of delayed collections.",
+          "It is possible that the team underestimated the effect of slower receipts.",
+          "Might have V3."
+        ],
+        [
+          "Tôi đồng ý một phần, nhưng sự ủng hộ phụ thuộc vào chi phí.",
+          "",
+          "I agree to some extent, but my support depends on the cost.",
+          "I partly agree, although my support is conditional on the costs involved.",
+          "Nuanced opinion."
+        ],
+        [
+          "Ngay cả khi doanh số tăng, hiệu quả cao hơn không nhất thiết theo sau.",
+          "",
+          "Even if sales increase, higher returns do not necessarily follow.",
+          "An increase in sales does not automatically translate into stronger returns.",
+          "Follow from."
+        ],
+        [
+          "Nên kiểm tra các giả định trước khi đưa ra khuyến nghị.",
+          "",
+          "The assumptions should be tested before a recommendation is made.",
+          "We recommend testing the assumptions before making a recommendation.",
+          "Should."
+        ],
+        [
+          "Thay đổi trọng yếu phải được phê duyệt bởi cấp có thẩm quyền.",
+          "",
+          "Material changes must be approved by the authorized decision-maker.",
+          "Authorization is required for material changes.",
+          "Must."
+        ],
+        [
+          "Thứ Sáu là mốc dự kiến chứ không phải cam kết chắc chắn.",
+          "",
+          "Friday is a tentative target rather than a firm commitment.",
+          "We are aiming for Friday, but cannot guarantee delivery then.",
+          "Calibrated commitment."
+        ],
+        [
+          "Mặc dù phân tích thêm không thể loại bỏ mọi bất định, nó có thể giúp xác định những giả định trọng yếu nhất.",
+          "",
+          "Although further analysis cannot eliminate all uncertainty, it could help identify the most material assumptions.",
+          "Further analysis may not remove uncertainty entirely, but it could clarify which assumptions matter most.",
+          "Không dùng but sau although."
+        ],
+        [
+          "Một khuyến nghị vẫn có thể dứt khoát dù thừa nhận rằng bằng chứng chưa đầy đủ.",
+          "",
+          "A recommendation can still be decisive while acknowledging that the evidence is incomplete.",
+          "Acknowledging incomplete evidence does not prevent us from making a clear recommendation.",
+          "While + V-ing."
+        ],
+        [
+          "Có nhiều hơn một cách diễn giải các kết quả này.",
+          "",
+          "There is more than one interpretation of these results.",
+          "These results can be interpreted in several ways.",
+          "interpretation of"
+        ],
+        [
+          "Cần thêm bằng chứng để chứng minh nhận định này.",
+          "",
+          "Further evidence is needed to substantiate the claim.",
+          "The claim needs stronger evidential support.",
+          "substantiate + N"
+        ],
+        [
+          "Chúng ta nên giữ phương án dự phòng nếu giao muộn.",
+          "",
+          "We should retain a contingency for late delivery.",
+          "We need a backup plan in case delivery is late.",
+          "contingency for"
+        ],
+        [
+          "Xác suất thiếu căn cứ có thể tạo độ chính xác giả.",
+          "",
+          "Unsupported probabilities can create false precision.",
+          "Precise probabilities may be misleading without evidence.",
+          "fixed term"
+        ],
+        [
+          "Tôi ghi nhận lợi ích có thể khác nhau tùy vị trí.",
+          "",
+          "I acknowledge that the benefits may differ by location.",
+          "I recognize that location can affect the benefits.",
+          "acknowledge that"
+        ],
+        [
+          "Sự ủng hộ của tôi phụ thuộc điều kiện hạ tầng đủ đáp ứng.",
+          "",
+          "My support is conditional on adequate infrastructure.",
+          "I would support the proposal only if infrastructure is adequate.",
+          "conditional on"
+        ],
+        [
+          "Thứ Sáu vẫn là hạn tạm thời.",
+          "",
+          "Friday remains a tentative deadline.",
+          "Friday is still a provisional target.",
+          "adj + N"
+        ],
+        [
+          "Nhóm được phép chỉnh sửa bản nháp.",
+          "",
+          "The team is authorized to amend the draft.",
+          "The team has permission to revise the draft.",
+          "authorized to V"
+        ]
+      ],
+      "paragraph": [
+        "Bằng chứng hiện có cho thấy lịch thanh toán linh hoạt có thể cải thiện khả năng chi trả. Tuy nhiên, còn quá sớm để kết luận doanh số sẽ tăng đáng kể. Tôi đồng ý một phần với cơ sở thương mại của đề xuất, nhưng hiệu quả tài chính phụ thuộc vào chi phí và thời điểm thu tiền. Nhóm nên kiểm tra các kịch bản trước khi trình khuyến nghị. Mọi thay đổi trọng yếu của chính sách phải được phê duyệt theo đúng thẩm quyền.",
+        "The available evidence suggests that flexible payment terms may improve affordability. However, it would be premature to conclude that sales will increase significantly. I agree to some extent with the commercial rationale for the proposal, but the financial outcome depends on costs and collection timing. The team should test the scenarios before submitting a recommendation. Any material change to the policy must be approved by the appropriate decision-maker.",
+        "Tự chấm: evidence vs inference, may vs must, nuance, degree of commitment."
+      ],
+      "review": true,
+      "sourceDays": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    },
     "127": {
       "vi": "Câu điều kiện nâng cao và giả định trái thực tế",
       "objectives": [
@@ -43780,6 +44198,424 @@ window.FLUENT_DATA = {
         "Việc kéo dài lịch thanh toán có thể làm tăng nhu cầu vốn. Sự suy giảm hiệu quả đầu tư chủ yếu liên quan đến thời điểm dòng tiền. Việc xác minh giả định thị trường chưa hoàn thành. Sau khi xác nhận chi phí, chúng tôi sẽ cập nhật mô hình. Trong báo cáo, danh từ hóa giúp tóm tắt các ý nhưng không nên che khuất trách nhiệm của từng bộ phận.",
         "The extension of the payment schedule could increase funding requirements. The deterioration in investment returns is mainly related to cash flow timing. Validation of the market assumptions is not yet complete. Following confirmation of the costs, we will update the model. In reports, nominalization helps summarize ideas but should not conceal the responsibilities of individual departments.",
         "So sánh bản nominalized và bản dùng động từ; ưu tiên rõ nghĩa."
+      ]
+    },
+    "132": {
+      "vi": "Ôn tập 18 – Ngữ pháp nâng cao trong phân tích",
+      "objectives": [
+        "Vận dụng điều kiện hỗn hợp, đảo ngữ và câu chẻ.",
+        "Rút gọn câu đúng chủ thể bằng phân từ.",
+        "Chuyển đổi danh từ hóa và động từ tự nhiên, chính xác."
+      ],
+      "warmup": "5 phút: tự nhớ 5 cấu trúc và 10 cụm từ đã học. Làm bài nghe và dịch độc lập trước khi mở đáp án.",
+      "structures": [
+        [
+          "If + had V3, S would + V now",
+          "Điều kiện hỗn hợp quá khứ–hiện tại.",
+          "If we had confirmed the data earlier, we wouldn't have to revise the model now.",
+          "Nếu chúng tôi đã xác nhận dữ liệu sớm hơn, giờ không phải sửa mô hình.",
+          "Quá khứ giả định, kết quả hiện tại."
+        ],
+        [
+          "Only after + N/clause + auxiliary + S + V",
+          "Nhấn điều kiện thời gian.",
+          "Only after reconciling the data did we discover the error.",
+          "Chỉ sau khi đối chiếu dữ liệu, chúng tôi mới phát hiện lỗi.",
+          "Đảo mệnh đề chính."
+        ],
+        [
+          "What matters is whether + clause",
+          "Nhấn điều cần xác định.",
+          "What matters is whether the option meets the investment hurdle.",
+          "Điều quan trọng là liệu phương án có đạt ngưỡng hiệu quả không.",
+          "Whether clause."
+        ],
+        [
+          "N + V-ing / V3",
+          "Rút gọn mệnh đề quan hệ.",
+          "Projects competing directly with our product should be reviewed.",
+          "Các dự án cạnh tranh trực tiếp với sản phẩm của chúng tôi cần được rà soát.",
+          "V-ing chủ động, V3 bị động."
+        ],
+        [
+          "There is a need for + N",
+          "Nêu nhu cầu chung.",
+          "There is a need for further assessment of the market assumptions.",
+          "Cần có thêm đánh giá về giả định thị trường.",
+          "Câu chủ động thường rõ hơn nếu biết người làm."
+        ]
+      ],
+      "transcript": "The investment team recently reviewed a financial model that had been prepared using several versions of the project schedule. At first, the apparent difference in investment returns was attributed to higher construction costs. Only after checking the timing of the underlying cash flows did the analysts discover that the two models used different assumptions about customer collections.\n\nIt was the revised collection schedule that accounted for a substantial part of the difference. The total revenue forecast had changed only slightly, but a larger proportion of the receipts was expected near the handover date. Having identified the discrepancy, the team reconciled the two schedules and prepared a comparison based on consistent assumptions.\n\nIf the source information had been confirmed earlier, the team would not need to spend so much time correcting the presentation now. But for the detailed reconciliation performed by one analyst, the timing difference might have remained unnoticed. These statements describe alternative circumstances rather than events that actually occurred.\n\nRecognizing the importance of version control, the manager proposed a revised procedure for confirming the inputs. Under the procedure, changes to critical assumptions would be recorded by the relevant department and reviewed before being incorporated into the model. Should a material discrepancy arise after the review, the model owner would be notified immediately.\n\nWhat the team needs is not necessarily a completely new system, but a reliable process for communicating changes. Not only could the proposed procedure reduce duplication of work, but it could also make the reasons for model revisions easier to trace. However, the benefits would depend on whether the departments followed the agreed process.\n\nThe documentation should be concise. For instance, a report could refer to the confirmation of assumptions, the reconciliation of actual results, and the validation of forecasts as established stages of the review. These nominalized expressions are useful as headings. In instructions, however, direct verbs may make responsibilities clearer: Sales confirms the pricing assumptions, Finance reconciles the actual figures, and the investment team updates the model.\n\nUnder no circumstances should a working estimate be described as a formally approved input when it has not been authorized. This strong wording is appropriate only if it accurately reflects the governing requirement. For a less formal suggestion, ordinary language may be sufficient.\n\nThe team ultimately decided to continue using the existing model, provided that the updated process was implemented and reviewed. What matters most is whether the revised procedure helps people identify material changes and maintain a reliable basis for decision-making. Advanced grammatical structures can make the explanation more precise and varied, but they should never conceal who performs an action or change the strength of the original message.",
+      "questions": [
+        [
+          "When did analysts discover the main discrepancy?",
+          "Only after checking underlying cash flow timing."
+        ],
+        [
+          "What accounted for much of the difference?",
+          "The revised collection schedule."
+        ],
+        [
+          "What did the team do after identifying it?",
+          "Reconciled schedules and prepared a consistent comparison."
+        ],
+        [
+          "What is the counterfactual about early confirmation?",
+          "Earlier confirmation could have avoided current rework."
+        ],
+        [
+          "What should happen if a discrepancy arises?",
+          "Notify the model owner."
+        ],
+        [
+          "Why use nominalized expressions as headings?",
+          "They name established stages concisely."
+        ],
+        [
+          "When is strong restrictive language appropriate?",
+          "When it reflects an actual requirement."
+        ],
+        [
+          "What is the main criterion for the procedure?",
+          "Reliable identification of changes and decision-making basis."
+        ]
+      ],
+      "vocab": [
+        [
+          "counterfactual",
+          "giả định trái thực tế",
+          "Counterfactual reasoning can reveal process weaknesses.",
+          "ˌkaʊntərˈfæktʃuəl",
+          "counterfactual reasoning",
+          "hypothetical alternative",
+          "factual",
+          "adj + N"
+        ],
+        [
+          "hindsight",
+          "nhìn lại sau sự kiện",
+          "With hindsight, we could have checked the schedule earlier.",
+          "ˈhaɪndsaɪt",
+          "with hindsight",
+          "retrospect",
+          "foresight",
+          "with/in hindsight"
+        ],
+        [
+          "intervention",
+          "sự can thiệp",
+          "Without her intervention, the error might have gone unnoticed.",
+          "ˌɪntərˈvenʃən",
+          "timely intervention",
+          "involvement",
+          "inaction",
+          "intervention by"
+        ],
+        [
+          "unrestricted",
+          "không hạn chế",
+          "The decision does not grant unrestricted permission.",
+          "ˌʌnrɪˈstrɪktɪd",
+          "unrestricted permission",
+          "unlimited",
+          "restricted",
+          "adj + N"
+        ],
+        [
+          "inversion",
+          "đảo ngữ",
+          "Inversion can emphasize a restriction.",
+          "ɪnˈvɜːrʒən",
+          "subject-auxiliary inversion",
+          "inverted order",
+          "normal word order",
+          "inversion after"
+        ],
+        [
+          "auxiliary",
+          "trợ động từ",
+          "Only then did we recognize the issue.",
+          "ɔːɡˈzɪliəri",
+          "auxiliary verb",
+          "helping verb",
+          "main verb (đối chiếu)",
+          "before subject in inversion"
+        ],
+        [
+          "restrictive",
+          "giới hạn",
+          "Only under specific conditions can the plan proceed.",
+          "rɪˈstrɪktɪv",
+          "restrictive expression",
+          "limiting",
+          "permissive",
+          "adj + N"
+        ],
+        [
+          "rarely",
+          "hiếm khi",
+          "Rarely do we encounter such a discrepancy.",
+          "ˈrerli",
+          "rarely encounter",
+          "seldom",
+          "frequently",
+          "initial position triggers inversion"
+        ],
+        [
+          "cleft",
+          "câu chẻ",
+          "It was the cost estimate that changed.",
+          "kleft",
+          "it-cleft construction",
+          "focus construction",
+          "ordinary sentence (đối chiếu)",
+          "cleft with that/who"
+        ],
+        [
+          "focus",
+          "trọng tâm",
+          "What we need to focus on is funding.",
+          "ˈfoʊkəs",
+          "shift the focus",
+          "emphasis",
+          "distraction",
+          "focus on"
+        ],
+        [
+          "criterion",
+          "tiêu chí",
+          "What matters is whether the option meets the criterion.",
+          "kraɪˈtɪriən",
+          "decision criterion",
+          "standard",
+          "—",
+          "criterion for"
+        ],
+        [
+          "secondary",
+          "thứ yếu",
+          "It is the timing risk, not the secondary issues, that matters most.",
+          "ˈsekənderi",
+          "secondary consideration",
+          "subordinate",
+          "primary",
+          "adj + N"
+        ],
+        [
+          "participle",
+          "phân từ",
+          "Having checked the figures, we updated the model.",
+          "ˈpɑːrtəsɪpəl",
+          "present participle",
+          "verb-derived form",
+          "—",
+          "participle clause"
+        ],
+        [
+          "dangling",
+          "treo, thiếu chủ thể phù hợp",
+          "The sentence contains a dangling participle.",
+          "ˈdæŋɡlɪŋ",
+          "dangling participle",
+          "misattached modifier",
+          "—",
+          "dangling modifier"
+        ],
+        [
+          "modifier",
+          "thành phần bổ nghĩa",
+          "The modifier should refer to the correct noun.",
+          "ˈmɑːdəfaɪər",
+          "misplaced modifier",
+          "qualifier",
+          "—",
+          "modifier of"
+        ],
+        [
+          "sequence",
+          "trình tự",
+          "Having confirmed the scope, the team requested estimates.",
+          "ˈsiːkwəns",
+          "sequence of actions",
+          "order",
+          "—",
+          "sequence of"
+        ],
+        [
+          "nominalization",
+          "danh từ hóa",
+          "Nominalization can make report headings concise.",
+          "ˌnɑːmənələˈzeɪʃən",
+          "use nominalization",
+          "noun formation",
+          "—",
+          "nominalization of"
+        ],
+        [
+          "viability",
+          "tính khả thi",
+          "The viability of the project depends on demand.",
+          "ˌvaɪəˈbɪləti",
+          "assess commercial viability",
+          "feasibility",
+          "unviability",
+          "viability of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nếu chúng tôi xác nhận dữ liệu sớm hơn, giờ không phải sửa slide.",
+          "",
+          "If we had confirmed the data earlier, we wouldn't need to revise the slides now.",
+          "Had we confirmed the data earlier, the slides would not need revising now.",
+          "Mixed conditional."
+        ],
+        [
+          "Chỉ sau khi đối chiếu dòng tiền chúng tôi mới hiểu sự chênh lệch.",
+          "",
+          "Only after reconciling the cash flows did we understand the difference.",
+          "We understood the discrepancy only after reconciling the cash flows.",
+          "Inversion."
+        ],
+        [
+          "Chính lịch thu tiền mới là yếu tố giải thích phần lớn chênh lệch.",
+          "",
+          "It was the revised collection schedule that explained most of the discrepancy.",
+          "Most of the difference was attributable to the revised collection schedule.",
+          "It-cleft."
+        ],
+        [
+          "Sau khi xác định nguyên nhân, nhóm cập nhật dự báo.",
+          "",
+          "Having identified the cause, the team updated the forecast.",
+          "After identifying the cause, the team updated the forecast.",
+          "Same subject."
+        ],
+        [
+          "Nhận thấy rủi ro tính trùng, chúng tôi kiểm tra các khoản mục.",
+          "",
+          "Recognizing the risk of double-counting, we checked the items.",
+          "Because we recognized the risk of double-counting, we reviewed the items.",
+          "Participle clause."
+        ],
+        [
+          "Quy trình không chỉ giảm trùng lặp mà còn giúp truy vết thay đổi.",
+          "",
+          "Not only does the procedure reduce duplication, but it also helps track changes.",
+          "The procedure reduces duplicated work and helps trace changes.",
+          "Inversion."
+        ],
+        [
+          "Điều chúng tôi cần là quy trình xác nhận đáng tin cậy.",
+          "",
+          "What we need is a reliable confirmation process.",
+          "We need a dependable process for confirming inputs.",
+          "What-cleft."
+        ],
+        [
+          "Nếu có thay đổi trọng yếu phát sinh, vui lòng thông báo cho chúng tôi.",
+          "",
+          "Should any material changes arise, please notify us.",
+          "If any material changes arise, please let us know.",
+          "Inverted conditional."
+        ],
+        [
+          "Việc xác minh giả định chưa hoàn thành.",
+          "",
+          "Validation of the assumptions is not yet complete.",
+          "We have not finished validating the assumptions.",
+          "Nominalization."
+        ],
+        [
+          "Nhóm có thể tiếp tục miễn là phạm vi được giữ nguyên.",
+          "",
+          "The team can proceed provided that the scope remains unchanged.",
+          "The team can continue as long as the scope stays the same.",
+          "Provided that."
+        ],
+        [
+          "Việc trình hồ sơ phụ thuộc xác nhận chi phí.",
+          "",
+          "The submission is contingent on cost confirmation.",
+          "We can submit the report only after the costs are confirmed.",
+          "on + N"
+        ],
+        [
+          "Chênh lệch có thể đã không được phát hiện.",
+          "",
+          "The discrepancy could have gone unnoticed.",
+          "The difference might have escaped detection.",
+          "remain/go unnoticed"
+        ],
+        [
+          "Trợ động từ đứng trước chủ ngữ trong cấu trúc này.",
+          "",
+          "The auxiliary precedes the subject in this construction.",
+          "The helping verb comes before the subject in this pattern.",
+          "precede + N"
+        ],
+        [
+          "Cách diễn đạt này không chỉ tự nhiên mà còn làm nổi bật ý chính.",
+          "",
+          "Not only does this wording sound natural, but it also makes the main point stand out.",
+          "This wording sounds natural and emphasizes the key message.",
+          "stand out from"
+        ],
+        [
+          "Điều duy nhất chúng ta cần làm là xác minh đầu vào còn lại.",
+          "",
+          "All we need to do is verify the remaining input.",
+          "We just need to verify the remaining input.",
+          "essential for/to"
+        ],
+        [
+          "Lý do chúng tôi cần rà soát thêm là phạm vi đã thay đổi.",
+          "",
+          "The reason we need another review is that the scope has changed.",
+          "We need another review because the scope has changed.",
+          "clarify that"
+        ],
+        [
+          "Mệnh đề phụ đầy đủ có thể rõ hơn.",
+          "",
+          "A full subordinate clause may be clearer.",
+          "An explicit dependent clause may be easier to understand.",
+          "adj + N"
+        ],
+        [
+          "Sự cô đọng không nên làm mơ hồ trách nhiệm.",
+          "",
+          "Concision should not obscure responsibility.",
+          "Shorter wording should still make responsibility clear.",
+          "obscure + N"
+        ],
+        [
+          "Danh từ hóa quá mức có thể che khuất trách nhiệm.",
+          "",
+          "Excessive nominalization can conceal responsibility.",
+          "Too many noun phrases can make it unclear who is responsible.",
+          "conceal + N"
+        ],
+        [
+          "Nhiều danh từ liên tiếp có thể làm tiêu đề khó hiểu.",
+          "",
+          "Several consecutive nouns can make a heading unclear.",
+          "A long chain of nouns can obscure the heading's meaning.",
+          "adj + N"
+        ]
+      ],
+      "paragraph": [
+        "Chỉ sau khi đối chiếu lịch dòng tiền, chúng tôi mới phát hiện nguyên nhân chênh lệch. Chính lịch thu tiền mới làm tăng nhu cầu vốn. Nếu các giả định được xác nhận sớm hơn, giờ chúng tôi không cần sửa báo cáo. Nhận thấy tầm quan trọng của việc kiểm soát phiên bản, nhóm đề xuất quy trình xác nhận mới. Điều quan trọng là quy trình phải làm rõ trách nhiệm của từng bộ phận.",
+        "Only after reconciling the cash flow schedules did we discover the cause of the discrepancy. It is the revised collection schedule that increases funding requirements. If the assumptions had been confirmed earlier, we would not need to revise the report now. Recognizing the importance of version control, the team proposed a revised confirmation process. What matters is that the process clearly defines each department's responsibilities.",
+        "Viết lại bằng câu thông thường, kiểm tra nghĩa, thì và chủ thể không thay đổi."
+      ],
+      "review": true,
+      "sourceDays": [
+        127,
+        128,
+        129,
+        130,
+        131
       ]
     },
     "133": {
@@ -45467,6 +46303,424 @@ window.FLUENT_DATA = {
         "Phân biệt trade-off, opportunity cost, minimum requirement và preference."
       ]
     },
+    "138": {
+      "vi": "Ôn tập 19 – Lập luận, bằng chứng và phản biện",
+      "objectives": [
+        "Xây dựng luận điểm có cơ chế và bằng chứng.",
+        "Đánh giá quan điểm đối lập và giới hạn của dữ liệu.",
+        "Cân nhắc đánh đổi, chi phí cơ hội và kết luận tương xứng."
+      ],
+      "warmup": "5 phút: tự nhớ 5 cấu trúc và 10 cụm từ đã học. Làm bài nghe và dịch độc lập trước khi mở đáp án.",
+      "structures": [
+        [
+          "My central argument is that + clause",
+          "Nêu luận điểm.",
+          "My central argument is that flexibility can reduce implementation risk.",
+          "Luận điểm chính của tôi là tính linh hoạt có thể giảm rủi ro triển khai.",
+          "Central argument."
+        ],
+        [
+          "The evidence indicates/suggests that + clause",
+          "Diễn giải bằng chứng.",
+          "The evidence suggests that buyers are sensitive to the initial payment.",
+          "Bằng chứng cho thấy người mua nhạy cảm với khoản thanh toán ban đầu.",
+          "Calibrate certainty."
+        ],
+        [
+          "This argument overlooks + N",
+          "Chỉ yếu tố bỏ sót.",
+          "This argument overlooks the risk of delayed collections.",
+          "Lập luận này bỏ qua rủi ro thu tiền chậm.",
+          "Focus on claim."
+        ],
+        [
+          "Although X provides insight into Y, it cannot establish Z.",
+          "Phân biệt giá trị và giới hạn.",
+          "Although the analysis provides insight into sensitivity, it cannot establish probabilities.",
+          "Dù phân tích cho thấy độ nhạy, nó không xác định xác suất.",
+          "Although không but."
+        ],
+        [
+          "On balance, + clause",
+          "Kết luận sau cân nhắc.",
+          "On balance, I would favor further analysis over an immediate commitment.",
+          "Xét tổng thể, tôi ưu tiên phân tích thêm thay vì cam kết ngay.",
+          "On balance."
+        ]
+      ],
+      "transcript": "A project team has been asked to assess whether a higher selling price should be introduced for the next phase of a hypothetical residential development. The main argument in favor of the price increase is that the development now offers a wider range of operational amenities than it did during the initial launch. The sales team believes that these improvements could justify a premium.\n\nThere is a reasonable commercial rationale for this argument. Better facilities may improve the living experience and increase the attractiveness of the project to prospective buyers. However, the relationship between improved amenities and achievable selling prices needs to be supported by relevant market evidence. An increase in the quality of the offering does not establish how much extra customers will be prepared to pay.\n\nThe available information includes asking prices at comparable developments, several completed transactions, and interviews with sales agents. A key limitation is that the verified transactions relate mainly to larger units. Their prices may not be representative of the smaller products that will account for a substantial share of the next launch. Asking prices provide useful context, but they cannot be treated as confirmed transactions.\n\nA counterargument is that higher prices could reduce absorption and delay customer receipts. Admittedly, this is a legitimate risk. Nevertheless, the possibility of slower sales does not prove that any increase in price would be commercially unsuccessful. The relevant question is whether the additional revenue would outweigh the financial impact of changes in sales volume, incentives, and collection timing.\n\nOne approach would be to compare several combinations of price and absorption in the financial model. This would show how the projected returns respond to alternative assumptions. However, the scenario analysis would not establish the probability of each outcome. Additional customer research or a limited market test could provide evidence about the actual response.\n\nThe decision also involves an opportunity cost. Retaining the existing price could mean forgoing potential revenue if customers are willing to pay more. Increasing the price without sufficient evidence could create a different cost by weakening demand and extending the funding period. The trade-off should be evaluated in light of the company's priorities and funding constraints.\n\nTaken together, the available evidence supports further investigation of a carefully defined price increase, not an unrestricted change across the entire project. On balance, I would recommend reviewing the comparable transactions and testing the financial implications of a limited adjustment before committing to a wider policy.\n\nThis conclusion is narrower than the original claim that improved amenities justify higher prices. It is also more defensible because it identifies the mechanism, acknowledges counterarguments, explains the limitations of the evidence, and proposes a practical way to resolve the remaining uncertainty. The quality of the argument depends on the connection between these elements rather than the confidence with which the original claim was expressed.",
+      "questions": [
+        [
+          "What supports the argument for higher prices?",
+          "A wider range of operational amenities."
+        ],
+        [
+          "Why does amenity improvement not establish a premium?",
+          "Actual willingness to pay needs evidence."
+        ],
+        [
+          "What is the limitation of verified transactions?",
+          "They mainly concern larger units."
+        ],
+        [
+          "What is the key counterargument?",
+          "Higher prices may slow absorption and collections."
+        ],
+        [
+          "Does scenario analysis estimate probability?",
+          "Not by itself."
+        ],
+        [
+          "What is the opportunity cost of keeping prices unchanged?",
+          "Potential revenue forgone."
+        ],
+        [
+          "What is the alternative risk of raising prices?",
+          "Weaker demand and extended funding."
+        ],
+        [
+          "What narrower recommendation is justified?",
+          "Investigate and test a limited price adjustment."
+        ]
+      ],
+      "vocab": [
+        [
+          "proposition",
+          "mệnh đề, luận điểm",
+          "The proposition needs a clear justification.",
+          "ˌprɑːpəˈzɪʃən",
+          "put forward a proposition",
+          "claim",
+          "—",
+          "proposition that"
+        ],
+        [
+          "premise",
+          "tiền đề",
+          "The argument rests on the premise that demand is uncertain.",
+          "ˈpremɪs",
+          "underlying premise",
+          "assumption",
+          "conclusion (đối chiếu)",
+          "premise that"
+        ],
+        [
+          "mechanism",
+          "cơ chế",
+          "We need to explain the mechanism through which costs could fall.",
+          "ˈmekənɪzəm",
+          "explain the mechanism",
+          "process",
+          "—",
+          "mechanism through which"
+        ],
+        [
+          "coherent",
+          "mạch lạc",
+          "The conclusion should form part of a coherent argument.",
+          "koʊˈhɪrənt",
+          "coherent argument",
+          "logical",
+          "incoherent",
+          "adj + N"
+        ],
+        [
+          "representative",
+          "có tính đại diện",
+          "The sample may not be representative of the target segment.",
+          "ˌreprɪˈzentətɪv",
+          "representative sample",
+          "typical",
+          "unrepresentative",
+          "representative of"
+        ],
+        [
+          "reliability",
+          "độ tin cậy",
+          "We need to assess the reliability of each source.",
+          "rɪˌlaɪəˈbɪləti",
+          "assess source reliability",
+          "dependability",
+          "unreliability",
+          "reliability of"
+        ],
+        [
+          "benchmark",
+          "mốc tham chiếu",
+          "The transaction provides a useful price benchmark.",
+          "ˈbentʃmɑːrk",
+          "establish a benchmark",
+          "reference point",
+          "—",
+          "benchmark for"
+        ],
+        [
+          "incentive",
+          "động cơ, ưu đãi",
+          "Different agents may have different commercial incentives.",
+          "ɪnˈsentɪv",
+          "commercial incentive",
+          "motivation",
+          "disincentive",
+          "incentive to"
+        ],
+        [
+          "counterargument",
+          "lập luận đối lập",
+          "We should address the strongest counterargument.",
+          "ˈkaʊntərˌɑːrɡjəmənt",
+          "present a counterargument",
+          "objection",
+          "supporting argument",
+          "counterargument to"
+        ],
+        [
+          "rebuttal",
+          "lập luận bác bỏ",
+          "The rebuttal should focus on the reasoning.",
+          "rɪˈbʌtəl",
+          "constructive rebuttal",
+          "refutation",
+          "concession (đối chiếu)",
+          "rebuttal to"
+        ],
+        [
+          "concede",
+          "thừa nhận một điểm",
+          "I concede that the proposal has some advantages.",
+          "kənˈsiːd",
+          "concede a point",
+          "acknowledge",
+          "deny",
+          "concede that"
+        ],
+        [
+          "objection",
+          "ý kiến phản đối",
+          "The objection relates to collection timing.",
+          "əbˈdʒekʃən",
+          "raise an objection",
+          "concern",
+          "endorsement",
+          "objection to"
+        ],
+        [
+          "limitation",
+          "giới hạn",
+          "A key limitation is the frequency of the data.",
+          "ˌlɪmɪˈteɪʃən",
+          "acknowledge limitations",
+          "constraint",
+          "—",
+          "limitation of"
+        ],
+        [
+          "scope",
+          "phạm vi",
+          "The conclusion should reflect the scope of the assessment.",
+          "skoʊp",
+          "limited scope",
+          "coverage",
+          "—",
+          "scope of"
+        ],
+        [
+          "generalize",
+          "khái quát hóa",
+          "We cannot generalize the results to every unit type.",
+          "ˈdʒenərəlaɪz",
+          "generalize findings",
+          "extrapolate (gần nghĩa)",
+          "—",
+          "generalize from/to"
+        ],
+        [
+          "granularity",
+          "mức độ chi tiết",
+          "Greater granularity is needed for the funding forecast.",
+          "ˌɡrænjəˈlærəti",
+          "data granularity",
+          "level of detail",
+          "—",
+          "granularity of"
+        ],
+        [
+          "trade-off",
+          "sự đánh đổi",
+          "We need to quantify the main trade-offs.",
+          "ˈtreɪd ɔːf",
+          "weigh trade-offs",
+          "compromise",
+          "—",
+          "between A and B"
+        ],
+        [
+          "opportunity cost",
+          "chi phí cơ hội",
+          "The opportunity cost of waiting may be substantial.",
+          "ˌɑːpərˈtuːnəti kɔːst",
+          "consider opportunity cost",
+          "value of best forgone alternative",
+          "—",
+          "cost of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Luận điểm chính là tiện ích tốt hơn có thể hỗ trợ mức giá cao hơn.",
+          "",
+          "The central argument is that better amenities may support a price premium.",
+          "The main case for higher prices rests on improved amenities.",
+          "Claim."
+        ],
+        [
+          "Giả định này cần được hỗ trợ bằng bằng chứng về sức mua.",
+          "",
+          "This assumption needs to be supported by evidence of purchasing power.",
+          "We need evidence of buyers' ability to pay to substantiate the assumption.",
+          "Evidence."
+        ],
+        [
+          "Một vài giao dịch cao chưa chắc đại diện cho phân khúc.",
+          "",
+          "A few high-priced transactions may not be representative of the segment.",
+          "Several premium sales do not necessarily reflect the segment as a whole.",
+          "Representativeness."
+        ],
+        [
+          "Thừa nhận giá cao hơn có thể làm chậm hấp thụ; tuy nhiên, cần kiểm tra độ nhạy.",
+          "",
+          "Admittedly, higher prices could slow absorption; nevertheless, sensitivity needs to be tested.",
+          "Higher prices may slow sales, but we should assess how sensitive demand is to price.",
+          "Concession."
+        ],
+        [
+          "Lập luận này bỏ qua thời điểm thu tiền.",
+          "",
+          "This argument overlooks collection timing.",
+          "The reasoning fails to account for the timing of cash receipts.",
+          "Rebuttal."
+        ],
+        [
+          "Giới hạn chính là dữ liệu chỉ bao gồm các căn diện tích lớn.",
+          "",
+          "A key limitation is that the data covers only larger units.",
+          "The observations are limited to larger units.",
+          "Limitation."
+        ],
+        [
+          "Kết quả cần được diễn giải có xét đến kích thước mẫu.",
+          "",
+          "The findings should be interpreted in light of the sample size.",
+          "The sample size should be taken into account when interpreting the results.",
+          "In light of."
+        ],
+        [
+          "Phân tích kịch bản không tự nó xác định xác suất.",
+          "",
+          "Scenario analysis does not in itself establish probabilities.",
+          "A scenario test alone cannot determine how likely each outcome is.",
+          "Scope."
+        ],
+        [
+          "Chi phí cơ hội của việc giữ nguyên giá có thể là doanh thu tiềm năng bị bỏ qua.",
+          "",
+          "The opportunity cost of retaining the current price may be potential revenue forgone.",
+          "Keeping prices unchanged may mean giving up additional revenue.",
+          "Opportunity cost."
+        ],
+        [
+          "Xét tổng thể, tôi đề xuất kiểm tra một mức điều chỉnh giới hạn.",
+          "",
+          "On balance, I recommend testing a limited adjustment.",
+          "Taking the factors together, I would suggest a limited trial of the revised price.",
+          "Conclusion."
+        ],
+        [
+          "Gói hạ tầng có thể không chia nhỏ được.",
+          "",
+          "The infrastructure package may be indivisible.",
+          "The infrastructure may need to be delivered as a single package.",
+          "adj + N"
+        ],
+        [
+          "Lập luận hỗ trợ nên đi trước khuyến nghị.",
+          "",
+          "The supporting reasoning should precede the recommendation.",
+          "The recommendation should follow the supporting reasoning.",
+          "precede + N"
+        ],
+        [
+          "Bằng chứng mới có thể phản bác kết luận ban đầu.",
+          "",
+          "New evidence may challenge our initial conclusion.",
+          "The initial conclusion may need reconsidering in light of new evidence.",
+          "challenge + N"
+        ],
+        [
+          "Chúng ta nên điều chỉnh nhận định nếu có bằng chứng tốt hơn.",
+          "",
+          "We should revise our judgment if better evidence becomes available.",
+          "Our view should change when stronger evidence warrants it.",
+          "revise + N"
+        ],
+        [
+          "Ý kiến phản đối giúp chúng tôi tinh chỉnh đề xuất.",
+          "",
+          "The objection helped us refine the proposal.",
+          "The concern allowed us to improve the proposed approach.",
+          "refine + N"
+        ],
+        [
+          "Bất đồng mang tính xây dựng có thể cải thiện quyết định.",
+          "",
+          "Constructive disagreement can improve decisions.",
+          "Productive debate can lead to better decisions.",
+          "adj + N"
+        ],
+        [
+          "Có một lưu ý quan trọng về số liệu vốn.",
+          "",
+          "There is an important caveat regarding the funding figures.",
+          "The funding figures need an important qualification.",
+          "caveat about"
+        ],
+        [
+          "Khả năng áp dụng kết quả cho giai đoạn sau vẫn chưa rõ.",
+          "",
+          "The applicability of the results to later phases remains uncertain.",
+          "It is unclear whether the results apply to subsequent phases.",
+          "applicability to"
+        ],
+        [
+          "Chúng tôi có thể hoãn quyết định đến khi dự toán được xác minh.",
+          "",
+          "We may defer the decision until the estimate is verified.",
+          "We may wait for cost confirmation before deciding.",
+          "defer until"
+        ],
+        [
+          "Xét tổng thể, rà soát thêm có vẻ phù hợp hơn.",
+          "",
+          "On balance, further review appears preferable.",
+          "Taking all factors into account, additional review seems preferable.",
+          "sentence connector"
+        ]
+      ],
+      "paragraph": [
+        "Tôi cho rằng việc tăng giá có thể hợp lý nếu tiện ích mới thực sự tạo thêm giá trị cho người mua. Tuy nhiên, dữ liệu giao dịch hiện tại chưa đại diện cho toàn bộ sản phẩm. Quan ngại về tốc độ bán là hợp lý, dù chưa đủ để bác bỏ đề xuất. Cần cân nhắc cả doanh thu tiềm năng bị bỏ qua và rủi ro thu tiền chậm. Do đó, bằng chứng hiện có hỗ trợ việc kiểm tra một mức tăng giới hạn thay vì áp dụng cho toàn bộ dự án.",
+        "I would argue that a price increase may be justified if new amenities genuinely create additional value for buyers. However, the current transaction data is not representative of the entire product mix. Concerns about absorption are legitimate, although they are insufficient to reject the proposal outright. Both forgone revenue and the risk of delayed collections need to be considered. The available evidence therefore supports testing a limited increase rather than applying it across the entire project.",
+        "Tự trình bày 90 giây theo claim, evidence, counterargument, limitation, trade-off, conclusion."
+      ],
+      "review": true,
+      "sourceDays": [
+        133,
+        134,
+        135,
+        136,
+        137
+      ]
+    },
     "139": {
       "vi": "Diễn đạt các diễn biến kinh tế",
       "objectives": [
@@ -47152,6 +48406,424 @@ window.FLUENT_DATA = {
         "Luyện life-cycle assessment, distribution of benefits và đo lường kết quả."
       ]
     },
+    "144": {
+      "vi": "Ôn tập 20 – Kinh tế, xã hội, công nghệ, đô thị và bền vững",
+      "objectives": [
+        "Kết nối thay đổi kinh tế và hành vi với nhu cầu thực tế.",
+        "Đánh giá chất lượng sống, công nghệ và chi phí vòng đời.",
+        "Diễn đạt tác động đa chiều, không phóng đại tiềm năng."
+      ],
+      "warmup": "5 phút: tự nhớ 5 cấu trúc và 10 cụm từ đã học. Làm bài nghe và dịch độc lập trước khi mở đáp án.",
+      "structures": [
+        [
+          "Against a backdrop of + N, ...",
+          "Nêu bối cảnh.",
+          "Against a backdrop of higher borrowing costs, households may postpone home purchases.",
+          "Trong bối cảnh chi phí vay cao hơn, hộ gia đình có thể trì hoãn mua nhà.",
+          "Backdrop of."
+        ],
+        [
+          "X is increasingly seen as + N/adj",
+          "Nêu thay đổi nhận thức.",
+          "Public space is increasingly seen as essential.",
+          "Không gian công cộng ngày càng được xem là thiết yếu.",
+          "Không suy rộng nếu thiếu dữ liệu."
+        ],
+        [
+          "Rather than replacing X, Y can complement it.",
+          "Phân biệt thay thế và hỗ trợ.",
+          "Rather than replacing professional judgment, technology can complement it.",
+          "Thay vì thay thế nhận định chuyên môn, công nghệ có thể bổ trợ.",
+          "Complement khác compliment."
+        ],
+        [
+          "X is better assessed in terms of + N",
+          "Nêu tiêu chí thực chất.",
+          "Accessibility is better assessed in terms of actual travel time.",
+          "Khả năng tiếp cận nên được đánh giá theo thời gian đi lại thực tế.",
+          "In terms of."
+        ],
+        [
+          "Rather than focusing solely on X, we should consider Y.",
+          "Mở rộng tiêu chí.",
+          "Rather than focusing solely on construction costs, we should consider residents' long-term expenses.",
+          "Thay vì chỉ tập trung chi phí xây dựng, cần xét chi phí dài hạn của cư dân.",
+          "Solely on."
+        ]
+      ],
+      "transcript": "A hypothetical city is considering the development of a new residential district near a planned public transport corridor. The proposal is intended to provide additional housing while improving access to employment and public services. Supporters argue that the district could respond to changing lifestyle preferences and contribute to a more sustainable urban environment. However, several economic and practical conditions need to be examined before these benefits can be assessed confidently.\n\nAgainst a backdrop of higher borrowing costs, some households may be particularly sensitive to total purchase prices and monthly payments. The proposed district could offer more living space than developments closer to the city center, but that advantage may be less important if commuting costs and travel times are significantly higher.\n\nChanges in working arrangements may influence location preferences. Some employees can work remotely for part of the week, potentially reducing the importance of daily commuting. Others must be physically present at their workplaces and may place greater value on reliable transport. Rather than treating all prospective residents as a homogeneous group, the assessment should identify the needs and constraints of different households.\n\nThe availability of local services is another important consideration. Planned shops, schools, and public spaces may contribute to long-term livability, but their benefits depend on completion, operation, and actual accessibility. Infrastructure needs to keep pace with population growth, and facilities should be assessed in terms of realistic travel conditions rather than map distance alone.\n\nTechnology could support the planning process. Automated tools may help consolidate transport information, identify inconsistencies in development schedules, and compare alternative assumptions. Nevertheless, their effectiveness would depend on data quality and appropriate human oversight. A limited pilot could help the planning team evaluate productivity gains without immediately adopting an unverified system across every activity.\n\nThe development's environmental performance also deserves attention. Energy-efficient buildings may require additional upfront expenditure while reducing residents' operating costs over time. These potential savings should be assessed across the life cycle, taking account of maintenance, equipment replacement, and actual usage. It is important to distinguish designed performance from measured environmental outcomes.\n\nTaken together, these considerations suggest that the district's potential should be evaluated through an integrated assessment rather than a single financial or environmental indicator. The analysis should consider housing affordability, accessibility, household needs, service capacity, implementation costs, and long-term performance.\n\nThe proposal may offer a valuable opportunity, but its benefits are contingent on several conditions. A practical recommendation would identify the infrastructure and services required at each development stage, define measurable objectives, and monitor actual outcomes after occupancy. This would help decision-makers evaluate whether the district is meeting its intended economic, social, and environmental objectives rather than assuming that the original development plan guarantees success.",
+      "questions": [
+        [
+          "How might higher borrowing costs affect households?",
+          "Greater sensitivity to total prices and monthly payments."
+        ],
+        [
+          "Why do location preferences vary?",
+          "Different work arrangements and household needs."
+        ],
+        [
+          "How should accessibility be assessed?",
+          "Actual travel conditions, not map distance alone."
+        ],
+        [
+          "What condition applies to planned services?",
+          "Completion, operation and access."
+        ],
+        [
+          "How could technology assist?",
+          "Consolidating information and comparing assumptions."
+        ],
+        [
+          "Why is oversight necessary?",
+          "Outputs depend on data quality and verification."
+        ],
+        [
+          "What should life-cycle assessment include?",
+          "Installation, maintenance, replacement and usage costs."
+        ],
+        [
+          "What does the integrated assessment consider?",
+          "Affordability, access, households, services, costs and performance."
+        ]
+      ],
+      "vocab": [
+        [
+          "borrowing costs",
+          "chi phí vay",
+          "Higher borrowing costs could weaken housing demand.",
+          "ˈbɑːroʊɪŋ kɔːsts",
+          "rising borrowing costs",
+          "cost of debt",
+          "—",
+          "costs of borrowing"
+        ],
+        [
+          "purchasing power",
+          "sức mua",
+          "Inflation can erode purchasing power if wages remain unchanged.",
+          "ˈpɜːrtʃəsɪŋ ˈpaʊər",
+          "erode purchasing power",
+          "buying power",
+          "—",
+          "power of"
+        ],
+        [
+          "liquidity",
+          "thanh khoản",
+          "The company needs sufficient liquidity to meet near-term obligations.",
+          "lɪˈkwɪdəti",
+          "maintain sufficient liquidity",
+          "availability of cash",
+          "illiquidity",
+          "liquidity position"
+        ],
+        [
+          "nominal",
+          "danh nghĩa",
+          "Nominal revenue growth does not necessarily reflect higher sales volumes.",
+          "ˈnɑːmənəl",
+          "nominal revenue growth",
+          "not inflation-adjusted",
+          "real (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "hybrid working",
+          "làm việc kết hợp",
+          "Hybrid working may change commuting patterns.",
+          "ˈhaɪbrɪd ˈwɜːrkɪŋ",
+          "hybrid working arrangements",
+          "partly remote working",
+          "fully on-site (đối chiếu)",
+          "working arrangement"
+        ],
+        [
+          "household circumstances",
+          "hoàn cảnh hộ gia đình",
+          "Preferences vary according to household circumstances.",
+          "ˈhaʊshoʊld ˈsɜːrkəmstænsɪz",
+          "vary by household circumstances",
+          "family situation",
+          "—",
+          "circumstances of"
+        ],
+        [
+          "homogeneous",
+          "đồng nhất",
+          "Younger buyers are not a homogeneous group.",
+          "ˌhoʊməˈdʒiːniəs",
+          "homogeneous group",
+          "uniform",
+          "heterogeneous",
+          "adj + N"
+        ],
+        [
+          "belonging",
+          "cảm giác thuộc về",
+          "Shared spaces can foster a sense of belonging.",
+          "bɪˈlɔːŋɪŋ",
+          "sense of belonging",
+          "connectedness",
+          "alienation",
+          "sense of"
+        ],
+        [
+          "automation",
+          "tự động hóa",
+          "Automation may reduce repetitive data entry.",
+          "ˌɔːtəˈmeɪʃən",
+          "workflow automation",
+          "automated processing",
+          "manual processing",
+          "automation of"
+        ],
+        [
+          "complement",
+          "bổ trợ",
+          "The tool should complement professional judgment.",
+          "ˈkɑːmpləment",
+          "complement human expertise",
+          "supplement",
+          "replace (đối chiếu)",
+          "complement + N"
+        ],
+        [
+          "integrate",
+          "tích hợp",
+          "We need to integrate the tool into the existing workflow.",
+          "ˈɪntəɡreɪt",
+          "integrate into a workflow",
+          "incorporate",
+          "separate",
+          "integrate X into Y"
+        ],
+        [
+          "overlap",
+          "chồng lấn",
+          "We must check for overlap between actual and committed costs.",
+          "ˌoʊvərˈlæp",
+          "overlapping cost figures",
+          "duplication",
+          "separation",
+          "overlap between"
+        ],
+        [
+          "accessibility",
+          "khả năng tiếp cận",
+          "Accessibility should reflect actual travel conditions.",
+          "əkˌsesəˈbɪləti",
+          "assess accessibility",
+          "ease of access",
+          "inaccessibility",
+          "accessibility to/of"
+        ],
+        [
+          "connectivity",
+          "khả năng kết nối",
+          "Improved connectivity may expand access to employment.",
+          "ˌkɑːnekˈtɪvəti",
+          "transport connectivity",
+          "connectedness",
+          "isolation",
+          "connectivity between"
+        ],
+        [
+          "pedestrian",
+          "thuộc người đi bộ",
+          "Safe pedestrian routes can improve daily convenience.",
+          "pəˈdestriən",
+          "pedestrian infrastructure",
+          "walking-related",
+          "vehicular (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "operational",
+          "đang hoạt động",
+          "Only operational facilities provide immediate access.",
+          "ˌɑːpəˈreɪʃənəl",
+          "operational amenities",
+          "in service",
+          "nonoperational",
+          "adj + N"
+        ],
+        [
+          "life-cycle cost",
+          "chi phí vòng đời",
+          "Life-cycle costs should include maintenance and replacement.",
+          "ˈlaɪf ˌsaɪkəl kɔːst",
+          "assess life-cycle costs",
+          "whole-life cost",
+          "initial cost (đối chiếu)",
+          "cost of"
+        ],
+        [
+          "energy-efficient",
+          "tiết kiệm năng lượng",
+          "Energy-efficient equipment may reduce operating expenses.",
+          "ˈenərdʒi ɪˈfɪʃənt",
+          "energy-efficient equipment",
+          "energy-saving",
+          "energy-intensive",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Trong bối cảnh chi phí vay tăng, khách hàng có thể nhạy cảm hơn với khoản thanh toán hằng tháng.",
+          "",
+          "Against a backdrop of rising borrowing costs, buyers may become more sensitive to monthly payments.",
+          "Higher borrowing costs may increase buyers' sensitivity to monthly payments.",
+          "Backdrop."
+        ],
+        [
+          "Tác động của lạm phát phụ thuộc vào mức tăng thu nhập.",
+          "",
+          "The impact of inflation depends on the extent of income growth.",
+          "Inflation's effect depends on how much incomes rise.",
+          "Economic mechanism."
+        ],
+        [
+          "Người làm việc từ xa không phải một nhóm đồng nhất.",
+          "",
+          "Remote workers are not a homogeneous group.",
+          "People who work remotely have diverse needs and circumstances.",
+          "Social nuance."
+        ],
+        [
+          "Sở thích được nêu có thể khác hành vi thực tế.",
+          "",
+          "Stated preferences may differ from actual behavior.",
+          "What people say they prefer may not match what they do.",
+          "Preference vs behavior."
+        ],
+        [
+          "Hạ tầng cần theo kịp tốc độ tăng dân số.",
+          "",
+          "Infrastructure needs to keep pace with population growth.",
+          "Infrastructure capacity should expand in line with population growth.",
+          "Keep pace with."
+        ],
+        [
+          "Lợi ích tương lai phụ thuộc việc các tiện ích đi vào vận hành.",
+          "",
+          "Future benefits are contingent on the facilities becoming operational.",
+          "The benefits will depend on whether and when the amenities open.",
+          "Contingent on."
+        ],
+        [
+          "Công nghệ nên bổ trợ chuyên môn thay vì thay thế nhận định của con người.",
+          "",
+          "Technology should complement expertise rather than replace human judgment.",
+          "Technology should support professional judgment rather than substitute for it.",
+          "Complement."
+        ],
+        [
+          "Nên đo lường năng suất so với chi phí giám sát.",
+          "",
+          "Productivity gains should be measured against oversight costs.",
+          "Efficiency improvements should be assessed in relation to the effort required for supervision.",
+          "Measured against."
+        ],
+        [
+          "Chi phí cần được đánh giá trên toàn bộ vòng đời công trình.",
+          "",
+          "Costs should be assessed over the building's entire life cycle.",
+          "We should evaluate costs throughout the building's life.",
+          "Life cycle."
+        ],
+        [
+          "Cần phân biệt hiệu suất thiết kế với kết quả đo lường thực tế.",
+          "",
+          "We need to distinguish designed performance from measured results.",
+          "Design expectations should not be treated as actual measured outcomes.",
+          "Verification."
+        ],
+        [
+          "Cần xác định các kênh mà qua đó lãi suất ảnh hưởng nhu cầu.",
+          "",
+          "We need to identify the channels through which interest rates affect demand.",
+          "We need to understand how changes in interest rates affect demand.",
+          "channel through which"
+        ],
+        [
+          "Tăng trưởng thu nhập có thể không theo kịp lạm phát.",
+          "",
+          "Income growth may fail to keep pace with inflation.",
+          "Incomes may rise more slowly than consumer prices.",
+          "with + N"
+        ],
+        [
+          "Chưa biết mô hình này có kéo dài hay không.",
+          "",
+          "We do not yet know whether the pattern will persist.",
+          "It remains unclear whether the trend will continue.",
+          "persist over time"
+        ],
+        [
+          "Ràng buộc thực tế có thể lấn át sở thích cá nhân.",
+          "",
+          "Practical constraints can outweigh personal preferences.",
+          "Practical limitations may matter more than individual preferences.",
+          "constraint on"
+        ],
+        [
+          "Thông tin bảo mật phải được xử lý phù hợp.",
+          "",
+          "Confidential information must be handled appropriately.",
+          "Sensitive information requires appropriate safeguards.",
+          "adj + N"
+        ],
+        [
+          "Mức tăng năng suất cần được đánh giá so với chi phí rà soát.",
+          "",
+          "Productivity gains should be measured against review costs.",
+          "We should compare efficiency improvements with the effort needed to review outputs.",
+          "productivity of"
+        ],
+        [
+          "Lợi ích tương lai phụ thuộc hoàn thành đúng hạn.",
+          "",
+          "Future benefits are contingent on timely completion.",
+          "Future benefits depend on the infrastructure being completed on time.",
+          "on + N"
+        ],
+        [
+          "Mức độ đáng sống phụ thuộc nhiều hơn chất lượng từng căn nhà.",
+          "",
+          "Livability depends on more than the quality of individual homes.",
+          "The quality of urban life involves more than individual housing quality.",
+          "livability of"
+        ],
+        [
+          "Bảo trì không đầy đủ có thể làm giảm lợi ích dự kiến.",
+          "",
+          "Inadequate maintenance could reduce expected benefits.",
+          "Poor maintenance may undermine the expected benefits.",
+          "maintenance of"
+        ],
+        [
+          "Nên xác minh kết quả thực tế sau khi cư dân vào ở.",
+          "",
+          "We should verify the actual outcomes after occupancy.",
+          "Measured outcomes should be checked once the building is occupied.",
+          "verify against"
+        ]
+      ],
+      "paragraph": [
+        "Khu đô thị mới có tiềm năng đáp ứng nhu cầu nhà ở và cải thiện kết nối. Tuy nhiên, khả năng chi trả phụ thuộc điều kiện vay và hoàn cảnh hộ gia đình. Tiện ích dự kiến chỉ tạo lợi ích khi thực sự đi vào vận hành và có thể tiếp cận. Công nghệ có thể hỗ trợ phân tích nếu dữ liệu và kết quả được xác minh. Đánh giá bền vững cần xét cả chi phí vòng đời và kết quả thực tế sau khi cư dân vào ở.",
+        "The new district has the potential to meet housing needs and improve connectivity. However, affordability depends on borrowing conditions and household circumstances. Planned amenities provide benefits only when they become operational and accessible. Technology can support the analysis if data and outputs are verified. Sustainability assessment should consider both life-cycle costs and actual outcomes after occupancy.",
+        "Tổng hợp 5 lĩnh vực, giữ rõ điều kiện và phân biệt potential/actual."
+      ],
+      "review": true,
+      "sourceDays": [
+        139,
+        140,
+        141,
+        142,
+        143
+      ]
+    },
     "145": {
       "vi": "Thuyết phục bằng lợi ích và bằng chứng",
       "objectives": [
@@ -48835,6 +50507,495 @@ window.FLUENT_DATA = {
         "Xét toàn bộ, phương án B có lợi thế tương đối nhưng vẫn chưa đạt ngưỡng hiệu quả đầu tư. Kết luận phụ thuộc vào các giả định hiện tại và có thể thay đổi sau khi xác minh chi phí, giá bán và thời điểm phê duyệt. Bằng chứng hiện có hỗ trợ rà soát có trọng tâm thay vì phê duyệt triển khai. Ưu tiên trước mắt là xác nhận các yếu tố trọng yếu, sau đó chạy lại kịch bản. Chúng tôi sẽ đánh giá lại khuyến nghị tại mốc quyết định tiếp theo.",
         "Taken as a whole, Option B has a relative advantage but still falls short of the investment hurdle. The conclusion depends on the current assumptions and may change once costs, selling prices, and approval timing have been verified. The available evidence warrants a focused review rather than implementation approval. The immediate priority is to confirm the critical inputs, after which we will rerun the scenarios. We will reassess the recommendation at the next decision point.",
         "Finding → evidence → limitation → action → decision point."
+      ]
+    },
+    "150": {
+      "vi": "Đánh giá tháng 05 – Advanced Expression & Strategic Discussion",
+      "objectives": [
+        "Tổng hợp cấu trúc B2–C1 để phân tích và lập luận đa chiều.",
+        "Suy luận, phản biện và diễn đạt sắc thái chính xác trong tình huống mới.",
+        "Trình bày khuyến nghị chiến lược, xử lý phản đối và kết luận có điều kiện."
+      ],
+      "warmup": "5 phút: trình bày một quan điểm có điều kiện. Làm bài nghe không nhìn transcript, dịch độc lập và tự đánh giá; ghi âm phần phản biện và kết luận.",
+      "structures": [
+        [
+          "What makes X compelling is + N/clause.",
+          "Nêu lợi thế thuyết phục nhất.",
+          "What makes the proposal compelling is the ability to test demand before committing capital.",
+          "Điều khiến đề xuất đáng cân nhắc là khả năng kiểm tra nhu cầu trước khi cam kết vốn.",
+          "Compelling không có nghĩa chắc chắn thành công."
+        ],
+        [
+          "We may be looking at this from different perspectives.",
+          "Giải thích khác biệt góc nhìn.",
+          "We may be looking at this from different perspectives.",
+          "Có thể chúng ta đang nhìn vấn đề từ các góc độ khác nhau.",
+          "May để tránh quy kết."
+        ],
+        [
+          "What we can say at this stage is that ...",
+          "Giới hạn thông tin.",
+          "What we can say at this stage is that the base-case result falls short of the target.",
+          "Điều chúng tôi có thể nói ở giai đoạn này là kết quả cơ sở thấp hơn mục tiêu.",
+          "Phân biệt confirmed model output và actual result."
+        ],
+        [
+          "The sequencing of X is critical to Y.",
+          "Nhấn trình tự.",
+          "The sequencing of development phases is critical to capital management.",
+          "Thứ tự phát triển các giai đoạn rất quan trọng đối với quản lý vốn.",
+          "Critical to."
+        ],
+        [
+          "The immediate priority is to ..., after which ...",
+          "Chốt hành động theo trình tự.",
+          "The immediate priority is to confirm the costs, after which we will rerun the model.",
+          "Ưu tiên trước mắt là xác nhận chi phí, sau đó chúng tôi sẽ chạy lại mô hình.",
+          "After which liên kết bước trước."
+        ]
+      ],
+      "transcript": "Imagine that an investment committee is reviewing a proposal to accelerate the development of a residential district near a planned transport connection. The project team argues that an earlier launch could help capture demand before competing developments enter the market. It also expects the new infrastructure and planned amenities to strengthen the district's commercial appeal.\n\nThe investment team recognizes the potential benefits but is concerned that several assumptions have not yet been substantiated. The available evidence suggests that accessibility may become an important value driver, although the timing of the transport connection remains uncertain. Higher asking prices at nearby developments are consistent with stronger market expectations, but they do not establish that actual transaction prices have risen by the same amount.\n\nWhat matters most is whether the proposed acceleration improves the project's overall financial outcome without creating an unacceptable funding exposure. Not only would the earlier schedule require additional capital during construction, but it could also increase pressure on the organization's technical resources. From a strategic standpoint, the project should therefore be assessed alongside the company's other planned investments rather than in isolation.\n\nThere is a legitimate counterargument that delaying the launch may result in a missed commercial opportunity. Admittedly, the cost of waiting could be substantial if market conditions improve. Nevertheless, the opportunity cost of delay needs to be weighed against the possibility of committing resources before the critical assumptions have been verified. Even if an earlier launch increases revenue, it does not follow that the project's investment return will necessarily improve.\n\nA key limitation of the current assessment is that the cash flow forecast is prepared on a quarterly basis. The model may not capture temporary funding deficits that arise between major construction payments and customer receipts. In addition, the market study relies on a relatively small number of comparable transactions. Further work is required to establish whether the pricing and absorption assumptions are appropriate for the proposed product mix.\n\nHaving considered these limitations, the investment team recommends a staged approach. A focused review would confirm the legal and technical requirements, validate the construction estimates, and test alternative combinations of pricing, absorption, and collection timing. The team could also investigate a limited initial phase that preserves the option to revise the subsequent development schedule if demand differs from expectations.\n\nThe partner has raised a concern that this additional analysis may delay the investment decision. A diplomatic response would acknowledge the importance of timing while explaining that the proposed review is intended to reduce the risk of a much larger delay after implementation begins. The team could agree on a clearly defined scope, a target completion date, and a decision point rather than allow the review to continue indefinitely.\n\nThe recommendation remains subject to several conditions. Should the revised assessment demonstrate acceptable returns, manageable funding requirements, and a feasible approval schedule, the proposal could be submitted for formal consideration. Otherwise, the team should reassess the development sequence and examine alternatives.\n\nTaken as a whole, the evidence warrants further evaluation rather than immediate implementation approval. This conclusion does not dismiss the strategic opportunity; it distinguishes the potential value of the proposal from the evidence required to justify a commitment. The aim is to make a decision that is commercially informed, financially responsible, and proportionate to the remaining uncertainty.",
+      "questions": [
+        [
+          "What is the project's argument for acceleration?",
+          "Capture demand ahead of competition and benefit from planned infrastructure."
+        ],
+        [
+          "Why are asking prices insufficient?",
+          "They do not establish actual transaction prices."
+        ],
+        [
+          "What is the central decision criterion?",
+          "Overall financial improvement without unacceptable funding exposure."
+        ],
+        [
+          "Why consider the wider portfolio?",
+          "Acceleration competes for capital and technical resources."
+        ],
+        [
+          "What is the counterargument to waiting?",
+          "A possible missed commercial opportunity."
+        ],
+        [
+          "Why may quarterly cash flow underestimate funding needs?",
+          "It misses temporary intra-quarter deficits."
+        ],
+        [
+          "What is the limitation of the market study?",
+          "A relatively small comparable transaction sample."
+        ],
+        [
+          "What does the staged approach include?",
+          "Legal/technical confirmation, cost validation, scenario tests and potential limited phase."
+        ],
+        [
+          "How should the partner's timing objection be addressed?",
+          "Acknowledge it and agree on scope, target date and decision point."
+        ],
+        [
+          "What conditions would justify formal consideration?",
+          "Acceptable returns, funding and approval schedule."
+        ],
+        [
+          "What is the recommendation?",
+          "Further evaluation, not immediate approval."
+        ],
+        [
+          "How does the conclusion handle uncertainty?",
+          "Distinguishes potential benefits from evidence needed for commitment."
+        ]
+      ],
+      "vocab": [
+        [
+          "compelling",
+          "có sức thuyết phục",
+          "We need a compelling reason to change the payment policy.",
+          "kəmˈpelɪŋ",
+          "compelling case",
+          "convincing",
+          "unconvincing",
+          "compelling reason for"
+        ],
+        [
+          "persuade",
+          "thuyết phục",
+          "We should persuade stakeholders with evidence rather than promises.",
+          "pərˈsweɪd",
+          "persuade stakeholders",
+          "convince",
+          "dissuade",
+          "persuade O to V"
+        ],
+        [
+          "conversion",
+          "chuyển đổi",
+          "The trial should measure conversion from reservations to signed contracts.",
+          "kənˈvɜːrʒən",
+          "reservation-to-contract conversion",
+          "transition",
+          "—",
+          "conversion from/to"
+        ],
+        [
+          "eligibility",
+          "điều kiện đủ",
+          "We need to define eligibility for the proposed offer.",
+          "ˌelɪdʒəˈbɪləti",
+          "define eligibility criteria",
+          "qualification",
+          "ineligibility",
+          "eligibility for"
+        ],
+        [
+          "diplomatic",
+          "khéo léo, ngoại giao",
+          "A diplomatic response can be both respectful and firm.",
+          "ˌdɪpləˈmætɪk",
+          "diplomatic response",
+          "tactful",
+          "tactless",
+          "adj + N"
+        ],
+        [
+          "tactful",
+          "tế nhị",
+          "We need a tactful way to raise the concern.",
+          "ˈtæktfəl",
+          "tactful disagreement",
+          "considerate",
+          "tactless",
+          "adj + N"
+        ],
+        [
+          "reluctant",
+          "miễn cưỡng, không muốn",
+          "I would be reluctant to approve the estimate without further evidence.",
+          "rɪˈlʌktənt",
+          "reluctant to endorse",
+          "hesitant",
+          "eager",
+          "reluctant to V"
+        ],
+        [
+          "defensive",
+          "có thái độ phòng thủ",
+          "Personal criticism may make participants defensive.",
+          "dɪˈfensɪv",
+          "become defensive",
+          "self-protective",
+          "receptive",
+          "defensive about"
+        ],
+        [
+          "objection",
+          "ý kiến phản đối",
+          "We should identify the underlying objection before responding.",
+          "əbˈdʒekʃən",
+          "address an objection",
+          "concern",
+          "endorsement",
+          "objection to"
+        ],
+        [
+          "underlying",
+          "nền tảng, thực chất",
+          "The underlying concern may relate to timing rather than cost.",
+          "ˌʌndərˈlaɪɪŋ",
+          "underlying concern",
+          "fundamental",
+          "superficial",
+          "adj + N"
+        ],
+        [
+          "fundamentally",
+          "về căn bản",
+          "We need to establish whether the option is fundamentally unviable.",
+          "ˌfʌndəˈmentəli",
+          "fundamentally unattractive",
+          "essentially",
+          "superficially",
+          "adverb"
+        ],
+        [
+          "assurance",
+          "sự bảo đảm",
+          "We cannot provide an assurance until the costs are verified.",
+          "əˈʃʊrəns",
+          "provide an assurance",
+          "guarantee (mạnh hơn)",
+          "uncertainty",
+          "assurance that"
+        ],
+        [
+          "standalone",
+          "xét độc lập",
+          "A high standalone return may not justify immediate implementation.",
+          "ˈstændəloʊn",
+          "standalone return",
+          "individual",
+          "portfolio-level (đối chiếu)",
+          "adj + N"
+        ],
+        [
+          "portfolio",
+          "danh mục đầu tư",
+          "We need to assess funding requirements across the portfolio.",
+          "pɔːrtˈfoʊlioʊ",
+          "portfolio allocation",
+          "collection of investments",
+          "—",
+          "portfolio of"
+        ],
+        [
+          "sequencing",
+          "sắp xếp thứ tự",
+          "Project sequencing can influence peak funding requirements.",
+          "ˈsiːkwənsɪŋ",
+          "project sequencing",
+          "ordering",
+          "—",
+          "sequencing of"
+        ],
+        [
+          "capability",
+          "năng lực",
+          "The plan must reflect our capability to execute it.",
+          "ˌkeɪpəˈbɪləti",
+          "organizational capability",
+          "ability",
+          "incapability",
+          "capability to/for"
+        ],
+        [
+          "warrant",
+          "đáng, có cơ sở để",
+          "The findings warrant further review, not immediate approval.",
+          "ˈwɔːrənt",
+          "warrant further review",
+          "justify",
+          "—",
+          "warrant + N/V-ing"
+        ],
+        [
+          "synthesis",
+          "sự tổng hợp",
+          "The conclusion should be a synthesis of the main findings.",
+          "ˈsɪnθəsɪs",
+          "synthesis of findings",
+          "integration",
+          "—",
+          "synthesis of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Luận điểm chính là mở bán sớm có thể giúp tận dụng nhu cầu trước khi cạnh tranh tăng.",
+          "",
+          "The central argument is that an earlier launch could help capture demand before competition increases.",
+          "The case for accelerating the launch rests on the possibility of capturing demand ahead of competitors.",
+          "Argument."
+        ],
+        [
+          "Bằng chứng hiện tại phù hợp với giả thuyết kết nối tốt hơn hỗ trợ giá trị, nhưng chưa chứng minh quan hệ nhân quả.",
+          "",
+          "The available evidence is consistent with the hypothesis that improved connectivity supports value, but it does not establish causation.",
+          "The observations support, without proving, the idea that better connectivity creates value.",
+          "Inference."
+        ],
+        [
+          "Giá chào bán cao hơn không nhất thiết hàm ý giá giao dịch đã tăng.",
+          "",
+          "Higher asking prices do not necessarily imply that transaction prices have risen.",
+          "An increase in advertised prices does not establish an increase in agreed sale prices.",
+          "Implication."
+        ],
+        [
+          "Còn quá sớm để khẳng định toàn bộ lợi ích sẽ được hiện thực hóa.",
+          "",
+          "It would be premature to assert that all the benefits will be realized.",
+          "We cannot yet conclude that the full benefits will materialize.",
+          "Hedging."
+        ],
+        [
+          "Điều quan trọng nhất là liệu phương án cải thiện hiệu quả mà không tạo rủi ro vốn không thể chấp nhận hay không.",
+          "",
+          "What matters most is whether the option improves returns without creating unacceptable funding exposure.",
+          "The key question is whether stronger returns can be achieved within acceptable funding constraints.",
+          "Cleft."
+        ],
+        [
+          "Phương án không chỉ yêu cầu thêm vốn mà còn có thể gây áp lực lên nguồn lực kỹ thuật.",
+          "",
+          "Not only does the option require additional capital, but it could also put pressure on technical resources.",
+          "The option requires more capital and may also strain technical resources.",
+          "Inversion."
+        ],
+        [
+          "Nếu dữ liệu được xác nhận sớm hơn, giờ chúng tôi có thể trình khuyến nghị cuối.",
+          "",
+          "If the data had been confirmed earlier, we could submit the final recommendation now.",
+          "Had the data been verified earlier, we would be in a position to submit the final recommendation now.",
+          "Mixed conditional."
+        ],
+        [
+          "Nhận thấy sự không chắc chắn, nhóm đã chuẩn bị thêm một kịch bản bất lợi.",
+          "",
+          "Recognizing the uncertainty, the team prepared an additional downside scenario.",
+          "Because the team recognized the uncertainty, it developed another downside case.",
+          "Participle clause."
+        ],
+        [
+          "Việc đẩy nhanh tiến độ có thể làm tăng nhu cầu vốn.",
+          "",
+          "The acceleration of the schedule could increase funding requirements.",
+          "Accelerating the schedule could raise funding needs.",
+          "Nominalization."
+        ],
+        [
+          "Tôi thừa nhận trì hoãn có thể làm mất cơ hội, nhưng chi phí cơ hội cần được so sánh với rủi ro.",
+          "",
+          "I acknowledge that delay may mean missing an opportunity, but the opportunity cost needs to be weighed against the risks.",
+          "Waiting may carry an opportunity cost, although we must balance it against the risks of proceeding.",
+          "Concession."
+        ],
+        [
+          "Ngay cả khi doanh thu tăng, không thể suy ra IRR sẽ cải thiện.",
+          "",
+          "Even if revenue increases, it does not follow that IRR will improve.",
+          "Higher revenue alone does not guarantee stronger IRR.",
+          "Rebuttal."
+        ],
+        [
+          "Một giới hạn của mô hình là chưa phản ánh dòng tiền trong quý.",
+          "",
+          "A limitation of the model is that it does not capture intra-quarter cash flow movements.",
+          "The model is limited to quarterly data and excludes movements within each quarter.",
+          "Limitation."
+        ],
+        [
+          "Các giao dịch hiện có có thể không đại diện cho phân khúc mục tiêu.",
+          "",
+          "The available transactions may not be representative of the target segment.",
+          "The observed sales may not reflect the target customer group.",
+          "Evidence quality."
+        ],
+        [
+          "Chúng ta cần đánh giá lợi ích hạ tầng theo điều kiện đi vào vận hành thực tế.",
+          "",
+          "We need to assess infrastructure benefits in light of actual operational readiness.",
+          "Infrastructure benefits should be evaluated based on when the facilities become operational.",
+          "Urban development."
+        ],
+        [
+          "Thay vì tối ưu từng dự án riêng lẻ, cần xét nhu cầu vốn toàn danh mục.",
+          "",
+          "Rather than optimizing individual projects in isolation, we need to consider portfolio funding requirements.",
+          "We should assess funding needs across the entire portfolio.",
+          "Strategic thinking."
+        ],
+        [
+          "Tôi hiểu lý do đẩy nhanh tiến độ; tuy nhiên, chúng tôi vẫn cần xác minh chi phí.",
+          "",
+          "I appreciate the rationale for accelerating the schedule; however, we still need to validate the costs.",
+          "I understand the case for an earlier schedule, although cost confirmation remains necessary.",
+          "Diplomacy."
+        ],
+        [
+          "Tôi không muốn suy đoán mức tiết kiệm trước khi xem báo giá.",
+          "",
+          "I would not want to speculate about the savings before reviewing the quotations.",
+          "I would prefer to verify the quotations before estimating the savings.",
+          "Handling objections."
+        ],
+        [
+          "Chúng ta có thể thống nhất phạm vi rà soát và một mốc ra quyết định rõ ràng không?",
+          "",
+          "Could we agree on the scope of the review and a clear decision point?",
+          "Can we define the review scope and agree when the decision will be reconsidered?",
+          "Constructive solution."
+        ],
+        [
+          "Nếu có phát sinh trọng yếu, nhóm sẽ đánh giá lại các kịch bản.",
+          "",
+          "Should any material changes arise, the team will reassess the scenarios.",
+          "If any significant changes occur, the team will review the scenarios again.",
+          "Inverted conditional."
+        ],
+        [
+          "Bằng chứng hiện có hỗ trợ phân tích thêm thay vì phê duyệt triển khai.",
+          "",
+          "The available evidence warrants further evaluation rather than implementation approval.",
+          "The findings justify continued assessment, not immediate implementation.",
+          "Proportionate conclusion."
+        ],
+        [
+          "Cam kết được yêu cầu cần tương xứng với bằng chứng.",
+          "",
+          "The requested commitment should be proportionate to the evidence.",
+          "The strength of the evidence should determine the scale of the commitment.",
+          "proportionate to"
+        ],
+        [
+          "Thử nghiệm có thể đáng thực hiện dù phản ứng ban đầu chưa chắc chắn.",
+          "",
+          "The trial may be worthwhile even if the initial response is uncertain.",
+          "Even if the initial response is uncertain, the trial may still be worth conducting.",
+          "worthwhile to V/V-ing"
+        ],
+        [
+          "Công việc chuẩn bị có thể tiếp tục trong phạm vi đã duyệt.",
+          "",
+          "Preparatory work can continue within the approved scope.",
+          "We can continue preparation as long as it remains within the authorized scope.",
+          "adj + N"
+        ],
+        [
+          "Tôi hy vọng nhóm vẫn sẵn sàng tiếp nhận đề xuất thay thế.",
+          "",
+          "I hope the team will remain receptive to alternative proposals.",
+          "I hope the team will stay open to other options.",
+          "receptive to"
+        ],
+        [
+          "Nên trả lời câu hỏi thay vì lảng tránh.",
+          "",
+          "We should address the question rather than deflect it.",
+          "We should respond to the actual concern instead of changing the subject.",
+          "deflect + N"
+        ]
+      ],
+      "paragraph": [
+        "Tôi ghi nhận cơ hội thương mại của việc mở bán sớm, đặc biệt nếu kết nối hạ tầng được cải thiện. Tuy nhiên, bằng chứng hiện có chưa đủ để khẳng định giá bán và hấp thụ sẽ tăng như dự kiến. Điều quan trọng nhất là liệu lợi ích có lớn hơn tác động của việc tăng nhu cầu vốn và rủi ro triển khai hay không. Mặc dù việc trì hoãn có chi phí cơ hội, chúng tôi cần xác minh các giả định trọng yếu trước khi cam kết vốn. Tôi đề xuất rà soát có trọng tâm, kiểm tra kịch bản bất lợi và thống nhất mốc ra quyết định. Nếu kết quả đáp ứng ngưỡng hiệu quả và giới hạn vốn, phương án có thể được trình phê duyệt chính thức. Xét tổng thể, bằng chứng hiện tại hỗ trợ việc tiếp tục đánh giá thay vì triển khai ngay.",
+        "I acknowledge the commercial opportunity associated with an earlier launch, particularly if infrastructure connectivity improves. However, the available evidence is insufficient to establish that pricing and absorption will improve as expected. What matters most is whether the benefits outweigh the impact of higher funding requirements and execution risks. Although delaying the launch has an opportunity cost, we need to validate the critical assumptions before committing capital. I recommend conducting a focused review, testing a downside scenario, and agreeing on a decision point. Should the results meet the investment hurdle and funding constraints, the option could be submitted for formal approval. Taken as a whole, the current evidence warrants further evaluation rather than immediate implementation.",
+        "Tự chấm 100: nghĩa 30, ngữ pháp 25, tự nhiên 20, từ vựng 15, liên kết 10. Nói 2–3 phút: claim → evidence → counterargument → limitation → strategic recommendation. Trả lời 3 câu hỏi khó; viết lại đoạn theo văn phong Executive Summary. Ghi 3 lỗi cần ưu tiên ôn."
+      ],
+      "review": true,
+      "sourceDays": [
+        145,
+        146,
+        147,
+        148,
+        149,
+        121,
+        122,
+        123,
+        124,
+        125,
+        127,
+        128,
+        129,
+        130,
+        131,
+        133,
+        134,
+        135,
+        136,
+        137,
+        139,
+        140,
+        141,
+        142,
+        143
       ]
     },
     "151": {
