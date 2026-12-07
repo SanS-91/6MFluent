@@ -1182,6 +1182,1138 @@ window.FLUENT_DATA = {
         "Tend to + V; spend time + V-ing; be used to + V-ing. Dùng however để chuyển ý."
       ]
     },
+    "4": {
+      "vi": "Hành động đang diễn ra",
+      "objectives": [
+        "Dùng hiện tại tiếp diễn cho hành động đang xảy ra.",
+        "Phân biệt thói quen với tình huống tạm thời.",
+        "Diễn đạt thay đổi đang diễn ra."
+      ],
+      "warmup": "Ôn: nói 2 câu về việc bạn thường làm và 2 câu về việc đang làm lúc này.",
+      "structures": [
+        [
+          "S + am/is/are + V-ing",
+          "Hành động đang diễn ra.",
+          "I am reviewing a report right now.",
+          "Tôi đang rà soát báo cáo ngay lúc này.",
+          "Không bỏ be."
+        ],
+        [
+          "S + be + V-ing + this week",
+          "Tình huống tạm thời quanh hiện tại.",
+          "She is working from home this week.",
+          "Tuần này cô ấy đang làm việc ở nhà.",
+          "Không nhất thiết xảy ra đúng lúc nói."
+        ],
+        [
+          "S + be + getting/becoming + adj",
+          "Sự thay đổi đang diễn ra.",
+          "The market is becoming more competitive.",
+          "Thị trường đang trở nên cạnh tranh hơn.",
+          "Become + tính từ."
+        ],
+        [
+          "Be + S + V-ing?",
+          "Hỏi về việc đang diễn ra.",
+          "Are you working on the budget?",
+          "Bạn đang làm ngân sách à?",
+          "Đảo be, không dùng do."
+        ],
+        [
+          "S + usually + V, but today + be V-ing",
+          "Đối chiếu thói quen và tình huống hiện tại.",
+          "I usually drive, but today I am taking the bus.",
+          "Tôi thường lái xe nhưng hôm nay đi xe buýt.",
+          "Động từ trạng thái know, need thường không dùng tiếp diễn."
+        ]
+      ],
+      "transcript": "It is Monday morning, and our office is unusually busy. I am working on a project report because we have a meeting tomorrow. My colleague is checking the sales figures, and our manager is speaking with the finance team. We usually finish our reports on Friday, but this week we are following a different schedule. A new employee is joining our team, so I am also helping her get familiar with our files. Meanwhile, the construction team is updating the project timeline. Costs are rising, and customers are becoming more cautious. We are trying to understand these changes before we make a recommendation. I normally have lunch at noon, but today I am eating a little later. I know the team is under pressure, but everyone is doing their best.",
+      "questions": [
+        [
+          "Why is the speaker working on a report?",
+          "There is a meeting tomorrow."
+        ],
+        [
+          "What is the colleague doing?",
+          "Checking the sales figures."
+        ],
+        [
+          "When do they usually finish reports?",
+          "On Friday."
+        ],
+        [
+          "What is changing in the market?",
+          "Costs are rising and customers are becoming more cautious."
+        ],
+        [
+          "Why is the speaker helping a new employee?",
+          "To help her get familiar with the files."
+        ]
+      ],
+      "vocab": [
+        [
+          "right now",
+          "ngay lúc này",
+          "I am working right now.",
+          "raɪt naʊ",
+          "right now; at the moment",
+          "currently",
+          "—",
+          "trạng ngữ"
+        ],
+        [
+          "work on",
+          "làm về",
+          "We are working on a report.",
+          "wɜːrk ɑːn",
+          "work on a project",
+          "deal with",
+          "—",
+          "on + noun"
+        ],
+        [
+          "unusually",
+          "bất thường",
+          "It is unusually busy today.",
+          "ʌnˈjuːʒuəli",
+          "unusually quiet; unusually high",
+          "exceptionally",
+          "usually",
+          "bổ nghĩa tính từ"
+        ],
+        [
+          "follow a schedule",
+          "theo lịch trình",
+          "We follow a weekly schedule.",
+          "ˈfɑːloʊ ə ˈskedʒuːl",
+          "follow a strict schedule",
+          "stick to a schedule",
+          "deviate from a schedule",
+          "schedule for"
+        ],
+        [
+          "get familiar with",
+          "làm quen với",
+          "I am getting familiar with the system.",
+          "ɡet fəˈmɪliər wɪð",
+          "get familiar with a process",
+          "get to know",
+          "—",
+          "with + noun"
+        ],
+        [
+          "meanwhile",
+          "trong lúc đó",
+          "Meanwhile, she is checking costs.",
+          "ˈmiːnwaɪl",
+          "meanwhile, the team...",
+          "in the meantime",
+          "—",
+          "trạng từ nối"
+        ],
+        [
+          "update",
+          "cập nhật",
+          "Please update the timeline.",
+          "ʌpˈdeɪt",
+          "update a report; update a forecast",
+          "revise",
+          "—",
+          "update someone on something"
+        ],
+        [
+          "rise",
+          "tăng",
+          "Costs are rising.",
+          "raɪz",
+          "prices rise; costs rise",
+          "increase",
+          "fall",
+          "rise by/to"
+        ],
+        [
+          "cautious",
+          "thận trọng",
+          "Buyers are becoming cautious.",
+          "ˈkɔːʃəs",
+          "cautious approach",
+          "careful",
+          "reckless",
+          "cautious about"
+        ],
+        [
+          "under pressure",
+          "chịu áp lực",
+          "We are under pressure.",
+          "ˈʌndər ˈpreʃər",
+          "work under pressure",
+          "under stress",
+          "relaxed",
+          "pressure from"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi đang làm báo cáo ngay lúc này.",
+          "be + V-ing",
+          "I am working on a report right now.",
+          "I'm preparing a report at the moment.",
+          "Work on + noun."
+        ],
+        [
+          "Cô ấy đang kiểm tra số liệu bán hàng.",
+          "be + V-ing",
+          "She is checking the sales figures.",
+          "She's reviewing the sales numbers.",
+          "She is."
+        ],
+        [
+          "Họ đang họp với nhóm tài chính.",
+          "be + V-ing",
+          "They are meeting with the finance team.",
+          "They are having a meeting with the finance team.",
+          "Meet with."
+        ],
+        [
+          "Bạn đang làm gì vậy?",
+          "What + be + S + V-ing?",
+          "What are you doing?",
+          "What are you working on?",
+          "Đảo are."
+        ],
+        [
+          "Tuần này tôi đang làm việc ở nhà.",
+          "this week",
+          "I am working from home this week.",
+          "I'm working remotely this week.",
+          "Tình huống tạm thời."
+        ],
+        [
+          "Chi phí đang tăng lên.",
+          "rise",
+          "Costs are rising.",
+          "Costs are increasing.",
+          "Rise không có tân ngữ."
+        ],
+        [
+          "Khách hàng đang trở nên thận trọng hơn.",
+          "become",
+          "Customers are becoming more cautious.",
+          "Customers are getting more cautious.",
+          "More + adjective."
+        ],
+        [
+          "Tôi đang dần làm quen với hệ thống mới.",
+          "get familiar with",
+          "I am getting familiar with the new system.",
+          "I'm getting used to the new system.",
+          "With + noun."
+        ],
+        [
+          "Chúng tôi đang cập nhật tiến độ dự án.",
+          "update",
+          "We are updating the project timeline.",
+          "We are revising the project schedule.",
+          "Timeline hoặc schedule."
+        ],
+        [
+          "Bình thường tôi ăn trưa lúc 12 giờ, nhưng hôm nay tôi ăn muộn hơn.",
+          "usually / today",
+          "I usually have lunch at noon, but today I am eating later.",
+          "I normally eat at noon, but I'm having lunch later today.",
+          "Đổi thì theo ngữ cảnh."
+        ],
+        [
+          "Anh ấy không làm việc tại văn phòng hôm nay.",
+          "",
+          "He is not working at the office today.",
+          "He isn't working in the office today.",
+          "Phủ định be."
+        ],
+        [
+          "Chúng ta đang chờ phản hồi từ khách hàng.",
+          "",
+          "We are waiting for feedback from the client.",
+          "We're waiting for the client's response.",
+          "Wait for."
+        ],
+        [
+          "Tôi biết nhóm đang chịu áp lực.",
+          "",
+          "I know the team is under pressure.",
+          "I know that the team is under pressure.",
+          "Know không dùng tiếp diễn."
+        ],
+        [
+          "Trong lúc đó, cô ấy đang chuẩn bị cuộc họp.",
+          "",
+          "Meanwhile, she is preparing for the meeting.",
+          "In the meantime, she is getting ready for the meeting.",
+          "Prepare for."
+        ],
+        [
+          "Chúng tôi đang cố hiểu những thay đổi trước khi đưa ra quyết định.",
+          "",
+          "We are trying to understand the changes before making a decision.",
+          "We're trying to understand these changes before we decide.",
+          "Before + V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Hôm nay nhóm tôi đang chuẩn bị một báo cáo. Tôi đang kiểm tra số liệu, trong khi đồng nghiệp cập nhật tiến độ. Chi phí đang tăng và khách hàng đang thận trọng hơn. Chúng tôi thường hoàn thành báo cáo vào thứ Sáu, nhưng tuần này đang theo lịch khác. Mọi người đang cố gắng hết sức.",
+        "Today my team is preparing a report. I am checking the figures while my colleague is updating the timeline. Costs are rising and customers are becoming more cautious. We usually finish reports on Friday, but this week we are following a different schedule. Everyone is doing their best.",
+        "Phân biệt hiện tại đơn và tiếp diễn; dùng while để nối hai hành động."
+      ]
+    },
+    "5": {
+      "vi": "Cảm xúc và trạng thái",
+      "objectives": [
+        "Phân biệt bored/boring, tired/tiring và interested/interesting.",
+        "Dùng feel, seem và be + tính từ.",
+        "Giải thích nguyên nhân cảm xúc bằng cấu trúc tự nhiên."
+      ],
+      "warmup": "Nói 3 câu về cảm xúc hôm nay. Thử phân biệt I feel bored và The meeting is boring.",
+      "structures": [
+        [
+          "S + feel(s) + adjective",
+          "Diễn đạt cảm giác.",
+          "I feel tired after work.",
+          "Tôi cảm thấy mệt sau giờ làm.",
+          "Feel + tính từ."
+        ],
+        [
+          "S + be + adjective-ed",
+          "Cảm xúc của người trải nghiệm.",
+          "I am interested in this topic.",
+          "Tôi quan tâm đến chủ đề này.",
+          "Interested in."
+        ],
+        [
+          "S + be + adjective-ing",
+          "Tính chất gây cảm xúc.",
+          "The topic is interesting.",
+          "Chủ đề này thú vị.",
+          "Người cũng có thể interesting nếu gây hứng thú."
+        ],
+        [
+          "S + be worried/excited about + N/V-ing",
+          "Nêu điều gây cảm xúc.",
+          "I am worried about missing the deadline.",
+          "Tôi lo về việc trễ hạn.",
+          "About + V-ing."
+        ],
+        [
+          "S + make(s) + O + adjective",
+          "Nêu tác động lên cảm xúc.",
+          "Exercise makes me feel better.",
+          "Tập thể dục khiến tôi thấy khá hơn.",
+          "Make + O + V hoặc adjective."
+        ]
+      ],
+      "transcript": "Yesterday was a tiring day. I had several meetings and felt exhausted by the time I got home. I wanted to study English, but I was worried that I would not have enough energy. Instead of giving up, I took a short break and listened to a short conversation. The topic was interesting, and I felt more relaxed after a few minutes. Sometimes I get frustrated when I cannot express my thoughts clearly. My friend tells me not to be embarrassed about making mistakes. She believes that practice makes us more confident. Today I feel much better. I am excited about learning new expressions, and I am pleased with the progress I am making. I still find some exercises challenging, but I no longer feel discouraged by every mistake.",
+      "questions": [
+        [
+          "How did the speaker feel after work?",
+          "Exhausted."
+        ],
+        [
+          "What did the speaker do instead of giving up?",
+          "Took a break and listened to a conversation."
+        ],
+        [
+          "When does the speaker get frustrated?",
+          "When unable to express thoughts clearly."
+        ],
+        [
+          "What does the friend advise?",
+          "Not to be embarrassed about mistakes."
+        ],
+        [
+          "How does the speaker feel today?",
+          "Better, excited and pleased with progress."
+        ]
+      ],
+      "vocab": [
+        [
+          "exhausted",
+          "kiệt sức",
+          "I feel exhausted.",
+          "ɪɡˈzɔːstɪd",
+          "completely exhausted",
+          "worn out",
+          "energized",
+          "exhausted after"
+        ],
+        [
+          "tiring",
+          "gây mệt",
+          "It was a tiring day.",
+          "ˈtaɪərɪŋ",
+          "tiring journey",
+          "exhausting",
+          "refreshing",
+          "a tiring + noun"
+        ],
+        [
+          "worried",
+          "lo lắng",
+          "I am worried about work.",
+          "ˈwɜːrid",
+          "worried about a deadline",
+          "anxious",
+          "reassured",
+          "about + noun/V-ing"
+        ],
+        [
+          "relaxed",
+          "thư giãn",
+          "I feel relaxed.",
+          "rɪˈlækst",
+          "feel relaxed",
+          "at ease",
+          "tense",
+          "relaxed about"
+        ],
+        [
+          "frustrated",
+          "bực bội",
+          "I get frustrated easily.",
+          "ˈfrʌstreɪtɪd",
+          "frustrated with progress",
+          "annoyed",
+          "satisfied",
+          "with/by/about"
+        ],
+        [
+          "express thoughts",
+          "diễn đạt suy nghĩ",
+          "I express my thoughts clearly.",
+          "ɪkˈspres θɔːts",
+          "express an opinion",
+          "put thoughts into words",
+          "—",
+          "express thoughts about"
+        ],
+        [
+          "embarrassed",
+          "ngượng ngùng",
+          "I feel embarrassed.",
+          "ɪmˈberəst",
+          "embarrassed about a mistake",
+          "self-conscious",
+          "unashamed",
+          "about/by"
+        ],
+        [
+          "confident",
+          "tự tin",
+          "She feels confident.",
+          "ˈkɑːnfədənt",
+          "confident in my ability",
+          "self-assured",
+          "insecure",
+          "confident about/in"
+        ],
+        [
+          "pleased",
+          "hài lòng",
+          "I am pleased with the result.",
+          "pliːzd",
+          "pleased with progress",
+          "satisfied",
+          "displeased",
+          "with/about; pleased to"
+        ],
+        [
+          "challenging",
+          "đầy thử thách",
+          "The task is challenging.",
+          "ˈtʃælɪndʒɪŋ",
+          "challenging task",
+          "demanding",
+          "easy",
+          "challenging for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi cảm thấy mệt sau giờ làm.",
+          "feel + adj",
+          "I feel tired after work.",
+          "I am tired after work.",
+          "Tired chỉ cảm xúc."
+        ],
+        [
+          "Cuộc họp khá nhàm chán.",
+          "-ing",
+          "The meeting is quite boring.",
+          "The meeting is rather dull.",
+          "Boring gây chán."
+        ],
+        [
+          "Tôi cảm thấy chán khi ở nhà cả ngày.",
+          "-ed",
+          "I feel bored when I stay home all day.",
+          "I get bored staying home all day.",
+          "Bored là cảm xúc."
+        ],
+        [
+          "Tôi rất quan tâm đến chủ đề này.",
+          "interested in",
+          "I am very interested in this topic.",
+          "This topic really interests me.",
+          "In + noun."
+        ],
+        [
+          "Bài tập này khá thú vị.",
+          "interesting",
+          "This exercise is quite interesting.",
+          "I find this exercise quite interesting.",
+          "Find + O + adj."
+        ],
+        [
+          "Tôi lo về việc không hoàn thành đúng hạn.",
+          "worried about",
+          "I am worried about not finishing on time.",
+          "I'm concerned that I may not finish on time.",
+          "About + V-ing."
+        ],
+        [
+          "Tôi thấy thư giãn hơn sau khi nghỉ một chút.",
+          "relaxed",
+          "I feel more relaxed after taking a short break.",
+          "I feel more at ease after a short break.",
+          "After + V-ing."
+        ],
+        [
+          "Đừng ngượng ngùng vì mắc lỗi.",
+          "embarrassed",
+          "Don't be embarrassed about making mistakes.",
+          "There is no need to feel embarrassed about mistakes.",
+          "About."
+        ],
+        [
+          "Tôi hài lòng với tiến bộ của mình.",
+          "pleased with",
+          "I am pleased with my progress.",
+          "I'm happy with the progress I have made.",
+          "Progress không đếm được."
+        ],
+        [
+          "Tôi thấy nhiệm vụ này đầy thử thách.",
+          "find + O + adj",
+          "I find this task challenging.",
+          "This task is challenging for me.",
+          "Không thêm is sau find O."
+        ],
+        [
+          "Tập luyện giúp tôi tự tin hơn.",
+          "",
+          "Practice makes me more confident.",
+          "Practicing helps me feel more confident.",
+          "Make + O + adj."
+        ],
+        [
+          "Tôi rất hào hứng với việc học những cụm từ mới.",
+          "",
+          "I am excited about learning new expressions.",
+          "I'm looking forward to learning new expressions.",
+          "Excited about."
+        ],
+        [
+          "Đôi khi tôi bực bội vì không thể diễn đạt suy nghĩ rõ ràng.",
+          "",
+          "Sometimes I get frustrated because I cannot express my thoughts clearly.",
+          "I sometimes feel frustrated when I cannot express myself clearly.",
+          "Express oneself."
+        ],
+        [
+          "Ngày hôm qua thật mệt mỏi.",
+          "",
+          "Yesterday was a tiring day.",
+          "Yesterday was exhausting.",
+          "Tiring gây mệt."
+        ],
+        [
+          "Tôi không còn cảm thấy nản lòng vì mọi lỗi sai.",
+          "",
+          "I no longer feel discouraged by every mistake.",
+          "I don't let every mistake discourage me anymore.",
+          "No longer trước động từ thường."
+        ]
+      ],
+      "paragraph": [
+        "Hôm qua tôi có một ngày rất mệt mỏi. Tôi cảm thấy kiệt sức khi về nhà. Tuy nhiên, bài nghe tiếng Anh rất thú vị và giúp tôi thư giãn. Đôi khi tôi lo lắng về việc mắc lỗi, nhưng tôi đang trở nên tự tin hơn. Tôi hài lòng với tiến bộ của mình.",
+        "Yesterday was a very tiring day. I felt exhausted when I got home. However, the English listening passage was interesting and helped me relax. Sometimes I worry about making mistakes, but I am becoming more confident. I am pleased with my progress.",
+        "Chú ý tiring/tired, interesting/interested và các giới từ."
+      ]
+    },
+    "7": {
+      "vi": "Kể lại sự việc đã xảy ra",
+      "objectives": [
+        "Dùng quá khứ đơn với động từ có quy tắc và bất quy tắc.",
+        "Đặt câu phủ định và câu hỏi với did.",
+        "Kể lại sự kiện theo thứ tự."
+      ],
+      "warmup": "Ôn: kể ba việc bạn đã làm hôm qua.",
+      "structures": [
+        [
+          "S + V-ed / irregular past",
+          "Hành động đã kết thúc.",
+          "I finished the report yesterday.",
+          "Tôi hoàn thành báo cáo hôm qua.",
+          "Finish → finished; go → went."
+        ],
+        [
+          "S + was/were + adj/noun",
+          "Trạng thái quá khứ.",
+          "The meeting was useful.",
+          "Cuộc họp hữu ích.",
+          "Was/were theo chủ ngữ."
+        ],
+        [
+          "S + did not + V",
+          "Phủ định quá khứ.",
+          "We did not receive the file.",
+          "Chúng tôi không nhận được file.",
+          "Sau did dùng nguyên mẫu."
+        ],
+        [
+          "Did + S + V?",
+          "Hỏi việc đã xảy ra.",
+          "Did you send the email?",
+          "Bạn đã gửi email chưa?",
+          "Không dùng sent sau did."
+        ],
+        [
+          "First / then / after that / finally",
+          "Kể theo trình tự.",
+          "First I checked the figures, then I sent the report.",
+          "Đầu tiên tôi kiểm tra số liệu, sau đó gửi báo cáo.",
+          "Các động từ thống nhất quá khứ."
+        ]
+      ],
+      "transcript": "Last Thursday, I attended a meeting about a new project. I arrived at the office early and checked the latest figures before the meeting. Our manager introduced the proposal, and the sales team explained its assumptions. At first, I did not understand one of the payment terms, so I asked a question. A colleague showed me the updated schedule. We discussed several options and agreed to review the costs again. After the meeting, I went back to my desk and prepared a short summary. I sent it to the team before lunch. In the afternoon, I received some comments and made a few changes. The day was busy, but I learned a lot from the discussion. Finally, I left the office at six and had dinner with a friend.",
+      "questions": [
+        [
+          "When did the meeting take place?",
+          "Last Thursday."
+        ],
+        [
+          "What did the speaker do before the meeting?",
+          "Checked the latest figures."
+        ],
+        [
+          "Why did the speaker ask a question?",
+          "One payment term was unclear."
+        ],
+        [
+          "What did the team agree to do?",
+          "Review costs again."
+        ],
+        [
+          "When did the speaker send the summary?",
+          "Before lunch."
+        ]
+      ],
+      "vocab": [
+        [
+          "arrive",
+          "đến",
+          "I arrived early.",
+          "əˈraɪv",
+          "arrive on time",
+          "reach (đến)",
+          "leave",
+          "arrive at/in"
+        ],
+        [
+          "introduce",
+          "giới thiệu",
+          "She introduced the proposal.",
+          "ˌɪntrəˈduːs",
+          "introduce a topic",
+          "present",
+          "—",
+          "introduce X to Y"
+        ],
+        [
+          "proposal",
+          "đề xuất",
+          "We discussed the proposal.",
+          "prəˈpoʊzəl",
+          "submit a proposal",
+          "suggestion",
+          "—",
+          "proposal for/to"
+        ],
+        [
+          "assumption",
+          "giả định",
+          "They explained the assumptions.",
+          "əˈsʌmpʃən",
+          "key assumption",
+          "premise",
+          "—",
+          "assumption about/that"
+        ],
+        [
+          "payment term",
+          "điều khoản thanh toán",
+          "Check the payment terms.",
+          "ˈpeɪmənt tɜːrm",
+          "flexible payment terms",
+          "payment condition",
+          "—",
+          "terms of payment"
+        ],
+        [
+          "agree",
+          "đồng ý",
+          "We agreed to review costs.",
+          "əˈɡriː",
+          "agree on a plan",
+          "accept",
+          "disagree",
+          "agree with/on/to"
+        ],
+        [
+          "summary",
+          "bản tóm tắt",
+          "I prepared a summary.",
+          "ˈsʌməri",
+          "brief summary",
+          "overview",
+          "—",
+          "summary of"
+        ],
+        [
+          "receive",
+          "nhận",
+          "I received an email.",
+          "rɪˈsiːv",
+          "receive feedback",
+          "get",
+          "send",
+          "receive from"
+        ],
+        [
+          "make changes",
+          "chỉnh sửa",
+          "I made a few changes.",
+          "meɪk ˈtʃeɪndʒɪz",
+          "make minor changes",
+          "revise",
+          "leave unchanged",
+          "changes to"
+        ],
+        [
+          "finally",
+          "cuối cùng",
+          "Finally, I left.",
+          "ˈfaɪnəli",
+          "finally finish",
+          "eventually",
+          "initially",
+          "trạng từ nối"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi đến văn phòng sớm hôm qua.",
+          "past simple",
+          "I arrived at the office early yesterday.",
+          "I got to the office early yesterday.",
+          "Arrive at."
+        ],
+        [
+          "Cô ấy đã gửi email vào buổi sáng.",
+          "irregular verb",
+          "She sent the email in the morning.",
+          "She emailed us in the morning.",
+          "Send → sent."
+        ],
+        [
+          "Cuộc họp rất hữu ích.",
+          "was",
+          "The meeting was very useful.",
+          "It was a very helpful meeting.",
+          "Was."
+        ],
+        [
+          "Chúng tôi không nhận được báo cáo.",
+          "did not",
+          "We did not receive the report.",
+          "We didn't get the report.",
+          "Receive nguyên mẫu."
+        ],
+        [
+          "Bạn đã kiểm tra số liệu chưa?",
+          "Did",
+          "Did you check the figures?",
+          "Did you review the numbers?",
+          "Did + check."
+        ],
+        [
+          "Quản lý giới thiệu đề xuất mới.",
+          "introduce",
+          "The manager introduced the new proposal.",
+          "The manager presented the new proposal.",
+          "Introduced."
+        ],
+        [
+          "Tôi đã hỏi một câu về điều khoản thanh toán.",
+          "payment term",
+          "I asked a question about the payment terms.",
+          "I asked about the payment terms.",
+          "About."
+        ],
+        [
+          "Chúng tôi đồng ý rà soát chi phí lần nữa.",
+          "agree to",
+          "We agreed to review the costs again.",
+          "We agreed to take another look at the costs.",
+          "Agree to + V."
+        ],
+        [
+          "Sau cuộc họp tôi chuẩn bị bản tóm tắt.",
+          "summary",
+          "After the meeting, I prepared a summary.",
+          "I wrote a summary after the meeting.",
+          "After + noun."
+        ],
+        [
+          "Tôi nhận được phản hồi vào buổi chiều.",
+          "receive",
+          "I received feedback in the afternoon.",
+          "I got some feedback in the afternoon.",
+          "Feedback không đếm được."
+        ],
+        [
+          "Anh ấy đã đi về nhà lúc sáu giờ.",
+          "",
+          "He went home at six.",
+          "He left for home at six.",
+          "Go home không to."
+        ],
+        [
+          "Họ không đồng ý với đề xuất.",
+          "",
+          "They did not agree with the proposal.",
+          "They disagreed with the proposal.",
+          "Agree with."
+        ],
+        [
+          "Ngày hôm qua chúng tôi có ba cuộc họp.",
+          "",
+          "We had three meetings yesterday.",
+          "There were three meetings yesterday.",
+          "Have → had."
+        ],
+        [
+          "Tôi kiểm tra số liệu rồi gửi báo cáo.",
+          "",
+          "I checked the figures and then sent the report.",
+          "After checking the figures, I sent the report.",
+          "Then chỉ trình tự."
+        ],
+        [
+          "Cuối cùng, chúng tôi thực hiện một vài điều chỉnh.",
+          "",
+          "Finally, we made a few changes.",
+          "In the end, we made a few adjustments.",
+          "Make → made."
+        ]
+      ],
+      "paragraph": [
+        "Thứ Năm tuần trước, tôi tham dự một cuộc họp về dự án mới. Quản lý giới thiệu đề xuất và nhóm bán hàng giải thích các giả định. Tôi không hiểu một điều khoản nên đã hỏi thêm. Sau cuộc họp tôi chuẩn bị bản tóm tắt và gửi cho nhóm. Buổi chiều tôi nhận phản hồi và thực hiện một vài điều chỉnh.",
+        "Last Thursday, I attended a meeting about a new project. The manager introduced the proposal and the sales team explained the assumptions. I did not understand one term, so I asked for clarification. After the meeting, I prepared a summary and sent it to the team. In the afternoon, I received feedback and made a few changes.",
+        "Duy trì quá khứ đơn; chú ý sent, made, did not + V."
+      ]
+    },
+    "8": {
+      "vi": "Bối cảnh và hành động trong quá khứ",
+      "objectives": [
+        "Dùng quá khứ tiếp diễn để mô tả bối cảnh.",
+        "Kết hợp when/while với quá khứ đơn.",
+        "Phân biệt hành động kéo dài và sự kiện xen vào."
+      ],
+      "warmup": "Ôn: kể một việc xảy ra hôm qua và một việc bạn đang làm khi nó xảy ra.",
+      "structures": [
+        [
+          "S + was/were + V-ing",
+          "Hành động đang diễn ra ở một thời điểm quá khứ.",
+          "I was working at eight last night.",
+          "Tôi đang làm việc lúc 8 giờ tối qua.",
+          "Was/were + V-ing."
+        ],
+        [
+          "While + S + was/were V-ing, S + V-ed",
+          "Một sự kiện xảy ra trong khi hành động kéo dài.",
+          "While I was cooking, the phone rang.",
+          "Trong lúc tôi nấu ăn, điện thoại reo.",
+          "Rang là quá khứ ring."
+        ],
+        [
+          "S + was/were V-ing when + S + V-ed",
+          "Sự kiện xen vào.",
+          "I was reading when she called.",
+          "Tôi đang đọc thì cô ấy gọi.",
+          "When nối sự kiện."
+        ],
+        [
+          "While + S + was/were V-ing, S + was/were V-ing",
+          "Hai hành động song song.",
+          "While I was writing, she was checking the figures.",
+          "Trong lúc tôi viết, cô ấy kiểm tra số liệu.",
+          "Cả hai kéo dài."
+        ],
+        [
+          "Was/Were + S + V-ing?",
+          "Hỏi về hành động tại thời điểm quá khứ.",
+          "Were you sleeping when I called?",
+          "Bạn đang ngủ khi tôi gọi à?",
+          "Không dùng did cùng was."
+        ]
+      ],
+      "transcript": "At about nine yesterday morning, I was reviewing a report when my phone rang. It was a colleague from the project team. She was trying to find an updated cost estimate, but she could not locate the file. While we were talking, I was searching through our shared folder. Suddenly, I found an email that contained the latest version. I sent it to her immediately. Meanwhile, our manager was preparing for a meeting with a partner. A few minutes later, the internet connection stopped working. Several people were trying to reconnect while the IT team was checking the problem. Fortunately, the connection returned before the meeting began. When I finally finished my report, it was almost noon. I felt relieved because the morning had been more complicated than expected.",
+      "questions": [
+        [
+          "What was the speaker doing when the phone rang?",
+          "Reviewing a report."
+        ],
+        [
+          "What was the colleague looking for?",
+          "An updated cost estimate."
+        ],
+        [
+          "Where did the speaker find the latest version?",
+          "In an email."
+        ],
+        [
+          "What happened to the internet?",
+          "The connection stopped working."
+        ],
+        [
+          "How did the speaker feel at noon?",
+          "Relieved."
+        ]
+      ],
+      "vocab": [
+        [
+          "ring",
+          "reo",
+          "The phone rang.",
+          "rɪŋ",
+          "phone rings",
+          "sound",
+          "—",
+          "ring someone (call)"
+        ],
+        [
+          "locate",
+          "tìm vị trí",
+          "I could not locate the file.",
+          "ˈloʊkeɪt",
+          "locate a document",
+          "find",
+          "lose track of",
+          "locate + noun"
+        ],
+        [
+          "search through",
+          "tìm kỹ trong",
+          "I searched through the folder.",
+          "sɜːrtʃ θruː",
+          "search through emails",
+          "look through",
+          "—",
+          "through + noun"
+        ],
+        [
+          "contain",
+          "chứa",
+          "The email contained a link.",
+          "kənˈteɪn",
+          "contain information",
+          "include",
+          "exclude",
+          "contain + noun"
+        ],
+        [
+          "immediately",
+          "ngay lập tức",
+          "She replied immediately.",
+          "ɪˈmiːdiətli",
+          "respond immediately",
+          "right away",
+          "later",
+          "trạng từ"
+        ],
+        [
+          "connection",
+          "kết nối",
+          "The connection stopped working.",
+          "kəˈnekʃən",
+          "internet connection",
+          "link",
+          "disconnection",
+          "connection to"
+        ],
+        [
+          "reconnect",
+          "kết nối lại",
+          "We tried to reconnect.",
+          "ˌriːkəˈnekt",
+          "reconnect to Wi-Fi",
+          "restore connection",
+          "disconnect",
+          "reconnect to"
+        ],
+        [
+          "fortunately",
+          "may mắn thay",
+          "Fortunately, it worked.",
+          "ˈfɔːrtʃənətli",
+          "fortunately for us",
+          "luckily",
+          "unfortunately",
+          "trạng từ câu"
+        ],
+        [
+          "relieved",
+          "nhẹ nhõm",
+          "I felt relieved.",
+          "rɪˈliːvd",
+          "feel relieved",
+          "reassured",
+          "worried",
+          "relieved about/to"
+        ],
+        [
+          "complicated",
+          "phức tạp",
+          "It was complicated.",
+          "ˈkɑːmpləkeɪtɪd",
+          "complicated process",
+          "complex",
+          "simple",
+          "complicated for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi đang đọc báo cáo lúc 9 giờ sáng hôm qua.",
+          "was + V-ing",
+          "I was reading a report at nine yesterday morning.",
+          "I was reviewing a report at nine yesterday morning.",
+          "Thời điểm quá khứ."
+        ],
+        [
+          "Điện thoại reo khi tôi đang nấu ăn.",
+          "when",
+          "The phone rang when I was cooking.",
+          "While I was cooking, the phone rang.",
+          "Rang là sự kiện."
+        ],
+        [
+          "Tôi đang làm việc thì cô ấy gọi.",
+          "was ... when",
+          "I was working when she called.",
+          "She called while I was working.",
+          "While với hành động kéo dài."
+        ],
+        [
+          "Trong lúc tôi viết, cô ấy đang kiểm tra số liệu.",
+          "while",
+          "While I was writing, she was checking the figures.",
+          "I was writing while she was checking the numbers.",
+          "Hai hành động song song."
+        ],
+        [
+          "Bạn đang ngủ khi tôi gọi à?",
+          "Were",
+          "Were you sleeping when I called?",
+          "Were you asleep when I called?",
+          "Đảo were."
+        ],
+        [
+          "Cô ấy đang tìm bản dự toán chi phí mới.",
+          "look for",
+          "She was looking for the updated cost estimate.",
+          "She was trying to find the latest cost estimate.",
+          "Look for."
+        ],
+        [
+          "Tôi đang tìm trong thư mục dùng chung.",
+          "search through",
+          "I was searching through the shared folder.",
+          "I was looking through the shared folder.",
+          "Through."
+        ],
+        [
+          "Tôi tìm thấy email chứa phiên bản mới nhất.",
+          "contain",
+          "I found an email that contained the latest version.",
+          "I found an email with the latest version.",
+          "Contained."
+        ],
+        [
+          "Tôi gửi tài liệu cho cô ấy ngay lập tức.",
+          "immediately",
+          "I sent her the document immediately.",
+          "I sent the document to her right away.",
+          "Send O O."
+        ],
+        [
+          "Trong lúc đó, quản lý đang chuẩn bị cuộc họp.",
+          "meanwhile",
+          "Meanwhile, the manager was preparing for a meeting.",
+          "In the meantime, our manager was getting ready for a meeting.",
+          "Prepare for."
+        ],
+        [
+          "Kết nối internet ngừng hoạt động khi chúng tôi đang nói chuyện.",
+          "",
+          "The internet connection stopped working while we were talking.",
+          "We were talking when the internet went down.",
+          "Stop + V-ing."
+        ],
+        [
+          "Một vài người đang cố kết nối lại.",
+          "",
+          "Several people were trying to reconnect.",
+          "A few people were attempting to reconnect.",
+          "Were số nhiều."
+        ],
+        [
+          "May mắn thay, kết nối trở lại trước cuộc họp.",
+          "",
+          "Fortunately, the connection returned before the meeting.",
+          "Luckily, the internet was back before the meeting.",
+          "Fortunately đầu câu."
+        ],
+        [
+          "Tôi không làm việc lúc bạn gọi.",
+          "",
+          "I was not working when you called.",
+          "I wasn't working when you called.",
+          "Was not."
+        ],
+        [
+          "Tôi cảm thấy nhẹ nhõm khi hoàn thành báo cáo.",
+          "",
+          "I felt relieved when I finished the report.",
+          "I was relieved to finish the report.",
+          "Sự kiện đã hoàn tất."
+        ]
+      ],
+      "paragraph": [
+        "Sáng hôm qua tôi đang rà soát báo cáo thì điện thoại reo. Đồng nghiệp đang tìm bản dự toán chi phí mới. Trong khi chúng tôi nói chuyện, tôi tìm trong thư mục dùng chung. Tôi tìm thấy tài liệu và gửi ngay cho cô ấy. Tôi cảm thấy nhẹ nhõm khi vấn đề được giải quyết.",
+        "Yesterday morning, I was reviewing a report when my phone rang. A colleague was looking for the updated cost estimate. While we were talking, I was searching through the shared folder. I found the document and sent it to her immediately. I felt relieved when the problem was resolved.",
+        "Dùng tiếp diễn cho bối cảnh, đơn cho sự kiện chính."
+      ]
+    },
     "31": {
       "vi": "Mệnh đề quan hệ – bổ sung thông tin trong câu",
       "objectives": [
