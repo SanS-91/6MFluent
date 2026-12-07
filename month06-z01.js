@@ -688,14 +688,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Ý tôi muốn nói về hiệu quả là khả năng truyền đạt nhanh một ý hoàn chỉnh.",
         "",
         "What I mean by efficiency is the ability to communicate a complete idea quickly.",
-        "",
+        "By efficiency, I mean being able to get a complete message across quickly.",
         "by + noun; is + noun/clause"
       ],
       [
         "Vấn đề không hẳn là thiếu vốn từ mà chủ yếu là thiếu luyện truy xuất.",
         "",
         "It is not so much a lack of vocabulary as a lack of retrieval practice.",
-        "",
+        "The main issue is retrieval practice rather than vocabulary size.",
         "hai vế song song"
       ],
       [
@@ -1037,14 +1037,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Kết luận chỉ có giá trị trong chừng mực các mẫu có thể so sánh.",
         "",
         "The conclusion is valid only to the extent that the samples are comparable.",
-        "",
+        "The conclusion holds only insofar as the samples can be compared.",
         "+ clause"
       ],
       [
         "Chi phí cao hơn góp phần vào sự suy giảm chứ không phải là nguyên nhân duy nhất.",
         "",
         "Higher costs contributed to the decline rather than causing it on their own.",
-        "",
+        "Higher costs were one contributor to the decline, not its sole cause.",
         "to + noun/V-ing"
       ],
       [
@@ -1386,14 +1386,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Công ty phải có khả năng đáp ứng các nghĩa vụ khi đến hạn.",
         "",
         "The company must be able to meet its obligations as they fall due.",
-        "",
+        "The company needs sufficient liquidity to pay its obligations when they become due.",
         "as + clause"
       ],
       [
         "Điều còn chưa giải quyết là liệu nhà cung cấp thứ hai có đồng ý không.",
         "",
         "What remains unresolved is whether the second supplier will agree.",
-        "",
+        "The outstanding question is whether the second supplier will agree.",
         "is + noun clause"
       ],
       [
@@ -1735,14 +1735,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Đáng phân biệt một lỗi thực sự với một lựa chọn văn phong.",
         "",
         "It is worth distinguishing an actual error from a stylistic choice.",
-        "",
+        "We should differentiate genuine mistakes from stylistic preferences.",
         "worth + V-ing"
       ],
       [
         "Không phải mọi cách diễn đạt khác đều cần được sửa.",
         "",
         "Not every alternative wording warrants a correction.",
-        "",
+        "Some alternative formulations are perfectly acceptable and do not need correcting.",
         "warrant + noun/V-ing"
       ],
       [
@@ -1801,21 +1801,21 @@ Object.assign(window.FLUENT_DATA.lessons, {
     "warmup": "Không xem Structures trước khi làm 8 câu.",
     "structures": [
       [
-        "Reformulate the message",
+        "S + have/has not claimed that + clause",
         "Giữ độ chắc chắn.",
         "I haven't said that the price increase will definitely work.",
         "Tôi chưa nói rằng việc tăng giá chắc chắn sẽ hiệu quả.",
         "I'm not claiming that the price increase is guaranteed to work."
       ],
       [
-        "Reformulate the message",
+        "That is not quite what + clause",
         "Mềm hơn You're wrong.",
         "That's not quite what I meant.",
         "Điều đó không hẳn là ý tôi muốn nói.",
         "That's not exactly the point I was making."
       ],
       [
-        "Reformulate the message",
+        "If + present, S + could + V",
         "Giữ could.",
         "If sales volumes decline, collections could slow down.",
         "Nếu lượng bán giảm, các khoản thu có thể chậm hơn.",
@@ -2084,14 +2084,14 @@ Object.assign(window.FLUENT_DATA.lessons, {
         "Nếu chuyên viên nêu quan điểm trước, có thể đã tránh được hiểu nhầm.",
         "",
         "Had the analyst stated her position first, the misunderstanding might have been avoided.",
-        "",
+        "If the analyst had led with her position, the misunderstanding might have been prevented.",
         "đảo ngữ điều kiện loại 3"
       ],
       [
         "Điều không nên suy ra là mô hình dự báo một kết quả chắc chắn.",
         "",
         "What should not be inferred is that the model predicts a certain outcome.",
-        "",
+        "We should not conclude that the model predicts a definite outcome.",
         "what-clause + is that"
       ],
       [
