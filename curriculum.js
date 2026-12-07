@@ -30120,6 +30120,1354 @@ window.FLUENT_DATA = {
         "Đọc lại như phần mở đầu cuộc họp; giữ cách diễn đạt trực tiếp và chuyên nghiệp."
       ]
     },
+    "92": {
+      "vi": "Vai trò, trách nhiệm và phạm vi công việc",
+      "objectives": [
+        "Mô tả trách nhiệm cá nhân và bộ phận.",
+        "Phân biệt chịu trách nhiệm, phụ trách và phối hợp.",
+        "Làm rõ quyền quyết định và phạm vi hỗ trợ."
+      ],
+      "warmup": "5 phút: nói 3 câu về công việc theo chủ đề hôm nay, không nhìn đáp án. Ghi lại một cụm từ bạn chưa biết diễn đạt.",
+      "structures": [
+        [
+          "be responsible for + N/V-ing",
+          "Nêu trách nhiệm.",
+          "I'm responsible for reviewing the financial assumptions.",
+          "Tôi chịu trách nhiệm rà soát các giả định tài chính.",
+          "For + V-ing."
+        ],
+        [
+          "be in charge of + N/V-ing",
+          "Phụ trách một phạm vi.",
+          "She's in charge of the budgeting process.",
+          "Cô ấy phụ trách quy trình lập ngân sách.",
+          "In charge of."
+        ],
+        [
+          "oversee + N",
+          "Giám sát tổng thể.",
+          "My team oversees the model updates.",
+          "Nhóm tôi giám sát việc cập nhật mô hình.",
+          "Không thêm on."
+        ],
+        [
+          "work with A to + V",
+          "Phối hợp để đạt mục tiêu.",
+          "We work with Finance to reconcile the actual figures.",
+          "Chúng tôi phối hợp với Finance để đối chiếu số liệu thực tế.",
+          "Reconcile A with B."
+        ],
+        [
+          "fall within/outside the scope of + N",
+          "Thuộc/ngoài phạm vi.",
+          "Approval falls outside the scope of my team's responsibilities.",
+          "Việc phê duyệt nằm ngoài phạm vi của nhóm tôi.",
+          "Scope of."
+        ]
+      ],
+      "transcript": "When a development project involves several departments and an external partner, it is important to establish clear responsibilities. Our investment team maintains the feasibility study, but we do not generate every assumption ourselves. Sales is responsible for the pricing strategy and sales forecast. The construction team provides the cost estimate and the construction schedule. Finance confirms actual cash movements and the funding arrangements.\n\nMy role is to bring these inputs together in a consistent model. I oversee the updates, review the underlying assumptions, and assess how proposed changes affect the expected returns. I also work with the relevant teams to reconcile actual results with the approved plan. If an assumption is inconsistent with another input, I raise the issue with the person responsible rather than change the figure without agreement.\n\nThere is an important distinction between preparing an assessment and approving a decision. Our team can recommend a preferred option based on financial analysis, but the final approval rests with the authorized decision-makers. Similarly, the project team is accountable for delivering the agreed schedule, while we assess the implications of any changes to that schedule.\n\nLast month, we clarified the ownership of several recurring tasks. Previously, everyone assumed that someone else was checking the handover dates. As a result, different reports contained different assumptions. We agreed that the project management team would own the master schedule and notify us whenever an important milestone changed. We would then update the feasibility study and explain the financial impact.\n\nClear ownership does not mean working in isolation. For a complex proposal, several teams may need to contribute before anyone can reach a reliable conclusion. The purpose of defining responsibilities is to make collaboration easier, not to create barriers. When we know who provides the information, who reviews it, and who makes the decision, we spend less time resolving misunderstandings and more time improving the quality of the analysis.",
+      "questions": [
+        [
+          "Who provides the pricing strategy?",
+          "Sales."
+        ],
+        [
+          "What does Finance confirm?",
+          "Actual cash movements and funding arrangements."
+        ],
+        [
+          "What does the speaker do with inconsistent inputs?",
+          "Raises the issue with the responsible person."
+        ],
+        [
+          "Who grants final approval?",
+          "Authorized decision-makers."
+        ],
+        [
+          "Why were handover dates inconsistent?",
+          "Ownership of the schedule was unclear."
+        ],
+        [
+          "What is the purpose of clear ownership?",
+          "Improve collaboration and quality."
+        ]
+      ],
+      "vocab": [
+        [
+          "responsibility",
+          "trách nhiệm",
+          "I take responsibility for the review.",
+          "rɪˌspɑːnsəˈbɪləti",
+          "take responsibility for",
+          "duty",
+          "—",
+          "for + N/V-ing"
+        ],
+        [
+          "accountable",
+          "chịu trách nhiệm giải trình",
+          "The manager is accountable for delivery.",
+          "əˈkaʊntəbəl",
+          "be accountable for delivery",
+          "answerable",
+          "—",
+          "for/to"
+        ],
+        [
+          "oversee",
+          "giám sát",
+          "She oversees the review.",
+          "ˌoʊvərˈsiː",
+          "oversee a process",
+          "supervise",
+          "—",
+          "oversee + N"
+        ],
+        [
+          "ownership",
+          "trách nhiệm đầu mối",
+          "We clarified ownership of the schedule.",
+          "ˈoʊnərʃɪp",
+          "clear task ownership",
+          "accountability",
+          "—",
+          "ownership of"
+        ],
+        [
+          "scope",
+          "phạm vi",
+          "That is outside our scope.",
+          "skoʊp",
+          "scope of responsibilities",
+          "extent",
+          "—",
+          "scope of"
+        ],
+        [
+          "reconcile",
+          "đối chiếu, làm khớp",
+          "We reconcile actuals with forecasts.",
+          "ˈrekənsaɪl",
+          "reconcile actuals with forecasts",
+          "match; check differences",
+          "—",
+          "A with B"
+        ],
+        [
+          "underlying",
+          "cơ sở, nền tảng",
+          "Check the underlying assumptions.",
+          "ˌʌndərˈlaɪɪŋ",
+          "underlying assumption",
+          "fundamental",
+          "superficial",
+          "adj + N"
+        ],
+        [
+          "authorized",
+          "được ủy quyền",
+          "Only authorized staff can approve it.",
+          "ˈɔːθəraɪzd",
+          "authorized decision-maker",
+          "approved",
+          "unauthorized",
+          "authorized to V"
+        ],
+        [
+          "rest with",
+          "thuộc về (trách nhiệm)",
+          "The decision rests with management.",
+          "rest wɪð",
+          "approval rests with management",
+          "be the responsibility of",
+          "—",
+          "with + person"
+        ],
+        [
+          "recurring",
+          "định kỳ, lặp lại",
+          "This is a recurring task.",
+          "rɪˈkɜːrɪŋ",
+          "recurring task",
+          "repeated",
+          "one-off",
+          "adj + N"
+        ],
+        [
+          "master schedule",
+          "tiến độ tổng thể",
+          "The team maintains the master schedule.",
+          "ˈmæstər ˈskedʒuːl",
+          "maintain the master schedule",
+          "overall schedule",
+          "—",
+          "schedule for"
+        ],
+        [
+          "notify",
+          "thông báo",
+          "Notify us of any change.",
+          "ˈnoʊtəfaɪ",
+          "notify stakeholders",
+          "inform",
+          "—",
+          "notify O of/about"
+        ],
+        [
+          "contribute",
+          "đóng góp",
+          "Each team contributes to the review.",
+          "kənˈtrɪbjuːt",
+          "contribute to the review",
+          "participate",
+          "—",
+          "to + N/V-ing"
+        ],
+        [
+          "in isolation",
+          "riêng lẻ",
+          "We cannot work in isolation.",
+          "ɪn ˌaɪsəˈleɪʃən",
+          "work in isolation",
+          "independently",
+          "collaboratively",
+          "fixed phrase"
+        ],
+        [
+          "barrier",
+          "rào cản",
+          "Unclear roles create barriers.",
+          "ˈbæriər",
+          "remove barriers to collaboration",
+          "obstacle",
+          "facilitator",
+          "barrier to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi chịu trách nhiệm rà soát các giả định tài chính.",
+          "be responsible for + N/V-ing",
+          "I'm responsible for reviewing the financial assumptions.",
+          "My responsibilities include reviewing the financial assumptions.",
+          "For + V-ing."
+        ],
+        [
+          "Cô ấy phụ trách quy trình lập ngân sách.",
+          "be in charge of + N/V-ing",
+          "She's in charge of the budgeting process.",
+          "She oversees the budgeting process.",
+          "In charge of."
+        ],
+        [
+          "Nhóm tôi giám sát việc cập nhật mô hình.",
+          "oversee + N",
+          "My team oversees the model updates.",
+          "My team supervises the model update process.",
+          "Không thêm on."
+        ],
+        [
+          "Chúng tôi phối hợp với Finance để đối chiếu số liệu thực tế.",
+          "work with A to + V",
+          "We work with Finance to reconcile the actual figures.",
+          "We collaborate with Finance on actuals reconciliation.",
+          "Reconcile A with B."
+        ],
+        [
+          "Việc phê duyệt nằm ngoài phạm vi của nhóm tôi.",
+          "fall within/outside the scope of + N",
+          "Approval falls outside the scope of my team's responsibilities.",
+          "My team is not responsible for granting approval.",
+          "Scope of."
+        ],
+        [
+          "Bộ phận bán hàng cung cấp dự báo doanh số.",
+          "",
+          "Sales provides the sales forecast.",
+          "The sales forecast is prepared by the sales team.",
+          "Department name."
+        ],
+        [
+          "Quyết định cuối cùng thuộc về ban lãnh đạo.",
+          "",
+          "The final decision rests with management.",
+          "Management has the final decision-making authority.",
+          "Rest with."
+        ],
+        [
+          "Chúng tôi cần xác định đầu mối cho từng giả định.",
+          "",
+          "We need to establish ownership of each assumption.",
+          "We need to identify who owns each assumption.",
+          "Ownership of."
+        ],
+        [
+          "Nhóm xây dựng chịu trách nhiệm giải trình về tiến độ thi công.",
+          "",
+          "The construction team is accountable for the construction schedule.",
+          "The construction team is accountable for delivering the agreed schedule.",
+          "Accountable for."
+        ],
+        [
+          "Hãy thông báo cho chúng tôi nếu mốc bàn giao thay đổi.",
+          "",
+          "Please notify us if the handover milestone changes.",
+          "Please inform us of any change to the handover date.",
+          "Notify O."
+        ],
+        [
+          "Tôi không thay đổi dữ liệu khi chưa thống nhất với bộ phận phụ trách.",
+          "",
+          "I don't change the data without agreement from the responsible department.",
+          "I only revise the figures after confirming them with the relevant team.",
+          "Without + N."
+        ],
+        [
+          "Phạm vi công việc không bao gồm phê duyệt hợp đồng.",
+          "",
+          "The scope of work does not include contract approval.",
+          "Contract approval is outside our scope of work.",
+          "Scope of."
+        ],
+        [
+          "Mỗi bộ phận đóng góp vào đánh giá tổng thể.",
+          "",
+          "Each department contributes to the overall assessment.",
+          "Every team provides input for the overall assessment.",
+          "Contribute to."
+        ],
+        [
+          "Chúng tôi cần phân biệt người lập và người phê duyệt.",
+          "",
+          "We need to distinguish the preparer from the approver.",
+          "We need to separate preparation and approval responsibilities.",
+          "Distinguish A from B."
+        ],
+        [
+          "Việc phân công rõ ràng giúp tránh trùng lặp công việc.",
+          "",
+          "Clear allocation of responsibilities helps avoid duplicated work.",
+          "Clearly defined roles reduce duplication of effort.",
+          "Avoid + N/V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Nhóm tôi phụ trách cập nhật nghiên cứu khả thi. Các bộ phận chuyên môn cung cấp giả định và chịu trách nhiệm về độ chính xác của chúng. Chúng tôi đối chiếu dữ liệu thực tế với kế hoạch và đánh giá tác động của thay đổi. Việc phê duyệt cuối cùng thuộc về cấp có thẩm quyền. Phân công rõ ràng giúp các bộ phận phối hợp hiệu quả hơn.",
+        "My team is responsible for updating feasibility studies. The relevant departments provide the assumptions and are accountable for their accuracy. We reconcile actual data with the plan and assess the impact of changes. Final approval rests with the authorized decision-makers. Clear responsibilities help departments collaborate more effectively.",
+        "Phân biệt responsible for, accountable for, oversee và approval rests with."
+      ]
+    },
+    "93": {
+      "vi": "Báo cáo tiến độ công việc",
+      "objectives": [
+        "Trình bày việc đã hoàn thành, đang làm và chưa hoàn thành.",
+        "Nêu vấn đề tồn đọng, nguyên nhân và bước tiếp theo.",
+        "Sử dụng thì phù hợp trong progress update."
+      ],
+      "warmup": "5 phút: nói 3 câu về công việc theo chủ đề hôm nay, không nhìn đáp án. Ghi lại một cụm từ bạn chưa biết diễn đạt.",
+      "structures": [
+        [
+          "We've completed + N / V-ing",
+          "Nêu kết quả đã đạt.",
+          "We've completed the revenue review.",
+          "Chúng tôi đã hoàn thành rà soát doanh thu.",
+          "Present perfect."
+        ],
+        [
+          "We're currently working on + N",
+          "Nêu việc đang thực hiện.",
+          "We're currently working on the cash flow forecast.",
+          "Chúng tôi đang cập nhật dự báo dòng tiền.",
+          "Currently + V-ing."
+        ],
+        [
+          "X is still pending",
+          "Nêu việc còn chờ.",
+          "Cost confirmation is still pending.",
+          "Xác nhận chi phí vẫn đang chờ.",
+          "Pending = chưa hoàn tất."
+        ],
+        [
+          "We're on track to + V",
+          "Đánh giá khả năng đúng kế hoạch.",
+          "We're on track to finish by Friday.",
+          "Chúng tôi đang đúng tiến độ để hoàn thành vào thứ Sáu.",
+          "On track to."
+        ],
+        [
+          "The next step is to + V",
+          "Nêu hành động tiếp theo.",
+          "The next step is to run the alternative scenarios.",
+          "Bước tiếp theo là chạy các kịch bản thay thế.",
+          "To V."
+        ]
+      ],
+      "transcript": "Here is a brief update on the feasibility study review. We've completed the reconciliation of actual results through the end of the previous quarter and incorporated the latest sales forecast into the model. The revenue assumptions have been reviewed internally, and we have identified two areas where the revised plan differs from the approved version.\n\nWe're currently working on the construction cost section. The construction team has provided a preliminary estimate, but confirmation of several infrastructure items is still pending. We have included those amounts in the working model and flagged them as unconfirmed. We do not intend to treat the current results as final until the relevant team has verified the inputs.\n\nSo far, the analysis is progressing broadly in line with our original timeline. However, the updated handover schedule arrived later than anticipated. This has created some additional work because the timing of revenue recognition and cash collections needs to be checked against the revised milestones. We have assigned one analyst to focus on the schedule reconciliation while the rest of the team continues reviewing the cost assumptions.\n\nOur next step is to run the base case and two alternative scenarios. We expect to complete the first round of calculations by Wednesday, provided that the remaining cost information is available by Tuesday afternoon. We will then prepare a short variance bridge explaining the main changes in projected returns.\n\nAt this stage, we are still on track to share a preliminary version by Friday. The final version will depend on confirmation of the outstanding inputs and the outcome of the internal review. If we identify a material issue during the scenario analysis, we will raise it immediately rather than wait until the scheduled meeting.\n\nFor the next progress update, I will focus on three items: the status of the remaining assumptions, the results of the scenarios, and any implications for the approval timeline. This should give the team a clear view of both the progress made and the decisions that still need attention.",
+      "questions": [
+        [
+          "What has been completed?",
+          "Actuals reconciliation and revenue review."
+        ],
+        [
+          "What is still pending?",
+          "Confirmation of infrastructure costs."
+        ],
+        [
+          "What arrived late?",
+          "Updated handover schedule."
+        ],
+        [
+          "How has the team handled the extra work?",
+          "Assigned an analyst to reconcile the schedule."
+        ],
+        [
+          "What is the condition for Wednesday calculations?",
+          "Cost information by Tuesday afternoon."
+        ],
+        [
+          "What is expected Friday?",
+          "A preliminary version."
+        ]
+      ],
+      "vocab": [
+        [
+          "incorporate",
+          "tích hợp",
+          "We incorporated the new forecast.",
+          "ɪnˈkɔːrpəreɪt",
+          "incorporate updated inputs",
+          "include",
+          "exclude",
+          "incorporate X into Y"
+        ],
+        [
+          "working model",
+          "mô hình đang xử lý",
+          "Use the working model.",
+          "ˈwɜːrkɪŋ ˈmɑːdəl",
+          "update the working model",
+          "draft model",
+          "approved model",
+          "model for"
+        ],
+        [
+          "pending",
+          "đang chờ",
+          "Approval is still pending.",
+          "ˈpendɪŋ",
+          "pending confirmation",
+          "outstanding",
+          "completed",
+          "pending + N"
+        ],
+        [
+          "flag",
+          "đánh dấu lưu ý",
+          "Flag the item as unconfirmed.",
+          "flæɡ",
+          "flag an issue",
+          "highlight",
+          "—",
+          "flag X as Y"
+        ],
+        [
+          "in line with",
+          "phù hợp với",
+          "Progress is in line with the plan.",
+          "ɪn laɪn wɪð",
+          "in line with the timeline",
+          "consistent with",
+          "out of line with",
+          "with + N"
+        ],
+        [
+          "anticipated",
+          "đã dự kiến",
+          "Costs were higher than anticipated.",
+          "ænˈtɪsəpeɪtɪd",
+          "later than anticipated",
+          "expected",
+          "unexpected",
+          "adj/past participle"
+        ],
+        [
+          "assign",
+          "phân công",
+          "We assigned the task to an analyst.",
+          "əˈsaɪn",
+          "assign an analyst",
+          "allocate",
+          "—",
+          "assign X to Y"
+        ],
+        [
+          "outstanding",
+          "còn tồn đọng",
+          "Two inputs are outstanding.",
+          "aʊtˈstændɪŋ",
+          "outstanding inputs",
+          "unresolved",
+          "completed",
+          "adj + N"
+        ],
+        [
+          "on track",
+          "đúng tiến độ",
+          "We're on track for Friday.",
+          "ɑːn træk",
+          "be on track to finish",
+          "on schedule",
+          "behind schedule",
+          "to V/for N"
+        ],
+        [
+          "round",
+          "vòng, đợt",
+          "We completed the first round.",
+          "raʊnd",
+          "first round of calculations",
+          "stage",
+          "—",
+          "round of"
+        ],
+        [
+          "variance bridge",
+          "phân tích cầu nối chênh lệch",
+          "The bridge explains the changes.",
+          "ˈveriəns brɪdʒ",
+          "prepare a variance bridge",
+          "variance reconciliation",
+          "—",
+          "bridge between"
+        ],
+        [
+          "material",
+          "trọng yếu",
+          "Raise material issues early.",
+          "məˈtɪriəl",
+          "material issue",
+          "significant",
+          "immaterial",
+          "material to"
+        ],
+        [
+          "preliminary",
+          "sơ bộ",
+          "This is preliminary.",
+          "prɪˈlɪməneri",
+          "preliminary version",
+          "initial",
+          "final",
+          "adj + N"
+        ],
+        [
+          "progress update",
+          "báo cáo tiến độ",
+          "Here's a progress update.",
+          "ˈprɑːɡres ˈʌpdeɪt",
+          "give a progress update",
+          "status update",
+          "—",
+          "update on"
+        ],
+        [
+          "implication",
+          "hàm ý, tác động",
+          "Assess the implications for timing.",
+          "ˌɪmpləˈkeɪʃən",
+          "implications for approval",
+          "consequence",
+          "—",
+          "for + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng tôi đã hoàn thành rà soát doanh thu.",
+          "We've completed + N / V-ing",
+          "We've completed the revenue review.",
+          "We've finished reviewing revenue.",
+          "Present perfect."
+        ],
+        [
+          "Chúng tôi đang cập nhật dự báo dòng tiền.",
+          "We're currently working on + N",
+          "We're currently working on the cash flow forecast.",
+          "We're currently updating the cash flow forecast.",
+          "Currently + V-ing."
+        ],
+        [
+          "Xác nhận chi phí vẫn đang chờ.",
+          "X is still pending",
+          "Cost confirmation is still pending.",
+          "We're still waiting for cost confirmation.",
+          "Pending = chưa hoàn tất."
+        ],
+        [
+          "Chúng tôi đang đúng tiến độ để hoàn thành vào thứ Sáu.",
+          "We're on track to + V",
+          "We're on track to finish by Friday.",
+          "We expect to finish on schedule by Friday.",
+          "On track to."
+        ],
+        [
+          "Bước tiếp theo là chạy các kịch bản thay thế.",
+          "The next step is to + V",
+          "The next step is to run the alternative scenarios.",
+          "Next, we'll test the alternative scenarios.",
+          "To V."
+        ],
+        [
+          "Chúng tôi đã tích hợp kế hoạch bán hàng mới vào mô hình.",
+          "",
+          "We've incorporated the new sales plan into the model.",
+          "The model now includes the updated sales plan.",
+          "Incorporate into."
+        ],
+        [
+          "Một số hạng mục hạ tầng vẫn cần xác nhận.",
+          "",
+          "Several infrastructure items still require confirmation.",
+          "Confirmation of several infrastructure items remains pending.",
+          "Pending."
+        ],
+        [
+          "Tôi đã đánh dấu các giả định chưa được xác nhận.",
+          "",
+          "I've flagged the unconfirmed assumptions.",
+          "I've marked the assumptions that haven't been confirmed.",
+          "Flag."
+        ],
+        [
+          "Tiến độ nhìn chung phù hợp với kế hoạch ban đầu.",
+          "",
+          "Progress is broadly in line with the original plan.",
+          "We're generally progressing as planned.",
+          "Broadly."
+        ],
+        [
+          "Dữ liệu đến muộn hơn dự kiến.",
+          "",
+          "The data arrived later than anticipated.",
+          "We received the data later than expected.",
+          "Past simple."
+        ],
+        [
+          "Chúng tôi phân công một chuyên viên rà soát lịch bàn giao.",
+          "",
+          "We've assigned an analyst to review the handover schedule.",
+          "An analyst has been assigned to check the handover schedule.",
+          "Assign O to V."
+        ],
+        [
+          "Chúng tôi dự kiến hoàn thành vòng tính toán đầu tiên vào thứ Tư.",
+          "",
+          "We expect to complete the first round of calculations by Wednesday.",
+          "The first round of calculations should be complete by Wednesday.",
+          "By Wednesday."
+        ],
+        [
+          "Kết quả cuối phụ thuộc vào thông tin còn thiếu.",
+          "",
+          "The final results depend on the outstanding information.",
+          "We cannot finalize the results until the remaining inputs are available.",
+          "Depend on."
+        ],
+        [
+          "Nếu phát hiện vấn đề trọng yếu, tôi sẽ nêu ngay.",
+          "",
+          "If we identify a material issue, I'll raise it immediately.",
+          "I'll flag any significant issue as soon as we find it.",
+          "Raise an issue."
+        ],
+        [
+          "Tôi sẽ cập nhật lại tiến độ sau cuộc rà soát nội bộ.",
+          "",
+          "I'll provide another progress update after the internal review.",
+          "I'll update you on our progress following the internal review.",
+          "Update on."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi đã hoàn thành đối chiếu dữ liệu thực tế và đang cập nhật chi phí xây dựng. Một số giả định vẫn đang chờ xác nhận. Tiến độ nhìn chung đúng kế hoạch, nhưng ngày bàn giao đến muộn hơn dự kiến. Bước tiếp theo là chạy các kịch bản và chuẩn bị phân tích chênh lệch. Chúng tôi dự kiến gửi bản sơ bộ vào thứ Sáu.",
+        "We've completed the actuals reconciliation and are currently updating construction costs. Several assumptions are still pending confirmation. Progress is broadly on track, although the handover dates arrived later than expected. The next step is to run the scenarios and prepare a variance analysis. We expect to share a preliminary version by Friday.",
+        "Tách completed / in progress / pending / next steps / target date."
+      ]
+    },
+    "94": {
+      "vi": "Quản lý thời hạn và ưu tiên",
+      "objectives": [
+        "Phân biệt by, until, ahead of và behind schedule.",
+        "Trình bày ưu tiên và phụ thuộc giữa các công việc.",
+        "Thương lượng thời hạn thực tế mà không cam kết quá mức."
+      ],
+      "warmup": "5 phút: nói 3 câu về công việc theo chủ đề hôm nay, không nhìn đáp án. Ghi lại một cụm từ bạn chưa biết diễn đạt.",
+      "structures": [
+        [
+          "We need X by + time",
+          "Nêu hạn cần nhận.",
+          "We need the figures by Tuesday.",
+          "Chúng tôi cần số liệu trước hoặc vào thứ Ba.",
+          "By = không muộn hơn."
+        ],
+        [
+          "prioritize + N/V-ing",
+          "Ưu tiên.",
+          "We should prioritize validating the costs.",
+          "Chúng ta nên ưu tiên xác minh chi phí.",
+          "Prioritize V-ing."
+        ],
+        [
+          "X is dependent on + N",
+          "Nêu phụ thuộc.",
+          "The completion date is dependent on approval.",
+          "Thời điểm hoàn thành phụ thuộc vào việc phê duyệt.",
+          "Dependent on."
+        ],
+        [
+          "meet/miss a deadline",
+          "Đạt hoặc lỡ hạn.",
+          "We may miss the original deadline.",
+          "Chúng tôi có thể không kịp thời hạn ban đầu.",
+          "Meet a deadline."
+        ],
+        [
+          "Could we agree on a revised deadline?",
+          "Thương lượng thời hạn.",
+          "Could we agree on a revised deadline?",
+          "Chúng ta có thể thống nhất thời hạn mới không?",
+          "Agree on."
+        ]
+      ],
+      "transcript": "We have several deadlines coming up, and the order in which we complete the work is important. The management presentation is scheduled for next Friday, but we need to circulate the slides internally at least two working days before the meeting. That means the key financial results should be available by Tuesday evening.\n\nTo meet that deadline, we need confirmed sales and cost assumptions by Monday afternoon. The model update is dependent on those inputs, so completing other parts of the presentation will not necessarily solve the main problem. We have therefore identified the input confirmation as the immediate priority.\n\nSome tasks can be completed in parallel. For example, one analyst can prepare the historical performance charts while another reviews the revised cost estimate. Other tasks need to follow a specific sequence. We cannot finalize the scenario comparison until we have tested the same set of assumptions in each case.\n\nYesterday, the construction team told us that it might need an extra day to confirm several cost items. Rather than simply insist on the original deadline, we discussed which figures were critical to the analysis and which could be confirmed later. We agreed to prioritize the major construction packages and leave a clearly identified list of smaller items for the subsequent review.\n\nThis approach should allow us to remain on track for the preliminary submission. However, if a major assumption changes after Tuesday, we may need to revise the final delivery date. I have explained that risk to the project manager so that we do not create unrealistic expectations.\n\nWhen setting deadlines, I try to distinguish between a target date, a firm commitment, and a date that depends on another team's input. A target is useful for planning, but it should not be presented as a guarantee. Clear priorities, realistic deadlines, and early communication about delays make it easier for the whole team to manage its workload.",
+      "questions": [
+        [
+          "When must slides circulate internally?",
+          "At least two working days before the meeting."
+        ],
+        [
+          "When are key results needed?",
+          "Tuesday evening."
+        ],
+        [
+          "What is the immediate priority?",
+          "Confirmation of inputs."
+        ],
+        [
+          "Which tasks can run in parallel?",
+          "Historical charts and cost review."
+        ],
+        [
+          "What compromise was made?",
+          "Prioritize major packages and confirm smaller items later."
+        ],
+        [
+          "What distinctions are important when setting dates?",
+          "Target, firm commitment and dependent dates."
+        ]
+      ],
+      "vocab": [
+        [
+          "deadline",
+          "thời hạn",
+          "The deadline is Tuesday.",
+          "ˈdedlaɪn",
+          "meet a deadline",
+          "due date",
+          "—",
+          "deadline for"
+        ],
+        [
+          "circulate",
+          "gửi lưu hành",
+          "Circulate the slides internally.",
+          "ˈsɜːrkjəleɪt",
+          "circulate a draft",
+          "distribute",
+          "withhold",
+          "circulate to"
+        ],
+        [
+          "working day",
+          "ngày làm việc",
+          "Allow two working days.",
+          "ˈwɜːrkɪŋ deɪ",
+          "two working days",
+          "business day",
+          "nonworking day",
+          "within + period"
+        ],
+        [
+          "prioritize",
+          "ưu tiên",
+          "Prioritize the cost review.",
+          "praɪˈɔːrətaɪz",
+          "prioritize key inputs",
+          "give priority to",
+          "deprioritize",
+          "prioritize + N/V-ing"
+        ],
+        [
+          "dependency",
+          "sự phụ thuộc",
+          "Identify the main dependencies.",
+          "dɪˈpendənsi",
+          "critical dependency",
+          "reliance",
+          "independence",
+          "dependency on"
+        ],
+        [
+          "in parallel",
+          "song song",
+          "Both tasks can run in parallel.",
+          "ɪn ˈpærəlel",
+          "work in parallel",
+          "simultaneously",
+          "sequentially",
+          "fixed phrase"
+        ],
+        [
+          "sequence",
+          "trình tự",
+          "Follow the correct sequence.",
+          "ˈsiːkwəns",
+          "specific sequence",
+          "order",
+          "—",
+          "sequence of"
+        ],
+        [
+          "critical",
+          "thiết yếu, trọng yếu",
+          "This is critical to the model.",
+          "ˈkrɪtɪkəl",
+          "critical input",
+          "essential",
+          "noncritical",
+          "critical to"
+        ],
+        [
+          "subsequent",
+          "tiếp theo",
+          "We'll check it in a subsequent review.",
+          "ˈsʌbsəkwənt",
+          "subsequent review",
+          "later",
+          "previous",
+          "adj + N"
+        ],
+        [
+          "submission",
+          "việc nộp, trình",
+          "The submission is due Friday.",
+          "səbˈmɪʃən",
+          "preliminary submission",
+          "delivery",
+          "—",
+          "submission to/by"
+        ],
+        [
+          "firm",
+          "chắc chắn",
+          "This is not a firm commitment.",
+          "fɜːrm",
+          "firm commitment",
+          "definite",
+          "tentative",
+          "firm + N"
+        ],
+        [
+          "target date",
+          "mốc mục tiêu",
+          "Friday is our target date.",
+          "ˈtɑːrɡət deɪt",
+          "set a target date",
+          "planned date",
+          "—",
+          "date for"
+        ],
+        [
+          "ahead of schedule",
+          "sớm hơn tiến độ",
+          "We finished ahead of schedule.",
+          "əˈhed əv ˈskedʒuːl",
+          "finish ahead of schedule",
+          "early",
+          "behind schedule",
+          "fixed phrase"
+        ],
+        [
+          "behind schedule",
+          "chậm tiến độ",
+          "We're behind schedule.",
+          "bɪˈhaɪnd ˈskedʒuːl",
+          "fall behind schedule",
+          "delayed",
+          "ahead of schedule",
+          "fixed phrase"
+        ],
+        [
+          "workload",
+          "khối lượng công việc",
+          "We need to manage the workload.",
+          "ˈwɜːrkloʊd",
+          "manage the workload",
+          "amount of work",
+          "—",
+          "workload of"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng tôi cần số liệu trước hoặc vào thứ Ba.",
+          "We need X by + time",
+          "We need the figures by Tuesday.",
+          "The figures are due by Tuesday.",
+          "By = không muộn hơn."
+        ],
+        [
+          "Chúng ta nên ưu tiên xác minh chi phí.",
+          "prioritize + N/V-ing",
+          "We should prioritize validating the costs.",
+          "Cost validation should be our priority.",
+          "Prioritize V-ing."
+        ],
+        [
+          "Thời điểm hoàn thành phụ thuộc vào việc phê duyệt.",
+          "X is dependent on + N",
+          "The completion date is dependent on approval.",
+          "The completion date depends on approval.",
+          "Dependent on."
+        ],
+        [
+          "Chúng tôi có thể không kịp thời hạn ban đầu.",
+          "meet/miss a deadline",
+          "We may miss the original deadline.",
+          "We may not be able to meet the original deadline.",
+          "Meet a deadline."
+        ],
+        [
+          "Chúng ta có thể thống nhất thời hạn mới không?",
+          "Could we agree on a revised deadline?",
+          "Could we agree on a revised deadline?",
+          "Would it be possible to set a new deadline?",
+          "Agree on."
+        ],
+        [
+          "Chúng tôi cần gửi slide nội bộ hai ngày làm việc trước cuộc họp.",
+          "",
+          "We need to circulate the slides internally two working days before the meeting.",
+          "The slides must be shared internally two business days before the meeting.",
+          "Before."
+        ],
+        [
+          "Hai công việc có thể tiến hành song song.",
+          "",
+          "The two tasks can be carried out in parallel.",
+          "We can work on both tasks simultaneously.",
+          "In parallel."
+        ],
+        [
+          "Chúng tôi chưa thể hoàn thành so sánh cho đến khi các giả định được kiểm tra.",
+          "",
+          "We cannot finalize the comparison until the assumptions have been tested.",
+          "We need to test the assumptions before finalizing the comparison.",
+          "Until."
+        ],
+        [
+          "Nhóm xây dựng cần thêm một ngày.",
+          "",
+          "The construction team needs an extra day.",
+          "Construction requires one more day.",
+          "An extra day."
+        ],
+        [
+          "Chúng ta cần xác định đầu vào trọng yếu trước.",
+          "",
+          "We need to identify the critical inputs first.",
+          "We should determine which inputs are essential.",
+          "Critical."
+        ],
+        [
+          "Các hạng mục nhỏ hơn có thể được kiểm tra trong lần rà soát tiếp theo.",
+          "",
+          "The smaller items can be checked in the subsequent review.",
+          "We can review the minor items later.",
+          "Subsequent."
+        ],
+        [
+          "Thứ Sáu là mốc mục tiêu, chưa phải cam kết chắc chắn.",
+          "",
+          "Friday is our target date, not a firm commitment.",
+          "We're aiming for Friday, but the date isn't guaranteed.",
+          "Target vs commitment."
+        ],
+        [
+          "Nếu giả định lớn thay đổi, chúng tôi có thể phải điều chỉnh thời hạn.",
+          "",
+          "If a major assumption changes, we may have to revise the deadline.",
+          "A major assumption change could require a new deadline.",
+          "May have to."
+        ],
+        [
+          "Chúng tôi đã hoàn thành trước tiến độ hai ngày.",
+          "",
+          "We finished two days ahead of schedule.",
+          "We completed the work two days early.",
+          "Ahead of schedule."
+        ],
+        [
+          "Hãy thông báo sớm nếu bạn dự kiến không kịp hạn.",
+          "",
+          "Please let us know early if you expect to miss the deadline.",
+          "Please flag any anticipated delay as soon as possible.",
+          "Miss a deadline."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi cần hoàn thành kết quả chính chậm nhất thứ Ba. Ưu tiên hiện tại là xác nhận giả định trọng yếu vì các tính toán phụ thuộc vào chúng. Một số công việc có thể làm song song, nhưng việc so sánh kịch bản cần theo đúng trình tự. Nếu có thay đổi lớn, chúng tôi sẽ đề xuất thời hạn mới. Thứ Sáu vẫn là mốc mục tiêu cho bản sơ bộ.",
+        "We need to complete the key results by Tuesday. Our immediate priority is to confirm the critical assumptions because the calculations depend on them. Some tasks can run in parallel, but the scenario comparison must follow the correct sequence. If there is a major change, we will propose a revised deadline. Friday remains our target date for the preliminary version.",
+        "By và until khác nhau; nói rõ target, dependency và commitment."
+      ]
+    },
+    "95": {
+      "vi": "Phối hợp liên phòng ban và chia sẻ thông tin",
+      "objectives": [
+        "Phân công đầu mối và thống nhất đầu vào.",
+        "Yêu cầu phản hồi, xác nhận và đồng bộ phiên bản.",
+        "Xử lý bất nhất trong thông tin một cách xây dựng."
+      ],
+      "warmup": "5 phút: nói 3 câu về công việc theo chủ đề hôm nay, không nhìn đáp án. Ghi lại một cụm từ bạn chưa biết diễn đạt.",
+      "structures": [
+        [
+          "align A with B",
+          "Đồng bộ.",
+          "We need to align the forecast with the business plan.",
+          "Chúng ta cần đồng bộ dự báo với kế hoạch kinh doanh.",
+          "Align A with B."
+        ],
+        [
+          "coordinate with + team + on + topic",
+          "Phối hợp.",
+          "I'll coordinate with the project team on the handover schedule.",
+          "Tôi sẽ phối hợp với nhóm dự án về tiến độ bàn giao.",
+          "With người; on việc."
+        ],
+        [
+          "Could you confirm which version + clause?",
+          "Xác minh phiên bản.",
+          "Could you confirm which version should be used?",
+          "Bạn xác nhận phiên bản nào nên được sử dụng không?",
+          "Embedded question."
+        ],
+        [
+          "keep everyone on the same page",
+          "Giữ mọi người hiểu thống nhất.",
+          "Let's make sure everyone's on the same page.",
+          "Hãy đảm bảo mọi người thống nhất thông tin.",
+          "Idiomatic; informal."
+        ],
+        [
+          "follow up with A on B",
+          "Theo dõi với đầu mối.",
+          "I'll follow up with Finance on the actual figures.",
+          "Tôi sẽ liên hệ Finance về dữ liệu thực tế.",
+          "With person; on issue."
+        ]
+      ],
+      "transcript": "During a feasibility study update, each department may be working with a different set of information. Sales might have revised the payment schedule, while Finance is still using the previous version for its funding forecast. Construction may have updated the delivery schedule without realizing that the change affects revenue recognition. These differences are understandable, but they can create significant inconsistencies if they are not identified early.\n\nOur team recently introduced a shared input register to improve coordination. The register lists the assumption, the responsible department, the latest confirmed version, and the date of confirmation. It also distinguishes approved inputs from working estimates. When a figure changes, the owner records the change and explains why it was made.\n\nBefore each model update, we coordinate with the relevant teams to confirm which inputs should be used. If two departments provide different figures for the same item, we ask them to reconcile the difference rather than choose one version without discussion. Sometimes the apparent inconsistency is simply a difference in scope or reporting period. At other times, it reflects a genuine change that needs to be assessed.\n\nLast week, for instance, the sales forecast included a new product mix, but the construction budget was still based on the original design. We arranged a short discussion between the two departments. They agreed that the cost estimate would need to be updated before the new product mix could be evaluated reliably.\n\nWe also keep everyone on the same page by circulating a short summary after major discussions. The summary identifies the agreed assumptions, the unresolved questions, and the person responsible for each follow-up action. It is not intended to replace detailed records, but it helps prevent misunderstandings about what has actually been agreed.\n\nEffective coordination requires more than sending frequent emails. It requires a clear purpose for each exchange, consistent definitions, and timely confirmation of important changes. When everyone understands how their information affects the overall analysis, collaboration becomes more productive.",
+      "questions": [
+        [
+          "Why can departmental inputs differ?",
+          "Teams update information at different times."
+        ],
+        [
+          "What does the shared register contain?",
+          "Assumption, owner, confirmed version and date."
+        ],
+        [
+          "What should happen when figures conflict?",
+          "Departments reconcile the difference."
+        ],
+        [
+          "What caused the product mix inconsistency?",
+          "Construction used the original design."
+        ],
+        [
+          "What does the post-discussion summary identify?",
+          "Agreed assumptions, questions and follow-up owners."
+        ],
+        [
+          "What is essential for coordination?",
+          "Clear purpose, definitions and timely confirmation."
+        ]
+      ],
+      "vocab": [
+        [
+          "align",
+          "đồng bộ",
+          "Align the model with the plan.",
+          "əˈlaɪn",
+          "align forecasts with plans",
+          "bring into agreement",
+          "misalign",
+          "A with B"
+        ],
+        [
+          "coordinate",
+          "phối hợp",
+          "Coordinate with Sales on pricing.",
+          "koʊˈɔːrdəneɪt",
+          "coordinate across teams",
+          "collaborate",
+          "—",
+          "with/on"
+        ],
+        [
+          "register",
+          "danh mục theo dõi",
+          "Update the input register.",
+          "ˈredʒɪstər",
+          "input register",
+          "log",
+          "—",
+          "register of"
+        ],
+        [
+          "version control",
+          "kiểm soát phiên bản",
+          "Version control is important.",
+          "ˈvɜːrʒən kənˈtroʊl",
+          "maintain version control",
+          "revision tracking",
+          "—",
+          "control of"
+        ],
+        [
+          "confirmed input",
+          "đầu vào đã xác nhận",
+          "Use confirmed inputs.",
+          "kənˈfɜːrmd ˈɪnpʊt",
+          "use confirmed inputs",
+          "verified input",
+          "unconfirmed input",
+          "input for"
+        ],
+        [
+          "inconsistency",
+          "điểm không nhất quán",
+          "We found an inconsistency.",
+          "ˌɪnkənˈsɪstənsi",
+          "resolve inconsistencies",
+          "discrepancy",
+          "consistency",
+          "between/in"
+        ],
+        [
+          "scope",
+          "phạm vi",
+          "Check the scope.",
+          "skoʊp",
+          "difference in scope",
+          "extent",
+          "—",
+          "scope of"
+        ],
+        [
+          "apparent",
+          "có vẻ",
+          "The apparent difference is temporary.",
+          "əˈpærənt",
+          "apparent discrepancy",
+          "seeming",
+          "—",
+          "adj + N"
+        ],
+        [
+          "genuine",
+          "thực sự",
+          "This is a genuine change.",
+          "ˈdʒenjuɪn",
+          "genuine change",
+          "real",
+          "apparent",
+          "adj + N"
+        ],
+        [
+          "product mix",
+          "cơ cấu sản phẩm",
+          "The product mix has changed.",
+          "ˈprɑːdʌkt mɪks",
+          "revise the product mix",
+          "product composition",
+          "—",
+          "mix of"
+        ],
+        [
+          "on the same page",
+          "thống nhất cách hiểu",
+          "Let's get on the same page.",
+          "ɑːn ðə seɪm peɪdʒ",
+          "get everyone on the same page",
+          "share an understanding",
+          "—",
+          "fixed phrase"
+        ],
+        [
+          "follow-up action",
+          "hành động tiếp theo",
+          "Record each follow-up action.",
+          "ˈfɑːloʊ ʌp ˈækʃən",
+          "assign follow-up actions",
+          "next action",
+          "—",
+          "action on"
+        ],
+        [
+          "definition",
+          "định nghĩa",
+          "Agree on the definition.",
+          "ˌdefəˈnɪʃən",
+          "consistent definitions",
+          "meaning",
+          "—",
+          "definition of"
+        ],
+        [
+          "circulation",
+          "việc lưu hành",
+          "The draft is for internal circulation.",
+          "ˌsɜːrkjəˈleɪʃən",
+          "internal circulation",
+          "distribution",
+          "—",
+          "circulation of"
+        ],
+        [
+          "timely",
+          "kịp thời",
+          "Timely updates help the team.",
+          "ˈtaɪmli",
+          "timely confirmation",
+          "prompt",
+          "late",
+          "adj + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Chúng ta cần đồng bộ dự báo với kế hoạch kinh doanh.",
+          "align A with B",
+          "We need to align the forecast with the business plan.",
+          "We need to make sure the forecast reflects the business plan.",
+          "Align A with B."
+        ],
+        [
+          "Tôi sẽ phối hợp với nhóm dự án về tiến độ bàn giao.",
+          "coordinate with + team + on + topic",
+          "I'll coordinate with the project team on the handover schedule.",
+          "I'll work with the project team to confirm handover timing.",
+          "With người; on việc."
+        ],
+        [
+          "Bạn xác nhận phiên bản nào nên được sử dụng không?",
+          "Could you confirm which version + clause?",
+          "Could you confirm which version should be used?",
+          "Could you let us know which version to use?",
+          "Embedded question."
+        ],
+        [
+          "Hãy đảm bảo mọi người thống nhất thông tin.",
+          "keep everyone on the same page",
+          "Let's make sure everyone's on the same page.",
+          "Let's ensure everyone has the same understanding.",
+          "Idiomatic; informal."
+        ],
+        [
+          "Tôi sẽ liên hệ Finance về dữ liệu thực tế.",
+          "follow up with A on B",
+          "I'll follow up with Finance on the actual figures.",
+          "I'll check back with Finance about the actuals.",
+          "With person; on issue."
+        ],
+        [
+          "Các bộ phận đang sử dụng những phiên bản khác nhau.",
+          "",
+          "The departments are using different versions.",
+          "The teams are working from different versions.",
+          "Work from."
+        ],
+        [
+          "Hãy phân biệt dữ liệu đã phê duyệt và ước tính đang xử lý.",
+          "",
+          "Please distinguish approved data from working estimates.",
+          "Please clearly separate approved inputs from draft estimates.",
+          "Distinguish from."
+        ],
+        [
+          "Chúng tôi sẽ cập nhật danh mục đầu vào sau cuộc họp.",
+          "",
+          "We'll update the input register after the meeting.",
+          "The input log will be updated following the meeting.",
+          "Register."
+        ],
+        [
+          "Hai bộ phận cần đối chiếu chênh lệch trước khi chúng tôi cập nhật mô hình.",
+          "",
+          "The two departments need to reconcile the difference before we update the model.",
+          "We need the departments to resolve the discrepancy before the model update.",
+          "Reconcile."
+        ],
+        [
+          "Chênh lệch có thể do phạm vi báo cáo khác nhau.",
+          "",
+          "The discrepancy may result from differences in reporting scope.",
+          "The difference may be related to the reporting scope.",
+          "May."
+        ],
+        [
+          "Ngân sách vẫn dựa trên thiết kế ban đầu.",
+          "",
+          "The budget is still based on the original design.",
+          "The budget continues to reflect the original design.",
+          "Based on."
+        ],
+        [
+          "Tôi sẽ gửi tóm tắt các giả định đã thống nhất.",
+          "",
+          "I'll circulate a summary of the agreed assumptions.",
+          "I'll share a brief summary of the assumptions we've agreed on.",
+          "Circulate."
+        ],
+        [
+          "Hãy giao đầu mối cho từng hành động tiếp theo.",
+          "",
+          "Please assign an owner to each follow-up action.",
+          "Please identify who's responsible for each next step.",
+          "Owner."
+        ],
+        [
+          "Chúng tôi cần định nghĩa nhất quán cho các chỉ số.",
+          "",
+          "We need consistent definitions for the indicators.",
+          "The indicators should be defined consistently.",
+          "Consistent."
+        ],
+        [
+          "Việc xác nhận thay đổi kịp thời giúp tránh hiểu nhầm.",
+          "",
+          "Timely confirmation of changes helps prevent misunderstandings.",
+          "Confirming changes promptly reduces the risk of confusion.",
+          "Prevent."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi cần đồng bộ mô hình với kế hoạch của các bộ phận. Mỗi đầu mối chịu trách nhiệm xác nhận phiên bản đầu vào mới nhất. Nếu hai nhóm cung cấp số liệu khác nhau, chúng tôi sẽ yêu cầu đối chiếu trước khi cập nhật. Sau cuộc họp, tôi sẽ gửi tóm tắt các giả định đã thống nhất và vấn đề còn mở. Mục tiêu là đảm bảo mọi người có cùng cách hiểu.",
+        "We need to align the model with the departments' plans. Each owner is responsible for confirming the latest input version. If two teams provide different figures, we will ask them to reconcile the discrepancy before updating the model. After the meeting, I'll circulate a summary of agreed assumptions and outstanding issues. The goal is to keep everyone on the same page.",
+        "Nêu rõ owner, version, confirmation và follow-up."
+      ]
+    },
     "121": {
       "vi": "Diễn đạt thận trọng – Hedging Language",
       "objectives": [
