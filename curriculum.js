@@ -36523,6 +36523,1691 @@ window.FLUENT_DATA = {
         "Tách feasibility, preference, recommendation và approval."
       ]
     },
+    "115": {
+      "vi": "Email công việc rõ ràng và chuyên nghiệp",
+      "objectives": [
+        "Mở email bằng mục đích cụ thể.",
+        "Yêu cầu thông tin, nêu hạn và đính kèm tài liệu.",
+        "Chốt email lịch sự, tránh văn phong dịch từng chữ."
+      ],
+      "warmup": "5 phút: trình bày thông điệp chính trong 3 câu. Sau khi dịch, thử diễn đạt lại bằng lời nói ngắn gọn như trong cuộc họp.",
+      "structures": [
+        [
+          "I'm writing to + V",
+          "Nêu mục đích.",
+          "I'm writing to confirm the agreed assumptions.",
+          "Tôi viết email để xác nhận các giả định đã thống nhất.",
+          "To V."
+        ],
+        [
+          "Please find attached + N",
+          "Giới thiệu đính kèm.",
+          "Please find attached the updated feasibility study.",
+          "Xin gửi kèm bản nghiên cứu khả thi cập nhật.",
+          "Attached for review tự nhiên."
+        ],
+        [
+          "Could you please confirm + N/wh-clause?",
+          "Yêu cầu xác nhận.",
+          "Could you please confirm when the final estimate will be available?",
+          "Bạn vui lòng xác nhận khi nào dự toán cuối sẽ có được không?",
+          "Không đảo trong mệnh đề."
+        ],
+        [
+          "We would appreciate it if you could + V",
+          "Yêu cầu lịch sự.",
+          "We would appreciate it if you could send your feedback by Thursday.",
+          "Chúng tôi rất mong bạn gửi phản hồi trước thứ Năm.",
+          "Appreciate it if."
+        ],
+        [
+          "Please let me know if + clause",
+          "Kết thúc bằng đề nghị hỗ trợ.",
+          "Please let me know if you need any further clarification.",
+          "Vui lòng cho tôi biết nếu cần làm rõ thêm.",
+          "Clarification không đếm được ở đây."
+        ]
+      ],
+      "transcript": "This lesson follows an example of a written exchange after a project meeting. Imagine that I need to send a revised financial model to our joint venture partner. I could begin with a clear subject line, such as \"Updated feasibility study for review — assumptions pending confirmation.\" This tells the recipient what the message is about and makes the status of the document clear.\n\nIn the opening paragraph, I would explain the purpose of the email. I might write, \"I'm writing to share the preliminary results of the revised feasibility study discussed yesterday.\" I would then mention the attached model and a short summary of the main changes. Rather than repeat every calculation in the email, I would highlight the points that require the recipient's attention.\n\nFor example, two assumptions remain outstanding: the final construction estimate and the revised handover schedule. I would explain that the current results are therefore subject to change. If the recipient needs to review the sales assumptions, I would make that request explicit and specify when feedback would be helpful.\n\nA useful request might be, \"We would appreciate it if you could confirm whether the revised payment terms reflect our discussion by Thursday.\" If Thursday is a firm deadline, I should explain why the response is needed by that date. If it is only a target, I should avoid making the request sound like a strict requirement.\n\nThe closing paragraph should identify the next step. I might say that we plan to incorporate the feedback and circulate a further revision before the next meeting, subject to confirmation of the remaining inputs. I would end by inviting the recipient to raise any questions.\n\nGood business emails do not need lengthy greetings or unnecessarily formal expressions. A clear subject line, a specific purpose, a short explanation, and a well-defined request usually make the message easier to act on. The wording should match the relationship with the recipient and accurately reflect the status of the decision.",
+      "questions": [
+        [
+          "What should the subject line communicate?",
+          "Document, purpose and pending status."
+        ],
+        [
+          "What is being shared?",
+          "Preliminary feasibility study results."
+        ],
+        [
+          "Which assumptions remain outstanding?",
+          "Final construction estimate and handover schedule."
+        ],
+        [
+          "What should a firm deadline include?",
+          "The reason for the deadline."
+        ],
+        [
+          "What will happen after feedback?",
+          "A further revision will be circulated subject to inputs."
+        ],
+        [
+          "What makes a business email actionable?",
+          "Clear purpose, explanation, request and timing."
+        ]
+      ],
+      "vocab": [
+        [
+          "subject line",
+          "tiêu đề email",
+          "Use a clear subject line.",
+          "ˈsʌbdʒɪkt laɪn",
+          "clear subject line",
+          "email subject",
+          "—",
+          "subject of"
+        ],
+        [
+          "recipient",
+          "người nhận",
+          "Consider the recipient.",
+          "rɪˈsɪpiənt",
+          "intended recipient",
+          "addressee",
+          "sender",
+          "recipient of"
+        ],
+        [
+          "attachment",
+          "tệp đính kèm",
+          "Please review the attachment.",
+          "əˈtætʃmənt",
+          "review the attachment",
+          "enclosure",
+          "—",
+          "attachment to"
+        ],
+        [
+          "attached",
+          "được đính kèm",
+          "I've attached the file.",
+          "əˈtætʃt",
+          "attached for review",
+          "enclosed",
+          "detached",
+          "attach X to Y"
+        ],
+        [
+          "for your reference",
+          "để bạn tham khảo",
+          "I've included this for your reference.",
+          "fər jʊr ˈrefərəns",
+          "share for your reference",
+          "for information",
+          "for action (đối chiếu)",
+          "fixed phrase"
+        ],
+        [
+          "for your review",
+          "để bạn rà soát",
+          "The draft is for your review.",
+          "fər jʊr rɪˈvjuː",
+          "send for your review",
+          "for examination",
+          "—",
+          "for + N"
+        ],
+        [
+          "feedback",
+          "phản hồi",
+          "Please provide feedback.",
+          "ˈfiːdbæk",
+          "provide feedback",
+          "comments",
+          "—",
+          "feedback on"
+        ],
+        [
+          "clarification",
+          "làm rõ",
+          "We need further clarification.",
+          "ˌklerəfəˈkeɪʃən",
+          "seek clarification",
+          "explanation",
+          "confusion",
+          "clarification on/of"
+        ],
+        [
+          "explicit",
+          "rõ ràng",
+          "Make your request explicit.",
+          "ɪkˈsplɪsɪt",
+          "explicit request",
+          "specific",
+          "implicit",
+          "explicit about"
+        ],
+        [
+          "courteous",
+          "lịch sự",
+          "Keep the email courteous.",
+          "ˈkɜːrtiəs",
+          "courteous email",
+          "polite",
+          "rude",
+          "courteous to"
+        ],
+        [
+          "respond",
+          "phản hồi",
+          "Please respond by Friday.",
+          "rɪˈspɑːnd",
+          "respond to an email",
+          "reply",
+          "ignore",
+          "respond to"
+        ],
+        [
+          "revision",
+          "bản chỉnh sửa",
+          "We'll circulate a further revision.",
+          "rɪˈvɪʒən",
+          "circulate a revision",
+          "updated version",
+          "original",
+          "revision of/to"
+        ],
+        [
+          "subject to change",
+          "có thể thay đổi",
+          "The results are subject to change.",
+          "ˈsʌbdʒekt tə tʃeɪndʒ",
+          "figures subject to change",
+          "provisional",
+          "final (đối chiếu)",
+          "fixed phrase"
+        ],
+        [
+          "actionable",
+          "có thể thực hiện",
+          "Make the request actionable.",
+          "ˈækʃənəbəl",
+          "actionable request",
+          "practical",
+          "impractical",
+          "adj + N"
+        ],
+        [
+          "correspondence",
+          "thư từ trao đổi",
+          "Keep a record of correspondence.",
+          "ˌkɔːrəˈspɑːndəns",
+          "business correspondence",
+          "communication",
+          "—",
+          "correspondence with"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi viết email để xác nhận các giả định đã thống nhất.",
+          "I'm writing to + V",
+          "I'm writing to confirm the agreed assumptions.",
+          "I'd like to confirm the assumptions we agreed on.",
+          "To V."
+        ],
+        [
+          "Xin gửi kèm bản nghiên cứu khả thi cập nhật.",
+          "Please find attached + N",
+          "Please find attached the updated feasibility study.",
+          "I've attached the updated feasibility study for your review.",
+          "Attached for review tự nhiên."
+        ],
+        [
+          "Bạn vui lòng xác nhận khi nào dự toán cuối sẽ có được không?",
+          "Could you please confirm + N/wh-clause?",
+          "Could you please confirm when the final estimate will be available?",
+          "Please let us know when the final estimate will be ready.",
+          "Không đảo trong mệnh đề."
+        ],
+        [
+          "Chúng tôi rất mong bạn gửi phản hồi trước thứ Năm.",
+          "We would appreciate it if you could + V",
+          "We would appreciate it if you could send your feedback by Thursday.",
+          "It would be helpful if you could provide feedback by Thursday.",
+          "Appreciate it if."
+        ],
+        [
+          "Vui lòng cho tôi biết nếu cần làm rõ thêm.",
+          "Please let me know if + clause",
+          "Please let me know if you need any further clarification.",
+          "Feel free to contact me if anything is unclear.",
+          "Clarification không đếm được ở đây."
+        ],
+        [
+          "Tôi muốn chia sẻ kết quả sơ bộ đã thảo luận hôm qua.",
+          "",
+          "I'd like to share the preliminary results we discussed yesterday.",
+          "I'm writing to share the preliminary findings from yesterday's discussion.",
+          "Relative clause."
+        ],
+        [
+          "Tôi gửi kèm bảng so sánh để bạn tham khảo.",
+          "",
+          "I've attached the comparison table for your reference.",
+          "Please see the attached comparison table for reference.",
+          "For reference."
+        ],
+        [
+          "Xin lưu ý số liệu hiện vẫn có thể thay đổi.",
+          "",
+          "Please note that the current figures are subject to change.",
+          "The figures remain provisional and may change.",
+          "Subject to change."
+        ],
+        [
+          "Chúng tôi vẫn đang chờ xác nhận hai giả định.",
+          "",
+          "We're still waiting for confirmation of two assumptions.",
+          "Two assumptions remain pending confirmation.",
+          "Pending."
+        ],
+        [
+          "Bạn có thể xem lại giả định hấp thụ và phản hồi trước thứ Năm không?",
+          "",
+          "Could you review the absorption assumptions and provide feedback by Thursday?",
+          "We would appreciate your feedback on the absorption assumptions by Thursday.",
+          "Feedback on."
+        ],
+        [
+          "Chúng tôi cần phản hồi để kịp cập nhật mô hình trước cuộc họp.",
+          "",
+          "We need your feedback to update the model before the meeting.",
+          "Your comments will help us update the model in time for the meeting.",
+          "In time for."
+        ],
+        [
+          "Chúng tôi dự kiến tích hợp các ý kiến vào bản cập nhật tiếp theo.",
+          "",
+          "We plan to incorporate the comments into the next revision.",
+          "We intend to reflect the feedback in the next version.",
+          "Incorporate into."
+        ],
+        [
+          "Thời điểm gửi bản cuối phụ thuộc vào dữ liệu còn thiếu.",
+          "",
+          "The timing of the final submission depends on the outstanding inputs.",
+          "The final delivery date is subject to confirmation of the remaining inputs.",
+          "Subject to."
+        ],
+        [
+          "Nếu có nội dung chưa rõ, vui lòng liên hệ với tôi.",
+          "",
+          "If anything is unclear, please feel free to contact me.",
+          "Please reach out if you have any questions.",
+          "Feel free to."
+        ],
+        [
+          "Cảm ơn bạn đã hỗ trợ việc rà soát.",
+          "",
+          "Thank you for your assistance with the review.",
+          "We appreciate your help with the review.",
+          "Appreciate + N."
+        ]
+      ],
+      "paragraph": [
+        "Tôi viết email để gửi kết quả sơ bộ của nghiên cứu khả thi cập nhật. Tôi gửi kèm mô hình và bảng tóm tắt để bạn rà soát. Xin lưu ý rằng chi phí xây dựng và lịch bàn giao vẫn đang chờ xác nhận. Chúng tôi rất mong nhận phản hồi về giả định bán hàng trước thứ Năm. Sau khi nhận đủ thông tin, chúng tôi sẽ gửi bản cập nhật tiếp theo.",
+        "I'm writing to share the preliminary results of the updated feasibility study. I've attached the model and summary for your review. Please note that construction costs and the handover schedule are still pending confirmation. We would appreciate your feedback on the sales assumptions by Thursday. Once we receive the remaining information, we'll circulate a further revision.",
+        "Email: purpose → attachment → status → request → deadline → next step."
+      ]
+    },
+    "116": {
+      "vi": "Đàm phán điều khoản và trao đổi nhượng bộ",
+      "objectives": [
+        "Dùng câu hỏi mở để hiểu ưu tiên của đối tác.",
+        "Đề xuất phương án và điều kiện trao đổi.",
+        "Phân biệt đề xuất, thống nhất nguyên tắc và cam kết ràng buộc."
+      ],
+      "warmup": "5 phút: trình bày thông điệp chính trong 3 câu. Sau khi dịch, thử diễn đạt lại bằng lời nói ngắn gọn như trong cuộc họp.",
+      "structures": [
+        [
+          "Would you be open to + N/V-ing?",
+          "Thăm dò mức độ sẵn sàng.",
+          "Would you be open to considering a different payment schedule?",
+          "Bạn có sẵn sàng cân nhắc lịch thanh toán khác không?",
+          "Open to V-ing."
+        ],
+        [
+          "Our preference would be to + V",
+          "Nêu ưu tiên không áp đặt.",
+          "Our preference would be to reduce the initial capital commitment.",
+          "Chúng tôi ưu tiên giảm cam kết vốn ban đầu.",
+          "Preference."
+        ],
+        [
+          "If we agree to X, could you consider Y?",
+          "Đề xuất trao đổi có điều kiện.",
+          "If we agree to extend the timeline, could you consider reducing the deposit?",
+          "Nếu chúng tôi đồng ý kéo dài tiến độ, bạn có thể cân nhắc giảm khoản đặt cọc không?",
+          "Conditional offer."
+        ],
+        [
+          "We may be able to accommodate X, provided that Y.",
+          "Chấp nhận có điều kiện.",
+          "We may be able to accommodate this request, provided that funding is confirmed.",
+          "Chúng tôi có thể đáp ứng yêu cầu này nếu nguồn vốn được xác nhận.",
+          "Provided that."
+        ],
+        [
+          "This is subject to internal approval.",
+          "Giới hạn thẩm quyền.",
+          "This agreement in principle is subject to internal approval.",
+          "Thỏa thuận nguyên tắc này còn phụ thuộc phê duyệt nội bộ.",
+          "Agreement in principle không mặc nhiên là hợp đồng."
+        ]
+      ],
+      "transcript": "Our team is discussing a hypothetical joint development arrangement with a potential partner. Both parties are interested in the project, but they have different preferences regarding capital contributions and the timing of major decisions. The partner would like a relatively early commitment, while our company prefers to confirm several key assumptions before committing additional funds.\n\nAt the beginning of the discussion, I asked the partner which aspects of the proposed arrangement were most important to them. Their representative explained that they needed greater certainty over the development schedule before allocating their own resources. This helped us understand that the requested commitment was partly related to their internal planning requirements.\n\nRather than reject the proposal outright, we asked whether they would be open to a staged commitment linked to specific milestones. Under this approach, each party would commit an agreed amount at the initial stage, with further contributions subject to confirmation of the development conditions. Our preference would be to limit the upfront commitment until the legal and technical requirements have been verified.\n\nThe partner expressed concern that a staged arrangement might delay the project. We acknowledged that concern and suggested establishing clear decision dates. If we agreed to complete the initial feasibility assessment within a specified period, would the partner consider postponing the larger capital contribution until that assessment was complete?\n\nWe also discussed how additional costs would be allocated if the development scope changed. We agreed that any material variation should be reviewed jointly before being incorporated into the funding plan. However, we did not agree on the exact allocation formula during the meeting.\n\nAt the end of the discussion, both sides agreed in principle to explore the staged approach further. This was not a final commitment, and the proposed terms remained subject to internal approval and formal documentation. Our next step was to prepare a revised term sheet setting out the proposed milestones, contribution amounts, and outstanding issues. A productive negotiation clarifies priorities and trade-offs without creating commitments that either party lacks authority to make.",
+      "questions": [
+        [
+          "What do the parties disagree about?",
+          "Timing of capital commitments and decisions."
+        ],
+        [
+          "Why does the partner want an early commitment?",
+          "Certainty for internal resource planning."
+        ],
+        [
+          "What alternative is proposed?",
+          "Staged commitments linked to milestones."
+        ],
+        [
+          "What concern does the partner raise?",
+          "Possible project delay."
+        ],
+        [
+          "What cost allocation question remains open?",
+          "The exact allocation formula."
+        ],
+        [
+          "Was the staged approach finally approved?",
+          "No, only agreement in principle to explore it."
+        ]
+      ],
+      "vocab": [
+        [
+          "negotiate",
+          "đàm phán",
+          "We negotiate with the partner.",
+          "nɪˈɡoʊʃieɪt",
+          "negotiate terms",
+          "bargain",
+          "—",
+          "negotiate with/on"
+        ],
+        [
+          "term sheet",
+          "bảng điều khoản",
+          "Prepare a revised term sheet.",
+          "tɜːrm ʃiːt",
+          "draft a term sheet",
+          "summary of proposed terms",
+          "—",
+          "term sheet for"
+        ],
+        [
+          "concession",
+          "sự nhượng bộ",
+          "We can discuss concessions.",
+          "kənˈseʃən",
+          "make a concession",
+          "compromise",
+          "—",
+          "concession on"
+        ],
+        [
+          "accommodate",
+          "đáp ứng linh hoạt",
+          "We may accommodate the request.",
+          "əˈkɑːmədeɪt",
+          "accommodate a request",
+          "make room for",
+          "reject",
+          "accommodate + N"
+        ],
+        [
+          "upfront",
+          "ban đầu",
+          "Limit upfront payments.",
+          "ˌʌpˈfrʌnt",
+          "upfront payment",
+          "initial",
+          "deferred",
+          "adj/adverb"
+        ],
+        [
+          "staged commitment",
+          "cam kết theo giai đoạn",
+          "Consider a staged commitment.",
+          "steɪdʒd kəˈmɪtmənt",
+          "propose a staged commitment",
+          "phased commitment",
+          "single upfront commitment",
+          "linked to"
+        ],
+        [
+          "allocate",
+          "phân bổ",
+          "Allocate capital to the project.",
+          "ˈæləkeɪt",
+          "allocate resources",
+          "assign",
+          "—",
+          "allocate X to Y"
+        ],
+        [
+          "variation",
+          "thay đổi, phát sinh",
+          "Review the variation.",
+          "ˌveriˈeɪʃən",
+          "material scope variation",
+          "change",
+          "—",
+          "variation in/of"
+        ],
+        [
+          "allocation formula",
+          "công thức phân bổ",
+          "The formula remains open.",
+          "ˌæləˈkeɪʃən ˈfɔːrmjələ",
+          "agree on an allocation formula",
+          "allocation method",
+          "—",
+          "formula for"
+        ],
+        [
+          "agreement in principle",
+          "thống nhất nguyên tắc",
+          "We reached agreement in principle.",
+          "əˈɡriːmənt ɪn ˈprɪnsəpəl",
+          "reach agreement in principle",
+          "preliminary agreement",
+          "final agreement (đối chiếu)",
+          "on + N"
+        ],
+        [
+          "binding",
+          "có tính ràng buộc",
+          "Clarify which terms are binding.",
+          "ˈbaɪndɪŋ",
+          "binding obligation",
+          "enforceable",
+          "nonbinding",
+          "binding on"
+        ],
+        [
+          "counterproposal",
+          "đề xuất đối ứng",
+          "We presented a counterproposal.",
+          "ˈkaʊntərprəˌpoʊzəl",
+          "present a counterproposal",
+          "alternative offer",
+          "—",
+          "counterproposal to"
+        ],
+        [
+          "trade-off",
+          "đánh đổi",
+          "Identify the trade-offs.",
+          "ˈtreɪd ɔːf",
+          "negotiate trade-offs",
+          "balance",
+          "—",
+          "between"
+        ],
+        [
+          "authority",
+          "thẩm quyền",
+          "We lack authority to approve it.",
+          "əˈθɔːrəti",
+          "decision-making authority",
+          "authorization",
+          "—",
+          "authority to V"
+        ],
+        [
+          "mutually acceptable",
+          "hai bên chấp nhận được",
+          "Seek mutually acceptable terms.",
+          "ˈmjuːtʃuəli əkˈseptəbəl",
+          "mutually acceptable terms",
+          "agreeable to both",
+          "unacceptable",
+          "acceptable to"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bạn có sẵn sàng cân nhắc lịch thanh toán khác không?",
+          "Would you be open to + N/V-ing?",
+          "Would you be open to considering a different payment schedule?",
+          "Would you consider an alternative payment schedule?",
+          "Open to V-ing."
+        ],
+        [
+          "Chúng tôi ưu tiên giảm cam kết vốn ban đầu.",
+          "Our preference would be to + V",
+          "Our preference would be to reduce the initial capital commitment.",
+          "We would prefer to limit upfront capital commitments.",
+          "Preference."
+        ],
+        [
+          "Nếu chúng tôi đồng ý kéo dài tiến độ, bạn có thể cân nhắc giảm khoản đặt cọc không?",
+          "If we agree to X, could you consider Y?",
+          "If we agree to extend the timeline, could you consider reducing the deposit?",
+          "If we accept a longer timeline, would you be willing to lower the deposit?",
+          "Conditional offer."
+        ],
+        [
+          "Chúng tôi có thể đáp ứng yêu cầu này nếu nguồn vốn được xác nhận.",
+          "We may be able to accommodate X, provided that Y.",
+          "We may be able to accommodate this request, provided that funding is confirmed.",
+          "We could consider meeting this request subject to funding confirmation.",
+          "Provided that."
+        ],
+        [
+          "Thỏa thuận nguyên tắc này còn phụ thuộc phê duyệt nội bộ.",
+          "This is subject to internal approval.",
+          "This agreement in principle is subject to internal approval.",
+          "Any preliminary agreement remains conditional on internal approval.",
+          "Agreement in principle không mặc nhiên là hợp đồng."
+        ],
+        [
+          "Hai bên có ưu tiên khác nhau về thời điểm góp vốn.",
+          "",
+          "The two parties have different preferences regarding contribution timing.",
+          "The parties have different priorities for when capital should be contributed.",
+          "Regarding."
+        ],
+        [
+          "Chúng tôi muốn hiểu điều khoản nào quan trọng nhất với đối tác.",
+          "",
+          "We'd like to understand which terms matter most to the partner.",
+          "We want to identify the partner's key priorities.",
+          "Matter to."
+        ],
+        [
+          "Thay vì bác bỏ đề xuất, chúng tôi đưa ra phương án đối ứng.",
+          "",
+          "Rather than rejecting the proposal, we presented a counterproposal.",
+          "We responded with an alternative rather than dismissing the proposal.",
+          "Rather than."
+        ],
+        [
+          "Mỗi đợt góp vốn sẽ gắn với một mốc cụ thể.",
+          "",
+          "Each capital contribution would be linked to a specific milestone.",
+          "Contributions would be made in stages tied to milestones.",
+          "Linked to."
+        ],
+        [
+          "Chúng tôi ghi nhận quan ngại về nguy cơ chậm tiến độ.",
+          "",
+          "We acknowledge the concern about potential delays.",
+          "We recognize the risk of a schedule delay.",
+          "Acknowledge."
+        ],
+        [
+          "Nếu hoàn thành thẩm định trong tháng này, hai bên có thể xem xét tiến độ góp vốn mới.",
+          "",
+          "If due diligence is completed this month, both parties can consider a revised contribution schedule.",
+          "Completing due diligence this month would allow us to review the contribution timeline.",
+          "If."
+        ],
+        [
+          "Mọi thay đổi trọng yếu cần được hai bên rà soát.",
+          "",
+          "Any material variation needs to be reviewed jointly.",
+          "Both parties must review material changes.",
+          "Jointly."
+        ],
+        [
+          "Công thức phân bổ chi phí vẫn chưa được thống nhất.",
+          "",
+          "The cost allocation formula has not yet been agreed on.",
+          "Agreement on the cost allocation method is still outstanding.",
+          "Agree on."
+        ],
+        [
+          "Chúng tôi chỉ thống nhất nguyên tắc tiếp tục đánh giá.",
+          "",
+          "We've only agreed in principle to continue evaluating the approach.",
+          "Our preliminary agreement is limited to further assessment.",
+          "Limited to."
+        ],
+        [
+          "Cần xác nhận thẩm quyền trước khi đưa ra cam kết ràng buộc.",
+          "",
+          "We need to confirm our authority before making a binding commitment.",
+          "Authorization must be verified before any binding obligation is undertaken.",
+          "Authority to."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi hiểu đối tác muốn có sự chắc chắn về tiến độ. Tuy nhiên, chúng tôi ưu tiên giảm cam kết vốn ban đầu cho đến khi các giả định chính được xác nhận. Bạn có sẵn sàng xem xét góp vốn theo các mốc không? Nếu thống nhất được thời hạn thẩm định, chúng ta có thể thảo luận lịch góp vốn mới. Mọi thống nhất hôm nay vẫn phụ thuộc phê duyệt nội bộ và tài liệu chính thức.",
+        "We understand that the partner wants greater certainty over the schedule. However, our preference is to limit upfront capital commitments until the key assumptions are confirmed. Would you be open to considering contributions linked to milestones? If we agree on a due diligence deadline, we can discuss a revised contribution schedule. Any agreement today remains subject to internal approval and formal documentation.",
+        "Nêu preference, conditional offer và giới hạn thẩm quyền rõ ràng."
+      ]
+    },
+    "117": {
+      "vi": "Quản lý kỳ vọng và thông báo thay đổi",
+      "objectives": [
+        "Trình bày dự kiến thực tế và mức độ chắc chắn.",
+        "Thông báo chậm trễ hoặc kết quả khác kỳ vọng.",
+        "Giải thích giải pháp và thời điểm cập nhật tiếp theo."
+      ],
+      "warmup": "5 phút: trình bày thông điệp chính trong 3 câu. Sau khi dịch, thử diễn đạt lại bằng lời nói ngắn gọn như trong cuộc họp.",
+      "structures": [
+        [
+          "At this point, we expect + N/to V",
+          "Nêu kỳ vọng hiện tại.",
+          "At this point, we expect to have preliminary results by Friday.",
+          "Ở thời điểm này, chúng tôi dự kiến có kết quả sơ bộ vào thứ Sáu.",
+          "Expect không phải guarantee."
+        ],
+        [
+          "We cannot commit to X until + clause",
+          "Giới hạn cam kết.",
+          "We cannot commit to a final deadline until we receive all the inputs.",
+          "Chúng tôi chưa thể cam kết thời hạn cuối cho đến khi nhận đủ dữ liệu.",
+          "Until."
+        ],
+        [
+          "X is likely to take longer than initially expected.",
+          "Thông báo chậm.",
+          "The review is likely to take longer than initially expected.",
+          "Việc rà soát có khả năng kéo dài hơn dự kiến ban đầu.",
+          "Likely to."
+        ],
+        [
+          "To minimize the impact, we will + V",
+          "Nêu biện pháp.",
+          "To minimize the impact, we will share the completed sections first.",
+          "Để giảm tác động, chúng tôi sẽ gửi phần đã hoàn thành trước.",
+          "To V."
+        ],
+        [
+          "I'll keep you updated as + clause",
+          "Cam kết cập nhật.",
+          "I'll keep you updated as more information becomes available.",
+          "Tôi sẽ cập nhật cho bạn khi có thêm thông tin.",
+          "As = khi."
+        ]
+      ],
+      "transcript": "We originally expected to complete the revised feasibility study by the end of this week. However, two important cost assumptions have changed since the internal review began. The construction team needs additional time to assess a revised infrastructure package, and the updated estimate is unlikely to be available until next Tuesday.\n\nThis affects our ability to finalize the financial results. We can complete the revenue analysis and prepare a preliminary scenario using the current cost estimates, but we cannot commit to the final figures until the revised construction costs have been confirmed. I would like to make this distinction clear so that the preliminary results are not mistaken for an approved forecast.\n\nI have informed the project manager and explained why the additional review is necessary. Rather than simply announce a delay, I outlined the work that can continue in the meantime. Our team will prepare the sales comparison, reconcile actual results, and identify the assumptions that are most sensitive to the cost change. We will also prepare a short summary of the information that is still outstanding.\n\nAt this point, we expect to share the completed sections on Friday, as originally planned. The full updated model is now targeted for the middle of next week, provided that we receive the confirmed estimate by Tuesday. This is a revised target rather than a guaranteed completion date.\n\nI understand that the partner may be relying on our analysis for its own approval process. We therefore need to explain the revised timeline promptly and identify any information that the partner can review before the complete model is available.\n\nI will provide another update on Tuesday after speaking with the construction team. If the estimate is delayed further, we will communicate the implications and propose an alternative approach. Managing expectations is not about making every delay sound insignificant. It is about being transparent regarding uncertainty, explaining the impact, and making realistic commitments about what can be delivered next.",
+      "questions": [
+        [
+          "Why will the review take longer?",
+          "Two cost assumptions changed."
+        ],
+        [
+          "When is the revised estimate expected?",
+          "Next Tuesday."
+        ],
+        [
+          "What can be completed before then?",
+          "Revenue analysis and preliminary scenario."
+        ],
+        [
+          "What will be shared Friday?",
+          "Completed sections."
+        ],
+        [
+          "Is next week's target guaranteed?",
+          "No, it depends on confirmation."
+        ],
+        [
+          "When will the next update be provided?",
+          "Tuesday."
+        ]
+      ],
+      "vocab": [
+        [
+          "manage expectations",
+          "quản lý kỳ vọng",
+          "We need to manage expectations.",
+          "ˈmænɪdʒ ˌekspekˈteɪʃənz",
+          "manage stakeholder expectations",
+          "set realistic expectations",
+          "—",
+          "expectations of"
+        ],
+        [
+          "commitment",
+          "cam kết",
+          "Avoid unrealistic commitments.",
+          "kəˈmɪtmənt",
+          "make a realistic commitment",
+          "pledge",
+          "—",
+          "commitment to"
+        ],
+        [
+          "initially",
+          "ban đầu",
+          "We initially expected Friday.",
+          "ɪˈnɪʃəli",
+          "initially expected",
+          "originally",
+          "eventually",
+          "adverb"
+        ],
+        [
+          "unlikely",
+          "ít khả năng",
+          "The estimate is unlikely to arrive today.",
+          "ʌnˈlaɪkli",
+          "unlikely to be ready",
+          "improbable",
+          "likely",
+          "unlikely to V"
+        ],
+        [
+          "minimize",
+          "giảm thiểu",
+          "We will minimize the impact.",
+          "ˈmɪnəmaɪz",
+          "minimize disruption",
+          "minimize impact",
+          "maximize",
+          "minimize + N"
+        ],
+        [
+          "disruption",
+          "sự gián đoạn",
+          "Avoid disruption to the review.",
+          "dɪsˈrʌpʃən",
+          "minimize disruption",
+          "interruption",
+          "continuity",
+          "disruption to"
+        ],
+        [
+          "mistake A for B",
+          "nhầm A thành B",
+          "Don't mistake the draft for approval.",
+          "mɪˈsteɪk fər",
+          "mistake a draft for a final report",
+          "misidentify",
+          "distinguish",
+          "A for B"
+        ],
+        [
+          "outline",
+          "nêu sơ lược",
+          "Outline the remaining steps.",
+          "ˈaʊtlaɪn",
+          "outline the remaining work",
+          "summarize",
+          "—",
+          "outline + N"
+        ],
+        [
+          "target",
+          "mốc mục tiêu",
+          "We're targeting Wednesday.",
+          "ˈtɑːrɡət",
+          "target a completion date",
+          "aim for",
+          "—",
+          "target for"
+        ],
+        [
+          "rely on",
+          "dựa vào",
+          "The partner relies on our analysis.",
+          "rɪˈlaɪ ɑːn",
+          "rely on the forecast",
+          "depend on",
+          "—",
+          "on + N"
+        ],
+        [
+          "promptly",
+          "kịp thời",
+          "Communicate changes promptly.",
+          "ˈprɑːmptli",
+          "communicate promptly",
+          "quickly",
+          "belatedly",
+          "adverb"
+        ],
+        [
+          "transparent",
+          "minh bạch",
+          "Be transparent about the delay.",
+          "trænsˈperənt",
+          "be transparent about uncertainty",
+          "open",
+          "opaque",
+          "about + N"
+        ],
+        [
+          "deliverable",
+          "sản phẩm bàn giao",
+          "Confirm the deliverables.",
+          "dɪˈlɪvərəbəl",
+          "agreed deliverables",
+          "output",
+          "—",
+          "deliverable for"
+        ],
+        [
+          "contingency plan",
+          "kế hoạch dự phòng",
+          "Prepare a contingency plan.",
+          "kənˈtɪndʒənsi plæn",
+          "prepare a contingency plan",
+          "backup plan",
+          "—",
+          "plan for"
+        ],
+        [
+          "realistic",
+          "thực tế",
+          "Set a realistic target.",
+          "ˌriːəˈlɪstɪk",
+          "realistic timeline",
+          "achievable",
+          "unrealistic",
+          "realistic about"
+        ]
+      ],
+      "exercises": [
+        [
+          "Ở thời điểm này, chúng tôi dự kiến có kết quả sơ bộ vào thứ Sáu.",
+          "At this point, we expect + N/to V",
+          "At this point, we expect to have preliminary results by Friday.",
+          "We're currently targeting Friday for the preliminary results.",
+          "Expect không phải guarantee."
+        ],
+        [
+          "Chúng tôi chưa thể cam kết thời hạn cuối cho đến khi nhận đủ dữ liệu.",
+          "We cannot commit to X until + clause",
+          "We cannot commit to a final deadline until we receive all the inputs.",
+          "We can only confirm the delivery date once all inputs are available.",
+          "Until."
+        ],
+        [
+          "Việc rà soát có khả năng kéo dài hơn dự kiến ban đầu.",
+          "X is likely to take longer than initially expected.",
+          "The review is likely to take longer than initially expected.",
+          "The review may require more time than we originally anticipated.",
+          "Likely to."
+        ],
+        [
+          "Để giảm tác động, chúng tôi sẽ gửi phần đã hoàn thành trước.",
+          "To minimize the impact, we will + V",
+          "To minimize the impact, we will share the completed sections first.",
+          "We'll provide the completed sections first to limit the impact of the delay.",
+          "To V."
+        ],
+        [
+          "Tôi sẽ cập nhật cho bạn khi có thêm thông tin.",
+          "I'll keep you updated as + clause",
+          "I'll keep you updated as more information becomes available.",
+          "I'll let you know as soon as there are further developments.",
+          "As = khi."
+        ],
+        [
+          "Hai giả định quan trọng đã thay đổi kể từ lần rà soát nội bộ.",
+          "",
+          "Two important assumptions have changed since the internal review.",
+          "There have been changes to two key assumptions since the internal review.",
+          "Since."
+        ],
+        [
+          "Dự toán mới có lẽ chưa có trước thứ Ba.",
+          "",
+          "The revised estimate is unlikely to be available before Tuesday.",
+          "We probably won't receive the updated estimate until Tuesday.",
+          "Unlikely."
+        ],
+        [
+          "Việc này ảnh hưởng khả năng hoàn thành kết quả tài chính cuối.",
+          "",
+          "This affects our ability to finalize the financial results.",
+          "This may delay finalization of the financial results.",
+          "Ability to."
+        ],
+        [
+          "Không nên nhầm kết quả sơ bộ với dự báo đã được phê duyệt.",
+          "",
+          "Preliminary results should not be mistaken for an approved forecast.",
+          "The preliminary figures should not be treated as an approved forecast.",
+          "Mistake A for B."
+        ],
+        [
+          "Chúng tôi sẽ tiếp tục các phần không phụ thuộc vào chi phí mới.",
+          "",
+          "We'll continue working on the sections that do not depend on the revised costs.",
+          "We'll proceed with the work that can be completed independently of the new estimate.",
+          "Depend on."
+        ],
+        [
+          "Thứ Tư là mốc mục tiêu mới, không phải ngày chắc chắn.",
+          "",
+          "Wednesday is the revised target, not a guaranteed completion date.",
+          "We're aiming for Wednesday, but cannot guarantee that date yet.",
+          "Target."
+        ],
+        [
+          "Tôi hiểu đối tác đang cần kết quả cho quy trình phê duyệt của họ.",
+          "",
+          "I understand that the partner needs the results for its approval process.",
+          "I appreciate that the partner is relying on our results for internal approval.",
+          "Rely on."
+        ],
+        [
+          "Chúng tôi sẽ thông báo thay đổi tiến độ kịp thời.",
+          "",
+          "We'll communicate changes to the timeline promptly.",
+          "We'll let stakeholders know of schedule changes as soon as possible.",
+          "Promptly."
+        ],
+        [
+          "Nếu dự toán tiếp tục bị chậm, chúng tôi sẽ đề xuất phương án khác.",
+          "",
+          "If the estimate is delayed further, we'll propose an alternative approach.",
+          "A further delay in the estimate would require us to consider another approach.",
+          "If."
+        ],
+        [
+          "Chúng ta cần minh bạch về những nội dung chưa chắc chắn.",
+          "",
+          "We need to be transparent about the uncertainties.",
+          "We should clearly communicate what remains uncertain.",
+          "Transparent about."
+        ]
+      ],
+      "paragraph": [
+        "Ban đầu chúng tôi dự kiến hoàn tất mô hình vào thứ Sáu. Tuy nhiên, dự toán xây dựng mới có thể chỉ sẵn sàng vào thứ Ba tới. Chúng tôi sẽ gửi các phần đã hoàn thành trước để giảm tác động. Bản đầy đủ dự kiến có vào giữa tuần sau, với điều kiện nhận đủ dữ liệu. Tôi sẽ cập nhật lại vào thứ Ba và thông báo ngay nếu có thay đổi thêm.",
+        "We initially expected to finalize the model by Friday. However, the revised construction estimate may not be available until next Tuesday. We'll share the completed sections first to minimize the impact. The full version is targeted for the middle of next week, subject to receiving all the inputs. I'll provide another update on Tuesday and let you know immediately if anything changes.",
+        "Thông báo what changed, why it matters, mitigation, revised target, next update."
+      ]
+    },
+    "118": {
+      "vi": "Trình bày khuyến nghị và xin chủ trương",
+      "objectives": [
+        "Nêu khuyến nghị dựa trên tiêu chí và bằng chứng.",
+        "Phân biệt xin chủ trương, phê duyệt và triển khai.",
+        "Trình bày rủi ro, điều kiện và bước tiếp theo."
+      ],
+      "warmup": "5 phút: trình bày thông điệp chính trong 3 câu. Sau khi dịch, thử diễn đạt lại bằng lời nói ngắn gọn như trong cuộc họp.",
+      "structures": [
+        [
+          "Based on our assessment, we recommend + V-ing",
+          "Nêu đề xuất.",
+          "Based on our assessment, we recommend continuing to evaluate Option B.",
+          "Dựa trên đánh giá, chúng tôi đề xuất tiếp tục phân tích phương án B.",
+          "Recommend V-ing."
+        ],
+        [
+          "The rationale for this recommendation is + N/that",
+          "Nêu lý do.",
+          "The rationale for this recommendation is that Option B offers greater flexibility.",
+          "Cơ sở khuyến nghị là phương án B có tính linh hoạt cao hơn.",
+          "Rationale for."
+        ],
+        [
+          "The key trade-off is between A and B.",
+          "Nêu đánh đổi.",
+          "The key trade-off is between cost savings and the risk of approval delays.",
+          "Đánh đổi chính là giữa giảm chi phí và rủi ro chậm phê duyệt.",
+          "Between."
+        ],
+        [
+          "We propose proceeding, subject to + N",
+          "Đề xuất có điều kiện.",
+          "We propose proceeding with the assessment, subject to confirmation of legal requirements.",
+          "Chúng tôi đề xuất tiếp tục đánh giá với điều kiện xác nhận yêu cầu pháp lý.",
+          "Proceed with cụ thể."
+        ],
+        [
+          "We are seeking endorsement to + V, not approval to + V.",
+          "Phân biệt phạm vi xin quyết định.",
+          "We are seeking endorsement to continue the study, not approval to implement the plan.",
+          "Chúng tôi xin chủ trương tiếp tục nghiên cứu, chưa xin phê duyệt triển khai.",
+          "Endorsement tùy cơ chế quản trị."
+        ]
+      ],
+      "transcript": "Following our preliminary feasibility assessment, we would like to recommend advancing Option B to the next stage of review. We have compared two development approaches using the same set of market and cost assumptions. Option A is more closely aligned with the existing design and may allow an earlier start. Option B offers potential construction savings and greater flexibility in the product layout.\n\nThe rationale for recommending Option B for further evaluation is that its projected financial performance is stronger under the current assumptions. It may also provide a more attractive product offering for the target customer segment. However, these benefits are not yet fully confirmed. The cost estimate remains preliminary, and the proposed design changes may require additional planning approval.\n\nThe key trade-off is therefore between the potential cost and commercial benefits of Option B and the risk of a longer approval process. We should not overlook the timing advantage of Option A. A significant delay in the approval of Option B could reduce or even eliminate its projected financial advantage.\n\nWe propose conducting a focused review of the legal requirements, construction estimate, and market assumptions before making a final recommendation. The analysis should include a downside scenario with a longer approval period and higher construction costs. We should also assess whether adjustments to the phasing plan could help reduce the initial capital requirement.\n\nThe decision we are seeking today is limited to endorsement of the further study and the resources required to complete it. We are not requesting approval to begin construction or commit the full project budget. Once the outstanding assumptions have been validated, we will submit a revised recommendation with a clear comparison of the expected returns, funding requirements, and residual risks.\n\nIn summary, Option B is our preferred option for further evaluation, but it remains conditional on several critical assumptions. We believe this approach balances the need to explore potential value creation with the need to avoid an irreversible commitment before the key risks are understood.",
+      "questions": [
+        [
+          "What is the recommended next step?",
+          "Advance B to further review."
+        ],
+        [
+          "What advantage does A offer?",
+          "Potential earlier start."
+        ],
+        [
+          "What advantages could B offer?",
+          "Cost savings, flexibility and stronger returns."
+        ],
+        [
+          "What remains unconfirmed?",
+          "Cost estimate and planning approval."
+        ],
+        [
+          "What downside scenario should be tested?",
+          "Longer approval and higher costs."
+        ],
+        [
+          "What decision is being requested?",
+          "Endorse further study, not construction approval."
+        ]
+      ],
+      "vocab": [
+        [
+          "recommendation",
+          "khuyến nghị",
+          "We submitted a recommendation.",
+          "ˌrekəmenˈdeɪʃən",
+          "submit a recommendation",
+          "proposal",
+          "—",
+          "recommendation for"
+        ],
+        [
+          "rationale",
+          "cơ sở lý giải",
+          "Explain the rationale for B.",
+          "ˌræʃəˈnæl",
+          "explain the rationale",
+          "reasoning",
+          "—",
+          "rationale for"
+        ],
+        [
+          "endorsement",
+          "sự ủng hộ/chấp thuận định hướng",
+          "We seek endorsement of further study.",
+          "ɪnˈdɔːrsmənt",
+          "seek endorsement",
+          "support",
+          "opposition",
+          "endorsement of/for"
+        ],
+        [
+          "approval",
+          "phê duyệt",
+          "Implementation requires approval.",
+          "əˈpruːvəl",
+          "obtain formal approval",
+          "authorization",
+          "rejection",
+          "approval for"
+        ],
+        [
+          "trade-off",
+          "sự đánh đổi",
+          "Consider the trade-off.",
+          "ˈtreɪd ɔːf",
+          "weigh the trade-off",
+          "balance",
+          "—",
+          "between A and B"
+        ],
+        [
+          "overlook",
+          "bỏ sót",
+          "Don't overlook the timing risk.",
+          "ˌoʊvərˈlʊk",
+          "overlook a risk",
+          "miss",
+          "notice",
+          "overlook + N"
+        ],
+        [
+          "eliminate",
+          "loại bỏ",
+          "A delay may eliminate the benefit.",
+          "ɪˈlɪməneɪt",
+          "eliminate an advantage",
+          "remove",
+          "retain",
+          "eliminate + N"
+        ],
+        [
+          "focused review",
+          "rà soát có trọng tâm",
+          "Conduct a focused review.",
+          "ˈfoʊkəst rɪˈvjuː",
+          "conduct a focused review",
+          "targeted assessment",
+          "broad review",
+          "review of"
+        ],
+        [
+          "resource",
+          "nguồn lực",
+          "The study requires resources.",
+          "ˈriːsɔːrs",
+          "allocate resources",
+          "means",
+          "—",
+          "resource for"
+        ],
+        [
+          "decision request",
+          "nội dung xin quyết định",
+          "Clarify the decision request.",
+          "dɪˈsɪʒən rɪˈkwest",
+          "state the decision request",
+          "requested decision",
+          "—",
+          "request for"
+        ],
+        [
+          "preferred",
+          "được ưu tiên",
+          "B is preferred for review.",
+          "prɪˈfɜːrd",
+          "preferred option",
+          "favored",
+          "least preferred",
+          "preferred + N"
+        ],
+        [
+          "critical assumption",
+          "giả định trọng yếu",
+          "Validate critical assumptions.",
+          "ˈkrɪtɪkəl əˈsʌmpʃən",
+          "validate critical assumptions",
+          "key input",
+          "minor assumption",
+          "assumption about"
+        ],
+        [
+          "value creation",
+          "tạo giá trị",
+          "Explore value creation.",
+          "ˈvæljuː kriˈeɪʃən",
+          "potential for value creation",
+          "value generation",
+          "value destruction",
+          "creation of"
+        ],
+        [
+          "irreversible",
+          "không thể đảo ngược",
+          "Avoid irreversible commitments.",
+          "ˌɪrɪˈvɜːrsəbəl",
+          "irreversible commitment",
+          "permanent",
+          "reversible",
+          "adj + N"
+        ],
+        [
+          "decision-making",
+          "việc ra quyết định",
+          "The analysis supports decision-making.",
+          "dɪˈsɪʒən ˌmeɪkɪŋ",
+          "support decision-making",
+          "decision process",
+          "—",
+          "adj/N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Dựa trên đánh giá, chúng tôi đề xuất tiếp tục phân tích phương án B.",
+          "Based on our assessment, we recommend + V-ing",
+          "Based on our assessment, we recommend continuing to evaluate Option B.",
+          "Our assessment supports advancing Option B for further review.",
+          "Recommend V-ing."
+        ],
+        [
+          "Cơ sở khuyến nghị là phương án B có tính linh hoạt cao hơn.",
+          "The rationale for this recommendation is + N/that",
+          "The rationale for this recommendation is that Option B offers greater flexibility.",
+          "We recommend B primarily because it offers greater flexibility.",
+          "Rationale for."
+        ],
+        [
+          "Đánh đổi chính là giữa giảm chi phí và rủi ro chậm phê duyệt.",
+          "The key trade-off is between A and B.",
+          "The key trade-off is between cost savings and the risk of approval delays.",
+          "The main trade-off involves lower costs versus potential approval delays.",
+          "Between."
+        ],
+        [
+          "Chúng tôi đề xuất tiếp tục đánh giá với điều kiện xác nhận yêu cầu pháp lý.",
+          "We propose proceeding, subject to + N",
+          "We propose proceeding with the assessment, subject to confirmation of legal requirements.",
+          "We suggest advancing the review pending legal confirmation.",
+          "Proceed with cụ thể."
+        ],
+        [
+          "Chúng tôi xin chủ trương tiếp tục nghiên cứu, chưa xin phê duyệt triển khai.",
+          "We are seeking endorsement to + V, not approval to + V.",
+          "We are seeking endorsement to continue the study, not approval to implement the plan.",
+          "We request support for further evaluation rather than implementation approval.",
+          "Endorsement tùy cơ chế quản trị."
+        ],
+        [
+          "Chúng tôi so sánh hai phương án trên cùng cơ sở giả định.",
+          "",
+          "We compared the two options using the same assumptions.",
+          "Both options were assessed on a consistent basis.",
+          "Consistent basis."
+        ],
+        [
+          "Phương án A có lợi thế về khả năng bắt đầu sớm.",
+          "",
+          "Option A has the advantage of a potentially earlier start.",
+          "Option A may allow an earlier construction start.",
+          "Potentially."
+        ],
+        [
+          "Lợi ích của B vẫn chưa được xác minh đầy đủ.",
+          "",
+          "The benefits of Option B have not yet been fully validated.",
+          "Option B's potential benefits remain unconfirmed.",
+          "Potential."
+        ],
+        [
+          "Chậm phê duyệt đáng kể có thể làm mất lợi thế tài chính.",
+          "",
+          "A significant approval delay could eliminate the financial advantage.",
+          "A substantial delay could offset the projected financial benefit.",
+          "Could."
+        ],
+        [
+          "Chúng ta không nên bỏ qua lợi thế tiến độ của A.",
+          "",
+          "We should not overlook Option A's timing advantage.",
+          "We need to take Option A's schedule benefit into account.",
+          "Overlook."
+        ],
+        [
+          "Chúng tôi đề xuất rà soát có trọng tâm về pháp lý và chi phí.",
+          "",
+          "We propose conducting a focused review of legal requirements and costs.",
+          "We recommend a targeted assessment of legal and cost assumptions.",
+          "Propose V-ing."
+        ],
+        [
+          "Phân tích nên bao gồm kịch bản bất lợi.",
+          "",
+          "The analysis should include a downside scenario.",
+          "A downside case should form part of the assessment.",
+          "Include."
+        ],
+        [
+          "Nội dung xin quyết định hôm nay chỉ giới hạn ở phạm vi nghiên cứu.",
+          "",
+          "Today's decision request is limited to the scope of the study.",
+          "We are only seeking a decision on the scope of further evaluation.",
+          "Limited to."
+        ],
+        [
+          "Chúng tôi chưa xin phê duyệt toàn bộ ngân sách dự án.",
+          "",
+          "We are not seeking approval of the full project budget yet.",
+          "Approval to commit the entire budget is not being requested at this stage.",
+          "Seek approval."
+        ],
+        [
+          "Khi giả định được xác nhận, chúng tôi sẽ trình khuyến nghị cập nhật.",
+          "",
+          "Once the assumptions are validated, we'll submit an updated recommendation.",
+          "We'll present a revised recommendation after confirming the inputs.",
+          "Once."
+        ]
+      ],
+      "paragraph": [
+        "Dựa trên đánh giá sơ bộ, chúng tôi đề xuất tiếp tục nghiên cứu phương án B. Phương án có lợi thế tiềm năng về chi phí và cơ cấu sản phẩm, nhưng vẫn có rủi ro chậm phê duyệt. Chúng ta cần xác minh dự toán và kiểm tra kịch bản bất lợi. Hôm nay chúng tôi chỉ xin chủ trương thực hiện phân tích thêm, chưa xin phê duyệt triển khai. Khuyến nghị cuối cùng sẽ được trình sau khi các giả định trọng yếu được xác nhận.",
+        "Based on our preliminary assessment, we recommend continuing to evaluate Option B. It offers potential advantages in cost and product mix, but approval delays remain a risk. We need to validate the estimate and test a downside scenario. Today, we are seeking endorsement for further analysis, not implementation approval. The final recommendation will be submitted once the critical assumptions have been confirmed.",
+        "Recommendation → rationale → trade-offs → conditions → decision request."
+      ]
+    },
+    "119": {
+      "vi": "Executive Summary và báo cáo quản lý",
+      "objectives": [
+        "Tóm tắt kết quả, nguyên nhân chính, rủi ro và đề xuất.",
+        "Dẫn bằng kết luận thay vì kể toàn bộ quá trình.",
+        "Giữ số liệu và mức độ chắc chắn nhất quán."
+      ],
+      "warmup": "5 phút: trình bày thông điệp chính trong 3 câu. Sau khi dịch, thử diễn đạt lại bằng lời nói ngắn gọn như trong cuộc họp.",
+      "structures": [
+        [
+          "The assessment indicates that + clause",
+          "Dẫn bằng kết luận.",
+          "The assessment indicates that the revised option offers higher projected profit but a lower IRR.",
+          "Đánh giá cho thấy phương án mới có lợi nhuận cao hơn nhưng IRR thấp hơn.",
+          "Indicates không phải proves."
+        ],
+        [
+          "The primary drivers are + N",
+          "Nêu động lực chính.",
+          "The primary drivers are pricing, costs, and collection timing.",
+          "Các yếu tố chính là giá, chi phí và thời điểm thu tiền.",
+          "Primary drivers."
+        ],
+        [
+          "The main risk relates to + N",
+          "Nêu rủi ro trọng yếu.",
+          "The main risk relates to approval timing.",
+          "Rủi ro chính liên quan đến thời điểm phê duyệt.",
+          "Relate to."
+        ],
+        [
+          "We recommend X, subject to Y.",
+          "Nêu đề xuất có điều kiện.",
+          "We recommend further assessment, subject to availability of the revised estimate.",
+          "Chúng tôi đề xuất đánh giá thêm, với điều kiện có dự toán mới.",
+          "Subject to."
+        ],
+        [
+          "The decision required is + N/to V",
+          "Chốt nội dung cần quyết định.",
+          "The decision required is agreement on the scope of the next review.",
+          "Quyết định cần thiết là thống nhất phạm vi rà soát tiếp theo.",
+          "Clear ask."
+        ]
+      ],
+      "transcript": "An executive summary should allow a decision-maker to understand the main conclusion without reading the entire feasibility study. Consider an illustrative comparison between an approved development plan and a revised plan. The approved scenario projects profit before tax of 270 billion dong and project-level IRR of 15 percent. The revised scenario projects profit of 300 billion dong but a lower IRR of 12 percent.\n\nThe opening sentence should communicate the significance of this comparison. Rather than list every financial indicator, I would write that the revised plan improves projected accounting profit but weakens investment returns because capital is committed for longer. The supporting figures can then be presented in a short comparison.\n\nThe main drivers are higher expected revenue, earlier construction expenditure, and a longer customer payment schedule. The additional profit does not fully compensate for the less favorable timing of the cash flows in terms of IRR. It is important to clarify that these are modeled results, not confirmed project outcomes.\n\nThe summary should also identify the most material risks. In this example, the revised sales forecast depends on an improvement in absorption, while several cost assumptions remain preliminary. A weaker market response or a higher construction budget could further reduce projected returns. We therefore recommend testing a downside scenario and validating the assumptions that have the greatest impact on funding and profitability.\n\nFinally, the executive summary should state what management is being asked to decide. At this stage, the decision required is approval of the scope of additional analysis, rather than approval of the revised business plan itself. We propose completing a focused review and returning with an updated recommendation once the key inputs have been confirmed.\n\nA good executive summary is not simply a shortened version of the full report. It should be organized around the decision. The reader needs to know what the analysis indicates, why the result has changed, what remains uncertain, and what action is recommended. Supporting details belong in the following sections or appendix.",
+      "questions": [
+        [
+          "What are the approved and revised projected profits?",
+          "270 and 300 billion dong."
+        ],
+        [
+          "What happens to the project IRR?",
+          "It declines from 15 to 12 percent."
+        ],
+        [
+          "Why does IRR weaken?",
+          "Capital is committed for longer due to cash flow timing."
+        ],
+        [
+          "What risks remain?",
+          "Absorption and preliminary cost estimates."
+        ],
+        [
+          "What additional analysis is recommended?",
+          "Downside case and validation of key assumptions."
+        ],
+        [
+          "What is the management decision requested?",
+          "Approve the scope of further analysis."
+        ]
+      ],
+      "vocab": [
+        [
+          "executive summary",
+          "tóm tắt điều hành",
+          "Prepare a concise executive summary.",
+          "ɪɡˈzekjətɪv ˈsʌməri",
+          "prepare an executive summary",
+          "management summary",
+          "detailed report",
+          "summary of"
+        ],
+        [
+          "decision-maker",
+          "người ra quyết định",
+          "Decision-makers need clarity.",
+          "dɪˈsɪʒən ˌmeɪkər",
+          "inform decision-makers",
+          "decision authority",
+          "—",
+          "decision-maker for"
+        ],
+        [
+          "key finding",
+          "phát hiện chính",
+          "Lead with the key finding.",
+          "kiː ˈfaɪndɪŋ",
+          "highlight key findings",
+          "main result",
+          "minor detail",
+          "finding from"
+        ],
+        [
+          "significance",
+          "ý nghĩa, tầm quan trọng",
+          "Explain the significance of the change.",
+          "sɪɡˈnɪfɪkəns",
+          "explain the significance",
+          "importance",
+          "insignificance",
+          "significance of"
+        ],
+        [
+          "primary driver",
+          "yếu tố chính",
+          "Timing is the primary driver.",
+          "ˈpraɪmeri ˈdraɪvər",
+          "identify primary drivers",
+          "main factor",
+          "secondary factor",
+          "driver of"
+        ],
+        [
+          "modeled result",
+          "kết quả mô phỏng",
+          "These are modeled results.",
+          "ˈmɑːdəld rɪˈzʌlt",
+          "present modeled results",
+          "projected result",
+          "actual result",
+          "result of"
+        ],
+        [
+          "material risk",
+          "rủi ro trọng yếu",
+          "Identify material risks.",
+          "məˈtɪriəl rɪsk",
+          "highlight material risks",
+          "significant risk",
+          "immaterial risk",
+          "risk to"
+        ],
+        [
+          "decision-oriented",
+          "hướng tới quyết định",
+          "Use a decision-oriented format.",
+          "dɪˈsɪʒən ˈɔːriˌentɪd",
+          "decision-oriented summary",
+          "action-focused",
+          "—",
+          "adj + N"
+        ],
+        [
+          "supporting detail",
+          "chi tiết hỗ trợ",
+          "Move details to the appendix.",
+          "səˈpɔːrtɪŋ ˈdiːteɪl",
+          "include supporting details",
+          "backup information",
+          "key finding (đối chiếu)",
+          "detail of"
+        ],
+        [
+          "concise",
+          "cô đọng",
+          "Keep the conclusion concise.",
+          "kənˈsaɪs",
+          "concise conclusion",
+          "brief",
+          "wordy",
+          "adj + N"
+        ],
+        [
+          "implication",
+          "hàm ý, tác động",
+          "State the implications for funding.",
+          "ˌɪmpləˈkeɪʃən",
+          "business implications",
+          "consequence",
+          "—",
+          "implication for"
+        ],
+        [
+          "qualify",
+          "giới hạn nhận định",
+          "Qualify the conclusion.",
+          "ˈkwɑːləfaɪ",
+          "qualify a conclusion",
+          "add a caveat",
+          "overstate",
+          "qualify with"
+        ],
+        [
+          "precondition",
+          "điều kiện tiên quyết",
+          "Approval is a precondition.",
+          "ˌpriːkənˈdɪʃən",
+          "establish preconditions",
+          "prerequisite",
+          "—",
+          "precondition for"
+        ],
+        [
+          "management action",
+          "hành động của quản lý",
+          "Clarify the management action.",
+          "ˈmænɪdʒmənt ˈækʃən",
+          "identify management action",
+          "required decision",
+          "—",
+          "action on"
+        ],
+        [
+          "bottom line",
+          "kết luận cốt lõi",
+          "What's the bottom line?",
+          "ˈbɑːtəm laɪn",
+          "state the bottom line",
+          "main takeaway",
+          "—",
+          "fixed phrase"
+        ]
+      ],
+      "exercises": [
+        [
+          "Đánh giá cho thấy phương án mới có lợi nhuận cao hơn nhưng IRR thấp hơn.",
+          "The assessment indicates that + clause",
+          "The assessment indicates that the revised option offers higher projected profit but a lower IRR.",
+          "The revised option improves projected profit, but weakens IRR.",
+          "Indicates không phải proves."
+        ],
+        [
+          "Các yếu tố chính là giá, chi phí và thời điểm thu tiền.",
+          "The primary drivers are + N",
+          "The primary drivers are pricing, costs, and collection timing.",
+          "Pricing, costs, and collection timing account for the main differences.",
+          "Primary drivers."
+        ],
+        [
+          "Rủi ro chính liên quan đến thời điểm phê duyệt.",
+          "The main risk relates to + N",
+          "The main risk relates to approval timing.",
+          "Approval timing remains the key risk.",
+          "Relate to."
+        ],
+        [
+          "Chúng tôi đề xuất đánh giá thêm, với điều kiện có dự toán mới.",
+          "We recommend X, subject to Y.",
+          "We recommend further assessment, subject to availability of the revised estimate.",
+          "We recommend continuing the review once the revised estimate is available.",
+          "Subject to."
+        ],
+        [
+          "Quyết định cần thiết là thống nhất phạm vi rà soát tiếp theo.",
+          "The decision required is + N/to V",
+          "The decision required is agreement on the scope of the next review.",
+          "Management is asked to agree on the scope of further assessment.",
+          "Clear ask."
+        ],
+        [
+          "Tóm tắt cần giúp người ra quyết định nắm được kết luận chính.",
+          "",
+          "The summary should help decision-makers understand the main conclusion.",
+          "Decision-makers should be able to identify the key takeaway from the summary.",
+          "Decision-makers."
+        ],
+        [
+          "Lợi nhuận dự kiến tăng từ 270 lên 300 tỷ đồng.",
+          "",
+          "Projected profit increases from 270 to 300 billion dong.",
+          "Projected profit rises by 30 billion dong to 300 billion dong.",
+          "From/to."
+        ],
+        [
+          "IRR giảm ba điểm phần trăm xuống 12%.",
+          "",
+          "IRR falls by three percentage points to 12 percent.",
+          "The projected IRR declines from 15 to 12 percent.",
+          "Percentage points."
+        ],
+        [
+          "Dòng tiền thu chậm là một yếu tố chính làm IRR giảm.",
+          "",
+          "Slower collections are a primary driver of the IRR decline.",
+          "Delayed customer receipts contribute significantly to the lower IRR.",
+          "Driver of."
+        ],
+        [
+          "Đây là kết quả mô phỏng chứ chưa phải kết quả thực tế.",
+          "",
+          "These are modeled results, not actual outcomes.",
+          "The figures reflect projections rather than realized performance.",
+          "Modeled."
+        ],
+        [
+          "Một số giả định chi phí vẫn mang tính sơ bộ.",
+          "",
+          "Several cost assumptions remain preliminary.",
+          "Some cost inputs have yet to be confirmed.",
+          "Remain."
+        ],
+        [
+          "Nhu cầu thấp hơn có thể làm hiệu quả suy giảm thêm.",
+          "",
+          "Weaker demand could further reduce projected returns.",
+          "A weaker market response may lead to a further decline in returns.",
+          "Further."
+        ],
+        [
+          "Hãy nêu rõ điều kiện trước khi đưa ra khuyến nghị cuối.",
+          "",
+          "Clearly state the preconditions for the final recommendation.",
+          "Identify what must be confirmed before making the final recommendation.",
+          "Preconditions."
+        ],
+        [
+          "Chi tiết tính toán được trình bày trong phụ lục.",
+          "",
+          "The detailed calculations are provided in the appendix.",
+          "Refer to the appendix for the supporting calculations.",
+          "Appendix."
+        ],
+        [
+          "Kết luận nên tập trung vào hành động cần thực hiện.",
+          "",
+          "The conclusion should focus on the action required.",
+          "End with a clear statement of the next decision or action.",
+          "Required action."
+        ]
+      ],
+      "paragraph": [
+        "Phương án cập nhật cải thiện lợi nhuận dự kiến từ 270 lên 300 tỷ đồng nhưng làm IRR giảm từ 15% xuống 12%. Nguyên nhân chính là chi phí phát sinh sớm hơn và thu tiền chậm hơn. Các giả định về hấp thụ và chi phí vẫn cần xác minh. Chúng tôi đề xuất kiểm tra kịch bản bất lợi và đánh giá lại nhu cầu vốn. Quyết định cần thiết hôm nay là thống nhất phạm vi phân tích bổ sung, chưa phê duyệt kế hoạch mới.",
+        "The revised option increases projected profit from 270 to 300 billion dong but reduces IRR from 15 to 12 percent. The primary drivers are earlier costs and slower collections. Absorption and cost assumptions still require validation. We recommend testing a downside scenario and reassessing funding requirements. The decision required today is agreement on the scope of additional analysis, not approval of the revised plan.",
+        "Tóm tắt 5 câu: finding, drivers, uncertainties, recommendation, decision."
+      ]
+    },
     "121": {
       "vi": "Diễn đạt thận trọng – Hedging Language",
       "objectives": [
