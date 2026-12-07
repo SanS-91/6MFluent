@@ -16,6 +16,24 @@ for module in sorted(ROOT.glob("month06-*.js")):
     if not raw.startswith(prefix) or not raw.strip().endswith(");"):
         raise ValueError(f"Unexpected lesson module: {module.name}")
     data["lessons"].update(json.loads(raw.strip()[len(prefix):-2]))
+# Validate the complete merged curriculum, including the C1 overlay modules.
+assert set(data["lessons"]) == {str(d) for d in range(1,181)}, "Missing or unexpected lesson IDs"
+for day, lesson in data["lessons"].items():
+    assert lesson["transcript"] and len(lesson["objectives"]) >= 3, day
+    for field, width in (("structures",5),("questions",2),("vocab",8),("exercises",5)):
+        assert all(len(row) == width for row in lesson[field]), (day,field)
+    assert len(lesson["paragraph"]) == 3, day
+    if int(day) >= 151:
+        assert 450 <= len(lesson["transcript"].split()) <= 650, (day,"listening length")
+        assert 5 <= len(lesson["structures"]) <= 7, (day,"structures")
+        assert 15 <= len(lesson["vocab"]) <= 20, (day,"vocabulary")
+        assert 8 <= len(lesson["questions"]) <= 12, (day,"listening questions")
+        assert 15 <= len(lesson["exercises"]) <= 20, (day,"translation exercises")
+        assert lesson.get("speaking"), (day,"speaking")
+        assert len({v[0].lower() for v in lesson["vocab"]}) == len(lesson["vocab"]), (day,"duplicate vocabulary")
+        if int(day) >= 169:
+            assert not any(e[1] for e in lesson["exercises"]), (day,"independent practice")
+print("Validated all 180 lessons, including C1-oriented Month 06.")
 texts=set()
 passages=set()
 for lesson in data["lessons"].values():
@@ -71,7 +89,7 @@ async def generate(t):
 async def main():
     manifest={t:name for t,name in old.items() if (OUT/name).is_file() and (OUT/name).stat().st_size>500}
     # Preserve existing valid clips; prioritise full passages.
-    order=sorted(texts,key=lambda t:(t in passages,len(t)),reverse=True)
+    order=sorted((t for t in texts if t not in manifest),key=lambda t:(t in passages,len(t)),reverse=True)
     completed=0
     for i in range(0,len(order),3):
         results=await asyncio.gather(*(generate(t) for t in order[i:i+3]))
