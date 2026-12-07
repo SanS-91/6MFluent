@@ -23038,6 +23038,1576 @@ window.FLUENT_DATA = {
         "Dùng chunks cân nhắc lựa chọn, không dịch cứng từng chữ."
       ]
     },
+    "73": {
+      "vi": "Nói mềm hơn và giảm mức độ trực tiếp",
+      "objectives": [
+        "Dùng hedges thông dụng trong hội thoại.",
+        "Phân biệt giảm mức độ chắc chắn và giảm tính áp đặt.",
+        "Diễn đạt nhận xét tế nhị nhưng rõ ý."
+      ],
+      "warmup": "5 phút: tự nói 3 câu theo chủ đề hôm nay; thử diễn đạt lại một câu theo cách khác.",
+      "structures": [
+        [
+          "I was wondering if + clause",
+          "Mở lời yêu cầu tế nhị.",
+          "I was wondering if we could move the meeting.",
+          "Tôi muốn hỏi liệu chúng ta có thể dời cuộc họp không.",
+          "Was wondering làm mềm, không nhất thiết chỉ quá khứ."
+        ],
+        [
+          "It might be worth + V-ing",
+          "Gợi ý nhẹ nhàng.",
+          "It might be worth checking the figures again.",
+          "Có lẽ nên kiểm tra lại số liệu.",
+          "Worth + V-ing."
+        ],
+        [
+          "I'm not sure (that) + clause",
+          "Nêu lo ngại hoặc chưa đồng tình.",
+          "I'm not sure this is the best approach.",
+          "Tôi chưa chắc đây là cách tiếp cận tốt nhất.",
+          "Không cần nói I disagree ngay."
+        ],
+        [
+          "a little / a bit / somewhat + adj",
+          "Giảm mức độ nhận xét.",
+          "The schedule seems a little tight.",
+          "Tiến độ có vẻ hơi gấp.",
+          "Somewhat trang trọng hơn."
+        ],
+        [
+          "Would it be possible to + V?",
+          "Yêu cầu có tính cân nhắc.",
+          "Would it be possible to send the file today?",
+          "Liệu có thể gửi file hôm nay không?",
+          "Would it be possible for someone to V."
+        ]
+      ],
+      "transcript": "During a recent meeting, my colleague presented a draft schedule for a new project. Several deadlines appeared quite ambitious, but I did not want to dismiss her work without understanding the reasons behind them. Instead of saying, \"This schedule is unrealistic,\" I asked whether there was any flexibility in the dates. I explained that the timeline seemed a little tight given the amount of information we still needed to collect.\n\nShe told me that the partner had requested an early review, so the proposed dates were intended to leave enough time for revisions. I acknowledged that the early review was important. However, I was not sure that all departments would be able to confirm their assumptions within the available time. I suggested that it might be worth discussing a preliminary version rather than treating the first submission as final.\n\nLater that day, I needed to ask another colleague for help. She was already busy, so I began by saying, \"I was wondering if you could have a quick look at this calculation when you have a chance.\" She agreed to review it the following morning. I thanked her and explained that there was no need to interrupt her current task.\n\nThese conversations reminded me that softening a statement does not mean avoiding the issue. A vague concern can be just as unhelpful as an overly direct criticism. The aim is to make the message clear while leaving room for the other person to respond. If a deadline is genuinely urgent, it is better to explain the urgency than to pretend there is no pressure. Being considerate and being precise can go hand in hand.",
+      "questions": [
+        [
+          "Why did the speaker avoid calling the schedule unrealistic?",
+          "Wanted to understand the reasons first."
+        ],
+        [
+          "Why was an early review needed?",
+          "The partner requested it and revisions needed time."
+        ],
+        [
+          "What alternative did the speaker suggest?",
+          "A preliminary rather than final submission."
+        ],
+        [
+          "How did the speaker ask for help?",
+          "With a softened request and flexible timing."
+        ],
+        [
+          "What is the risk of being too vague?",
+          "The concern may become unhelpful."
+        ],
+        [
+          "What should happen if a deadline is urgent?",
+          "Explain the urgency clearly."
+        ]
+      ],
+      "vocab": [
+        [
+          "ambitious",
+          "tham vọng, khá cao",
+          "The target is ambitious.",
+          "æmˈbɪʃəs",
+          "ambitious target",
+          "challenging",
+          "modest",
+          "ambitious for"
+        ],
+        [
+          "dismiss",
+          "gạt bỏ",
+          "Don't dismiss her concerns.",
+          "dɪsˈmɪs",
+          "dismiss a concern",
+          "reject",
+          "consider",
+          "dismiss as"
+        ],
+        [
+          "flexibility",
+          "tính linh hoạt",
+          "Is there any flexibility in the dates?",
+          "ˌfleksəˈbɪləti",
+          "flexibility in the schedule",
+          "adaptability",
+          "rigidity",
+          "in + N"
+        ],
+        [
+          "a little tight",
+          "hơi gấp",
+          "The timeline is a little tight.",
+          "ə ˈlɪtəl taɪt",
+          "a little tight on time",
+          "somewhat demanding",
+          "relaxed",
+          "tight schedule"
+        ],
+        [
+          "given",
+          "xét đến",
+          "Given the workload, we need time.",
+          "ˈɡɪvən",
+          "given the circumstances",
+          "considering",
+          "—",
+          "given + N"
+        ],
+        [
+          "acknowledge",
+          "ghi nhận",
+          "I acknowledge your concern.",
+          "əkˈnɑːlɪdʒ",
+          "acknowledge a concern",
+          "recognize",
+          "deny",
+          "acknowledge that"
+        ],
+        [
+          "preliminary",
+          "sơ bộ",
+          "We can send a preliminary version.",
+          "prɪˈlɪməneri",
+          "preliminary submission",
+          "initial",
+          "final",
+          "adj + N"
+        ],
+        [
+          "when you have a chance",
+          "khi bạn có thời gian",
+          "Could you call when you have a chance?",
+          "wen ju hæv ə tʃæns",
+          "review when you have a chance",
+          "when convenient",
+          "—",
+          "time clause"
+        ],
+        [
+          "vague",
+          "mơ hồ",
+          "The request was vague.",
+          "veɪɡ",
+          "vague feedback",
+          "unclear",
+          "specific",
+          "vague about"
+        ],
+        [
+          "overly",
+          "quá mức",
+          "Avoid being overly direct.",
+          "ˈoʊvərli",
+          "overly direct",
+          "excessively",
+          "—",
+          "before adjective"
+        ],
+        [
+          "leave room for",
+          "chừa chỗ cho",
+          "Leave room for adjustments.",
+          "liːv ruːm fər",
+          "leave room for discussion",
+          "allow for",
+          "rule out",
+          "for + N"
+        ],
+        [
+          "go hand in hand",
+          "đi đôi với nhau",
+          "Precision and courtesy go hand in hand.",
+          "ɡoʊ hænd ɪn hænd",
+          "clarity and politeness go hand in hand",
+          "be closely related",
+          "—",
+          "with + N"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi muốn hỏi liệu chúng ta có thể dời cuộc họp không.",
+          "I was wondering if + clause",
+          "I was wondering if we could move the meeting.",
+          "",
+          "Was wondering làm mềm, không nhất thiết chỉ quá khứ."
+        ],
+        [
+          "Có lẽ nên kiểm tra lại số liệu.",
+          "It might be worth + V-ing",
+          "It might be worth checking the figures again.",
+          "",
+          "Worth + V-ing."
+        ],
+        [
+          "Tôi chưa chắc đây là cách tiếp cận tốt nhất.",
+          "I'm not sure (that) + clause",
+          "I'm not sure this is the best approach.",
+          "",
+          "Không cần nói I disagree ngay."
+        ],
+        [
+          "Tiến độ có vẻ hơi gấp.",
+          "a little / a bit / somewhat + adj",
+          "The schedule seems a little tight.",
+          "",
+          "Somewhat trang trọng hơn."
+        ],
+        [
+          "Liệu có thể gửi file hôm nay không?",
+          "Would it be possible to + V?",
+          "Would it be possible to send the file today?",
+          "",
+          "Would it be possible for someone to V."
+        ],
+        [
+          "Tôi muốn hiểu lý do đằng sau đề xuất này.",
+          "I'd like …",
+          "I'd like to understand the reasoning behind this proposal.",
+          "Could you explain what led to this proposal?",
+          "Reasoning behind."
+        ],
+        [
+          "Liệu lịch trình có linh hoạt một chút không?",
+          "Is there …",
+          "Is there any flexibility in the schedule?",
+          "Would there be some room to adjust the dates?",
+          "Flexibility in."
+        ],
+        [
+          "Xét đến khối lượng công việc, chúng ta có thể cần thêm thời gian.",
+          "Given the …",
+          "Given the workload, we may need more time.",
+          "Considering how much work remains, we might need more time.",
+          "Given + N."
+        ],
+        [
+          "Tôi ghi nhận rằng việc rà soát sớm rất quan trọng.",
+          "I acknowledge …",
+          "I acknowledge that an early review is important.",
+          "I understand the importance of an early review.",
+          "Acknowledge that."
+        ],
+        [
+          "Bạn xem giúp khi có thời gian được không?",
+          "",
+          "Could you take a look when you have a chance?",
+          "Would you mind reviewing this when it's convenient?",
+          "When clause."
+        ],
+        [
+          "Tôi e rằng phần giải thích còn hơi mơ hồ.",
+          "",
+          "I'm afraid the explanation is a little vague.",
+          "The explanation could be a bit clearer.",
+          "Softened criticism."
+        ],
+        [
+          "Có lẽ chúng ta nên để ngỏ khả năng điều chỉnh.",
+          "",
+          "We might want to leave room for adjustments.",
+          "It may be worth allowing some flexibility.",
+          "Leave room for."
+        ],
+        [
+          "Tôi không muốn phản hồi quá trực tiếp trong tình huống này.",
+          "",
+          "I don't want to be overly direct in this situation.",
+          "I'd prefer a more tactful response in this situation.",
+          "Overly."
+        ],
+        [
+          "Tôi hiểu lý do, nhưng vẫn hơi lo ngại về chi phí.",
+          "",
+          "I understand the reasoning, but I'm still a little concerned about costs.",
+          "I see your point, though I do have some concerns about costs.",
+          "Concerned about."
+        ],
+        [
+          "Nếu thật sự gấp, chúng ta nên giải thích rõ điều đó.",
+          "",
+          "If it's genuinely urgent, we should make that clear.",
+          "If there is real urgency, we should explain it explicitly.",
+          "Genuinely."
+        ],
+        [
+          "Sự lịch sự và rõ ràng có thể đi đôi với nhau.",
+          "",
+          "Politeness and clarity can go hand in hand.",
+          "We can be polite while still being clear.",
+          "Go hand in hand."
+        ]
+      ],
+      "paragraph": [
+        "Tôi hiểu tại sao bạn đề xuất tiến độ này. Tuy nhiên, tôi chưa chắc các bộ phận có đủ thời gian. Có lẽ nên cân nhắc gửi bản sơ bộ trước. Liệu có thể điều chỉnh một vài thời hạn không? Tôi nghĩ cách đó sẽ giúp chúng ta tránh áp lực không cần thiết.",
+        "I understand why you've proposed this schedule. However, I'm not sure the departments have enough time. It might be worth considering a preliminary submission first. Would it be possible to adjust a few deadlines? I think that would help us avoid unnecessary pressure.",
+        "Giữ nội dung rõ ràng dù dùng hedges."
+      ]
+    },
+    "74": {
+      "vi": "Bất đồng lịch sự và phản hồi quan điểm",
+      "objectives": [
+        "Thừa nhận quan điểm trước khi nêu ý khác.",
+        "Dùng cách phản biện tập trung vào vấn đề, không vào người.",
+        "Đề xuất cách tìm điểm chung."
+      ],
+      "warmup": "5 phút: tự nói 3 câu theo chủ đề hôm nay; thử diễn đạt lại một câu theo cách khác.",
+      "structures": [
+        [
+          "I see your point, but + clause",
+          "Ghi nhận rồi nêu ý khác.",
+          "I see your point, but we need to consider the cost.",
+          "Tôi hiểu ý bạn, nhưng cần cân nhắc chi phí.",
+          "Không dùng để giả vờ đồng ý."
+        ],
+        [
+          "I agree up to a point.",
+          "Đồng ý một phần.",
+          "I agree up to a point, but the risk remains.",
+          "Tôi đồng ý đến một mức độ, nhưng rủi ro vẫn còn.",
+          "Up to a point."
+        ],
+        [
+          "I'm not entirely convinced that + clause",
+          "Chưa hoàn toàn bị thuyết phục.",
+          "I'm not entirely convinced that demand will recover soon.",
+          "Tôi chưa hoàn toàn tin rằng nhu cầu sẽ sớm phục hồi.",
+          "Entirely làm rõ mức độ."
+        ],
+        [
+          "I'd look at it slightly differently.",
+          "Đưa góc nhìn khác.",
+          "I'd look at it slightly differently.",
+          "Tôi sẽ nhìn vấn đề hơi khác một chút.",
+          "Theo sau bằng lý do cụ thể."
+        ],
+        [
+          "Can we agree on + N/that-clause?",
+          "Tìm điểm chung.",
+          "Can we agree on the next steps?",
+          "Chúng ta có thể thống nhất các bước tiếp theo không?",
+          "Agree on + N; agree that + clause."
+        ]
+      ],
+      "transcript": "At a planning meeting, two colleagues had different views about the timing of a new product launch. One wanted to proceed as soon as possible because competitors were already active in the market. The other preferred to wait until the surrounding facilities were ready. Both made reasonable points, but the discussion became less productive when they started repeating their original positions.\n\nI tried to bring the conversation back to the decision we actually needed to make. I said that I could see the advantage of launching early, particularly if buyers were already showing interest. However, I was not entirely convinced that an early launch would be successful without an appropriate payment schedule and a clear explanation of the project's current facilities.\n\nThe sales colleague pointed out that delaying the launch might cause us to miss an opportunity. I agreed up to a point and suggested examining the cost of waiting as well as the risk of proceeding too early. Rather than arguing about whether one date was obviously better, we could compare a few scenarios using the same assumptions.\n\nBy the end of the meeting, we had not reached agreement on the exact launch date. Nevertheless, we agreed that the decision should take into account market demand, customer readiness, and the availability of key facilities. We also agreed on a short list of information to collect before the next discussion.\n\nI left the meeting feeling that disagreement can be useful when people are willing to explain the reasoning behind their views. The goal is not always to persuade everyone immediately. Sometimes it is enough to identify the areas of agreement, clarify the remaining differences, and decide how to move forward.",
+      "questions": [
+        [
+          "Why did one colleague favor an early launch?",
+          "Competitors were already active."
+        ],
+        [
+          "Why did the other prefer to wait?",
+          "Facilities were not ready."
+        ],
+        [
+          "Why did discussion become less productive?",
+          "They repeated their positions."
+        ],
+        [
+          "What risks did the speaker raise?",
+          "Payment terms and incomplete facilities."
+        ],
+        [
+          "What did they agree on?",
+          "Decision criteria and information to collect."
+        ],
+        [
+          "What is the main lesson?",
+          "Disagreement can help when reasoning and common ground are clear."
+        ]
+      ],
+      "vocab": [
+        [
+          "point",
+          "ý, luận điểm",
+          "I see your point.",
+          "pɔɪnt",
+          "make a reasonable point",
+          "argument",
+          "—",
+          "point about"
+        ],
+        [
+          "position",
+          "lập trường",
+          "She explained her position.",
+          "pəˈzɪʃən",
+          "repeat a position",
+          "stance",
+          "—",
+          "position on"
+        ],
+        [
+          "convinced",
+          "được thuyết phục",
+          "I'm not convinced by the data.",
+          "kənˈvɪnst",
+          "not entirely convinced",
+          "persuaded",
+          "unconvinced",
+          "convinced that/of"
+        ],
+        [
+          "to some extent",
+          "ở một mức độ",
+          "I agree to some extent.",
+          "tə sʌm ɪkˈstent",
+          "agree to some extent",
+          "partly",
+          "completely (đối chiếu)",
+          "adverbial"
+        ],
+        [
+          "up to a point",
+          "đến một mức độ",
+          "I agree up to a point.",
+          "ʌp tə ə pɔɪnt",
+          "agree up to a point",
+          "partly agree",
+          "—",
+          "fixed phrase"
+        ],
+        [
+          "miss an opportunity",
+          "bỏ lỡ cơ hội",
+          "We might miss an opportunity.",
+          "mɪs ən ˌɑːpərˈtuːnəti",
+          "miss a valuable opportunity",
+          "lose a chance",
+          "seize an opportunity",
+          "opportunity to V"
+        ],
+        [
+          "proceed",
+          "tiến hành",
+          "Should we proceed with the plan?",
+          "prəˈsiːd",
+          "proceed with a launch",
+          "go ahead",
+          "hold off",
+          "with"
+        ],
+        [
+          "obviously",
+          "hiển nhiên",
+          "Neither option is obviously better.",
+          "ˈɑːbviəsli",
+          "obviously better",
+          "clearly",
+          "not obviously",
+          "adverb"
+        ],
+        [
+          "common ground",
+          "điểm chung",
+          "Let's find some common ground.",
+          "ˈkɑːmən ɡraʊnd",
+          "find common ground",
+          "shared understanding",
+          "disagreement",
+          "ground on"
+        ],
+        [
+          "readiness",
+          "mức độ sẵn sàng",
+          "Assess buyer readiness.",
+          "ˈredinəs",
+          "customer readiness",
+          "preparedness",
+          "unpreparedness",
+          "readiness for/to"
+        ],
+        [
+          "persuade",
+          "thuyết phục",
+          "I didn't try to persuade her.",
+          "pərˈsweɪd",
+          "persuade someone to act",
+          "convince",
+          "dissuade",
+          "O to V"
+        ],
+        [
+          "move forward",
+          "tiếp tục tiến triển",
+          "Let's decide how to move forward.",
+          "muːv ˈfɔːrwərd",
+          "move forward with a decision",
+          "proceed",
+          "remain stuck",
+          "with"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi hiểu ý bạn, nhưng cần cân nhắc chi phí.",
+          "I see your point, but + clause",
+          "I see your point, but we need to consider the cost.",
+          "",
+          "Không dùng để giả vờ đồng ý."
+        ],
+        [
+          "Tôi đồng ý đến một mức độ, nhưng rủi ro vẫn còn.",
+          "I agree up to a point.",
+          "I agree up to a point, but the risk remains.",
+          "",
+          "Up to a point."
+        ],
+        [
+          "Tôi chưa hoàn toàn tin rằng nhu cầu sẽ sớm phục hồi.",
+          "I'm not entirely convinced that + clause",
+          "I'm not entirely convinced that demand will recover soon.",
+          "",
+          "Entirely làm rõ mức độ."
+        ],
+        [
+          "Tôi sẽ nhìn vấn đề hơi khác một chút.",
+          "I'd look at it slightly differently.",
+          "I'd look at it slightly differently.",
+          "",
+          "Theo sau bằng lý do cụ thể."
+        ],
+        [
+          "Chúng ta có thể thống nhất các bước tiếp theo không?",
+          "Can we agree on + N/that-clause?",
+          "Can we agree on the next steps?",
+          "",
+          "Agree on + N; agree that + clause."
+        ],
+        [
+          "Cả hai đồng nghiệp đều đưa ra những ý hợp lý.",
+          "Both colleagues …",
+          "Both colleagues made reasonable points.",
+          "Both colleagues had valid arguments.",
+          "Make a point."
+        ],
+        [
+          "Tôi đồng ý ở một mức độ nhất định.",
+          "I agree …",
+          "I agree to some extent.",
+          "I agree up to a point.",
+          "Partial agreement."
+        ],
+        [
+          "Chúng ta có thể bỏ lỡ một cơ hội nếu chờ quá lâu.",
+          "We might …",
+          "We might miss an opportunity if we wait too long.",
+          "Waiting too long could mean losing a chance.",
+          "Might."
+        ],
+        [
+          "Chưa có phương án nào rõ ràng tốt hơn phương án kia.",
+          "Neither option …",
+          "Neither option is obviously better than the other.",
+          "It isn't clear that one option is better than the other.",
+          "Neither."
+        ],
+        [
+          "Hãy tìm điểm chung trước khi thảo luận khác biệt.",
+          "",
+          "Let's find common ground before discussing our differences.",
+          "Let's start with what we agree on.",
+          "Common ground."
+        ],
+        [
+          "Tôi không cố thuyết phục mọi người ngay lập tức.",
+          "",
+          "I'm not trying to persuade everyone immediately.",
+          "I'm not expecting everyone to agree right away.",
+          "Persuade O."
+        ],
+        [
+          "Chúng ta cần đánh giá mức độ sẵn sàng của khách hàng.",
+          "",
+          "We need to assess customer readiness.",
+          "We should evaluate how ready buyers are.",
+          "Readiness."
+        ],
+        [
+          "Tôi muốn đưa cuộc thảo luận trở lại vấn đề chính.",
+          "",
+          "I'd like to bring the discussion back to the main issue.",
+          "Let's refocus on the key issue.",
+          "Bring back to."
+        ],
+        [
+          "Điều đó hợp lý, nhưng tôi vẫn thấy có rủi ro.",
+          "",
+          "That's a fair point, but I still see some risk.",
+          "I understand that argument, though some risks remain.",
+          "Fair point."
+        ],
+        [
+          "Chúng tôi vẫn chưa thống nhất về ngày mở bán.",
+          "",
+          "We haven't agreed on the launch date yet.",
+          "We have yet to reach agreement on the launch date.",
+          "Agree on."
+        ],
+        [
+          "Hãy thống nhất thông tin cần bổ sung để tiếp tục.",
+          "",
+          "Let's agree on what information we need in order to move forward.",
+          "Let's identify the information required for the next step.",
+          "Move forward."
+        ]
+      ],
+      "paragraph": [
+        "Tôi hiểu lợi ích của việc mở bán sớm. Tuy nhiên, tôi chưa hoàn toàn bị thuyết phục rằng thị trường đã sẵn sàng. Tôi đồng ý một phần với lo ngại rằng chúng ta có thể bỏ lỡ cơ hội. Thay vì tranh luận về một ngày cụ thể, hãy so sánh các kịch bản. Chúng ta có thể thống nhất các tiêu chí đánh giá trước không?",
+        "I see the benefit of launching early. However, I'm not entirely convinced that the market is ready. I agree up to a point with the concern that we might miss an opportunity. Rather than arguing about a specific date, let's compare the scenarios. Can we agree on the evaluation criteria first?",
+        "Ghi nhận chân thành, nêu bất đồng và đề xuất bước tiếp theo."
+      ]
+    },
+    "75": {
+      "vi": "Hỏi lại và làm rõ thông tin",
+      "objectives": [
+        "Dùng câu hỏi làm rõ khi nghe chưa hiểu.",
+        "Xác nhận lại ý bằng paraphrase.",
+        "Phân biệt câu hỏi mở và câu hỏi xác nhận."
+      ],
+      "warmup": "5 phút: tự nói 3 câu theo chủ đề hôm nay; thử diễn đạt lại một câu theo cách khác.",
+      "structures": [
+        [
+          "What do you mean by + N?",
+          "Hỏi ý nghĩa cụ thể.",
+          "What do you mean by additional support?",
+          "Bạn muốn nói gì khi đề cập hỗ trợ bổ sung?",
+          "By + term."
+        ],
+        [
+          "Could you elaborate on + N?",
+          "Yêu cầu giải thích thêm.",
+          "Could you elaborate on that assumption?",
+          "Bạn giải thích thêm giả định đó được không?",
+          "Elaborate on."
+        ],
+        [
+          "If I understand correctly, + clause",
+          "Xác nhận lại cách hiểu.",
+          "If I understand correctly, the price stays unchanged.",
+          "Nếu tôi hiểu đúng, giá không đổi.",
+          "Có thể thêm Is that right?"
+        ],
+        [
+          "Just to clarify, + question",
+          "Làm rõ một điểm.",
+          "Just to clarify, does this include financing costs?",
+          "Để làm rõ, khoản này có gồm chi phí vốn không?",
+          "Question word order."
+        ],
+        [
+          "Are you saying that + clause?",
+          "Kiểm tra ý người nói.",
+          "Are you saying that the handover date has changed?",
+          "Ý bạn là ngày bàn giao đã thay đổi phải không?",
+          "Giọng hỏi trung tính, không đối đầu."
+        ]
+      ],
+      "transcript": "In a meeting with a project partner, we were discussing a proposal that included additional customer support. The term sounded familiar, but it was not immediately clear whether it referred to a price discount, a bank interest subsidy, or another benefit. Rather than make an assumption, I asked what the partner meant by additional support.\n\nHe explained that the proposed benefit would be offered to customers who selected a longer payment schedule. I then asked him to elaborate on how the support would be calculated. He mentioned a fixed amount for each unit, but I still needed to understand whether the cost would be included in the selling budget or treated separately.\n\nI summarized what I had understood so far: the published selling price would remain unchanged, but eligible customers would receive a financial benefit that would reduce their effective purchase cost. I asked whether that interpretation was correct. The partner confirmed most of my summary but clarified that the benefit would depend on the timing of each customer's payments.\n\nThis was an important distinction because our model needed to reflect not only the total cost of the support but also the timing of the cash outflows. I asked a follow-up question about when the company would actually make the payments. By the end of the discussion, we had a much clearer understanding of the proposal and the information needed to model it.\n\nI used to feel uncomfortable asking too many questions in English, especially when I worried that the answer might be obvious to everyone else. Now I realize that clarification is part of good communication. Asking a precise question early can prevent a much longer discussion later.",
+      "questions": [
+        [
+          "What term was initially unclear?",
+          "Additional customer support."
+        ],
+        [
+          "Which customers would receive the benefit?",
+          "Those choosing a longer payment schedule."
+        ],
+        [
+          "What did the speaker ask about the calculation?",
+          "How the support would be calculated."
+        ],
+        [
+          "What did the partner correct?",
+          "The benefit depends on payment timing."
+        ],
+        [
+          "Why did payment timing matter?",
+          "Cash outflows in the model."
+        ],
+        [
+          "What changed in the speaker's attitude?",
+          "Clarifying questions are now seen as useful."
+        ]
+      ],
+      "vocab": [
+        [
+          "clarify",
+          "làm rõ",
+          "Could you clarify this point?",
+          "ˈklerəfaɪ",
+          "clarify a point",
+          "explain",
+          "confuse",
+          "clarify that"
+        ],
+        [
+          "elaborate",
+          "giải thích thêm",
+          "Please elaborate on that.",
+          "ɪˈlæbəreɪt",
+          "elaborate on an assumption",
+          "expand on",
+          "—",
+          "on + N"
+        ],
+        [
+          "refer to",
+          "đề cập đến, chỉ",
+          "What does this refer to?",
+          "rɪˈfɜːr tə",
+          "refer to a specific item",
+          "mean",
+          "—",
+          "to + N"
+        ],
+        [
+          "subsidy",
+          "khoản hỗ trợ",
+          "The company offers an interest subsidy.",
+          "ˈsʌbsədi",
+          "interest subsidy",
+          "financial support",
+          "—",
+          "subsidy for"
+        ],
+        [
+          "eligible",
+          "đủ điều kiện",
+          "Who is eligible for the offer?",
+          "ˈelɪdʒəbəl",
+          "eligible customers",
+          "qualified",
+          "ineligible",
+          "eligible for/to"
+        ],
+        [
+          "effective cost",
+          "chi phí thực tế sau điều chỉnh",
+          "The benefit reduces the effective cost.",
+          "ɪˈfektɪv kɔːst",
+          "effective purchase cost",
+          "net cost (tùy ngữ cảnh)",
+          "—",
+          "cost of"
+        ],
+        [
+          "interpretation",
+          "cách hiểu",
+          "Is my interpretation correct?",
+          "ɪnˌtɜːrprəˈteɪʃən",
+          "correct interpretation",
+          "understanding",
+          "misinterpretation",
+          "interpretation of"
+        ],
+        [
+          "distinction",
+          "sự phân biệt",
+          "That's an important distinction.",
+          "dɪˈstɪŋkʃən",
+          "important distinction",
+          "difference",
+          "similarity",
+          "between A and B"
+        ],
+        [
+          "follow-up question",
+          "câu hỏi tiếp nối",
+          "I have a follow-up question.",
+          "ˈfɑːloʊ ʌp ˈkwestʃən",
+          "ask a follow-up question",
+          "further question",
+          "—",
+          "question about"
+        ],
+        [
+          "reflect",
+          "phản ánh",
+          "The model reflects the new terms.",
+          "rɪˈflekt",
+          "reflect payment timing",
+          "represent",
+          "misrepresent",
+          "reflect + N"
+        ],
+        [
+          "obvious",
+          "rõ ràng, hiển nhiên",
+          "It wasn't obvious to me.",
+          "ˈɑːbviəs",
+          "an obvious answer",
+          "evident",
+          "unclear",
+          "obvious to"
+        ],
+        [
+          "precise",
+          "chính xác, cụ thể",
+          "Ask a precise question.",
+          "prɪˈsaɪs",
+          "precise question",
+          "specific",
+          "vague",
+          "precise about"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bạn muốn nói gì khi đề cập hỗ trợ bổ sung?",
+          "What do you mean by + N?",
+          "What do you mean by additional support?",
+          "",
+          "By + term."
+        ],
+        [
+          "Bạn giải thích thêm giả định đó được không?",
+          "Could you elaborate on + N?",
+          "Could you elaborate on that assumption?",
+          "",
+          "Elaborate on."
+        ],
+        [
+          "Nếu tôi hiểu đúng, giá không đổi.",
+          "If I understand correctly, + clause",
+          "If I understand correctly, the price stays unchanged.",
+          "",
+          "Có thể thêm Is that right?"
+        ],
+        [
+          "Để làm rõ, khoản này có gồm chi phí vốn không?",
+          "Just to clarify, + question",
+          "Just to clarify, does this include financing costs?",
+          "",
+          "Question word order."
+        ],
+        [
+          "Ý bạn là ngày bàn giao đã thay đổi phải không?",
+          "Are you saying that + clause?",
+          "Are you saying that the handover date has changed?",
+          "",
+          "Giọng hỏi trung tính, không đối đầu."
+        ],
+        [
+          "Khoản hỗ trợ này đề cập đến điều gì?",
+          "What does …",
+          "What does this support refer to?",
+          "What exactly is meant by this support?",
+          "Refer to."
+        ],
+        [
+          "Khách hàng nào đủ điều kiện nhận ưu đãi?",
+          "Which customers …",
+          "Which customers are eligible for the incentive?",
+          "Who qualifies for the offer?",
+          "Eligible for."
+        ],
+        [
+          "Tôi muốn xác nhận cách hiểu của mình.",
+          "I'd like …",
+          "I'd like to confirm my interpretation.",
+          "I'd like to check that I've understood correctly.",
+          "Interpretation."
+        ],
+        [
+          "Đó là sự khác biệt quan trọng về thời điểm thu tiền.",
+          "That's an …",
+          "That's an important distinction in terms of collection timing.",
+          "That difference matters for cash collection timing.",
+          "Distinction."
+        ],
+        [
+          "Tôi có một câu hỏi tiếp nối về chi phí.",
+          "",
+          "I have a follow-up question about the cost.",
+          "I'd like to ask one more question about the cost.",
+          "Follow-up adjective."
+        ],
+        [
+          "Mô hình cần phản ánh lịch thanh toán thực tế.",
+          "",
+          "The model needs to reflect the actual payment schedule.",
+          "We need to ensure the model represents the actual payment terms.",
+          "Reflect."
+        ],
+        [
+          "Điều đó chưa rõ đối với tôi.",
+          "",
+          "That isn't obvious to me yet.",
+          "I'm not quite clear on that yet.",
+          "Obvious to."
+        ],
+        [
+          "Bạn có thể cho ví dụ cụ thể không?",
+          "",
+          "Could you give a specific example?",
+          "Would you mind illustrating that with an example?",
+          "Give an example."
+        ],
+        [
+          "Tôi hiểu đúng là khoản này được tính theo từng căn phải không?",
+          "",
+          "Am I right in understanding that this is calculated per unit?",
+          "If I understand correctly, this amount is calculated per unit. Is that right?",
+          "Confirm understanding."
+        ],
+        [
+          "Bạn có thể giải thích sự khác biệt giữa hai thuật ngữ không?",
+          "",
+          "Could you explain the distinction between the two terms?",
+          "Could you clarify how these two terms differ?",
+          "Between."
+        ],
+        [
+          "Hỏi rõ ngay từ đầu có thể giúp tránh hiểu nhầm sau này.",
+          "",
+          "Clarifying things early can help avoid misunderstandings later.",
+          "A precise question now can prevent confusion later.",
+          "Avoid V-ing/N."
+        ]
+      ],
+      "paragraph": [
+        "Bạn muốn nói gì khi đề cập hỗ trợ khách hàng? Bạn giải thích thêm cách tính khoản hỗ trợ được không? Nếu tôi hiểu đúng, giá công bố không thay đổi nhưng chi phí thực tế của khách hàng giảm. Để làm rõ, khoản hỗ trợ có phụ thuộc vào thời điểm thanh toán không? Tôi muốn xác nhận cách hiểu trước khi cập nhật mô hình.",
+        "What do you mean by customer support? Could you elaborate on how the support is calculated? If I understand correctly, the published price remains unchanged, but the customer's effective cost decreases. Just to clarify, does the support depend on payment timing? I'd like to confirm my understanding before updating the model.",
+        "Mở bằng câu hỏi, sau đó xác nhận lại bằng lời của mình."
+      ]
+    },
+    "76": {
+      "vi": "Nhấn mạnh trọng tâm và thông điệp chính",
+      "objectives": [
+        "Dùng cụm mở đầu để thu hút sự chú ý.",
+        "Phân biệt nhấn mạnh ý chính và phóng đại.",
+        "Tóm tắt điều người nghe cần ghi nhớ."
+      ],
+      "warmup": "5 phút: tự nói 3 câu theo chủ đề hôm nay; thử diễn đạt lại một câu theo cách khác.",
+      "structures": [
+        [
+          "The key point is that + clause",
+          "Nêu trọng tâm.",
+          "The key point is that timing affects funding needs.",
+          "Điểm chính là thời điểm ảnh hưởng đến nhu cầu vốn.",
+          "That clause."
+        ],
+        [
+          "What matters most is + N/clause",
+          "Nhấn mạnh ưu tiên.",
+          "What matters most is the overall financial impact.",
+          "Điều quan trọng nhất là tác động tài chính tổng thể.",
+          "What-clause làm chủ ngữ."
+        ],
+        [
+          "I'd like to highlight + N",
+          "Thu hút chú ý vào chi tiết.",
+          "I'd like to highlight two changes.",
+          "Tôi muốn nhấn mạnh hai thay đổi.",
+          "Highlight + N."
+        ],
+        [
+          "It's worth noting that + clause",
+          "Nêu điểm đáng lưu ý.",
+          "It's worth noting that the figures are preliminary.",
+          "Đáng lưu ý là số liệu còn sơ bộ.",
+          "Worth noting, không worth to note."
+        ],
+        [
+          "The main takeaway is that + clause",
+          "Nêu thông điệp cần ghi nhớ.",
+          "The main takeaway is that we need more evidence.",
+          "Thông điệp chính là chúng ta cần thêm bằng chứng.",
+          "Takeaway dùng phổ biến trong hội thoại công việc."
+        ]
+      ],
+      "transcript": "When I first started presenting financial analysis, I tended to describe every number on a slide. I believed that providing more detail would make my explanation more convincing. However, I noticed that people sometimes struggled to identify the main message, particularly when several indicators changed in different directions.\n\nOne day, my manager asked me to explain the entire slide in a single sentence. I found the task surprisingly difficult. The slide showed higher projected sales, an increase in construction costs, and a longer collection period. Although all three changes were important, the key point was that the project would require more funding during construction despite the higher expected revenue.\n\nOnce I identified that message, it became easier to decide which figures to mention. I highlighted the change in peak funding requirements and explained the main assumptions behind it. I also noted that the figures were still preliminary because the sales forecast had not been finalized. The other details remained available in the appendix if anyone wanted to examine them.\n\nAt the meeting, I began with the conclusion rather than the background calculations. I said, \"What matters most is whether the additional sales can compensate for the longer collection period.\" This helped the audience understand why we were comparing two scenarios. Several colleagues asked specific questions instead of trying to work out what the slide meant.\n\nThe experience changed the way I prepare presentations. I now try to identify the main takeaway before designing a chart. I also distinguish between what is worth highlighting and what is simply available to support the discussion. Emphasis should reflect the importance of the information, not the desire to make every point sound dramatic. A clear message is often more persuasive than a long explanation.",
+      "questions": [
+        [
+          "What did the speaker previously do?",
+          "Describe every number."
+        ],
+        [
+          "What challenge did the manager give?",
+          "Explain the slide in one sentence."
+        ],
+        [
+          "What was the slide's key message?",
+          "Higher funding needs despite higher revenue."
+        ],
+        [
+          "Why were the figures preliminary?",
+          "Sales forecast was not final."
+        ],
+        [
+          "What did starting with the conclusion improve?",
+          "Audience asked more specific questions."
+        ],
+        [
+          "What should determine emphasis?",
+          "Importance of the information."
+        ]
+      ],
+      "vocab": [
+        [
+          "highlight",
+          "nhấn mạnh",
+          "I'd like to highlight this point.",
+          "ˈhaɪlaɪt",
+          "highlight a key change",
+          "emphasize",
+          "downplay",
+          "highlight + N"
+        ],
+        [
+          "key point",
+          "điểm chính",
+          "The key point is timing.",
+          "kiː pɔɪnt",
+          "identify the key point",
+          "main message",
+          "minor detail",
+          "point about"
+        ],
+        [
+          "takeaway",
+          "thông điệp rút ra",
+          "What's the main takeaway?",
+          "ˈteɪkəweɪ",
+          "main takeaway",
+          "key lesson",
+          "—",
+          "takeaway from"
+        ],
+        [
+          "peak funding",
+          "nhu cầu vốn đỉnh",
+          "Peak funding has increased.",
+          "piːk ˈfʌndɪŋ",
+          "peak funding requirement",
+          "maximum funding need",
+          "—",
+          "funding for"
+        ],
+        [
+          "compensate for",
+          "bù đắp",
+          "Sales may compensate for costs.",
+          "ˈkɑːmpənseɪt fər",
+          "compensate for higher costs",
+          "offset",
+          "—",
+          "for + N"
+        ],
+        [
+          "indicator",
+          "chỉ số",
+          "Review the key indicators.",
+          "ˈɪndəkeɪtər",
+          "financial indicator",
+          "metric",
+          "—",
+          "indicator of"
+        ],
+        [
+          "background",
+          "bối cảnh",
+          "The background is useful.",
+          "ˈbækɡraʊnd",
+          "background information",
+          "context",
+          "—",
+          "background to/on"
+        ],
+        [
+          "supporting detail",
+          "chi tiết hỗ trợ",
+          "The appendix contains supporting details.",
+          "səˈpɔːrtɪŋ ˈdiːteɪl",
+          "provide supporting details",
+          "additional evidence",
+          "main point (đối chiếu)",
+          "detail about"
+        ],
+        [
+          "emphasis",
+          "sự nhấn mạnh",
+          "Put emphasis on cash flow.",
+          "ˈemfəsɪs",
+          "place emphasis on",
+          "stress",
+          "—",
+          "emphasis on"
+        ],
+        [
+          "dramatic",
+          "mạnh, kịch tính",
+          "Avoid overly dramatic language.",
+          "drəˈmætɪk",
+          "dramatic increase",
+          "striking",
+          "subtle",
+          "dramatic + N"
+        ],
+        [
+          "persuasive",
+          "thuyết phục",
+          "The explanation was persuasive.",
+          "pərˈsweɪsɪv",
+          "persuasive explanation",
+          "convincing",
+          "unconvincing",
+          "persuasive to"
+        ],
+        [
+          "stand out",
+          "nổi bật",
+          "The main message should stand out.",
+          "stænd aʊt",
+          "make a key point stand out",
+          "be noticeable",
+          "blend in",
+          "stand out from"
+        ]
+      ],
+      "exercises": [
+        [
+          "Điểm chính là thời điểm ảnh hưởng đến nhu cầu vốn.",
+          "The key point is that + clause",
+          "The key point is that timing affects funding needs.",
+          "",
+          "That clause."
+        ],
+        [
+          "Điều quan trọng nhất là tác động tài chính tổng thể.",
+          "What matters most is + N/clause",
+          "What matters most is the overall financial impact.",
+          "",
+          "What-clause làm chủ ngữ."
+        ],
+        [
+          "Tôi muốn nhấn mạnh hai thay đổi.",
+          "I'd like to highlight + N",
+          "I'd like to highlight two changes.",
+          "",
+          "Highlight + N."
+        ],
+        [
+          "Đáng lưu ý là số liệu còn sơ bộ.",
+          "It's worth noting that + clause",
+          "It's worth noting that the figures are preliminary.",
+          "",
+          "Worth noting, không worth to note."
+        ],
+        [
+          "Thông điệp chính là chúng ta cần thêm bằng chứng.",
+          "The main takeaway is that + clause",
+          "The main takeaway is that we need more evidence.",
+          "",
+          "Takeaway dùng phổ biến trong hội thoại công việc."
+        ],
+        [
+          "Tôi muốn các thông điệp quan trọng nổi bật.",
+          "I want …",
+          "I want the key messages to stand out.",
+          "I'd like the most important points to be easily noticeable.",
+          "Stand out."
+        ],
+        [
+          "Nhu cầu vốn đỉnh đã tăng so với dự báo trước.",
+          "The peak …",
+          "The peak funding requirement has increased compared with the previous forecast.",
+          "Maximum funding needs are higher than previously projected.",
+          "Peak funding."
+        ],
+        [
+          "Doanh số tăng chưa chắc bù được chi phí phát sinh.",
+          "Higher sales …",
+          "Higher sales may not compensate for the additional costs.",
+          "Additional sales might not offset the extra costs.",
+          "Compensate for."
+        ],
+        [
+          "Chúng tôi cần xem xét các chỉ số tài chính chính.",
+          "We need …",
+          "We need to review the key financial indicators.",
+          "We should examine the main financial metrics.",
+          "Indicators."
+        ],
+        [
+          "Thông tin bối cảnh được trình bày trong phụ lục.",
+          "",
+          "The background information is provided in the appendix.",
+          "The appendix contains the background details.",
+          "Background."
+        ],
+        [
+          "Hãy nhấn mạnh tác động lên dòng tiền.",
+          "",
+          "Let's place emphasis on the impact on cash flow.",
+          "Let's emphasize the effect on cash flow.",
+          "Emphasis on."
+        ],
+        [
+          "Tôi không muốn phóng đại mức độ thay đổi.",
+          "",
+          "I don't want to exaggerate the scale of the change.",
+          "I'd rather avoid making the change sound more dramatic than it is.",
+          "Exaggerate."
+        ],
+        [
+          "Một lời giải thích ngắn nhưng rõ ràng có thể thuyết phục hơn.",
+          "",
+          "A short but clear explanation can be more persuasive.",
+          "A concise explanation may be more convincing.",
+          "Persuasive."
+        ],
+        [
+          "Điều đáng chú ý là hai kịch bản dùng giả định khác nhau.",
+          "",
+          "It's worth noting that the two scenarios use different assumptions.",
+          "One important point is that the scenarios are based on different assumptions.",
+          "Worth V-ing."
+        ],
+        [
+          "Tôi sẽ bắt đầu bằng kết luận thay vì chi tiết tính toán.",
+          "",
+          "I'll start with the conclusion rather than the detailed calculations.",
+          "I'll lead with the conclusion instead of the calculations.",
+          "Lead with."
+        ],
+        [
+          "Chi tiết hỗ trợ luôn sẵn sàng nếu có câu hỏi.",
+          "",
+          "The supporting details are available if anyone has questions.",
+          "We can refer to the supporting calculations if needed.",
+          "Supporting."
+        ]
+      ],
+      "paragraph": [
+        "Điểm chính là nhu cầu vốn đã tăng dù doanh thu dự kiến cao hơn. Tôi muốn nhấn mạnh hai thay đổi trong giả định thanh toán. Đáng lưu ý là số liệu còn sơ bộ. Điều quan trọng nhất là doanh số tăng có bù được việc thu tiền chậm hay không. Thông điệp chính là cần kiểm tra thêm các kịch bản.",
+        "The key point is that funding requirements have increased despite higher projected revenue. I'd like to highlight two changes in the payment assumptions. It's worth noting that the figures are still preliminary. What matters most is whether higher sales can compensate for delayed collections. The main takeaway is that we need to test additional scenarios.",
+        "Nhấn mạnh có chọn lọc, không biến dự báo thành kết luận chắc chắn."
+      ]
+    },
+    "77": {
+      "vi": "Diễn đạt lại cùng một ý bằng cách tự nhiên",
+      "objectives": [
+        "Giữ đúng nghĩa khi thay đổi từ hoặc cấu trúc.",
+        "Dùng paraphrase để kiểm tra cách hiểu.",
+        "Điều chỉnh câu dài thành câu dễ nói hơn."
+      ],
+      "warmup": "5 phút: tự nói 3 câu theo chủ đề hôm nay; thử diễn đạt lại một câu theo cách khác.",
+      "structures": [
+        [
+          "In other words, + clause",
+          "Nói lại theo cách khác.",
+          "In other words, we need more time.",
+          "Nói cách khác, chúng ta cần thêm thời gian.",
+          "Không đưa thêm ý mới."
+        ],
+        [
+          "What I mean is that + clause",
+          "Giải thích rõ ý định.",
+          "What I mean is that the timing matters more than the total.",
+          "Ý tôi là thời điểm quan trọng hơn tổng số.",
+          "That clause."
+        ],
+        [
+          "To put it simply, + clause",
+          "Giải thích đơn giản.",
+          "To put it simply, cash arrives later than expected.",
+          "Nói đơn giản, tiền về muộn hơn dự kiến.",
+          "Không làm mất sắc thái."
+        ],
+        [
+          "S + means that + clause",
+          "Diễn đạt hệ quả hoặc ý nghĩa.",
+          "A longer schedule means that buyers have more time to pay.",
+          "Lịch dài hơn nghĩa là người mua có thêm thời gian trả tiền.",
+          "Phân biệt mean với cause."
+        ],
+        [
+          "Rather than saying X, say Y",
+          "Đổi cách diễn đạt theo ngữ cảnh.",
+          "Rather than saying the model is wrong, say it needs updating.",
+          "Thay vì nói mô hình sai, hãy nói nó cần cập nhật.",
+          "Hai vế song song."
+        ]
+      ],
+      "transcript": "A colleague once asked me to explain an assumption that was described in a report as a deferred collection schedule. I knew what the term meant, but I found it difficult to explain without repeating the same technical wording. After a moment, I said, \"In other words, customers have more time to make their payments.\" That was enough for her to understand the basic idea.\n\nHowever, simplifying a sentence can also change its meaning if we are not careful. A longer collection schedule does not necessarily mean that every customer will pay late. Some may still pay earlier than required. The more accurate explanation is that the company allows payments to be spread over a longer period, which may affect the timing of cash receipts.\n\nWe then discussed the difference between a projected increase in sales and an actual increase in sales. To put it simply, the forecast represents what we expect to happen, not what has already happened. My colleague suggested describing it as a possible improvement in sales rather than saying that sales had improved. This preserved the uncertainty in the original statement.\n\nI have started using the same technique when practicing English. If I cannot remember a particular word, I try to express the idea using simpler words that I already know. Then I check whether the meaning is still accurate. For example, instead of stopping completely because I cannot remember the word \"affordability,\" I can say that a product is easier for customers to pay for.\n\nParaphrasing is not just about finding synonyms. It involves understanding the original message, identifying the important details, and choosing a form that works in the current situation. Sometimes the simplest expression is the most appropriate one. The goal is to communicate the intended meaning without adding unsupported claims or losing important information.",
+      "questions": [
+        [
+          "What term was being explained?",
+          "Deferred collection schedule."
+        ],
+        [
+          "Why can simplification be risky?",
+          "It may change the meaning."
+        ],
+        [
+          "Does a longer schedule mean every customer pays late?",
+          "No."
+        ],
+        [
+          "What is a forecast?",
+          "An expectation, not an actual result."
+        ],
+        [
+          "What does the speaker do when a word is forgotten?",
+          "Uses simpler words while checking meaning."
+        ],
+        [
+          "What is the main goal of paraphrasing?",
+          "Preserve intended meaning and important details."
+        ]
+      ],
+      "vocab": [
+        [
+          "paraphrase",
+          "diễn đạt lại",
+          "Can you paraphrase this sentence?",
+          "ˈpærəfreɪz",
+          "paraphrase a statement",
+          "reword",
+          "quote verbatim",
+          "paraphrase + N"
+        ],
+        [
+          "deferred",
+          "được lùi lại",
+          "The plan includes deferred payments.",
+          "dɪˈfɜːrd",
+          "deferred payment",
+          "postponed",
+          "immediate",
+          "deferred + N"
+        ],
+        [
+          "technical wording",
+          "cách diễn đạt chuyên môn",
+          "Simplify technical wording.",
+          "ˈteknɪkəl ˈwɜːrdɪŋ",
+          "avoid technical wording",
+          "specialized language",
+          "plain language",
+          "wording of"
+        ],
+        [
+          "in other words",
+          "nói cách khác",
+          "In other words, we need more time.",
+          "ɪn ˈʌðər wɜːrdz",
+          "in other words, ...",
+          "that is",
+          "—",
+          "discourse marker"
+        ],
+        [
+          "spread over",
+          "trải ra theo",
+          "Payments are spread over two years.",
+          "spred ˈoʊvər",
+          "spread payments over two years",
+          "distribute over",
+          "concentrate",
+          "over + period"
+        ],
+        [
+          "required",
+          "bắt buộc",
+          "They paid earlier than required.",
+          "rɪˈkwaɪərd",
+          "earlier than required",
+          "required by rule",
+          "optional",
+          "required to V"
+        ],
+        [
+          "preserve",
+          "giữ nguyên",
+          "Preserve the original meaning.",
+          "prɪˈzɜːrv",
+          "preserve the meaning",
+          "retain",
+          "alter",
+          "preserve + N"
+        ],
+        [
+          "uncertainty",
+          "sự không chắc chắn",
+          "The forecast involves uncertainty.",
+          "ʌnˈsɜːrtənti",
+          "preserve uncertainty",
+          "doubt",
+          "certainty",
+          "uncertainty about"
+        ],
+        [
+          "affordability",
+          "khả năng chi trả",
+          "Flexible terms may improve affordability.",
+          "əˌfɔːrdəˈbɪləti",
+          "improve affordability",
+          "ability to pay",
+          "unaffordability",
+          "affordability for"
+        ],
+        [
+          "synonym",
+          "từ đồng nghĩa",
+          "Not every synonym fits.",
+          "ˈsɪnənɪm",
+          "find a suitable synonym",
+          "equivalent",
+          "antonym",
+          "synonym for"
+        ],
+        [
+          "intended",
+          "được chủ định",
+          "Check the intended meaning.",
+          "ɪnˈtendɪd",
+          "intended meaning",
+          "meant",
+          "unintended",
+          "intended for/to"
+        ],
+        [
+          "unsupported",
+          "không có căn cứ",
+          "Avoid unsupported claims.",
+          "ˌʌnsəˈpɔːrtɪd",
+          "unsupported claim",
+          "unsubstantiated",
+          "supported",
+          "unsupported by"
+        ]
+      ],
+      "exercises": [
+        [
+          "Nói cách khác, chúng ta cần thêm thời gian.",
+          "In other words, + clause",
+          "In other words, we need more time.",
+          "",
+          "Không đưa thêm ý mới."
+        ],
+        [
+          "Ý tôi là thời điểm quan trọng hơn tổng số.",
+          "What I mean is that + clause",
+          "What I mean is that the timing matters more than the total.",
+          "",
+          "That clause."
+        ],
+        [
+          "Nói đơn giản, tiền về muộn hơn dự kiến.",
+          "To put it simply, + clause",
+          "To put it simply, cash arrives later than expected.",
+          "",
+          "Không làm mất sắc thái."
+        ],
+        [
+          "Lịch dài hơn nghĩa là người mua có thêm thời gian trả tiền.",
+          "S + means that + clause",
+          "A longer schedule means that buyers have more time to pay.",
+          "",
+          "Phân biệt mean với cause."
+        ],
+        [
+          "Thay vì nói mô hình sai, hãy nói nó cần cập nhật.",
+          "Rather than saying X, say Y",
+          "Rather than saying the model is wrong, say it needs updating.",
+          "",
+          "Hai vế song song."
+        ],
+        [
+          "Khách hàng được phép thanh toán trong khoảng thời gian dài hơn.",
+          "Customers are …",
+          "Customers are allowed to spread their payments over a longer period.",
+          "Buyers have more time to make their payments.",
+          "Spread over."
+        ],
+        [
+          "Một số khách hàng thanh toán sớm hơn yêu cầu.",
+          "Some customers …",
+          "Some customers pay earlier than required.",
+          "Some buyers make their payments ahead of schedule.",
+          "Required."
+        ],
+        [
+          "Hãy giữ nguyên nghĩa của câu gốc.",
+          "Try to …",
+          "Try to preserve the meaning of the original sentence.",
+          "Make sure the rewritten sentence conveys the same idea.",
+          "Preserve."
+        ],
+        [
+          "Chúng ta không nên loại bỏ sự không chắc chắn trong dự báo.",
+          "We shouldn't …",
+          "We shouldn't remove the uncertainty from the forecast.",
+          "The revised wording should still show that the forecast is uncertain.",
+          "Uncertainty."
+        ],
+        [
+          "Phương án có thể cải thiện khả năng chi trả của khách hàng.",
+          "",
+          "The option may improve affordability for buyers.",
+          "The option may make it easier for buyers to pay.",
+          "May."
+        ],
+        [
+          "Không phải từ đồng nghĩa nào cũng phù hợp mọi ngữ cảnh.",
+          "",
+          "Not every synonym works in every context.",
+          "Synonyms are not always interchangeable.",
+          "Interchangeable."
+        ],
+        [
+          "Tôi muốn kiểm tra xem mình có hiểu đúng ý định của bạn không.",
+          "",
+          "I'd like to check whether I've understood your intended meaning.",
+          "I want to make sure I understand what you mean.",
+          "Intended meaning."
+        ],
+        [
+          "Hãy tránh thêm nhận định không có căn cứ.",
+          "",
+          "Avoid adding unsupported claims.",
+          "Don't introduce statements that aren't supported by the original information.",
+          "Unsupported."
+        ],
+        [
+          "Tôi không nhớ từ chuyên môn, nên tôi dùng cách giải thích đơn giản hơn.",
+          "",
+          "I couldn't remember the technical term, so I used a simpler explanation.",
+          "I forgot the term and explained it in plain language instead.",
+          "Plain language."
+        ],
+        [
+          "Doanh thu dự kiến cao hơn không có nghĩa là doanh thu thực tế đã tăng.",
+          "",
+          "Higher projected revenue does not mean actual revenue has increased.",
+          "An increase in the forecast is not an actual revenue increase.",
+          "Keep distinction."
+        ],
+        [
+          "Cách diễn đạt này dễ hiểu hơn nhưng vẫn giữ nguyên nội dung chính.",
+          "",
+          "This wording is easier to understand while preserving the main message.",
+          "This version is clearer without changing the core meaning.",
+          "While V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Lịch thanh toán kéo dài nghĩa là khách hàng có thêm thời gian trả tiền. Nói cách khác, tiền thu về có thể được phân bổ trong thời gian dài hơn. Tuy nhiên, điều này không có nghĩa mọi khách hàng sẽ trả muộn. Chúng tôi cần giữ sự không chắc chắn trong dự báo khi giải thích. Nói đơn giản, đây là một khả năng chứ chưa phải kết quả thực tế.",
+        "A longer payment schedule means that customers have more time to pay. In other words, cash receipts may be spread over a longer period. However, this does not mean that every customer will pay late. We need to preserve the uncertainty of the forecast when explaining it. To put it simply, this is a possibility, not an actual result.",
+        "Paraphrase giữ thời gian, mức độ chắc chắn và ý chính."
+      ]
+    },
     "91": {
       "vi": "Giới thiệu bản thân trong môi trường chuyên nghiệp",
       "objectives": [
