@@ -1748,6 +1748,386 @@ window.FLUENT_DATA = {
         "Chú ý tiring/tired, interesting/interested và các giới từ."
       ]
     },
+    "6": {
+      "vi": "Ôn tập 01 – Nền tảng câu và sinh hoạt",
+      "objectives": [
+        "Kết hợp be, động từ thường và hiện tại tiếp diễn.",
+        "Dùng tính từ/trạng từ và diễn đạt cảm xúc.",
+        "Đánh giá khả năng dịch không cần gợi ý."
+      ],
+      "warmup": "Ôn không nhìn đáp án trong 5 phút: viết 3 mẫu câu nhớ được. Hãy dịch các câu mới trước khi mở phần cấu trúc nếu muốn tự kiểm tra.",
+      "structures": [
+        [
+          "S + be + adjective/noun",
+          "Miêu tả trạng thái hoặc danh tính. Be biến đổi theo chủ ngữ.",
+          "I am an analyst.",
+          "Tôi là nhân viên phân tích.",
+          "Không viết I am work."
+        ],
+        [
+          "a/an + adjective + noun",
+          "Tính từ đứng trước danh từ, không thêm -s.",
+          "It is a modern building.",
+          "Đó là một tòa nhà hiện đại.",
+          "Modern buildings, không moderns."
+        ],
+        [
+          "S + make(s) an effort to + V",
+          "Diễn đạt nỗ lực có chủ đích.",
+          "I make an effort to exercise regularly.",
+          "Tôi cố gắng tập thể dục đều đặn.",
+          "Make an effort to, không make effort doing."
+        ],
+        [
+          "Be + S + V-ing?",
+          "Hỏi về việc đang diễn ra.",
+          "Are you working on the budget?",
+          "Bạn đang làm ngân sách à?",
+          "Đảo be, không dùng do."
+        ],
+        [
+          "S + make(s) + O + adjective",
+          "Nêu tác động lên cảm xúc.",
+          "Exercise makes me feel better.",
+          "Tập thể dục khiến tôi thấy khá hơn.",
+          "Make + O + V hoặc adjective."
+        ]
+      ],
+      "transcript": "My sister and I have quite different routines. She works at a hospital, and I work for a property company. She usually leaves home at seven, while I start work a little later. This week, I am working on a new report, so I have less free time than usual. Our office is bright and spacious, and my colleagues are supportive. One of them is helping me check the latest figures. I sometimes feel frustrated when I have too many tasks, but I try to stay focused and take short breaks. In the evenings, I make an effort to practice English. I enjoy listening to conversations because they are often more interesting than grammar exercises. Today I am feeling quite tired, but I am pleased with my progress. I believe that a regular routine helps me become more confident.",
+      "questions": [
+        [
+          "Where does the speaker work?",
+          "A property company."
+        ],
+        [
+          "Who starts work earlier?",
+          "The sister."
+        ],
+        [
+          "Why does the speaker have less free time this week?",
+          "They are working on a new report."
+        ],
+        [
+          "How does the speaker describe the office and colleagues?",
+          "Bright and spacious; supportive colleagues."
+        ],
+        [
+          "How does the speaker manage frustration?",
+          "Stays focused and takes short breaks."
+        ],
+        [
+          "How does the speaker feel today?",
+          "Tired but pleased with progress."
+        ]
+      ],
+      "vocab": [
+        [
+          "financial analyst",
+          "nhân viên phân tích tài chính",
+          "She is a financial analyst.",
+          "faɪˈnænʃəl ˈænəlɪst",
+          "financial analysis; senior analyst",
+          "finance analyst",
+          "—",
+          "work as an analyst; analyst at a firm"
+        ],
+        [
+          "property company",
+          "công ty bất động sản",
+          "I work for a property company.",
+          "ˈprɑːpərti ˈkʌmpəni",
+          "property development company; real estate firm",
+          "real estate company",
+          "—",
+          "work for a company"
+        ],
+        [
+          "review project costs",
+          "rà soát chi phí dự án",
+          "We review project costs every month.",
+          "rɪˈvjuː ˈprɑːdʒekt kɔːsts",
+          "review the cost estimate; review monthly costs",
+          "check project costs",
+          "—",
+          "review + noun; review costs for a project"
+        ],
+        [
+          "modern",
+          "hiện đại",
+          "It is a modern office.",
+          "ˈmɑːdərn",
+          "modern building; modern design",
+          "contemporary; up-to-date",
+          "old-fashioned; outdated",
+          "modern + noun"
+        ],
+        [
+          "spacious",
+          "rộng rãi",
+          "The meeting room is spacious.",
+          "ˈspeɪʃəs",
+          "spacious room; spacious apartment",
+          "roomy",
+          "cramped",
+          "spacious + noun; be spacious"
+        ],
+        [
+          "comfortable",
+          "thoải mái",
+          "The chairs are comfortable.",
+          "ˈkʌmftərbəl",
+          "comfortable chair; feel comfortable",
+          "cozy; at ease (về cảm giác)",
+          "uncomfortable",
+          "comfortable with + noun; comfortable doing something"
+        ],
+        [
+          "plan my day",
+          "lên kế hoạch trong ngày",
+          "I plan my day every morning.",
+          "plæn maɪ deɪ",
+          "plan my day; plan ahead",
+          "organize my day",
+          "—",
+          "plan to + V; plan for an event"
+        ],
+        [
+          "tend to",
+          "có xu hướng",
+          "I tend to stay up late.",
+          "tend tə",
+          "tend to stay up late; tend to be cautious",
+          "be inclined to",
+          "—",
+          "tend to + V"
+        ],
+        [
+          "change a habit",
+          "thay đổi thói quen",
+          "I want to change a habit.",
+          "tʃeɪndʒ ə ˈhæbɪt",
+          "change a habit; break a bad habit",
+          "alter a routine",
+          "maintain a habit (đối lập)",
+          "habit of + V-ing"
+        ],
+        [
+          "right now",
+          "ngay lúc này",
+          "I am working right now.",
+          "raɪt naʊ",
+          "right now; at the moment",
+          "currently",
+          "—",
+          "trạng ngữ"
+        ],
+        [
+          "work on",
+          "làm về",
+          "We are working on a report.",
+          "wɜːrk ɑːn",
+          "work on a project",
+          "deal with",
+          "—",
+          "on + noun"
+        ],
+        [
+          "unusually",
+          "bất thường",
+          "It is unusually busy today.",
+          "ʌnˈjuːʒuəli",
+          "unusually quiet; unusually high",
+          "exceptionally",
+          "usually",
+          "bổ nghĩa tính từ"
+        ],
+        [
+          "exhausted",
+          "kiệt sức",
+          "I feel exhausted.",
+          "ɪɡˈzɔːstɪd",
+          "completely exhausted",
+          "worn out",
+          "energized",
+          "exhausted after"
+        ],
+        [
+          "tiring",
+          "gây mệt",
+          "It was a tiring day.",
+          "ˈtaɪərɪŋ",
+          "tiring journey",
+          "exhausting",
+          "refreshing",
+          "a tiring + noun"
+        ],
+        [
+          "worried",
+          "lo lắng",
+          "I am worried about work.",
+          "ˈwɜːrid",
+          "worried about a deadline",
+          "anxious",
+          "reassured",
+          "about + noun/V-ing"
+        ]
+      ],
+      "exercises": [
+        [
+          "Cô ấy làm việc ở bệnh viện và tôi làm việc ở công ty bất động sản.",
+          "",
+          "She works at a hospital, and I work for a property company.",
+          "She works in a hospital, while I work for a real estate company.",
+          "Hiện tại đơn; she works."
+        ],
+        [
+          "Văn phòng của tôi có hai phòng họp rộng rãi.",
+          "",
+          "My office has two spacious meeting rooms.",
+          "There are two spacious meeting rooms in my office.",
+          "Has hoặc there are."
+        ],
+        [
+          "Tôi thường dành 30 phút lên kế hoạch mỗi sáng.",
+          "",
+          "I usually spend thirty minutes planning my day every morning.",
+          "I normally spend half an hour planning each morning.",
+          "Spend + time + V-ing."
+        ],
+        [
+          "Hôm nay tôi đang làm một báo cáo mới.",
+          "",
+          "I am working on a new report today.",
+          "I'm preparing a new report today.",
+          "Tiếp diễn cho tình huống tạm thời."
+        ],
+        [
+          "Cô ấy giải thích các vấn đề rất rõ ràng.",
+          "",
+          "She explains problems very clearly.",
+          "She gives very clear explanations of problems.",
+          "Clearly bổ nghĩa động từ."
+        ],
+        [
+          "Có ba người đang chờ trong phòng họp.",
+          "",
+          "There are three people waiting in the meeting room.",
+          "Three people are waiting in the meeting room.",
+          "There are + plural."
+        ],
+        [
+          "Tôi cảm thấy chán khi cuộc họp quá dài.",
+          "",
+          "I feel bored when the meeting is too long.",
+          "I get bored during very long meetings.",
+          "Bored, không boring."
+        ],
+        [
+          "Cô ấy đã quen với việc dậy sớm.",
+          "",
+          "She is used to getting up early.",
+          "She's accustomed to getting up early.",
+          "Be used to + V-ing."
+        ],
+        [
+          "Chúng tôi không thường làm việc vào cuối tuần.",
+          "",
+          "We do not usually work on weekends.",
+          "We don't normally work on weekends.",
+          "Do not + adverb + V."
+        ],
+        [
+          "Tuần này tôi đang giúp đồng nghiệp kiểm tra số liệu.",
+          "",
+          "I am helping my colleague check the figures this week.",
+          "I'm helping a colleague review the numbers this week.",
+          "Help + O + V."
+        ],
+        [
+          "Chúng tôi chuẩn bị báo cáo và kiểm tra số liệu mỗi sáng.",
+          "",
+          "We prepare reports and check the figures every morning.",
+          "Every morning, we prepare reports and check the figures.",
+          "Hai động từ song song."
+        ],
+        [
+          "Tôi không đưa ra mọi quyết định, nhưng tôi cung cấp thông tin hữu ích.",
+          "",
+          "I do not make all the decisions, but I provide useful information.",
+          "I don't make every decision, but I provide useful information.",
+          "All the decisions: toàn bộ quyết định."
+        ],
+        [
+          "Văn phòng trông hiện đại, nhưng phòng họp khá nhỏ.",
+          "",
+          "The office looks modern, but the meeting room is quite small.",
+          "The office seems modern, but the meeting room is rather small.",
+          "Look + adjective."
+        ],
+        [
+          "Tôi thích khu vực này vì nó gần nhiều quán cà phê.",
+          "",
+          "I like this area because it is close to several cafés.",
+          "I like this neighborhood because it is near several cafés.",
+          "Because nối nguyên nhân."
+        ],
+        [
+          "Cuối tuần, tôi thu xếp thời gian cho gia đình.",
+          "",
+          "On weekends, I make time for my family.",
+          "On weekends, I make time for my family.",
+          "On weekends phổ biến Anh–Úc."
+        ],
+        [
+          "Duy trì thói quen tốt giúp tôi tự tin và làm việc hiệu quả hơn.",
+          "",
+          "Maintaining good habits helps me become more confident and productive.",
+          "Good habits help me become more confident and productive.",
+          "Cụm V-ing làm chủ ngữ số ít."
+        ],
+        [
+          "Trong lúc đó, cô ấy đang chuẩn bị cuộc họp.",
+          "",
+          "Meanwhile, she is preparing for the meeting.",
+          "In the meantime, she is getting ready for the meeting.",
+          "Prepare for."
+        ],
+        [
+          "Chúng tôi đang cố hiểu những thay đổi trước khi đưa ra quyết định.",
+          "",
+          "We are trying to understand the changes before making a decision.",
+          "We're trying to understand these changes before we decide.",
+          "Before + V-ing."
+        ],
+        [
+          "Ngày hôm qua thật mệt mỏi.",
+          "",
+          "Yesterday was a tiring day.",
+          "Yesterday was exhausting.",
+          "Tiring gây mệt."
+        ],
+        [
+          "Tôi không còn cảm thấy nản lòng vì mọi lỗi sai.",
+          "",
+          "I no longer feel discouraged by every mistake.",
+          "I don't let every mistake discourage me anymore.",
+          "No longer trước động từ thường."
+        ]
+      ],
+      "paragraph": [
+        "Tôi làm việc tại một văn phòng rộng rãi gần nhà ga. Tôi thường đi làm vào lúc tám giờ, nhưng tuần này đang làm ở nhà. Tôi đang chuẩn bị báo cáo và cảm thấy khá bận. Sau giờ làm, tôi cố gắng dành thời gian luyện tiếng Anh. Tôi cảm thấy hài lòng với tiến bộ của mình.",
+        "I work in a spacious office near the station. I usually start work at eight, but this week I am working from home. I am preparing a report and feel quite busy. After work, I make an effort to spend time practicing English. I feel pleased with my progress.",
+        "Kiểm tra be/động từ thường, thì tiếp diễn và cụm từ về thói quen."
+      ],
+      "review": true,
+      "sourceDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
     "7": {
       "vi": "Kể lại sự việc đã xảy ra",
       "objectives": [
@@ -3203,6 +3583,386 @@ window.FLUENT_DATA = {
         "Tuần tới tôi sẽ gặp quản lý để thảo luận về các ưu tiên. Chúng tôi dự định rà soát ngân sách dự án. Vào thứ Tư tôi sẽ tham dự một buổi đào tạo. Tôi cũng dự định luyện tiếng Anh mỗi tối. Tôi hy vọng một kế hoạch rõ ràng sẽ giúp mình làm việc hiệu quả hơn.",
         "Next week, I am meeting my manager to discuss our priorities. We are going to review the project budget. On Wednesday, I am attending a training session. I also plan to practice English every evening. I hope a clear plan will help me work more efficiently.",
         "Dùng present continuous cho lịch hẹn; going to/plan to cho dự định."
+      ]
+    },
+    "12": {
+      "vi": "Ôn tập 02 – Quá khứ, hiện tại hoàn thành và tương lai",
+      "objectives": [
+        "Chọn thì theo mốc thời gian và trạng thái.",
+        "Kể chuyện với quá khứ đơn/tiếp diễn.",
+        "Nêu trải nghiệm, thay đổi và kế hoạch tương lai."
+      ],
+      "warmup": "Ôn không nhìn đáp án trong 5 phút: viết 3 mẫu câu nhớ được. Hãy dịch các câu mới trước khi mở phần cấu trúc nếu muốn tự kiểm tra.",
+      "structures": [
+        [
+          "S + V-ed / irregular past",
+          "Hành động đã kết thúc.",
+          "I finished the report yesterday.",
+          "Tôi hoàn thành báo cáo hôm qua.",
+          "Finish → finished; go → went."
+        ],
+        [
+          "While + S + was/were V-ing, S + V-ed",
+          "Một sự kiện xảy ra trong khi hành động kéo dài.",
+          "While I was cooking, the phone rang.",
+          "Trong lúc tôi nấu ăn, điện thoại reo.",
+          "Rang là quá khứ ring."
+        ],
+        [
+          "S + have/has never + V3",
+          "Chưa từng trải nghiệm.",
+          "She has never given a presentation in English.",
+          "Cô ấy chưa từng thuyết trình bằng tiếng Anh.",
+          "Never đã mang nghĩa phủ định."
+        ],
+        [
+          "S + have/has become + comparative",
+          "Thay đổi đến hiện tại.",
+          "The market has become more competitive.",
+          "Thị trường đã trở nên cạnh tranh hơn.",
+          "Become là V3."
+        ],
+        [
+          "I hope + clause / hope to + V",
+          "Mong muốn tương lai.",
+          "I hope to improve my English this year.",
+          "Tôi hy vọng cải thiện tiếng Anh năm nay.",
+          "Hope to + V."
+        ]
+      ],
+      "transcript": "I started my current job two years ago. On my first day, I was preparing a report when my manager asked me to attend a meeting. I was quite nervous because I had never met the other team members before. During the meeting, I listened carefully and took notes. Since that day, I have worked on several projects and become more confident. I have been learning English regularly for the past three months, and I have already noticed some improvement. Last Friday, I gave a short presentation in English for the first time. It was not perfect, but I managed to explain my main points. Next week, I am meeting a new partner, and I am going to prepare a short introduction. I hope to speak more naturally this time. If I make a mistake, I will try to correct it and continue.",
+      "questions": [
+        [
+          "When did the speaker start the current job?",
+          "Two years ago."
+        ],
+        [
+          "What was the speaker doing when the manager asked them to attend a meeting?",
+          "Preparing a report."
+        ],
+        [
+          "How long has the speaker been studying English regularly?",
+          "Three months."
+        ],
+        [
+          "What happened last Friday?",
+          "The speaker gave a short English presentation."
+        ],
+        [
+          "What is scheduled for next week?",
+          "A meeting with a new partner."
+        ],
+        [
+          "How will the speaker respond to mistakes?",
+          "Try to correct them and continue."
+        ]
+      ],
+      "vocab": [
+        [
+          "arrive",
+          "đến",
+          "I arrived early.",
+          "əˈraɪv",
+          "arrive on time",
+          "reach (đến)",
+          "leave",
+          "arrive at/in"
+        ],
+        [
+          "introduce",
+          "giới thiệu",
+          "She introduced the proposal.",
+          "ˌɪntrəˈduːs",
+          "introduce a topic",
+          "present",
+          "—",
+          "introduce X to Y"
+        ],
+        [
+          "proposal",
+          "đề xuất",
+          "We discussed the proposal.",
+          "prəˈpoʊzəl",
+          "submit a proposal",
+          "suggestion",
+          "—",
+          "proposal for/to"
+        ],
+        [
+          "ring",
+          "reo",
+          "The phone rang.",
+          "rɪŋ",
+          "phone rings",
+          "sound",
+          "—",
+          "ring someone (call)"
+        ],
+        [
+          "locate",
+          "tìm vị trí",
+          "I could not locate the file.",
+          "ˈloʊkeɪt",
+          "locate a document",
+          "find",
+          "lose track of",
+          "locate + noun"
+        ],
+        [
+          "search through",
+          "tìm kỹ trong",
+          "I searched through the folder.",
+          "sɜːrtʃ θruː",
+          "search through emails",
+          "look through",
+          "—",
+          "through + noun"
+        ],
+        [
+          "abroad",
+          "ở nước ngoài",
+          "She has lived abroad.",
+          "əˈbrɔːd",
+          "work abroad; study abroad",
+          "overseas",
+          "at home",
+          "không dùng in abroad"
+        ],
+        [
+          "take part in",
+          "tham gia",
+          "I took part in a discussion.",
+          "teɪk pɑːrt ɪn",
+          "take part in a meeting",
+          "participate in",
+          "—",
+          "in + noun"
+        ],
+        [
+          "overseas partner",
+          "đối tác nước ngoài",
+          "We met an overseas partner.",
+          "ˌoʊvərˈsiːz ˈpɑːrtnər",
+          "overseas partner",
+          "international partner",
+          "domestic partner",
+          "partner in a project"
+        ],
+        [
+          "considerably",
+          "đáng kể",
+          "Things have changed considerably.",
+          "kənˈsɪdərəbli",
+          "improve considerably",
+          "significantly",
+          "slightly",
+          "bổ nghĩa động từ"
+        ],
+        [
+          "gradually",
+          "dần dần",
+          "I gradually improved.",
+          "ˈɡrædʒuəli",
+          "gradually increase",
+          "slowly",
+          "suddenly",
+          "trạng từ"
+        ],
+        [
+          "regularly",
+          "đều đặn",
+          "I study regularly.",
+          "ˈreɡjələrli",
+          "exercise regularly",
+          "consistently",
+          "irregularly",
+          "trạng từ"
+        ],
+        [
+          "priority",
+          "ưu tiên",
+          "We discuss our priorities.",
+          "praɪˈɔːrəti",
+          "set priorities",
+          "main concern",
+          "—",
+          "priority for"
+        ],
+        [
+          "training session",
+          "buổi đào tạo",
+          "I am attending training.",
+          "ˈtreɪnɪŋ ˈseʃən",
+          "attend a training session",
+          "workshop",
+          "—",
+          "training on/in"
+        ],
+        [
+          "technique",
+          "kỹ thuật",
+          "I learned a new technique.",
+          "tekˈniːk",
+          "effective technique",
+          "method",
+          "—",
+          "technique for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi bắt đầu công việc này hai năm trước.",
+          "",
+          "I started this job two years ago.",
+          "I began working here two years ago.",
+          "Ago → quá khứ đơn."
+        ],
+        [
+          "Tôi đang chuẩn bị báo cáo thì quản lý gọi.",
+          "",
+          "I was preparing a report when my manager called.",
+          "My manager called while I was preparing a report.",
+          "Bối cảnh và sự kiện."
+        ],
+        [
+          "Chúng tôi đã làm việc cùng nhau từ năm ngoái.",
+          "",
+          "We have worked together since last year.",
+          "We've been working together since last year.",
+          "Since + mốc."
+        ],
+        [
+          "Bạn đã từng trình bày bằng tiếng Anh chưa?",
+          "",
+          "Have you ever given a presentation in English?",
+          "Have you ever presented in English?",
+          "Have + V3."
+        ],
+        [
+          "Tôi vẫn chưa hoàn thành báo cáo.",
+          "",
+          "I have not finished the report yet.",
+          "I haven't completed the report yet.",
+          "Yet."
+        ],
+        [
+          "Kỹ năng nghe của tôi đã cải thiện trong ba tháng qua.",
+          "",
+          "My listening skills have improved over the past three months.",
+          "My listening has improved in the last three months.",
+          "Present perfect."
+        ],
+        [
+          "Hôm qua chúng tôi không nhận được số liệu.",
+          "",
+          "We did not receive the figures yesterday.",
+          "We didn't get the figures yesterday.",
+          "Did not + V."
+        ],
+        [
+          "Tôi sẽ gặp đối tác vào thứ Sáu, lịch đã được xác nhận.",
+          "",
+          "I am meeting the partner on Friday; the meeting has been confirmed.",
+          "I have a confirmed meeting with the partner on Friday.",
+          "Lịch hẹn."
+        ],
+        [
+          "Tôi dự định luyện nói tối nay.",
+          "",
+          "I am going to practice speaking tonight.",
+          "I plan to practice speaking tonight.",
+          "Dự định."
+        ],
+        [
+          "Tôi sẽ gửi tài liệu cho bạn ngay bây giờ.",
+          "",
+          "I will send you the document now.",
+          "I'll send it to you right away.",
+          "Will tức thời."
+        ],
+        [
+          "Tôi kiểm tra số liệu rồi gửi báo cáo.",
+          "",
+          "I checked the figures and then sent the report.",
+          "After checking the figures, I sent the report.",
+          "Then chỉ trình tự."
+        ],
+        [
+          "Cuối cùng, chúng tôi thực hiện một vài điều chỉnh.",
+          "",
+          "Finally, we made a few changes.",
+          "In the end, we made a few adjustments.",
+          "Make → made."
+        ],
+        [
+          "Tôi không làm việc lúc bạn gọi.",
+          "",
+          "I was not working when you called.",
+          "I wasn't working when you called.",
+          "Was not."
+        ],
+        [
+          "Tôi cảm thấy nhẹ nhõm khi hoàn thành báo cáo.",
+          "",
+          "I felt relieved when I finished the report.",
+          "I was relieved to finish the report.",
+          "Sự kiện đã hoàn tất."
+        ],
+        [
+          "Bạn đã gửi báo cáo chưa?",
+          "",
+          "Have you sent the report yet?",
+          "Have you already sent the report?",
+          "Yet hoặc already tùy sắc thái."
+        ],
+        [
+          "Tôi học một khóa tiếng Anh vào năm ngoái.",
+          "",
+          "I took an English course last year.",
+          "I attended an English course last year.",
+          "Mốc đã kết thúc."
+        ],
+        [
+          "Thị trường đã trở nên khó dự đoán hơn.",
+          "",
+          "The market has become harder to predict.",
+          "The market has become less predictable.",
+          "Become + adj."
+        ],
+        [
+          "Tôi đã nhận ra rằng tiến bộ cần thời gian.",
+          "",
+          "I have realized that progress takes time.",
+          "I've come to realize that improvement takes time.",
+          "Hiện tại đơn cho chân lý."
+        ],
+        [
+          "Tôi không định làm việc vào Chủ nhật.",
+          "",
+          "I am not going to work on Sunday.",
+          "I don't plan to work on Sunday.",
+          "Phủ định be."
+        ],
+        [
+          "Một kế hoạch rõ ràng sẽ giúp tôi làm việc hiệu quả hơn.",
+          "",
+          "A clear plan will help me work more efficiently.",
+          "A clear plan will make it easier for me to work efficiently.",
+          "Help + O + V."
+        ]
+      ],
+      "paragraph": [
+        "Tôi bắt đầu học tiếng Anh thường xuyên cách đây ba tháng. Ban đầu tôi chỉ có thể viết câu đơn giản. Kể từ đó, tôi đã học nhiều cấu trúc và trở nên tự tin hơn. Tuần trước tôi đã thuyết trình bằng tiếng Anh lần đầu tiên. Tuần tới tôi sẽ gặp đối tác và dự định chuẩn bị một bài giới thiệu ngắn.",
+        "I started studying English regularly three months ago. At first, I could only write simple sentences. Since then, I have learned many structures and become more confident. Last week, I gave my first presentation in English. Next week, I am meeting a partner and plan to prepare a short introduction.",
+        "Không dùng present perfect với ago/last week; chọn đúng thì cho từng câu."
+      ],
+      "review": true,
+      "sourceDays": [
+        7,
+        8,
+        9,
+        10,
+        11
       ]
     },
     "13": {
@@ -4690,6 +5450,386 @@ window.FLUENT_DATA = {
         "Dùng trật tự câu trần thuật trong câu hỏi gián tiếp."
       ]
     },
+    "18": {
+      "vi": "Ôn tập 03 – Modal verbs và giao tiếp",
+      "objectives": [
+        "Phân biệt khả năng, nghĩa vụ, lời khuyên và sự ưu tiên.",
+        "Đặt câu hỏi/yêu cầu lịch sự.",
+        "Vận dụng trong cuộc trao đổi với đối tác."
+      ],
+      "warmup": "Ôn không nhìn đáp án trong 5 phút: viết 3 mẫu câu nhớ được. Hãy dịch các câu mới trước khi mở phần cấu trúc nếu muốn tự kiểm tra.",
+      "structures": [
+        [
+          "S + can + V",
+          "Khả năng hiện tại.",
+          "I can prepare a basic financial model.",
+          "Tôi có thể lập mô hình tài chính cơ bản.",
+          "Can + V không to."
+        ],
+        [
+          "S + have/has to + V",
+          "Nghĩa vụ do hoàn cảnh/quy định.",
+          "I have to submit the report today.",
+          "Tôi phải nộp báo cáo hôm nay.",
+          "Has to với he/she."
+        ],
+        [
+          "Let's + V",
+          "Đề xuất cùng thực hiện.",
+          "Let's discuss the options.",
+          "Hãy cùng thảo luận các lựa chọn.",
+          "Không thêm to."
+        ],
+        [
+          "S + would rather + V + than + V",
+          "Lựa chọn trong tình huống cụ thể.",
+          "I would rather study at home than go out.",
+          "Tôi thích học ở nhà hơn đi chơi.",
+          "Rather + V không to."
+        ],
+        [
+          "Could you tell me + wh-word + S + V?",
+          "Câu hỏi gián tiếp.",
+          "Could you tell me when the meeting starts?",
+          "Bạn có thể cho tôi biết khi nào cuộc họp bắt đầu không?",
+          "Không đảo trong mệnh đề gián tiếp."
+        ]
+      ],
+      "transcript": "Our manager is organizing a short meeting with a partner next week. We need to prepare an updated report, but we do not have to include every detail in the presentation. We can provide additional information if the partner asks for it. My colleague would rather prepare a simple chart than a long table. I agree, and I think we should focus on the key assumptions first. However, we must not share any confidential documents without approval. Before the meeting, I want to clarify a few issues with the finance team. I asked my colleague, \"Could you tell me when the latest figures will be available?\" She said she could send them tomorrow. I also asked whether we could arrange a short practice session. She suggested that we meet on Thursday afternoon. I appreciate her help and hope we can prepare a clear presentation together.",
+      "questions": [
+        [
+          "What does the team need to prepare?",
+          "An updated report."
+        ],
+        [
+          "Does every detail have to be in the presentation?",
+          "No."
+        ],
+        [
+          "What does the colleague prefer?",
+          "A simple chart rather than a long table."
+        ],
+        [
+          "What must the team not do?",
+          "Share confidential documents without approval."
+        ],
+        [
+          "When can the colleague send the figures?",
+          "Tomorrow."
+        ],
+        [
+          "When does she suggest practicing?",
+          "Thursday afternoon."
+        ]
+      ],
+      "vocab": [
+        [
+          "ability",
+          "khả năng",
+          "She has the ability to learn quickly.",
+          "əˈbɪləti",
+          "develop an ability",
+          "capability",
+          "inability",
+          "ability to + V"
+        ],
+        [
+          "additional",
+          "bổ sung",
+          "We need additional data.",
+          "əˈdɪʃənəl",
+          "additional information",
+          "extra",
+          "—",
+          "additional + noun"
+        ],
+        [
+          "compare",
+          "so sánh",
+          "Compare the two options.",
+          "kəmˈper",
+          "compare results",
+          "contrast (gần nghĩa)",
+          "—",
+          "compare A with/to B"
+        ],
+        [
+          "confidential",
+          "bảo mật",
+          "This file is confidential.",
+          "ˌkɑːnfəˈdenʃəl",
+          "confidential information",
+          "private",
+          "public",
+          "confidential to"
+        ],
+        [
+          "secure",
+          "an toàn",
+          "Keep the files secure.",
+          "sɪˈkjʊr",
+          "secure storage",
+          "protected",
+          "insecure",
+          "secure from"
+        ],
+        [
+          "store",
+          "lưu trữ",
+          "Store files online.",
+          "stɔːr",
+          "store documents",
+          "save",
+          "delete (đối lập)",
+          "store in/on"
+        ],
+        [
+          "advice",
+          "lời khuyên",
+          "She gave me advice.",
+          "ədˈvaɪs",
+          "give practical advice",
+          "guidance",
+          "—",
+          "advice on; không đếm được"
+        ],
+        [
+          "suggestion",
+          "đề xuất",
+          "That's a useful suggestion.",
+          "səˈdʒestʃən",
+          "make a suggestion",
+          "proposal",
+          "—",
+          "suggestion for"
+        ],
+        [
+          "memorize",
+          "học thuộc",
+          "Don't memorize every word.",
+          "ˈmeməraɪz",
+          "memorize a script",
+          "learn by heart",
+          "forget",
+          "memorize + noun"
+        ],
+        [
+          "preference",
+          "sở thích, ưu tiên",
+          "We have different preferences.",
+          "ˈprefərəns",
+          "personal preference",
+          "choice",
+          "—",
+          "preference for"
+        ],
+        [
+          "prefer",
+          "thích hơn",
+          "I prefer tea to coffee.",
+          "prɪˈfɜːr",
+          "prefer to study",
+          "favor",
+          "—",
+          "prefer A to B"
+        ],
+        [
+          "rather",
+          "thích hơn (trong would rather)",
+          "I'd rather stay home.",
+          "ˈræðər",
+          "would rather wait",
+          "prefer to",
+          "—",
+          "rather + V"
+        ],
+        [
+          "request",
+          "yêu cầu",
+          "We received a request.",
+          "rɪˈkwest",
+          "make a request",
+          "ask for",
+          "—",
+          "request for; request that"
+        ],
+        [
+          "reply",
+          "trả lời",
+          "I replied to the email.",
+          "rɪˈplaɪ",
+          "reply promptly",
+          "respond",
+          "—",
+          "reply to"
+        ],
+        [
+          "clarify",
+          "làm rõ",
+          "Could you clarify this point?",
+          "ˈklerəfaɪ",
+          "clarify an assumption",
+          "explain",
+          "confuse",
+          "clarify + noun"
+        ]
+      ],
+      "exercises": [
+        [
+          "Bạn có thể gửi tôi số liệu mới nhất không?",
+          "",
+          "Could you send me the latest figures?",
+          "Could you please send the latest figures to me?",
+          "Yêu cầu lịch sự."
+        ],
+        [
+          "Chúng tôi không cần đưa mọi chi tiết vào slide.",
+          "",
+          "We do not have to include every detail in the slides.",
+          "It is not necessary to include every detail in the slides.",
+          "Không bắt buộc."
+        ],
+        [
+          "Bạn không được chia sẻ tài liệu này khi chưa được phép.",
+          "",
+          "You must not share this document without permission.",
+          "You are not allowed to share this document without approval.",
+          "Cấm."
+        ],
+        [
+          "Chúng ta nên chuẩn bị một bản tóm tắt.",
+          "",
+          "We should prepare a summary.",
+          "I think we ought to prepare a summary.",
+          "Should + V."
+        ],
+        [
+          "Có thể đối tác sẽ yêu cầu thêm thông tin.",
+          "",
+          "The partner may ask for additional information.",
+          "The partner might request more information.",
+          "May/might."
+        ],
+        [
+          "Tôi thích dùng biểu đồ hơn bảng dài.",
+          "",
+          "I prefer using charts to using long tables.",
+          "I'd rather use a chart than a long table.",
+          "Prefer A to B."
+        ],
+        [
+          "Sao chúng ta không luyện nói trước cuộc họp?",
+          "",
+          "Why don't we practice speaking before the meeting?",
+          "How about practicing speaking before the meeting?",
+          "Hai mẫu đề xuất."
+        ],
+        [
+          "Bạn có phiền kiểm tra giả định này không?",
+          "",
+          "Would you mind checking this assumption?",
+          "Could you check this assumption, please?",
+          "Mind + V-ing."
+        ],
+        [
+          "Bạn có thể cho tôi biết khi nào báo cáo sẵn sàng không?",
+          "",
+          "Could you tell me when the report will be ready?",
+          "Do you know when the report will be ready?",
+          "Không đảo trong mệnh đề gián tiếp."
+        ],
+        [
+          "Tôi muốn thảo luận vấn đề này trước.",
+          "",
+          "I would like to discuss this issue first.",
+          "I'd prefer to discuss this issue first.",
+          "Would like/prefer."
+        ],
+        [
+          "Kế hoạch có thể khả thi nếu chi phí giảm.",
+          "",
+          "The plan may be feasible if costs fall.",
+          "The plan could work if costs decrease.",
+          "If + present."
+        ],
+        [
+          "Chúng ta có thể thống nhất các bước tiếp theo.",
+          "",
+          "We can agree on the next steps.",
+          "We should be able to agree on what to do next.",
+          "Agree on."
+        ],
+        [
+          "Chúng ta cần thông báo cho nhóm về thay đổi.",
+          "",
+          "We need to inform the team about the change.",
+          "We need to notify the team of the change.",
+          "Inform about."
+        ],
+        [
+          "Những quy tắc này giúp tránh sai sót.",
+          "",
+          "These rules help us avoid mistakes.",
+          "These rules help prevent errors.",
+          "Avoid + noun."
+        ],
+        [
+          "Bạn nên luyện từng phần riêng trước.",
+          "",
+          "You should practice each section separately first.",
+          "It may help to practice each part individually first.",
+          "Adverb."
+        ],
+        [
+          "Hãy làm bản tóm tắt ngắn thay vì trình bày mọi chi tiết.",
+          "",
+          "Let's prepare a short summary rather than present every detail.",
+          "Instead of presenting every detail, let's prepare a brief summary.",
+          "Song song."
+        ],
+        [
+          "Tôi muốn giao tiếp tự tin hơn.",
+          "",
+          "I would like to communicate more confidently.",
+          "I want to become more confident when communicating.",
+          "More + adverb."
+        ],
+        [
+          "Chúng ta có những ưu tiên khác nhau.",
+          "",
+          "We have different preferences.",
+          "We prefer different things.",
+          "Different + plural."
+        ],
+        [
+          "Bạn có biết ai phụ trách ngân sách không?",
+          "",
+          "Do you know who is responsible for the budget?",
+          "Could you tell me who is in charge of the budget?",
+          "Who làm chủ ngữ."
+        ],
+        [
+          "Tôi rất trân trọng sự hỗ trợ của bạn.",
+          "",
+          "I really appreciate your help.",
+          "Thank you very much for your support.",
+          "Appreciate + noun."
+        ]
+      ],
+      "paragraph": [
+        "Chúng tôi cần chuẩn bị một báo cáo cập nhật nhưng không cần đưa mọi chi tiết vào slide. Tôi nghĩ chúng ta nên tập trung vào các giả định chính. Bạn có thể cho tôi biết khi nào số liệu sẵn sàng không? Hay là chúng ta luyện trình bày vào thứ Năm? Chúng ta không được chia sẻ tài liệu mật khi chưa được phê duyệt.",
+        "We need to prepare an updated report, but we do not have to include every detail in the slides. I think we should focus on the key assumptions. Could you tell me when the figures will be available? How about practicing the presentation on Thursday? We must not share confidential documents without approval.",
+        "Phân biệt need to, don't have to, should và must not."
+      ],
+      "review": true,
+      "sourceDays": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
     "19": {
       "vi": "So sánh sự vật và lựa chọn",
       "objectives": [
@@ -6175,6 +7315,386 @@ window.FLUENT_DATA = {
         "Kiểm tra mẫu động từ theo sau, đặc biệt enjoy/avoid/finish và decide/hope."
       ]
     },
+    "24": {
+      "vi": "Ôn tập 04 – Mở rộng câu",
+      "objectives": [
+        "So sánh lựa chọn và mô tả số lượng.",
+        "Dùng giới từ thời gian/địa điểm chính xác.",
+        "Chọn V-ing hoặc to-infinitive sau động từ."
+      ],
+      "warmup": "Ôn không nhìn đáp án trong 5 phút: viết 3 mẫu câu nhớ được. Hãy dịch các câu mới trước khi mở phần cấu trúc nếu muốn tự kiểm tra.",
+      "structures": [
+        [
+          "S + be + adj-er/more adj + than",
+          "So sánh hơn.",
+          "This option is cheaper than the first one.",
+          "Phương án này rẻ hơn phương án đầu.",
+          "Tính từ ngắn thêm -er."
+        ],
+        [
+          "much/little/a little + uncountable noun",
+          "Danh từ không đếm được.",
+          "We have little time left.",
+          "Chúng tôi còn rất ít thời gian.",
+          "Little nhấn mạnh thiếu."
+        ],
+        [
+          "until + time",
+          "Hành động kéo dài đến mốc.",
+          "I will work until six.",
+          "Tôi sẽ làm việc đến 6 giờ.",
+          "Until nhấn mạnh kéo dài."
+        ],
+        [
+          "It takes + O + time + to V",
+          "Thời gian di chuyển.",
+          "It takes me twenty minutes to get to work.",
+          "Tôi mất 20 phút đi làm.",
+          "Take + time + to V."
+        ],
+        [
+          "remember to V / remember V-ing",
+          "Nhớ phải làm / nhớ đã làm.",
+          "Remember to send the report.",
+          "Nhớ gửi báo cáo.",
+          "Remember sending = nhớ đã gửi."
+        ]
+      ],
+      "transcript": "I am looking for a new place to study after work. There are two cafés near my office. The first one is closer to the train station, but it is often crowded during rush hour. The second one is a little farther away, yet it is much quieter and has more natural light. It takes me about ten minutes to walk there. I prefer studying in a quiet place because I find it easier to concentrate. I plan to go there twice a week and spend about an hour reviewing English. I do not need much equipment, just a notebook and my phone. I avoid checking messages while studying, and I remember to save useful expressions before I leave. If I do not have enough time, I will study at home instead. The quieter café may cost slightly more, but for me the environment is worth it.",
+      "questions": [
+        [
+          "Which café is closer to the station?",
+          "The first."
+        ],
+        [
+          "What is a disadvantage of the first café?",
+          "It is crowded during rush hour."
+        ],
+        [
+          "How far is the second café on foot?",
+          "About ten minutes."
+        ],
+        [
+          "How often does the speaker plan to visit?",
+          "Twice a week."
+        ],
+        [
+          "What does the speaker avoid doing?",
+          "Checking messages while studying."
+        ],
+        [
+          "What happens if there is not enough time?",
+          "The speaker studies at home."
+        ]
+      ],
+      "vocab": [
+        [
+          "affordable",
+          "vừa khả năng chi trả",
+          "This unit is affordable.",
+          "əˈfɔːrdəbəl",
+          "affordable housing",
+          "reasonably priced",
+          "unaffordable",
+          "affordable for"
+        ],
+        [
+          "commute",
+          "việc đi làm hàng ngày",
+          "My commute is short.",
+          "kəˈmjuːt",
+          "daily commute",
+          "journey to work",
+          "—",
+          "commute to/from"
+        ],
+        [
+          "natural light",
+          "ánh sáng tự nhiên",
+          "The room has natural light.",
+          "ˈnætʃərəl laɪt",
+          "good natural light",
+          "daylight",
+          "artificial light",
+          "light in a room"
+        ],
+        [
+          "incomplete",
+          "chưa đầy đủ",
+          "The data is incomplete.",
+          "ˌɪnkəmˈpliːt",
+          "incomplete information",
+          "unfinished",
+          "complete",
+          "incomplete + noun"
+        ],
+        [
+          "data",
+          "dữ liệu",
+          "We need more data.",
+          "ˈdeɪtə",
+          "collect data",
+          "information",
+          "—",
+          "data on/from"
+        ],
+        [
+          "resource",
+          "nguồn lực",
+          "We have limited resources.",
+          "ˈriːsɔːrs",
+          "allocate resources",
+          "asset",
+          "—",
+          "resources for"
+        ],
+        [
+          "deadline",
+          "hạn chót",
+          "Meet the deadline.",
+          "ˈdedlaɪn",
+          "tight deadline",
+          "due date",
+          "—",
+          "deadline for"
+        ],
+        [
+          "due",
+          "đến hạn",
+          "The report is due Friday.",
+          "duː",
+          "payment due",
+          "scheduled",
+          "overdue (đối chiếu)",
+          "due on/by"
+        ],
+        [
+          "until",
+          "cho đến",
+          "Wait until Monday.",
+          "ənˈtɪl",
+          "work until six",
+          "up to (time)",
+          "—",
+          "until + time/clause"
+        ],
+        [
+          "entrance",
+          "lối vào",
+          "Use the main entrance.",
+          "ˈentrəns",
+          "main entrance",
+          "entry",
+          "exit",
+          "entrance to"
+        ],
+        [
+          "ground floor",
+          "tầng trệt",
+          "The café is on the ground floor.",
+          "ɡraʊnd flɔːr",
+          "ground-floor lobby",
+          "first floor (US)",
+          "upper floor",
+          "on the ground floor"
+        ],
+        [
+          "intersection",
+          "ngã giao đường",
+          "Turn at the intersection.",
+          "ˌɪntərˈsekʃən",
+          "busy intersection",
+          "junction",
+          "—",
+          "at an intersection"
+        ],
+        [
+          "memorize",
+          "học thuộc",
+          "I memorize a phrase.",
+          "ˈmeməraɪz",
+          "memorize vocabulary",
+          "learn by heart",
+          "forget",
+          "memorize + noun"
+        ],
+        [
+          "dictionary",
+          "từ điển",
+          "Use a dictionary.",
+          "ˈdɪkʃəneri",
+          "look up a word in a dictionary",
+          "lexicon",
+          "—",
+          "in a dictionary"
+        ],
+        [
+          "compare",
+          "đối chiếu",
+          "Compare your answers.",
+          "kəmˈper",
+          "compare with a model",
+          "contrast",
+          "—",
+          "compare A with B"
+        ]
+      ],
+      "exercises": [
+        [
+          "Quán này yên tĩnh hơn quán gần nhà ga.",
+          "",
+          "This café is quieter than the one near the station.",
+          "This café is less noisy than the one by the station.",
+          "Comparative."
+        ],
+        [
+          "Tôi không có nhiều thời gian rảnh.",
+          "",
+          "I do not have much free time.",
+          "I don't have a lot of spare time.",
+          "Much + uncountable."
+        ],
+        [
+          "Tôi mất 10 phút đi bộ đến văn phòng.",
+          "",
+          "It takes me ten minutes to walk to the office.",
+          "The office is a ten-minute walk away.",
+          "It takes."
+        ],
+        [
+          "Chúng tôi gặp nhau hai lần một tháng.",
+          "",
+          "We meet twice a month.",
+          "We have two meetings a month.",
+          "Tần suất."
+        ],
+        [
+          "Hãy gửi tài liệu chậm nhất thứ Tư.",
+          "",
+          "Please send the document by Wednesday.",
+          "Please send it no later than Wednesday.",
+          "By deadline."
+        ],
+        [
+          "Tôi làm việc đến sáu giờ.",
+          "",
+          "I work until six.",
+          "I keep working until six o'clock.",
+          "Until."
+        ],
+        [
+          "Tôi thích học ở một nơi yên tĩnh.",
+          "",
+          "I enjoy studying in a quiet place.",
+          "I like studying somewhere quiet.",
+          "Enjoy + V-ing."
+        ],
+        [
+          "Tôi quyết định chuyển cuộc họp sang thứ Sáu.",
+          "",
+          "I decided to move the meeting to Friday.",
+          "I decided to reschedule the meeting for Friday.",
+          "Decide to."
+        ],
+        [
+          "Nhớ lưu các từ mới trước khi rời đi.",
+          "",
+          "Remember to save the new words before leaving.",
+          "Don't forget to save new vocabulary before you leave.",
+          "Remember to."
+        ],
+        [
+          "Căn hộ này không rộng bằng căn cũ, nhưng thuận tiện hơn.",
+          "",
+          "This apartment is not as spacious as the old one, but it is more convenient.",
+          "The new apartment is smaller than the old one, but it is more convenient.",
+          "As ... as."
+        ],
+        [
+          "Cả hai căn hộ đều có hai phòng ngủ.",
+          "",
+          "Both apartments have two bedrooms.",
+          "Each apartment has two bedrooms.",
+          "Both + plural."
+        ],
+        [
+          "Tôi thích lựa chọn có thời gian đi làm ngắn nhất.",
+          "",
+          "I prefer the option with the shortest commute.",
+          "I prefer the option that takes the least time to get to work.",
+          "The shortest."
+        ],
+        [
+          "Thông tin này chưa đủ rõ.",
+          "",
+          "This information is not clear enough.",
+          "The information needs to be clearer.",
+          "Adj + enough."
+        ],
+        [
+          "Chúng tôi đã đạt được nhiều tiến bộ.",
+          "",
+          "We have made a lot of progress.",
+          "We have made considerable progress.",
+          "Progress không đếm được."
+        ],
+        [
+          "Chúng tôi hoàn thành sớm hơn kế hoạch.",
+          "",
+          "We finished ahead of schedule.",
+          "We completed the work ahead of schedule.",
+          "Ahead of."
+        ],
+        [
+          "Tôi sẽ gọi cho bạn sau cuộc họp.",
+          "",
+          "I will call you after the meeting.",
+          "I'll give you a call after the meeting.",
+          "After."
+        ],
+        [
+          "Tôi mất nhiều thời gian hơn vào giờ cao điểm.",
+          "",
+          "It takes me longer during rush hour.",
+          "My commute takes longer during rush hour.",
+          "During."
+        ],
+        [
+          "Khi bạn đi qua ngân hàng, văn phòng nằm bên trái.",
+          "",
+          "When you walk past the bank, the office is on your left.",
+          "Walk past the bank; the office is on your left.",
+          "Past."
+        ],
+        [
+          "Tôi dự định duy trì thói quen này.",
+          "",
+          "I plan to maintain this habit.",
+          "I intend to keep this habit.",
+          "Plan to."
+        ],
+        [
+          "Tôi luyện dịch câu ngắn mỗi ngày.",
+          "",
+          "I practice translating short sentences every day.",
+          "I practice translating brief sentences daily.",
+          "Practice + V-ing."
+        ]
+      ],
+      "paragraph": [
+        "Tôi đang tìm một nơi yên tĩnh để học sau giờ làm. Có một quán cà phê cách văn phòng mười phút đi bộ. Quán đó yên tĩnh hơn quán gần nhà ga. Tôi dự định đến đó hai lần mỗi tuần và dành một giờ học tiếng Anh. Tôi tránh kiểm tra tin nhắn khi học.",
+        "I am looking for a quiet place to study after work. There is a café a ten-minute walk from the office. It is quieter than the café near the station. I plan to go there twice a week and spend an hour studying English. I avoid checking messages while studying.",
+        "Kiểm tra comparative, lượng thời gian, plan to và avoid + V-ing."
+      ],
+      "review": true,
+      "sourceDays": [
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
     "25": {
       "vi": "Diễn đạt nguyên nhân",
       "objectives": [
@@ -7658,6 +9178,434 @@ window.FLUENT_DATA = {
         "Chúng tôi đang cân nhắc hai phương án. Phương án đầu có thể triển khai sớm hơn, nhưng có thể hạn chế tính linh hoạt. Mặc dù phương án thứ hai đắt hơn, nó có thể mang lại hiệu quả dài hạn tốt hơn. Ngoài ra, chúng tôi cần đánh giá nhu cầu và tiến độ. Vì vậy, chúng tôi đề xuất kiểm tra cả hai phương án trước khi đưa ra quyết định cuối cùng.",
         "We are considering two options. The first option can be implemented sooner, but it may limit flexibility. Although the second option is more expensive, it may offer better long-term results. In addition, we need to assess demand and the schedule. Therefore, we recommend testing both options before making a final decision.",
         "Đoạn văn có luận điểm, đối chiếu, bổ sung và đề xuất; không dùng quá nhiều từ nối."
+      ]
+    },
+    "30": {
+      "vi": "Đánh giá tháng 01 – Tổng hợp nền tảng",
+      "objectives": [
+        "Tự kiểm tra cách chọn thì và trật tự câu.",
+        "Vận dụng modal, so sánh, giới từ và liên từ.",
+        "Dịch một đoạn hoàn chỉnh và tự xác định nhóm lỗi cần ôn."
+      ],
+      "warmup": "Ôn không nhìn đáp án trong 5 phút: viết 3 mẫu câu nhớ được. Hãy dịch các câu mới trước khi mở phần cấu trúc nếu muốn tự kiểm tra.",
+      "structures": [
+        [
+          "S + V + because + S + V",
+          "Nêu lý do trực tiếp.",
+          "I stayed home because I felt tired.",
+          "Tôi ở nhà vì cảm thấy mệt.",
+          "Because + mệnh đề."
+        ],
+        [
+          "S + V. Therefore/As a result, S + V",
+          "Kết quả trong văn viết.",
+          "Costs increased. As a result, we revised the budget.",
+          "Chi phí tăng. Kết quả là chúng tôi điều chỉnh ngân sách.",
+          "Dùng dấu chấm/chấm phẩy."
+        ],
+        [
+          "so that + S + can/could/will + V",
+          "Mục đích với chủ ngữ hoặc khả năng rõ.",
+          "I wrote a summary so that everyone could understand the plan.",
+          "Tôi viết bản tóm tắt để mọi người hiểu kế hoạch.",
+          "So that + clause."
+        ],
+        [
+          "As long as + present simple, S + can/will + V",
+          "Điều kiện đủ trong ngữ cảnh.",
+          "We can proceed as long as the budget is approved.",
+          "Chúng ta có thể triển khai miễn là ngân sách được duyệt.",
+          "As long as = miễn là."
+        ],
+        [
+          "For example / In conclusion, + clause",
+          "Minh họa hoặc kết luận.",
+          "In conclusion, we recommend further review.",
+          "Tóm lại, chúng tôi đề xuất rà soát thêm.",
+          "Không dùng conclusion cho mọi chuyển ý."
+        ]
+      ],
+      "transcript": "Over the past month, our team has been working on a new development plan. We originally expected to complete the financial review in two weeks, but the sales forecast changed, so we needed more time. The first option is less expensive and can be implemented sooner. However, the second option offers more flexibility. Although it requires additional funding, it may lead to better long-term results. We cannot make a final decision unless we receive the latest construction cost estimate. Our manager has asked us to prepare a short summary so that all departments can understand the main differences. I am reviewing the figures this morning, while my colleague is checking the payment schedule. If we receive the missing information by Thursday, we will finish the report on Friday. I think we should explain the benefits and risks clearly rather than recommend an option too early. This will help everyone make an informed decision. In addition, we have learned that a consistent reporting process can reduce errors and save time.",
+      "questions": [
+        [
+          "How long has the team worked on the plan?",
+          "Over the past month."
+        ],
+        [
+          "Why did they need extra time?",
+          "The sales forecast changed."
+        ],
+        [
+          "What is an advantage of the first option?",
+          "Less expensive and earlier implementation."
+        ],
+        [
+          "What is an advantage of the second option?",
+          "More flexibility."
+        ],
+        [
+          "What information is still required?",
+          "Latest construction cost estimate."
+        ],
+        [
+          "Why did the manager ask for a summary?",
+          "So all departments can understand the differences."
+        ],
+        [
+          "What will happen if information arrives by Thursday?",
+          "The report will be finished on Friday."
+        ],
+        [
+          "What does the speaker recommend explaining?",
+          "Benefits and risks clearly."
+        ]
+      ],
+      "vocab": [
+        [
+          "cause",
+          "nguyên nhân; gây ra",
+          "What caused the delay?",
+          "kɔːz",
+          "main cause; cause a problem",
+          "reason; lead to",
+          "effect (đối chiếu)",
+          "cause of; cause + noun"
+        ],
+        [
+          "due to",
+          "do, bởi vì",
+          "The delay was due to rain.",
+          "duː tə",
+          "due to a change",
+          "because of",
+          "—",
+          "due to + noun"
+        ],
+        [
+          "no longer",
+          "không còn",
+          "The figures are no longer accurate.",
+          "noʊ ˈlɔːŋɡər",
+          "no longer valid",
+          "not anymore",
+          "still",
+          "trước V thường, sau be"
+        ],
+        [
+          "result",
+          "kết quả",
+          "Check the results.",
+          "rɪˈzʌlt",
+          "expected result",
+          "outcome",
+          "cause (đối chiếu)",
+          "result of; result in"
+        ],
+        [
+          "therefore",
+          "vì vậy",
+          "We therefore revised the plan.",
+          "ˈðerfɔːr",
+          "therefore, we...",
+          "consequently",
+          "—",
+          "trạng từ nối"
+        ],
+        [
+          "template",
+          "mẫu",
+          "Use the new template.",
+          "ˈtempleɪt",
+          "common template",
+          "model",
+          "—",
+          "template for"
+        ],
+        [
+          "purpose",
+          "mục đích",
+          "Explain the purpose.",
+          "ˈpɜːrpəs",
+          "main purpose",
+          "aim",
+          "—",
+          "purpose of"
+        ],
+        [
+          "audience",
+          "người nghe",
+          "Know your audience.",
+          "ˈɔːdiəns",
+          "target audience",
+          "listeners",
+          "—",
+          "audience for"
+        ],
+        [
+          "select",
+          "lựa chọn",
+          "Select the key figures.",
+          "səˈlekt",
+          "select an option",
+          "choose",
+          "reject (đối lập)",
+          "select from"
+        ],
+        [
+          "condition",
+          "điều kiện",
+          "Check the conditions.",
+          "kənˈdɪʃən",
+          "under certain conditions",
+          "requirement",
+          "—",
+          "condition for"
+        ],
+        [
+          "confirm",
+          "xác nhận",
+          "Please confirm the figures.",
+          "kənˈfɜːrm",
+          "confirm an assumption",
+          "verify",
+          "deny",
+          "confirm that"
+        ],
+        [
+          "finalize",
+          "hoàn tất",
+          "We need to finalize the report.",
+          "ˈfaɪnəlaɪz",
+          "finalize a plan",
+          "complete",
+          "—",
+          "finalize + noun"
+        ],
+        [
+          "implement",
+          "triển khai",
+          "We can implement the plan.",
+          "ˈɪmpləment",
+          "implement a proposal",
+          "carry out",
+          "abandon",
+          "implement + noun"
+        ],
+        [
+          "initial",
+          "ban đầu",
+          "Check initial funding.",
+          "ɪˈnɪʃəl",
+          "initial cost",
+          "first",
+          "final",
+          "initial + noun"
+        ],
+        [
+          "funding",
+          "nguồn vốn",
+          "We need more funding.",
+          "ˈfʌndɪŋ",
+          "initial funding",
+          "financing",
+          "—",
+          "funding for"
+        ]
+      ],
+      "exercises": [
+        [
+          "Tôi thường kiểm tra số liệu trước khi gửi báo cáo.",
+          "",
+          "I usually check the figures before sending the report.",
+          "I normally review the numbers before I send the report.",
+          "Hiện tại đơn; before + V-ing."
+        ],
+        [
+          "Hôm qua tôi đang làm việc thì đồng nghiệp gọi.",
+          "",
+          "I was working when my colleague called yesterday.",
+          "Yesterday, my colleague called while I was working.",
+          "Past continuous + past simple."
+        ],
+        [
+          "Chúng tôi đã làm việc về dự án này trong ba tháng.",
+          "",
+          "We have been working on this project for three months.",
+          "We've worked on this project for three months.",
+          "For + duration."
+        ],
+        [
+          "Chúng tôi vẫn chưa nhận được dự toán chi phí.",
+          "",
+          "We have not received the cost estimate yet.",
+          "We haven't received the cost estimate yet.",
+          "Present perfect + yet."
+        ],
+        [
+          "Tuần tới tôi sẽ gặp đối tác theo lịch đã sắp xếp.",
+          "",
+          "I am meeting the partner next week.",
+          "I have a scheduled meeting with the partner next week.",
+          "Arrangement."
+        ],
+        [
+          "Phương án thứ hai có thể đắt hơn một chút.",
+          "",
+          "The second option may be slightly more expensive.",
+          "The second option might cost a little more.",
+          "May + comparative."
+        ],
+        [
+          "Bạn không cần tham dự mọi cuộc họp.",
+          "",
+          "You do not have to attend every meeting.",
+          "Attendance at every meeting is not required.",
+          "Không bắt buộc."
+        ],
+        [
+          "Bạn có thể cho tôi biết khi nào số liệu sẵn sàng không?",
+          "",
+          "Could you tell me when the figures will be available?",
+          "Do you know when the figures will be ready?",
+          "Indirect question."
+        ],
+        [
+          "Chúng ta cần thêm dữ liệu vì một số giả định chưa được xác nhận.",
+          "",
+          "We need more data because some assumptions have not been confirmed.",
+          "We need additional data because some assumptions are still unconfirmed.",
+          "Because + clause."
+        ],
+        [
+          "Chi phí tăng nên chúng tôi điều chỉnh ngân sách.",
+          "",
+          "Costs increased, so we revised the budget.",
+          "Costs increased. As a result, we revised the budget.",
+          "Result."
+        ],
+        [
+          "Tôi tạo biểu đồ để mọi người hiểu sự khác biệt.",
+          "",
+          "I created a chart so that everyone could understand the differences.",
+          "I created a chart to make the differences easier to understand.",
+          "Purpose."
+        ],
+        [
+          "Nếu nhận được thông tin hôm nay, chúng tôi sẽ hoàn thành ngày mai.",
+          "",
+          "If we receive the information today, we will finish tomorrow.",
+          "We will finish tomorrow if we receive the information today.",
+          "First conditional."
+        ],
+        [
+          "Mặc dù phương án này đắt hơn, nó có thể mang lại hiệu quả tốt hơn.",
+          "",
+          "Although this option is more expensive, it may produce better results.",
+          "This option is more expensive, but it could deliver better results.",
+          "Although không thêm but."
+        ],
+        [
+          "Chúng ta nên cân nhắc các rủi ro thay vì chỉ nhìn vào chi phí.",
+          "",
+          "We should consider the risks rather than focus only on costs.",
+          "Instead of focusing solely on costs, we should consider the risks.",
+          "Song song."
+        ],
+        [
+          "Tôi muốn luyện tiếng Anh đều đặn để tự tin hơn trong công việc.",
+          "",
+          "I want to practice English regularly so that I can be more confident at work.",
+          "I want to practice English consistently to become more confident at work.",
+          "Want to; purpose."
+        ],
+        [
+          "Chúng tôi kiểm tra chi tiết vì báo cáo sẽ được dùng trong cuộc họp.",
+          "",
+          "We are checking the details because the report will be used in the meeting.",
+          "Since the report will be used in the meeting, we are checking the details.",
+          "Passive tương lai."
+        ],
+        [
+          "Tôi giải thích lý do vì không muốn đối tác hiểu nhầm.",
+          "",
+          "I explained the reason because I did not want the partner to misunderstand.",
+          "I explained why to avoid a misunderstanding with the partner.",
+          "Because + clause."
+        ],
+        [
+          "Một thay đổi nhỏ có thể tiết kiệm nhiều thời gian.",
+          "",
+          "A small change can result in significant time savings.",
+          "A small change can save a lot of time.",
+          "Result in."
+        ],
+        [
+          "Chúng tôi có ít lỗi hơn, vì vậy báo cáo đáng tin cậy hơn.",
+          "",
+          "We have fewer errors, so the reports are more reliable.",
+          "With fewer errors, the reports have become more reliable.",
+          "Fewer + countable."
+        ],
+        [
+          "Công cụ này dùng để theo dõi tiến độ.",
+          "",
+          "This tool is for tracking progress.",
+          "This tool is used to track progress.",
+          "For + V-ing."
+        ],
+        [
+          "Mục tiêu của chúng ta là giúp ban lãnh đạo đưa ra quyết định có đầy đủ thông tin.",
+          "",
+          "Our goal is to help management make an informed decision.",
+          "Our objective is to enable management to make an informed decision.",
+          "Help/enable."
+        ],
+        [
+          "Khi nhận được phản hồi, chúng tôi sẽ cập nhật mô hình.",
+          "",
+          "When we receive feedback, we will update the model.",
+          "We will update the model once we receive feedback.",
+          "When/once."
+        ],
+        [
+          "Nếu mọi người chia sẻ thông tin kịp thời, chúng tôi có thể hoàn thành đúng hạn.",
+          "",
+          "If everyone shares information promptly, we can finish on time.",
+          "We should be able to finish on time if everyone shares information promptly.",
+          "Everyone + shares."
+        ],
+        [
+          "Tôi thích phương án đầu vì có thể triển khai sớm.",
+          "",
+          "I prefer the first option because it can be implemented sooner.",
+          "I favor the first option as it can be implemented earlier.",
+          "Because/as."
+        ],
+        [
+          "Tóm lại, chúng tôi đề xuất rà soát thêm trước khi quyết định.",
+          "",
+          "In conclusion, we recommend further review before making a decision.",
+          "To sum up, we suggest further assessment before deciding.",
+          "In conclusion."
+        ]
+      ],
+      "paragraph": [
+        "Trong tháng qua, chúng tôi đã làm việc về một phương án phát triển mới. Phương án đầu tiên rẻ hơn nhưng phương án thứ hai linh hoạt hơn. Vì một số giả định chưa được xác nhận, chúng tôi cần thêm thời gian để kiểm tra. Nếu nhận số liệu mới chậm nhất thứ Năm, chúng tôi sẽ hoàn thành báo cáo vào thứ Sáu. Chúng tôi nên giải thích cả lợi ích lẫn rủi ro để ban lãnh đạo có thể đưa ra quyết định có đầy đủ thông tin.",
+        "Over the past month, we have been working on a new development option. The first option is cheaper, but the second offers more flexibility. Because some assumptions have not been confirmed, we need additional time to check them. If we receive the latest figures by Thursday, we will complete the report on Friday. We should explain both the benefits and the risks so that management can make an informed decision.",
+        "Tự chấm 100 điểm: đúng nghĩa 30, ngữ pháp 25, tự nhiên 20, từ vựng 15, liên kết 10. Ghi lại 3 nhóm lỗi cần luyện tháng 2."
+      ],
+      "review": true,
+      "sourceDays": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        1,
+        7,
+        9,
+        13,
+        19
       ]
     },
     "31": {
